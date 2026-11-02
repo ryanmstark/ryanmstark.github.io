@@ -308,7 +308,8 @@
       "notes": "Units #4 and #6, in-unit W/D. Same two units reposted under several titles. Fails your parking requirement as listed.",
       "seen": "7+ posts",
       "url": "https://www.craigslist.org/view/d/san-francisco-520-buchanan-stunning-1x1/nG8c4tkPUNgvmxMNk82WG6",
-      "status": "active"
+      "status": "excluded",
+      "excluded_reason": "No designated parking spot"
     },
     {
       "id": "1395-golden-gate",
@@ -383,7 +384,8 @@
       "notes": "9-unit 1900 Victorian with a remodeled kitchen and dishwasher, but small and parking isn't assigned.",
       "seen": "Zumper",
       "url": "https://www.zumper.com/apartment-buildings/p276007/1720-golden-gate-nopa-san-francisco-ca",
-      "status": "active"
+      "status": "excluded",
+      "excluded_reason": "No designated parking spot"
     },
     {
       "id": "340-arguello",
