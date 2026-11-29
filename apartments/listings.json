@@ -1,8 +1,58 @@
 {
   "asof": "2026-11-29",
-  "search_at": "2026-11-29T13:52:03Z",
-  "checked_at": "2026-11-29T13:52:03Z",
+  "search_at": "2026-11-29T17:05:00Z",
+  "checked_at": "2026-11-29T17:05:00Z",
   "unique": [
+    {
+      "id": "1743-golden-gate-14",
+      "name": "1743 Golden Gate Ave #14 (1BR + bonus room, NoPa)",
+      "hood": "NoPa · Golden Gate Ave between Divisadero & Broderick, half a block from Divisadero, ~3 blocks north of Alamo Square and the Panhandle; ~20 min drive to Dogpatch",
+      "lat": 37.779,
+      "lng": -122.441,
+      "approx": true,
+      "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-11-27",
+      "rent": 3895,
+      "allin": "$3,895 + parking if any fee (Zumper tags assigned parking; fee not shown)",
+      "tags": [
+        [
+          "Assigned parking (Zumper tag; fee and spot size not shown)",
+          "maybe"
+        ],
+        [
+          "In-unit laundry (Zumper tag)",
+          "yes"
+        ],
+        [
+          "Extra bonus room for a desk/office or guests",
+          "yes"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Sq ft not shown",
+          "maybe"
+        ],
+        [
+          "Pre-1979 multi-unit building on this block: likely rent-controlled (confirm)",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "New on Zumper (posted about 2 days before this run, open house was Sat Nov 28): a “Modern NoPa One Bedroom + Bonus Room, half a block from Divisadero” at $3,895 with assigned parking and in-unit laundry. It's in your top-priority area, a few blocks from Alamo Square, the Panhandle and the Divis restaurants, and the bonus room would take the desk so the living room can hold a dining table for 4–6. Even with a parking fee it should land under $4,300 all-in.",
+        "<span class='flag'>The detail page couldn't be read this run; only the Zumper search card was seen. Must confirm: (1) the parking is a designated spot that fits a Mazda 3 and what it costs; (2) there's a dishwasher; (3) the real bedroom has an exterior window (and that the “bonus room” isn't being counted as the bedroom); (4) size is at least ~575 sq ft.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "priced at market for NoPa, real street address with a building of this size, and an in-person open house was scheduled; still don't pay before touring and signing."
+      ],
+      "who": "Verified lister on Zumper (name not shown)",
+      "src": "Zumper"
+    },
     {
       "id": "4155-cesar-chavez-17",
       "name": "4155 Cesar Chavez St #17 (top-floor 1BR, rent-controlled apartment building)",
