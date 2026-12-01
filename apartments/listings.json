@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-01",
-  "search_at": "2026-12-01T16:47:58Z",
-  "checked_at": "2026-12-01T16:47:58Z",
+  "search_at": "2026-12-01T20:04:28Z",
+  "checked_at": "2026-12-01T20:04:28Z",
   "unique": [
     {
       "id": "1743-golden-gate-14",
@@ -1185,7 +1185,7 @@
       "rent": 4995,
       "allin": "$4,995 all-in (tandem garage parking included)",
       "posted": null,
-      "updated": "2026-11-28",
+      "updated": "2026-12-01",
       "tags": [
         [
           "Tandem garage parking included (confirm the spot is yours, not shared in tandem with a neighbor)",
@@ -1236,7 +1236,9 @@
       "who": "SF City Rents (property manager)",
       "url": "https://www.redfin.com/neighborhood/548/CA/San-Francisco/Cole-Valley/rentals",
       "src": "Redfin / Rentler",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-01T20:04:28Z",
+      "removed_reason": "SF City Rents' own page for this unit is now titled \"RENTED: Cole Valley – 135 Carl Street #6\" ($4,995) (2026-12-01 check)"
     },
     {
       "id": "1515-15th-208",
