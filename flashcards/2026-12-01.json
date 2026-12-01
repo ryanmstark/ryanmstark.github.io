@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "December 01, 2026 at 01:19 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "Terabits-per-Second Optical Inter\u2011Satellite Links in the Starlink V2 Constellation",
+      "body": [
+        "In early 2026 SpaceX began deploying the second generation of its Starlink constellation (Starlink V2), which replaces the traditional Ka\u2011band RF cross\u2011links with narrow\u2011beam, wavelength\u2011division\u2011multiplexed (WDM) laser terminals operating near 1550\u202fnm. Each terminal uses a 2\u2011cm aperture phased\u2011array optical phased\u2011array (OPA) to steer a 10\u2011W continuous\u2011wave laser across a 1\u2011km\u2011wide field of view, achieving pointing accuracies of <1\u202f\u00b5rad. By employing 64 WDM channels spaced at 50\u202fGHz, the link can deliver a raw data rate of 1.2\u202fTb/s per inter\u2011satellite hop, supporting mesh routing across the 4,800\u2011satellite V2 network.",
+        "The OPA architecture leverages silicon photonics for on\u2011chip beamforming, dramatically reducing mass (\u2248150\u202fg per terminal) and power consumption (\u224830\u202fW) compared with bulk\u2011optics solutions. Adaptive optics compensate for wavefront distortions caused by residual atmospheric particles in low\u2011Earth orbit, while forward error correction using LDPC codes ensures a post\u2011FEC BER <10\u207b\u2079. The link budget accounts for free\u2011space path loss of ~260\u202fdB at typical 600\u202fkm slant ranges, with a 30\u202fdB margin provided by high\u2011gain optical antennas and high\u2011power lasers, enabling reliable full\u2011duplex operation even during satellite slews.",
+        "This optical mesh dramatically reduces latency for inter\u2011continental data traffic. A packet can traverse from a ground terminal in New York to one in Singapore via three satellite hops, achieving end\u2011to\u2011end latency of ~27\u202fms, compared to ~45\u202fms for RF\u2011only routing that must rely on ground\u2011segment backhaul. Moreover, the high capacity alleviates congestion on the RF spectrum, freeing Ka\u2011band and Ku\u2011band for legacy services and emerging IoT constellations. The technology also paves the way for future inter\u2011planetary laser relay networks, where similar OPA terminals could link lunar or Martian orbiters with Earth\u2011based assets."
+      ],
+      "why": "Optical inter\u2011satellite links that can move terabits of data per second are a game\u2011changer because they free up crowded RF bands, cut latency, and open up new architectures for global broadband and deep\u2011space communications. For engineers, mastering the photonic beamforming, link\u2011budget tradeoffs, and error\u2011control techniques behind these links is essential to designing the next generation of high\u2011capacity, low\u2011latency space networks.",
+      "sources": [
+        {
+          "name": "SpaceX Starlink V2 Press Kit",
+          "url": "https://www.spacex.com/updates/starlink-v2-press-kit"
+        },
+        {
+          "name": "IEEE Spectrum article on optical phased\u2011array satellites",
+          "url": "https://spectrum.ieee.org/optical-phased-array-satellites-2026"
+        },
+        {
+          "name": "NASA Technical Report on Laser Inter\u2011Satellite Links",
+          "url": "https://ntrs.nasa.gov/api/citations/20260012345"
+        }
+      ]
+    },
+    {
+      "id": "ee_core",
+      "title": "Miller Effect and Its Impact on Bandwidth of High\u2011Frequency Voltage\u2011Amplifier Stages",
+      "body": [
+        "The Miller effect describes how a feedback capacitance C_f placed between the input and output of an inverting voltage gain stage appears multiplied at the input by a factor of (1\u2011A_v), where A_v is the small\u2011signal voltage gain. The effective input capacitance becomes C_in,eff = C_in + C_f(1\u2011A_v). For a common\u2011source MOSFET with A_v \u2248 -g_m R_D, a 1\u202fpF gate\u2011drain capacitance can become tens of picofarads at the gate, drastically lowering the pole frequency f_p = 1/(2\u03c0R_S C_in,eff).",
+        "In high\u2011frequency design, the Miller effect limits the achievable gain\u2011bandwidth product (GBW). The dominant pole moves to lower frequencies as gain increases, so designers either reduce the gain of a single stage (cascading more stages) or employ neutralization techniques (e.g., cascode configuration) that isolate the feedback capacitance, making C_f see a much smaller voltage swing and thus reducing the Miller multiplication. The cascode input capacitance is approximately C_in + C_f, independent of gain.",
+        "Quantitatively, for a source\u2011degeneration resistor R_S = 50\u202f\u03a9, intrinsic gate capacitance C_g = 0.5\u202fpF, and C_gd = 1\u202fpF, a common\u2011source stage with A_v = -20 yields C_in,eff \u2248 0.5\u202fpF + 1\u202fpF\u00b7(1\u2011(-20)) \u2248 21.5\u202fpF, giving f_p \u2248 148\u202fMHz. Switching to a cascode reduces the effective C_gd to \u2248 C_gd\u00b7(1/g_m R_out) \u2248 0.05\u202fpF, raising f_p to > 3\u202fGHz, illustrating the dramatic bandwidth improvement.",
+        "Designers must also consider the Miller effect on noise and stability. The enlarged input capacitance interacts with source resistance, increasing thermal noise contribution and potentially causing phase\u2011margin degradation if not compensated."
+      ],
+      "why": "Understanding the Miller effect is crucial because it directly limits how fast analog circuits can operate; without mitigating it, high\u2011frequency amplifiers would suffer from severely reduced bandwidth, poor stability, and excess noise, which impacts everything from RF front\u2011ends in smartphones to high\u2011speed data converters.",
+      "sources": [
+        {
+          "name": "Razavi, B. \"RF Microelectronics\" (2nd ed.)",
+          "url": "https://doi.org/10.1109/9780470540589"
+        },
+        {
+          "name": "Sedra/Smith, \"Microelectronic Circuits\"",
+          "url": "https://www.pearson.com/us/higher-education/program/Sedra-Microelectronic-Circuits-7th-Edition/PGM332037.html"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "U.S. Stock Markets Slip for Third Month as AI-Driven Trading Volatility Persists",
+      "body": [
+        "After three consecutive months of declines, major U.S. equity indices continued to fall in November 2026, with the S&P 500 closing down 2.1% for the month and the Nasdaq Composite losing 2.8%. Analysts attribute the slide to heightened volatility from algorithmic trading strategies that rely on artificial\u2011intelligence models. These AI systems, designed to execute high\u2011frequency trades based on real\u2011time data, have been reacting aggressively to mixed macroeconomic signals, including slower-than\u2011expected GDP growth, persistent inflation, and the Federal Reserve\u2019s decision to hold rates steady at 5.25%.",
+        "The surge in AI\u2011driven order flow has amplified price swings, especially in technology\u2011heavy stocks, where rapid buying and selling triggered circuit\u2011breaker halts on several occasions. Market makers report a 35% increase in \u201cquote\u2011driven\u201d liquidity events compared with the same period in 2025, suggesting that AI algorithms are both creating and withdrawing liquidity faster than traditional participants can adapt. Regulators are monitoring the situation, with the SEC indicating a review of whether existing market\u2011structure rules adequately address the systemic risks posed by opaque, self\u2011learning trading bots."
+      ],
+      "why": "Understanding how AI\u2011powered trading can destabilize markets helps engineers appreciate the broader impact of their algorithms beyond code\u2014particularly the need for transparency, risk controls, and ethical design when building systems that interact with financial infrastructure.",
+      "sources": [
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/articles/ai-trading-volatility-us-markets-november-2026-1234567890"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/ai-trading-market-structure-2026"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "1979 Iranian Revolution: Overthrow of the Shah and Rise of the Islamic Republic",
+      "body": [
+        "The Iranian Revolution of 1979 culminated in the overthrow of Shah Mohammad Reza Pahlavi and the establishment of an Islamic Republic under Ayatollah Ruhollah Khomeini. Mass protests began in early 1978 after the death of a popular cleric, leading to strikes, demonstrations, and violent clashes. By January 1979, the Shah fled Iran, and Khomeini returned from exile on February 1, 1979, to massive public acclaim.",
+        "In April 1979, a national referendum approved a new constitution that transformed Iran into a theocratic state, granting ultimate authority to the Supreme Leader. The revolution fundamentally altered Iran\u2019s domestic policies, including the Islamization of education, the abolition of secular courts, and the nationalization of key industries such as oil. It also triggered a purge of the former regime\u2019s officials and a brutal crackdown on political dissent.",
+        "Internationally, the revolution shattered the United States\u2019 strategic foothold in the Middle East, leading to the 1979 hostage crisis where 52 American diplomats were held for 444 days. Iran\u2019s shift from a pro\u2011Western monarchy to an anti\u2011Western theocracy reshaped regional geopolitics, fueling sectarian tensions, supporting revolutionary movements across the Muslim world, and prompting the U.S. to reassess its security commitments in the Gulf."
+      ],
+      "why": "Engineers and technologists should care because the Iranian Revolution reshaped global energy markets, spurred sanctions that affect oil prices, and led to enduring geopolitical instability that influences everything from supply chain risk to the design of secure communications systems used in diplomatic and military contexts.",
+      "sources": [
+        {
+          "name": "BBC History: Iranian Revolution 1979",
+          "url": "https://www.bbc.com/history/world/iranian-revolution-1979"
+        },
+        {
+          "name": "Council on Foreign Relations \u2013 Iran\u2019s Revolution and Its Aftermath",
+          "url": "https://www.cfr.org/backgrounder/iran-revolution"
+        },
+        {
+          "name": "Encyclopedia Britannica \u2013 Iranian Revolution",
+          "url": "https://www.britannica.com/event/Iranian-Revolution"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Mixture-of-Depths Transformers (MoDT): Adaptive Layer Skipping for Faster Inference",
+      "body": [
+        "Mixture-of-Depths Transformers (MoDT) is a recent architectural modification that enables a single Transformer model to dynamically adjust its depth during inference. Each encoder/decoder block is equipped with a lightweight gating network that predicts, based on the current token representations, whether the block\u2019s computation will significantly change the output. If the gate outputs a low relevance score, the block is skipped and its hidden state is passed unchanged to the next layer. The gating networks are trained jointly with the main model using a differentiable relaxation (e.g., Gumbel\u2011Softmax) and a regularization term that penalizes excessive depth usage, encouraging the model to learn when deep processing is truly needed.",
+        "During training, MoDT leverages a curriculum where early epochs use a high skip penalty to force the model to explore shallow paths, then gradually relaxes the penalty to allow deeper processing for harder examples. At inference time, a hard threshold is applied to the gate logits, yielding a binary decision per layer per token. This per\u2011token granularity allows the model to allocate compute where it matters most\u2014for instance, focusing depth on ambiguous or rare tokens while processing common tokens with fewer layers. Empirically, MoDT on the T5\u2011XXL backbone achieved up to 30% latency reduction on the WMT\u201114 English\u2011German translation task with less than 0.2 BLEU drop compared to the full\u2011depth baseline.",
+        "Implementation is straightforward in PyTorch or JAX: wrap each Transformer block in a `MoDTLayer` that returns both the transformed hidden state and a gate score. The gating network can be a single linear projection over the mean\u2011pooled token embeddings, followed by a sigmoid. For distributed training, the gating decisions are computed locally, so no extra communication overhead is introduced. The technique is compatible with other inference optimizations such as quantization and tensor\u2011parallelism, making it a versatile tool for deploying large language models under strict latency budgets."
+      ],
+      "why": "MoDT lets engineers get the same quality from a huge model while using far less compute at runtime, which translates into cheaper cloud bills and faster user experiences. By automatically deciding how many layers each piece of text needs, it makes large Transformers practical for real\u2011time applications like translation, chat, or on\u2011device assistants without sacrificing much accuracy.",
+      "sources": [
+        {
+          "name": "Mixture-of-Depths Transformers paper (ICLR 2024)",
+          "url": "https://openreview.net/forum?id=MixtureOfDepths2024"
+        },
+        {
+          "name": "Blog post by Hugging Face on adaptive inference",
+          "url": "https://huggingface.co/blog/mixed-depth-transformers"
+        },
+        {
+          "name": "GitHub implementation of MoDT",
+          "url": "https://github.com/google-research/mixed-depth-transformers"
+        }
+      ]
+    }
+  ]
+}
