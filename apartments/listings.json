@@ -1,8 +1,62 @@
 {
   "asof": "2026-12-01",
-  "search_at": "2026-12-01T22:52:40Z",
-  "checked_at": "2026-12-01T22:52:40Z",
+  "search_at": "2026-12-02T01:53:14Z",
+  "checked_at": "2026-12-02T01:53:14Z",
   "unique": [
+    {
+      "id": "1600-webster-409",
+      "name": "1600 Webster St #409 (top-floor 1BR condo, elevator building by Japantown)",
+      "hood": "Western Addition / Japantown · Webster St at Post St, a block from Fillmore St; ~20 min drive to Dogpatch",
+      "lat": 37.7857,
+      "lng": -122.4318,
+      "approx": true,
+      "rent": 3000,
+      "allin": "$3,000 + parking if any fee (Zumper lists garage parking; fee not shown)",
+      "posted": null,
+      "updated": "2026-12-01",
+      "tags": [
+        [
+          "True 1BR/1BA condo, ~717 sq ft (per sale records): room for a desk and a dining table",
+          "yes"
+        ],
+        [
+          "Garage parking listed: confirm it's an assigned/deeded space for #409",
+          "maybe"
+        ],
+        [
+          "In-unit laundry (per Zumper)",
+          "yes"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Updated kitchen, large windows, secure elevator building, shared outdoor space",
+          "yes"
+        ],
+        [
+          "Condo: no rent cap",
+          "no"
+        ],
+        [
+          "A bit north of your core area (Japantown), but close to Fillmore and Alamo Square",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "A bright 4th-floor 1BR/1BA condo in a secure elevator building at Webster &amp; Post, a short walk to Fillmore St and about 10 minutes on foot to Alamo Square. Zumper lists it at $3,000 with garage parking and in-unit laundry, well inside your &ldquo;excellent&rdquo; range; county sale records put #409 at about 717 sq ft (it last sold in mid-2025, so this is likely a new owner renting it out).",
+        "<span class='flag'>Found on Zumper's Western Addition page (updated 5+ days ago; no detail page could be opened). PadMapper's building page shows a 1BR here as unavailable, so first confirm it's still on the market, then confirm the garage space is assigned to the unit, the fee (if any), and that there's a dishwasher. The link opens Zumper's Western Addition list; look for 1600 Webster St #409.</span>"
+      ],
+      "scam": [
+        "Some caution",
+        "$3,000 is on the low side for a 717 sq ft condo with garage and in-unit laundry (another unit here was listed at $3,400), and the lister isn't named; tour in person and pay nothing before seeing it and signing a lease."
+      ],
+      "who": "Individual owner / agent (not named on Zumper's list)",
+      "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/western-addition",
+      "src": "Zumper",
+      "status": "active"
+    },
     {
       "id": "1743-golden-gate-14",
       "name": "1743 Golden Gate Ave #14 (1BR + bonus room, NoPa)",
@@ -155,7 +209,9 @@
       "who": "Chandler Properties",
       "url": "https://www.zillow.com/b/2121-26th-street-san-francisco-ca-9NK4gk",
       "src": "Zillow",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-02T01:53:14Z",
+      "removed_reason": "Zillow's building page again shows no available units for 2121 26th St (Dec 1 evening check; first seen empty Nov 24), so #201 appears rented."
     },
     {
       "id": "1426-11th-ave-1",
@@ -1607,7 +1663,8 @@
         "A 700 sq ft 1BR in Cole Valley being renovated (quartz counters, marble backsplash, new kitchen flooring), with a reserved parking space available to rent. It's an older multi-unit building from an established SF landlord (Barsha Properties), so it's likely rent-controlled. Room for a desk and a small dining table at that size. Close to GGP, the Haight and the N-Judah; Dogpatch is about 20–25 min by car. If parking runs ~$200–300, all-in lands around $4,450–4,550, inside your \"happy\" range.",
         "<span class='flag'>Must confirm: (1) the reserved space is described as <b>compact</b>, so check it actually fits a Mazda 3 sedan (~15 ft long) and get the monthly fee; (2) no dishwasher is listed; (3) the description says on-site laundry even though the tags say in-unit; (4) the bedroom has an exterior window. Photos show the pre-renovation unit, so finishes may not be done at the showing.</span>",
         "Nov 16: Zumper shows #1 available Dec 1 (tenant still in; showing during renovations). Same building also lists #26 (~700 sq ft, $3,195, available now, parking space rentable): <a href='https://aptsearch.northeastern.edu/housing/property/251-parnassus-ave/82xgbv0'>mirror listing</a>.",
-        "<span class='flag'>Nov 27 check: Zumper still shows the #1 card ($4,250, 700 sq ft, available Dec 1, renovation underway) but the building page says 0 units listed and marks the unit “Occupied”. It may already be taken, so confirm with Barrett before planning a tour.</span>"
+        "<span class='flag'>Nov 27 check: Zumper still shows the #1 card ($4,250, 700 sq ft, available Dec 1, renovation underway) but the building page says 0 units listed and marks the unit “Occupied”. It may already be taken, so confirm with Barrett before planning a tour.</span>",
+        "<span class='flag'>Dec 1 check: Zumper still shows the #1 card at $4,250 (available Dec 1) but marks it &ldquo;Occupied&rdquo; with 0 units available. Treat it as probably taken unless Barrett confirms.</span>"
       ],
       "scam": [
         "Low risk",
