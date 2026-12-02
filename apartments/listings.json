@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-01",
-  "search_at": "2026-12-02T01:53:14Z",
-  "checked_at": "2026-12-02T02:46:42Z",
+  "asof": "2026-12-02",
+  "search_at": "2026-12-02T14:20:00Z",
+  "checked_at": "2026-12-02T14:20:00Z",
   "unique": [
     {
       "id": "1600-webster-409",
@@ -55,7 +55,9 @@
       "who": "Individual owner / agent (not named on Zumper's list)",
       "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/western-addition",
       "src": "Zumper",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-02T14:20:00Z",
+      "removed_reason": "No longer on Zumper's Western Addition list, which was this entry's only source (2026-12-02 check)"
     },
     {
       "id": "1743-golden-gate-14",
@@ -384,7 +386,7 @@
       "rent": 3220,
       "allin": "$3,220 + parking if any fee (1-car side-by-side parking listed; fee not stated)",
       "posted": null,
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "tags": [
         [
           "1-car side-by-side parking (confirm it's assigned to #5)",
@@ -856,7 +858,7 @@
       "allin": "$4,995 all-in on Redfin (assigned garage space included; an earlier listing of this unit asked $5,500) · upper-OK tier",
       "posted": "2026-11-18",
       "posted_approx": true,
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "tags": [
         [
           "True 1BR/1BA, ~884 sq ft: room for a desk and a 4–6 person dining table",
@@ -889,7 +891,8 @@
       ],
       "notes": [
         "Large modern condo 1BR across from Jackson Park on the north slope of Potrero Hill: open plan, high ceilings, wide-plank oak floors, a spa-style bath, in-unit laundry and a real cook's kitchen. Rent includes an assigned garage space, internet and trash; tenant pays electric, gas and water. Very short commute to Dogpatch. At ~$5,000 it only makes sense if it's a 2–3 year home.",
-        "<span class='flag'>Found on Redfin's Potrero Hill 1BR search (marked new ~27 hrs before this run, $4,995, 900 sq ft, parking); details come from this unit's previous Zillow listing. Confirm the current price, that parking is still included, and that the bedroom has its own exterior window.</span>"
+        "<span class='flag'>Found on Redfin's Potrero Hill 1BR search (marked new ~27 hrs before this run, $4,995, 900 sq ft, parking); details come from this unit's previous Zillow listing. Confirm the current price, that parking is still included, and that the bedroom has its own exterior window.</span>",
+        "Dec 2 check: Redfin's Potrero 1BR list shows 310 Carolina St again as new (~27 hrs before this run) at $4,995, 900 sq ft, with parking."
       ],
       "scam": [
         "Low risk",
@@ -1470,7 +1473,7 @@
       "lng": -122.4466,
       "approx": true,
       "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/buena-vista-ashbury-heights",
-      "status": "active",
+      "status": "removed",
       "posted": null,
       "updated": "2026-11-12",
       "rent": 4000,
@@ -1510,7 +1513,9 @@
         "price is at market for the area, and the address matches a real recently sold condo; confirm the lister owns the unit before paying anything."
       ],
       "who": "Owner/agent via Zumper (name not shown)",
-      "src": "Zumper"
+      "src": "Zumper",
+      "removed_at": "2026-12-02T14:20:00Z",
+      "removed_reason": "No longer on Zumper's Buena Vista/Ashbury Heights list, which was this entry's only source (2026-12-02 check)"
     },
     {
       "id": "724-cole",
@@ -1664,7 +1669,8 @@
         "<span class='flag'>Must confirm: (1) the reserved space is described as <b>compact</b>, so check it actually fits a Mazda 3 sedan (~15 ft long) and get the monthly fee; (2) no dishwasher is listed; (3) the description says on-site laundry even though the tags say in-unit; (4) the bedroom has an exterior window. Photos show the pre-renovation unit, so finishes may not be done at the showing.</span>",
         "Nov 16: Zumper shows #1 available Dec 1 (tenant still in; showing during renovations). Same building also lists #26 (~700 sq ft, $3,195, available now, parking space rentable): <a href='https://aptsearch.northeastern.edu/housing/property/251-parnassus-ave/82xgbv0'>mirror listing</a>.",
         "<span class='flag'>Nov 27 check: Zumper still shows the #1 card ($4,250, 700 sq ft, available Dec 1, renovation underway) but the building page says 0 units listed and marks the unit “Occupied”. It may already be taken, so confirm with Barrett before planning a tour.</span>",
-        "<span class='flag'>Dec 1 check: Zumper still shows the #1 card at $4,250 (available Dec 1) but marks it &ldquo;Occupied&rdquo; with 0 units available. Treat it as probably taken unless Barrett confirms.</span>"
+        "<span class='flag'>Dec 1 check: Zumper still shows the #1 card at $4,250 (available Dec 1) but marks it &ldquo;Occupied&rdquo; with 0 units available. Treat it as probably taken unless Barrett confirms.</span>",
+        "Dec 2 check: Zumper shows #1 at $4,250, 700 sq ft, available Dec 1 with a 12-month lease, &ldquo;showing during renovations&rdquo;, 20 days on market; reserved parking space rents separately (fee not stated)."
       ],
       "scam": [
         "Low risk",
@@ -3422,7 +3428,7 @@
       "lng": -122.4712,
       "posted": null,
       "updated": "2026-11-26",
-      "price": "$3,979–$4,079 base · 644 sq ft (Zumper, refreshed Nov 25; Redfin advertises from $3,469 for 1BRs)",
+      "price": "$3,999–$4,029 base · 644 sq ft (Zumper, Dec 2; Redfin advertises from $3,469 for 1BRs, listed ~6 hrs before this run)",
       "parking": "Assigned parking (cost not listed)",
       "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park.",
       "seen": "Zumper",
@@ -3490,11 +3496,11 @@
       "posted": null,
       "price": "$4,140 · 620 sq ft (#207; #105 at $6,900 skipped)",
       "parking": "Garage (optional fee)",
-      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR.",
+      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget).",
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-11-24"
+      "updated": "2026-12-02"
     },
     {
       "id": "one-henry-adams",
