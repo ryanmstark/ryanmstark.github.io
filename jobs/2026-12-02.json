@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-02",
+  "postings": [
+    {
+      "title": "Senior RF Filter Design Engineer",
+      "company": "Murata America",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5969526855?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$100K\u2013$100K",
+      "top_requirements": [
+        "Design, simulate, and optimize acoustic\u2011wave and RF filters for 5G/6G and Wi\u2011Fi applications using proprietary XBAR\u00ae technology.",
+        "Develop and validate filter models with 3\u2011D electromagnetic simulation tools and cloud\u2011based compute pipelines.",
+        "Create production\u2011ready layout and test plans, and work with foundry partners to qualify silicon prototypes."
+      ],
+      "bonus_skills": [
+        "Python scripting for automated filter sweeps",
+        "Experience with SiGe or CMOS RF processes",
+        "Familiarity with statistical design of experiments (DOE)"
+      ],
+      "summary": "The role focuses on next\u2011generation RF filter development for mobile communications, matching the candidate\u2019s RF circuit and signal\u2011processing background while moving away from satellite systems. It offers hands\u2011on silicon design work and a clear path toward senior IC responsibilities.",
+      "is_startup": false,
+      "adzuna_id": "5969526855"
+    },
+    {
+      "title": "RF Characterization Engineer",
+      "company": "Skyworks",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5944091082?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$130K\u2013$130K",
+      "top_requirements": [
+        "Perform detailed S\u2011parameter, noise figure, gain, IIP3, and EVM measurements on RF ICs using VNA, spectrum analyzer, and custom test\u2011beds.",
+        "Develop and maintain automated test scripts in Python/Matlab to characterize high\u2011speed transceiver performance across temperature and voltage corners.",
+        "Collaborate with design teams to debug silicon issues, propose layout or bias adjustments, and verify fixes on silicon prototypes."
+      ],
+      "bonus_skills": [
+        "Experience with RFIC silicon validation",
+        "Familiarity with RF simulation tools (ADS, HFSS)",
+        "Knowledge of FCC/ETSI compliance testing"
+      ],
+      "summary": "Skyworks needs a hands\u2011on RF characterization engineer to validate and troubleshoot high\u2011performance analog/RF silicon, aligning with the candidate\u2019s test and signal\u2011processing expertise while staying in the semiconductor domain.",
+      "is_startup": false,
+      "adzuna_id": "5944091082"
+    },
+    {
+      "title": "Senior RF IC Design Engineer",
+      "company": "MRL Consulting Group | Global Niche Technology Recruitment",
+      "location_label": "Singapore",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.sg/details/5982507515?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$1,200\u2013$1,800 (estimated annual USD)",
+      "top_requirements": [
+        "Design and optimize CMOS RF mixer blocks and associated frequency\u2011conversion stages for broadband transceivers.",
+        "Integrate RF circuit blocks with digital baseband, performing layout, parasitic extraction, and post\u2011layout verification.",
+        "Lead silicon bring\u2011up, including on\u2011chip measurement, calibration algorithm development, and performance tuning."
+      ],
+      "bonus_skills": [
+        "Proficiency with Cadence Virtuoso and SpectreRF",
+        "Experience in silicon\u2011level verification of PLLs and VCOs",
+        "Knowledge of low\u2011power RF front\u2011end architectures"
+      ],
+      "summary": "This confidential Singapore role is a pure RF\u2011IC design position, matching the candidate\u2019s desire for senior IC work and leveraging his RF systems background without involving space hardware.",
+      "is_startup": false,
+      "adzuna_id": "5982507515"
+    },
+    {
+      "title": "Lead RFIC & Analog Design Engineer",
+      "company": "Darwin Recruitment",
+      "location_label": "Singapore",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.sg/details/5966667716?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$1,080\u2013$1,800 (estimated annual USD)",
+      "top_requirements": [
+        "Lead end\u2011to\u2011end RFIC and analog circuit design from specification through layout, tape\u2011out, and silicon validation.",
+        "Develop high\u2011performance RF blocks such as LNAs, mixers, VCOs, and power amplifiers using advanced CMOS/SiGe processes.",
+        "Create test plans, run silicon characterization, and iterate on design to meet system\u2011level link budget and EVM targets."
+      ],
+      "bonus_skills": [
+        "Experience with RFIC silicon\u2011to\u2011software co\u2011design",
+        "Familiarity with RF PCB integration and packaging",
+        "Publication record in RF circuit innovation"
+      ],
+      "summary": "The position offers senior\u2011level responsibility for RFIC development, directly aligning with the candidate\u2019s expertise in RF design and modem architecture while moving away from aerospace applications.",
+      "is_startup": false,
+      "adzuna_id": "5966667716"
+    },
+    {
+      "title": "Senior Analog & RF Design Engineer",
+      "company": "Silicon Labs GmbH",
+      "location_label": "Singapore",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.sg/details/5862797178?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$1,440\u2013$2,160 (estimated annual USD)",
+      "top_requirements": [
+        "Design, simulate, and layout mixed\u2011signal RF circuits (LNAs, mixers, PLLs) for IoT and consumer wireless products.",
+        "Perform silicon bring\u2011up, including RF measurement, calibration algorithm development, and yield analysis.",
+        "Collaborate with firmware and system teams to integrate RF blocks into end\u2011to\u2011end prototypes and drive mass\u2011production readiness."
+      ],
+      "bonus_skills": [
+        "Experience with Silicon Labs RF portfolio",
+        "Python/Matlab for automated test and data analysis",
+        "Knowledge of regulatory compliance (FCC, CE)"
+      ],
+      "summary": "Silicon Labs seeks a senior analog/RF designer to create and qualify RF silicon for consumer markets, a perfect fit for the candidate\u2019s RF circuit and signal\u2011processing background while staying clear of space hardware.",
+      "is_startup": false,
+      "adzuna_id": "5862797178"
+    }
+  ]
+}
