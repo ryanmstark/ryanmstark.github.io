@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-03",
-  "search_at": "2026-12-03T13:54:21Z",
-  "checked_at": "2026-12-03T13:54:21Z",
+  "search_at": "2026-12-03T16:53:14Z",
+  "checked_at": "2026-12-03T16:53:14Z",
   "unique": [
     {
       "id": "1600-webster-409",
@@ -69,7 +69,7 @@
       "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "rent": 3895,
       "allin": "$3,895 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
@@ -100,7 +100,8 @@
       ],
       "notes": [
         "New on Zumper (posted about 2 days before this run, open house was Sat Nov 28): a “Modern NoPa One Bedroom + Bonus Room, half a block from Divisadero” at $3,895 with assigned parking and in-unit laundry. It's in your top-priority area, a few blocks from Alamo Square, the Panhandle and the Divis restaurants, and the bonus room would take the desk so the living room can hold a dining table for 4–6. Even with a parking fee it should land under $4,300 all-in.",
-        "<span class='flag'>The detail page couldn't be read this run; only the Zumper search card was seen. Must confirm: (1) the parking is a designated spot that fits a Mazda 3 and what it costs; (2) there's a dishwasher; (3) the real bedroom has an exterior window (and that the “bonus room” isn't being counted as the bedroom); (4) size is at least ~575 sq ft.</span>"
+        "<span class='flag'>The detail page couldn't be read this run; only the Zumper search card was seen. Must confirm: (1) the parking is a designated spot that fits a Mazda 3 and what it costs; (2) there's a dishwasher; (3) the real bedroom has an exterior window (and that the “bonus room” isn't being counted as the bedroom); (4) size is at least ~575 sq ft.</span>",
+        "Dec 3 afternoon check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -894,7 +895,8 @@
       "notes": [
         "Large modern condo 1BR across from Jackson Park on the north slope of Potrero Hill: open plan, high ceilings, wide-plank oak floors, a spa-style bath, in-unit laundry and a real cook's kitchen. Rent includes an assigned garage space, internet and trash; tenant pays electric, gas and water. Very short commute to Dogpatch. At ~$5,000 it only makes sense if it's a 2–3 year home.",
         "<span class='flag'>Found on Redfin's Potrero Hill 1BR search (marked new ~27 hrs before this run, $4,995, 900 sq ft, parking); details come from this unit's previous Zillow listing. Confirm the current price, that parking is still included, and that the bedroom has its own exterior window.</span>",
-        "Dec 2 check: Redfin's Potrero 1BR list shows 310 Carolina St again as new (~27 hrs before this run) at $4,995, 900 sq ft, with parking."
+        "Dec 2 check: Redfin's Potrero 1BR list shows 310 Carolina St again as new (~27 hrs before this run) at $4,995, 900 sq ft, with parking.",
+        "Dec 3 afternoon check: Redfin still lists 310 Carolina at $4,995 (900 sq ft, parking, in-unit laundry)."
       ],
       "scam": [
         "Low risk",
@@ -3502,7 +3504,7 @@
       "posted": null,
       "price": "$4,140 · 620 sq ft (#207; #105 at $6,900 skipped)",
       "parking": "Garage (optional fee)",
-      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget).",
+      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27).",
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
