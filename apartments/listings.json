@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-02",
   "search_at": "2026-12-03T01:52:00Z",
-  "checked_at": "2026-12-03T01:52:00Z",
+  "checked_at": "2026-12-03T02:29:13Z",
   "unique": [
     {
       "id": "1600-webster-409",
@@ -428,7 +428,8 @@
       "who": "Barnwell Keagan LLC (contact Allen Maine)",
       "src": "Rentable",
       "url": "https://www.rentable.co/san-francisco-ca/charming-top-floor-1-bedroom-in-cole-valley",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-03T02:29:11Z"
     },
     {
       "id": "1927-hayes",
