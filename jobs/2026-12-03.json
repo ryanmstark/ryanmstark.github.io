@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-03",
+  "postings": [
+    {
+      "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
+      "company": "SpaceX",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5985807715?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$175K\u2013$280K",
+      "top_requirements": [
+        "Design and implement low\u2011level wireless firmware for satellite\u2011to\u2011cellular link modulation and demodulation, including PHY layer algorithms and protocol stacks.",
+        "Perform end\u2011to\u2011end hardware bring\u2011up, RF front\u2011end calibration, and on\u2011device debugging using oscilloscopes, spectrum analyzers, and JTAG interfaces.",
+        "Develop and execute automated test frameworks for firmware validation, regression testing, and performance characterization across temperature and power conditions."
+      ],
+      "bonus_skills": [
+        "C/C++ embedded development",
+        "RF link budgeting",
+        "Python scripting for test automation"
+      ],
+      "summary": "The role builds and validates the firmware that enables global cellular connectivity from SpaceX's Starlink satellites. It matches the candidate's RF and modem design experience while offering senior compensation.",
+      "is_startup": false,
+      "adzuna_id": "5985807715"
+    },
+    {
+      "title": "Systems Algorithm Engineer",
+      "company": "Lyte AI",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5975758690?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$240K\u2013$260K",
+      "top_requirements": [
+        "Design and prototype custom silicon blocks for high\u2011speed perception pipelines, including ADC front\u2011ends, mixed\u2011signal DSP, and AI accelerators.",
+        "Develop and validate end\u2011to\u2011end signal\u2011processing algorithms on silicon, performing silicon bring\u2011up, characterization, and performance tuning.",
+        "Collaborate with sensor and mechanical teams to integrate multi\u2011modal data streams and ensure timing, power, and noise budgets are met."
+      ],
+      "bonus_skills": [
+        "Verilog/SystemVerilog",
+        "Python for data analysis",
+        "Machine\u2011learning inference on edge"
+      ],
+      "summary": "Lyte AI builds custom silicon for robotics perception, a perfect fit for the candidate\u2019s RF, modem, and signal\u2011processing expertise while moving away from pure aerospace. The role offers senior\u2011level compensation.",
+      "is_startup": true,
+      "adzuna_id": "5975758690"
+    },
+    {
+      "title": "ASIC Design Verification Engineer, Digital Signal Processing",
+      "company": "Google",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/land/ad/5970276006?se=SBESwUDv8RGhvMVIEvwBxQ&utm_medium=api&utm_source=9349c45d&v=B0B14EA29BF4BDFC02548549996A1E68CD576078",
+      "pay_range": "$276K\u2013$276K",
+      "top_requirements": [
+        "Develop and execute comprehensive verification plans for digital signal\u2011processing ASIC blocks, including UVM testbenches and coverage\u2011driven verification.",
+        "Create high\u2011performance reference models of DSP algorithms in C/C++ and verify RTL against these models across corner cases.",
+        "Debug RTL failures in simulation and silicon, performing root\u2011cause analysis and coordinating with design engineers for fixes."
+      ],
+      "bonus_skills": [
+        "SystemVerilog/UVM",
+        "Python scripting for automation",
+        "Signal integrity analysis"
+      ],
+      "summary": "Google\u2019s ASIC verification role focuses on DSP blocks, directly matching the candidate\u2019s experience with modem and signal\u2011processing hardware. The compensation is well above the $200K target.",
+      "is_startup": false,
+      "adzuna_id": "5970276006"
+    },
+    {
+      "title": "Software Engineer - Embedded & AI/ML",
+      "company": "Cleared ICT",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5972380602?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$120K\u2013$160K (estimate for senior embedded role in Australia)",
+      "top_requirements": [
+        "Develop secure embedded software for defense\u2011grade sensing platforms, integrating AI/ML inference pipelines with real\u2011time constraints.",
+        "Perform hardware bring\u2011up, low\u2011level driver development, and performance profiling on ruggedized ARM/FPGA boards.",
+        "Implement and maintain CI/CD pipelines, automated unit/integration tests, and compliance with security clearance requirements."
+      ],
+      "bonus_skills": [
+        "C/C++",
+        "Python for ML inference",
+        "RTOS experience"
+      ],
+      "summary": "The role blends embedded firmware with AI/ML on defense hardware, leveraging the candidate\u2019s communications and signal\u2011processing skills while staying hands\u2011on. Compensation is modest but the senior technical focus matches the profile.",
+      "is_startup": false,
+      "adzuna_id": "5972380602"
+    },
+    {
+      "title": "Systems Engineer",
+      "company": "Kinexus",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5987237567?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$208K\u2013$260K",
+      "top_requirements": [
+        "Lead the design and integration of secure communications subsystems for defence platforms, including RF front\u2011ends, baseband processors, and encryption modules.",
+        "Perform end\u2011to\u2011end link\u2011budget analysis, RF performance testing, and hardware validation in lab and field environments.",
+        "Develop and maintain system architecture documentation, configuration management, and verification test plans for deployed communication solutions."
+      ],
+      "bonus_skills": [
+        "Secure protocol implementation",
+        "MATLAB/Simulink for link analysis",
+        "Compliance with MIL\u2011STD standards"
+      ],
+      "summary": "This defence communications systems role offers hands\u2011on RF and modem design work, directly relevant to the candidate\u2019s satellite communications background while moving into a non\u2011space sector. Compensation meets the $200K+ target.",
+      "is_startup": false,
+      "adzuna_id": "5987237567"
+    },
+    {
+      "title": "Senior/ Staff Firmware Engineer AIoT Signal Processing Firmware",
+      "company": "realtek singapore private limited",
+      "location_label": "Singapore",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.sg/details/5987308276?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$1,800\u2013$2,280 (Singapore annual, likely typo; estimate $180K\u2013$228K USD equivalent)",
+      "top_requirements": [
+        "Design and maintain firmware for AIoT SoC platforms, integrating high\u2011throughput signal\u2011processing algorithms with real\u2011time constraints.",
+        "Collaborate with algorithm teams to optimize DSP code for memory footprint, latency, and power consumption on embedded CPUs and DSP cores.",
+        "Lead silicon bring\u2011up, FPGA validation, and develop comprehensive unit and integration test suites for firmware reliability."
+      ],
+      "bonus_skills": [
+        "C/C++ embedded",
+        "Python for algorithm prototyping",
+        "FPGA prototyping (Vivado)"
+      ],
+      "summary": "Realtek\u2019s AIoT firmware role focuses on signal\u2011processing and hardware bring\u2011up, matching the candidate\u2019s modem and RF expertise while providing senior\u2011level compensation in the Asian market.",
+      "is_startup": false,
+      "adzuna_id": "5987308276"
+    }
+  ]
+}
