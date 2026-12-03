@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-02",
-  "search_at": "2026-12-03T01:52:00Z",
-  "checked_at": "2026-12-03T02:29:13Z",
+  "asof": "2026-12-03",
+  "search_at": "2026-12-03T13:54:21Z",
+  "checked_at": "2026-12-03T13:54:21Z",
   "unique": [
     {
       "id": "1600-webster-409",
@@ -119,7 +119,7 @@
       "rent": 4295,
       "allin": "$4,495 all-in ($4,295 + $200 assigned parking)",
       "posted": null,
-      "updated": "2026-11-24",
+      "updated": "2026-12-03",
       "tags": [
         [
           "Assigned parking, +$200/mo",
@@ -152,7 +152,8 @@
       ],
       "notes": [
         "Top-floor 1BR/1BA in a rent-controlled building on Cesar Chavez, listed by Anchor Realty. $4,495 all-in with an assigned $200 space, right at your &ldquo;happy&rdquo; line; water and garbage included. Noe Valley isn't on your list but sits between Glen Park and the Mission, with a quick run to 280/101 for Dogpatch (~15–20 min).",
-        "<span class='flag'>Cesar Chavez is a busy arterial: ask which side the unit faces. Confirm square footage, that the bedroom has an exterior window, and that the space fits the Mazda 3. Laundry is shared.</span>"
+        "<span class='flag'>Cesar Chavez is a busy arterial: ask which side the unit faces. Confirm square footage, that the bedroom has an exterior window, and that the space fits the Mazda 3. Laundry is shared.</span>",
+        "Dec 3 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo)."
       ],
       "scam": [
         "Low risk",
@@ -1680,7 +1681,9 @@
       "who": "Barsha Properties (property manager/landlord)",
       "url": "https://www.zumper.com/address/251-parnassus-ave-san-francisco-ca-94117-usa",
       "src": "Zumper",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-03T13:54:21Z",
+      "removed_reason": "Zumper still marks #1 “Occupied” with 0 units available, now past its Dec 1 move-in date (third straight check, 2026-12-03)"
     },
     {
       "id": "glen-park-flat-cl-8VkztkBo",
@@ -2610,7 +2613,7 @@
       "allin": "$4,095 all-in ($3,800 + $295 garage)",
       "posted": "2026-10-22",
       "posted_approx": true,
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "tags": [
         [
           "Building garage spot +$295/mo",
@@ -2650,7 +2653,8 @@
         "<span class='flag'>The listing says garage parking is available for $295/mo but doesn't say the space is assigned. Confirm it's a designated spot that fits your Mazda 3, and ask which side of the building the unit faces.</span>",
         "Also in the building: unit #712 (708 sq ft, dishwasher, balcony) is listed by BARE at $3,960, but its listing doesn't mention parking.",
         "Re-activated 2026-11-15 evening: Zillow's Opera Plaza building page still lists #511 (692 sq ft, $3,800, available now, garage +$295) even though Apartments.com dropped it earlier today. Call SF City Rents to confirm it's still open.",
-        "Re-activated 2026-11-18: Zillow's Opera Plaza building page lists #511 again (1BR/1BA, 692 sq ft, $3,800, available now, garage +$295/mo, leased by SF City Rents). It keeps appearing and disappearing across sites, so call to confirm it's still open before touring."
+        "Re-activated 2026-11-18: Zillow's Opera Plaza building page lists #511 again (1BR/1BA, 692 sq ft, $3,800, available now, garage +$295/mo, leased by SF City Rents). It keeps appearing and disappearing across sites, so call to confirm it's still open before touring.",
+        "Dec 3 check: Zillow's Opera Plaza page still lists #511 (692 sq ft, $3,800, available now, garage +$295/mo)."
       ],
       "scam": [
         "Low risk",
@@ -3044,7 +3048,7 @@
       "rent": 4800,
       "allin": "$4,800 on Zillow ($4,500 on HotPads) · covered garage parking listed; Zillow says all bills included",
       "posted": null,
-      "updated": "2026-11-27",
+      "updated": "2026-12-03",
       "tags": [
         [
           "Covered garage parking (confirm the space is assigned to #2)",
@@ -3081,7 +3085,8 @@
       ],
       "notes": [
         "A 588 sq ft 1BR/1BA condo the owner rents out directly, in a small 8–9 unit building at Eddy & Webster. It has covered garage parking, a dishwasher, a bathroom renovated in 2024, a heat pump and good natural light. Zillow says all bills are included and the unit comes partly furnished, so the effective cost is a bit lower than the sticker. The block is a short walk from Alamo Square, Fillmore St and Japantown, and it's close to the freeway for the drive to Dogpatch.",
-        "<span class='flag'>Prices don't agree: $4,800 on Zillow, $4,500 on HotPads, and an older Apartment List post for a top-floor unit in the same building shows $2,500 with an &ldquo;assigned parking space included.&rdquo; That price is far below market, so ignore it. Confirm the price, that a garage space is assigned to #2 and fits a Mazda 3, and whether laundry is shared. At 588 sq ft a desk plus a dining table will be tight. For a 1–2 year stay it's on the pricey side of happy, so it's worth seeing only if the parking and price check out.</span>"
+        "<span class='flag'>Prices don't agree: $4,800 on Zillow, $4,500 on HotPads, and an older Apartment List post for a top-floor unit in the same building shows $2,500 with an &ldquo;assigned parking space included.&rdquo; That price is far below market, so ignore it. Confirm the price, that a garage space is assigned to #2 and fits a Mazda 3, and whether laundry is shared. At 588 sq ft a desk plus a dining table will be tight. For a 1–2 year stay it's on the pricey side of happy, so it's worth seeing only if the parking and price check out.</span>",
+        "Dec 3 check: Zillow's building page still lists Unit 2 (1BR/1BA, 588 sq ft, $4,800, available now, covered garage parking)."
       ],
       "scam": [
         "Some caution",
@@ -3501,7 +3506,7 @@
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "id": "one-henry-adams",
