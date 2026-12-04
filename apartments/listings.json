@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-03",
-  "search_at": "2026-12-04T01:51:45Z",
-  "checked_at": "2026-12-04T04:25:51Z",
+  "asof": "2026-12-04",
+  "search_at": "2026-12-04T14:09:22Z",
+  "checked_at": "2026-12-04T14:09:22Z",
   "unique": [
     {
       "id": "1600-webster-409",
@@ -102,7 +102,8 @@
         "New on Zumper (posted about 2 days before this run, open house was Sat Nov 28): a “Modern NoPa One Bedroom + Bonus Room, half a block from Divisadero” at $3,895 with assigned parking and in-unit laundry. It's in your top-priority area, a few blocks from Alamo Square, the Panhandle and the Divis restaurants, and the bonus room would take the desk so the living room can hold a dining table for 4–6. Even with a parking fee it should land under $4,300 all-in.",
         "<span class='flag'>The detail page couldn't be read this run; only the Zumper search card was seen. Must confirm: (1) the parking is a designated spot that fits a Mazda 3 and what it costs; (2) there's a dishwasher; (3) the real bedroom has an exterior window (and that the “bonus room” isn't being counted as the bedroom); (4) size is at least ~575 sq ft.</span>",
         "Dec 3 afternoon check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
-        "Dec 3 evening check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry."
+        "Dec 3 evening check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
+        "Dec 4 check: still on Zumper's Alamo Square and Cole Valley pages at $3,895 with assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -1228,7 +1229,8 @@
         "A second 1BR/1BA in the same Potrero Hill condo building as #201, listed by Progressive Property Group with one assigned garage space included. It's available now on a 12-month lease, and the owner pays water and trash. It's the closest option to work.",
         "<span class='flag'>At $4,750 with coin laundry and no dishwasher mentioned, this is pricier than #201 ($4,200) for what looks like a similar unit. A mirror of the same ad shows $3,695, so ask the current price. Confirm the dishwasher, square footage and that the bedroom has an exterior window.</span>",
         "<span class='flag'>Nov 16: price dropped to $3,695 base (plus fees), “available now.” Dishwasher still not mentioned in the ad; confirm.</span>",
-        "<span class='flag'>Nov 24 check: Zumper still shows #205 at $4,750 (not the reduced $3,695), &ldquo;ready for occupancy&rdquo; with tours open. Confirm the current price with Progressive Property Group.</span>"
+        "<span class='flag'>Nov 24 check: Zumper still shows #205 at $4,750 (not the reduced $3,695), &ldquo;ready for occupancy&rdquo; with tours open. Confirm the current price with Progressive Property Group.</span>",
+        "Dec 4 check: Zumper's Potrero Hill page now shows #205 at $4,750 (garage parking, on-site laundry), not the $3,695 seen earlier. Confirm the current asking price before touring."
       ],
       "scam": [
         "Low risk",
@@ -3551,13 +3553,13 @@
       "lat": 37.759,
       "lng": -122.4626,
       "posted": "2026-11-02T17:23:00-08:00",
-      "price": "$4,230–$4,445+ · 650–767 sq ft (parking $250/mo)",
+      "price": "$3,940–$4,445+ · 650–767 sq ft (Redfin Dec 4 shows a 1BR at $3,940; parking $250/mo)",
       "parking": "Garage (cost not listed)",
       "notes": "Balconies, dishwasher. Nov 2 Craigslist post: 1BR, ~665 sq ft, $4,669, garage parking, but it lists an on-site laundry room rather than in-unit W/D — confirm per unit. On the far western edge of your range.",
       "seen": "Zumper + PadMapper + Redfin + Craigslist",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/avalon-sunset-towers/5XjLKv/",
       "status": "active",
-      "updated": "2026-11-24"
+      "updated": "2026-12-04"
     },
     {
       "id": "1720-golden-gate",
@@ -3654,8 +3656,8 @@
       "lng": -122.4247,
       "approx": true,
       "posted": null,
-      "updated": "2026-11-24",
-      "price": "$4,497–$5,478 · 631–788 sq ft (#0115 671 sq ft $4,497 now; gated garage ~$300/mo)",
+      "updated": "2026-12-04",
+      "price": "$3,815–$5,478 · 631–788 sq ft (Redfin Dec 4: 3 one-bedrooms from $3,815, 676–788 sq ft; earlier #0115 671 sq ft $4,497; gated garage ~$300/mo)",
       "parking": "Garage parking listed; assignment and monthly fee not shown, so confirm an assigned space",
       "notes": "Newer mid-size building with in-unit laundry (dishwasher not listed on HotPads, confirm). Best values: #0115 (671 sq ft, $4,562, available now) and #0413 (681 sq ft, $4,753, Dec 13). Walkable to Hayes Valley, Duboce Park and the Lower Haight, quick to the 101/280 on-ramp at Octavia. <span class='flag'>Parking would push all-in near or over $5,000; confirm the space is assigned and the fee.</span>",
       "seen": "HotPads + Redfin",
