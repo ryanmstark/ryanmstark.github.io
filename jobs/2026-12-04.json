@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "postings": [
+    {
+      "title": "Wireless Firmware Engineer (Starlink Mobile)",
+      "company": "SpaceX",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5985786583?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$135,000\u2013$175,000",
+      "top_requirements": [
+        "Design and implement low\u2011power wireless firmware for cellular\u2011on\u2011satellite (Starlink Mobile) modems, covering PHY layer configuration, protocol stack integration, and over\u2011the\u2011air testing.",
+        "Develop and validate RF front\u2011end calibration routines, including I/Q imbalance correction, carrier frequency offset compensation, and link\u2011budget verification for Ka\u2011band satellite links.",
+        "Perform end\u2011to\u2011end system bring\u2011up on custom ASIC/FPGA platforms, debugging hardware\u2011software interactions with oscilloscopes, spectrum analyzers, and automated test frameworks."
+      ],
+      "bonus_skills": [
+        "Experience with 3GPP NR/5G protocols",
+        "Proficiency in C/C++ and embedded RTOS",
+        "Familiarity with satellite regulatory constraints"
+      ],
+      "summary": "The role builds the firmware that enables global cellular connectivity from space, requiring deep RF and modem expertise. It matches the candidate\u2019s background in satellite communications, RF systems, and modem design while offering a hands\u2011on engineering focus.",
+      "is_startup": false,
+      "adzuna_id": "5985786583"
+    },
+    {
+      "title": "New College Graduate, Senior Device Engineer: 3D NAND Flash Memory",
+      "company": "SanDisk",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/land/ad/5981762702?se=8K834TXw8RGnCpxRytTaPg&utm_medium=api&utm_source=9349c45d&v=A125BE0F034A78EC54183FF7374E436B7B76D377",
+      "pay_range": "$168,000\u2013$198,500",
+      "top_requirements": [
+        "Lead the definition and characterization of 3\u2011D NAND flash device physics, including charge trapping, program/erase algorithms, and reliability modeling.",
+        "Develop and execute silicon validation test plans using high\u2011speed I/O interfaces (NVMe, PCIe) and automated test equipment to achieve target performance and endurance metrics.",
+        "Collaborate with circuit design teams to co\u2011optimize peripheral analog front\u2011ends and power\u2011delivery networks for the memory device."
+      ],
+      "bonus_skills": [
+        "Experience with TCAD simulation",
+        "Knowledge of JEDEC standards for NAND",
+        "Python scripting for data analysis"
+      ],
+      "summary": "This senior device engineer role focuses on cutting\u2011edge 3\u2011D NAND flash development, offering hands\u2011on silicon design and validation work that leverages the candidate\u2019s circuit\u2011design experience. Although it is memory\u2011focused, it provides the high\u2011impact IC design environment the candidate seeks.",
+      "is_startup": false,
+      "adzuna_id": "5981762702"
+    },
+    {
+      "title": "RF Communication Systems Engineer",
+      "company": "Lanteris Space",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5978087022?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$117,000\u2013$195,000",
+      "top_requirements": [
+        "Lead the architecture and detailed design of RF communication payload subsystems, specifying link budgets, modulation schemes, and component selections for Ka/Ku\u2011band transceivers.",
+        "Develop and execute end\u2011to\u2011end system simulations (MATLAB/Simulink) to validate bit\u2011error\u2011rate, EVM, and IIP3 performance across the full signal chain.",
+        "Perform hardware integration, RF testing, and on\u2011orbit validation, troubleshooting issues such as frequency drift, phase noise, and antenna\u2011payload interface mismatches."
+      ],
+      "bonus_skills": [
+        "Experience with RF PCB layout and EM simulation",
+        "Familiarity with space\u2011qualified components",
+        "Proficiency in Python for data analysis"
+      ],
+      "summary": "This role at Lanteris Space focuses on designing and validating complex RF communication payloads, directly matching the candidate\u2019s expertise in RF systems and signal processing while offering a hands\u2011on engineering environment.",
+      "is_startup": true,
+      "adzuna_id": "5978087022"
+    },
+    {
+      "title": "Senior FPGA Firmware Engineer \u2013 Waveform & Edge DSP",
+      "company": "Singapore Technologies Engineering Ltd",
+      "location_label": "Singapore",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.sg/details/5950328785?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$1,680\u2013$2,280",
+      "top_requirements": [
+        "Design and implement FPGA firmware for high\u2011speed waveform processing, including digital down\u2011conversion, filtering, and adaptive beamforming for defence radar applications.",
+        "Develop verification environments using SystemVerilog/UVM to achieve 100% functional coverage and timing closure on Xilinx/Altera devices.",
+        "Integrate FPGA modules with RF front\u2011ends and DSP processors, performing board\u2011level bring\u2011up, signal integrity analysis, and real\u2011time performance tuning."
+      ],
+      "bonus_skills": [
+        "VHDL/Verilog expertise",
+        "Experience with RF signal chains",
+        "Knowledge of defence\u2011grade security standards"
+      ],
+      "summary": "This senior FPGA firmware role at ST Engineering involves end\u2011to\u2011end waveform development for defence systems, matching the candidate\u2019s RF and digital signal\u2011processing background while providing a hands\u2011on hardware design focus.",
+      "is_startup": false,
+      "adzuna_id": "5950328785"
+    }
+  ]
+}
