@@ -1,8 +1,63 @@
 {
   "asof": "2026-12-04",
-  "search_at": "2026-12-04T19:51:17Z",
-  "checked_at": "2026-12-04T22:33:22Z",
+  "search_at": "2026-12-04T22:56:47Z",
+  "checked_at": "2026-12-04T22:56:47Z",
   "unique": [
+    {
+      "id": "117-germania-a",
+      "name": "117 Germania St #A (condo in a 2-unit 1991 building, Lower Haight / Duboce Triangle)",
+      "hood": "Lower Haight / Duboce Triangle · Germania St between Fillmore & Steiner",
+      "lat": 37.7703,
+      "lng": -122.4311,
+      "approx": true,
+      "rent": 5000,
+      "allin": "$5,000 + parking if any fee (parking listed; whether it's an assigned garage space and any fee not shown) · upper-OK tier",
+      "posted": null,
+      "updated": "2026-12-03",
+      "tags": [
+        [
+          "Parking listed (building has a garage): confirm assigned",
+          "maybe"
+        ],
+        [
+          "In-unit laundry",
+          "yes"
+        ],
+        [
+          "Dishwasher",
+          "yes"
+        ],
+        [
+          "Sq ft not listed: confirm ≥575",
+          "maybe"
+        ],
+        [
+          "Condo (built 1991): no rent cap",
+          "no"
+        ],
+        [
+          "Bedroom window: confirm",
+          "maybe"
+        ],
+        [
+          "Available Dec 15",
+          "yes"
+        ]
+      ],
+      "notes": [
+        "Quiet one-block residential street between Fillmore and Steiner, a block off Duboce Park and steps from Lower Haight and the Wiggle. Condo with in-unit washer/dryer and dishwasher, available December 15. Easy run to the Panhandle and GGP; Dogpatch commute via Duboce/101 is about 15–20 minutes.",
+        "<span class='flag'>At $5,000 this is at the top of the OK range, so it only makes sense if the unit is a clear step up. HotPads lists parking but no details: confirm it's a designated garage space that fits the Mazda 3 and that it's included. Square footage isn't listed (an earlier 2BR listing here was 900 sq ft for the whole unit), so confirm the 1BR is at least ~575 sq ft and the bedroom has an exterior window.</span>",
+        "Public records show a 2-unit 1991 building with a detached garage, so this is effectively a by-owner condo rental."
+      ],
+      "scam": [
+        "Some caution",
+        "no lister name on the HotPads page and no description beyond the basics; the price is at market, so not a red flag by itself, but meet the owner or agent and tour before paying anything."
+      ],
+      "who": "Not named on HotPads (likely the owner)",
+      "url": "https://hotpads.com/117-germania-st-san-francisco-ca-94117-1m7e03g/a/pad",
+      "src": "HotPads",
+      "status": "active"
+    },
     {
       "id": "1600-webster-409",
       "name": "1600 Webster St #409 (top-floor 1BR condo, elevator building by Japantown)",
@@ -3642,10 +3697,10 @@
       "lat": 37.7768,
       "lng": -122.4194,
       "posted": null,
-      "updated": "2026-11-24",
+      "updated": "2026-12-04",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
-      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span>",
+      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking.",
       "seen": "Zumper + Apartments.com",
       "url": "https://www.zumper.com/apartment-buildings/p208890/150-van-ness-civic-center-san-francisco-ca",
       "status": "active"
