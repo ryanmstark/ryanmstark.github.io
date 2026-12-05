@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-04",
-  "search_at": "2026-12-05T01:51:16Z",
-  "checked_at": "2026-12-05T07:55:30Z",
+  "asof": "2026-12-05",
+  "search_at": "2026-12-05T14:20:00Z",
+  "checked_at": "2026-12-05T14:20:00Z",
   "unique": [
     {
       "id": "117-germania-a",
@@ -124,7 +124,7 @@
       "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "rent": 3895,
       "allin": "$3,895 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
@@ -158,7 +158,8 @@
         "<span class='flag'>The detail page couldn't be read this run; only the Zumper search card was seen. Must confirm: (1) the parking is a designated spot that fits a Mazda 3 and what it costs; (2) there's a dishwasher; (3) the real bedroom has an exterior window (and that the “bonus room” isn't being counted as the bedroom); (4) size is at least ~575 sq ft.</span>",
         "Dec 3 afternoon check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "Dec 3 evening check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
-        "Dec 4 check: still on Zumper's Alamo Square and Cole Valley pages at $3,895 with assigned parking and in-unit laundry."
+        "Dec 4 check: still on Zumper's Alamo Square and Cole Valley pages at $3,895 with assigned parking and in-unit laundry.",
+        "Dec 5 check: the PadMapper detail page (same listing) was readable: $3,895, assigned parking, in-unit + on-site laundry, 12-month lease, 700+ credit and 3x income required, live online tour via 415-237-1083. Listed appliances are fridge, microwave, stainless appliances and disposal, with <span class='flag'>no dishwasher mentioned, so ask before touring</span>. (PadMapper's NoPa search card showed $5,395 for this unit, which looks like a stale or wrong figure; the detail page says $3,895.)"
       ],
       "scam": [
         "Low risk",
@@ -919,7 +920,7 @@
       "allin": "$4,995 all-in on Redfin (assigned garage space included; an earlier listing of this unit asked $5,500) · upper-OK tier",
       "posted": "2026-11-18",
       "posted_approx": true,
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "tags": [
         [
           "True 1BR/1BA, ~884 sq ft: room for a desk and a 4–6 person dining table",
@@ -954,7 +955,8 @@
         "Large modern condo 1BR across from Jackson Park on the north slope of Potrero Hill: open plan, high ceilings, wide-plank oak floors, a spa-style bath, in-unit laundry and a real cook's kitchen. Rent includes an assigned garage space, internet and trash; tenant pays electric, gas and water. Very short commute to Dogpatch. At ~$5,000 it only makes sense if it's a 2–3 year home.",
         "<span class='flag'>Found on Redfin's Potrero Hill 1BR search (marked new ~27 hrs before this run, $4,995, 900 sq ft, parking); details come from this unit's previous Zillow listing. Confirm the current price, that parking is still included, and that the bedroom has its own exterior window.</span>",
         "Dec 2 check: Redfin's Potrero 1BR list shows 310 Carolina St again as new (~27 hrs before this run) at $4,995, 900 sq ft, with parking.",
-        "Dec 3 afternoon check: Redfin still lists 310 Carolina at $4,995 (900 sq ft, parking, in-unit laundry)."
+        "Dec 3 afternoon check: Redfin still lists 310 Carolina at $4,995 (900 sq ft, parking, in-unit laundry).",
+        "Dec 5 check: Redfin's Potrero 1BR page shows it as NEW 27 hrs ago at $4,995 (900 sq ft), so it was reposted on Dec 4."
       ],
       "scam": [
         "Low risk",
@@ -2716,7 +2718,8 @@
         "Re-activated 2026-11-15 evening: Zillow's Opera Plaza building page still lists #511 (692 sq ft, $3,800, available now, garage +$295) even though Apartments.com dropped it earlier today. Call SF City Rents to confirm it's still open.",
         "Re-activated 2026-11-18: Zillow's Opera Plaza building page lists #511 again (1BR/1BA, 692 sq ft, $3,800, available now, garage +$295/mo, leased by SF City Rents). It keeps appearing and disappearing across sites, so call to confirm it's still open before touring.",
         "Dec 3 check: Zillow's Opera Plaza page still lists #511 (692 sq ft, $3,800, available now, garage +$295/mo).",
-        "Dec 4 check: Zillow's Opera Plaza page still lists #511 (692 sq ft, $3,800, available now, garage +$295/mo)."
+        "Dec 4 check: Zillow's Opera Plaza page still lists #511 (692 sq ft, $3,800, available now, garage +$295/mo).",
+        "Dec 5 check: still listed on Zillow as available now, $3,800 + $295 garage, 692 sq ft (SF City Rents / Leading Properties)."
       ],
       "scam": [
         "Low risk",
