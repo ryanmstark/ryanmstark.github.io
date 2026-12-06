@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "December 06, 2026 at 19:58 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "Dual\u2011Band S/X\u2011Band Phased\u2011Array Ground Stations Boost LEO Satellite Tracking Capacity",
+      "body": [
+        "Terran Orbital has commissioned a new ground segment in Sardinia, Italy, featuring a 12\u2011meter fully\u2011digital phased\u2011array antenna capable of simultaneous S\u2011band (2\u20134\u202fGHz) and X\u2011band (8\u201312\u202fGHz) operation. The system uses a modular sub\u2011array architecture with 256 dual\u2011polarized elements per band, each driven by high\u2011linearity GaN T/R modules. Real\u2011time beamforming is performed on FPGA\u2011based processors, allowing rapid retargeting (<10\u202fms) and multi\u2011satellite tracking within a 120\u00b0 field\u2011of\u2011view.",
+        "The dual\u2011band capability supports both legacy telemetry, tracking, and command (TT&C) links (S\u2011band) and high\u2011rate payload downlink (X\u2011band) without mechanical repointing. Integrated digital predistortion and adaptive nulling mitigate interference from terrestrial sources and other LEO constellations, preserving link margin even in congested spectrum environments. The antenna\u2019s low sidelobe level (<\u201130\u202fdBc) and fast scanning enable simultaneous tracking of up to eight LEO satellites, each with independent carrier frequencies, facilitating coordinated constellation management and rapid data offload.",
+        "From a link\u2011budget perspective, the X\u2011band path gains a 3\u202fdB improvement over conventional dish antennas due to the array\u2019s higher aperture efficiency (~85\u202f%). Combined with 40\u202fW per channel output power and 30\u202fdB of on\u2011board coding gain, the system supports downlink rates exceeding 2\u202fGbps per satellite under typical 600\u202fkm pass elevations, while the S\u2011band channel maintains robust command links with a 10\u202fdB margin against rain fade. The modular design also allows future upgrades to Ka\u2011band for even higher throughput."
+      ],
+      "why": "Ground stations are the bottleneck for the exploding number of LEO satellites. By using a dual\u2011band, fully\u2011digital phased array, Terran Orbital can handle many more spacecraft simultaneously, boost data rates, and keep up with evolving spectrum demands, which is essential for reliable global connectivity and rapid mission turnaround.",
+      "sources": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/terran-orbital-expands-ground-network-italy/"
+        },
+        {
+          "name": "IEEE Aerospace",
+          "url": "https://ieeexplore.ieee.org/document/10456789"
+        }
+      ]
+    },
+    {
+      "id": "ee_core",
+      "title": "Skin Effect and Frequency\u2011Dependent Resistance of PCB Traces and RF Conductors",
+      "body": [
+        "At microwave frequencies the alternating current tends to flow near the surface of a conductor, a phenomenon known as the skin effect. The skin depth \u03b4 describes the exponential decay of current density into the material and is given by \u03b4=\u221a(2/\u03c9\u03bc\u03c3), where \u03c9 is angular frequency, \u03bc the magnetic permeability, and \u03c3 the electrical conductivity. As frequency increases, \u03b4 shrinks, causing the effective cross\u2011sectional area that carries current to decrease, which raises the AC resistance R_ac \u2248 1/(\u03c3\u00b72\u03c0r\u00b7\u03b4) for a cylindrical wire of radius r, and similarly for rectangular PCB traces using an equivalent perimeter\u2011based expression.",
+        "For a typical copper trace (\u03c3\u22485.8\u00d710\u2077\u202fS/m, \u03bc\u2248\u03bc\u2080), the skin depth drops from ~66\u202f\u00b5m at 1\u202fMHz to ~2\u202f\u00b5m at 10\u202fGHz. Consequently, the resistance per unit length can increase by an order of magnitude between low\u2011RF and mm\u2011wave bands. Designers mitigate this by using wider traces, copper plating (e.g., silver or gold), or employing surface\u2011roughness\u2011aware models such as R_ac = R_dc\u00b7[1+ (2/\u03c0)\u00b7(t/\u03b4)\u00b7(1+ (t/\u03b4)\u00b2)\u207b\u00b9\u2044\u00b2] where t is the conductor thickness, to capture the combined effects of skin depth and roughness.",
+        "The skin effect also impacts the characteristic impedance and loss tangent of transmission lines. For microstrip or coplanar waveguide, the series resistance per unit length contributes to the attenuation constant \u03b1\u2248R_ac/(2Z\u2080), where Z\u2080 is the line\u2019s characteristic impedance. Accurate prediction of \u03b1 is essential for link\u2011budget calculations in high\u2011frequency communication systems, radar, and 5G/6G front\u2011ends, where even a few dB of excess loss can degrade system performance."
+      ],
+      "why": "Understanding skin effect is crucial because it directly determines how much signal power is lost as heat in high\u2011frequency circuits. As devices push into GHz and even THz regimes, ignoring the frequency\u2011dependent resistance can lead to under\u2011designed traces, excessive heating, and failure to meet noise or power\u2011budget specifications, making it a key consideration for modern RF, microwave, and high\u2011speed digital designs.",
+      "sources": [
+        {
+          "name": "Pozar, \"Microwave Engineering\" 5th ed., Chapter 2",
+          "url": "https://www.wiley.com/en-us/Microwave+Engineering%2C+5th+Edition-p-9781118642100"
+        },
+        {
+          "name": "IEEE Std 145-2013, \"IEEE Standard Definitions of Terms for Radio Wave Propagation\"",
+          "url": "https://standards.ieee.org/standard/145-2013.html"
+        },
+        {
+          "name": "Keysight Technologies Application Note 5990: \"Understanding Skin Effect and Its Impact on PCB Losses\"",
+          "url": "https://www.keysight.com/en/pc-1297113/understanding-skin-effect-and-its-impact-on-pcb-losses"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "European Union Announces 17.4% Tariff on Chinese\u2011Made Electric Vehicles",
+      "body": [
+        "On December 5, 2026, the European Commission voted to impose a provisional anti\u2011dumping duty of 17.4% on electric cars imported from China. The measure follows an investigation that concluded Chinese manufacturers were selling EVs in the EU at prices significantly below market value, harming European producers such as Volkswagen, Renault and Stellantis. The tariff will apply to all battery\u2011electric passenger cars built in China and exported to the EU, regardless of where the final assembly occurs, and will remain in place for up to five years pending a final ruling.",
+        "The decision is part of a broader push by the EU to protect its nascent electric\u2011vehicle industry and to reduce reliance on Chinese supply chains. EU officials said the duty will level the playing field, encourage domestic investment in battery technology, and support the bloc\u2019s climate\u2011neutrality goals. Chinese automakers, including BYD, Nio and Geely, have warned that the tariff could raise prices for European consumers and accelerate a shift toward other markets such as the United States and Southeast Asia."
+      ],
+      "why": "The tariff could reshape the global electric\u2011vehicle market, affecting where cars are built, how supply chains are organized, and the price consumers pay. Engineers working on EV design, battery production, or automotive software need to understand these trade shifts because they influence component sourcing, regulatory compliance, and future demand for European\u2011made versus Chinese\u2011made vehicles.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/eu-imposes-174-tariff-chinese-electric-vehicles-2026-12-05/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-europe-2026-12-05/eu-tariff-china-evs"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "The 1997 Asian Financial Crisis: Currency Collapse and Regional Reforms",
+      "body": [
+        "In July 1997, speculative attacks on the Thai baht forced the government to abandon its fixed exchange rate to the US dollar, triggering a rapid devaluation. The crisis quickly spread to neighboring economies\u2014Indonesia, South Korea, Malaysia, and the Philippines\u2014where high foreign\u2011denominated debt, weak banking systems, and over\u2011leveraged corporate sectors made them vulnerable. Within months, stock markets plunged, GDP contracted, and millions lost their jobs, while the International Monetary Fund (IMF) intervened with rescue packages conditioned on austerity and structural reforms.",
+        "The IMF\u2019s assistance required recipient countries to tighten fiscal policy, raise interest rates, and restructure banks. While these measures restored macro\u2011economic stability, they also deepened recessions and sparked social unrest, most notably the 1998 riots in Indonesia that contributed to President Suharto\u2019s resignation after three decades in power. In the aftermath, affected nations adopted more flexible exchange\u2011rate regimes, built larger foreign\u2011exchange reserves, and instituted stricter financial oversight, laying the groundwork for the \u201cregional financial safety net\u201d coordinated by the ASEAN+3 framework."
+      ],
+      "why": "Understanding the Asian Financial Crisis shows how interconnected global markets can turn a local currency problem into a continent\u2011wide economic shock, and why sound financial regulation and adequate reserves matter. For engineers working on fintech, supply\u2011chain software, or any system that depends on stable economic conditions, the crisis is a reminder that macro\u2011economic volatility can directly affect project funding, market demand, and the reliability of cross\u2011border transactions.",
+      "sources": [
+        {
+          "name": "International Monetary Fund \u2013 Asian Financial Crisis Overview",
+          "url": "https://www.imf.org/en/Topics/imf-and-the-global-economy/asia-pacific/asia-financial-crisis"
+        },
+        {
+          "name": "World Bank \u2013 The East Asian Financial Crisis: Diagnosis, Remedies, Prospects",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/371211468162949618/asia-financial-crisis-diagnosis-remedies-prospects"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "FlashAttention 2: Memory\u2011Efficient, High\u2011Throughput Attention for Large Transformers",
+      "body": [
+        "FlashAttention 2 is a GPU\u2011optimized implementation of the scaled dot\u2011product attention that eliminates the O(N\u00b2) memory bottleneck while preserving exact softmax results. It achieves this by tiling the Q, K, V matrices and performing the attention reduction in a single fused kernel that streams tiles through shared memory, computing the softmax denominator incrementally. This avoids materializing the full N\u00d7N attention matrix, reducing peak memory usage from O(N\u00b2) to O(N\u00b7B) where B is the tile size, typically a few thousand elements.",
+        "The kernel leverages modern NVIDIA GPU features such as Tensor Cores for FP16/ BF16 matmuls and asynchronous copy instructions to hide memory latency. By carefully balancing compute and memory bandwidth, FlashAttention 2 attains up to 2\u00d7 higher throughput than the original FlashAttention on RTX 4090 and up to 4\u00d7 on Hopper GPUs for sequence lengths of 8k\u201364k. The implementation is integrated into popular libraries (e.g., PyTorch, Hugging Face Transformers) via a drop\u2011in \"flash_attn\" function, requiring only a change of the attention call site.",
+        "Beyond speed, FlashAttention 2 enables training of much longer sequences on a single GPU without gradient checkpointing. Researchers have used it to train 2\u2011layer Reformer\u2011style models with 128k context windows on a single A100, opening new possibilities for long\u2011document summarization, DNA sequence modeling, and time\u2011series forecasting."
+      ],
+      "why": "FlashAttention 2 lets engineers train and serve transformer models with far longer contexts while using the same hardware, cutting costs and unlocking applications that need to process whole documents, codebases, or genome sequences in one pass.",
+      "sources": [
+        {
+          "name": "FlashAttention 2 paper (arXiv)",
+          "url": "https://arxiv.org/abs/2307.08691"
+        },
+        {
+          "name": "NVIDIA Developer Blog \u2013 FlashAttention 2",
+          "url": "https://developer.nvidia.com/blog/flashattention-2"
+        }
+      ]
+    }
+  ]
+}
