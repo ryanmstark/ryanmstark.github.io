@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-06",
-  "search_at": "2026-12-06T19:46:42Z",
-  "checked_at": "2026-12-06T19:46:42Z",
+  "search_at": "2026-12-06T22:52:53Z",
+  "checked_at": "2026-12-06T22:52:53Z",
   "unique": [
     {
       "id": "117-germania-a",
@@ -178,7 +178,7 @@
       "rent": 4295,
       "allin": "$4,495 all-in ($4,295 + $200 assigned parking)",
       "posted": null,
-      "updated": "2026-12-04",
+      "updated": "2026-12-06",
       "tags": [
         [
           "Assigned parking, +$200/mo",
@@ -214,7 +214,8 @@
         "<span class='flag'>Cesar Chavez is a busy arterial: ask which side the unit faces. Confirm square footage, that the bedroom has an exterior window, and that the space fits the Mazda 3. Laundry is shared.</span>",
         "Dec 3 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
         "Dec 4 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
-        "Dec 5 evening check: still on Zumper's Glen Park page at $4,295 with assigned parking (description: +$200/mo), so still about $4,495 all-in."
+        "Dec 5 evening check: still on Zumper's Glen Park page at $4,295 with assigned parking (description: +$200/mo), so still about $4,495 all-in.",
+        "Dec 6 evening check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200)."
       ],
       "scam": [
         "Low risk",
@@ -921,7 +922,7 @@
       "allin": "$4,995 all-in on Redfin (assigned garage space included; an earlier listing of this unit asked $5,500) · upper-OK tier",
       "posted": "2026-11-18",
       "posted_approx": true,
-      "updated": "2026-12-04",
+      "updated": "2026-12-06",
       "tags": [
         [
           "True 1BR/1BA, ~884 sq ft: room for a desk and a 4–6 person dining table",
@@ -957,7 +958,8 @@
         "<span class='flag'>Found on Redfin's Potrero Hill 1BR search (marked new ~27 hrs before this run, $4,995, 900 sq ft, parking); details come from this unit's previous Zillow listing. Confirm the current price, that parking is still included, and that the bedroom has its own exterior window.</span>",
         "Dec 2 check: Redfin's Potrero 1BR list shows 310 Carolina St again as new (~27 hrs before this run) at $4,995, 900 sq ft, with parking.",
         "Dec 3 afternoon check: Redfin still lists 310 Carolina at $4,995 (900 sq ft, parking, in-unit laundry).",
-        "Dec 5 check: Redfin's Potrero 1BR page shows it as NEW 27 hrs ago at $4,995 (900 sq ft), so it was reposted on Dec 4."
+        "Dec 5 check: Redfin's Potrero 1BR page shows it as NEW 27 hrs ago at $4,995 (900 sq ft), so it was reposted on Dec 4.",
+        "Dec 6 evening check: Redfin's Potrero 1BR page still shows 310 Carolina St at $4,995 (900 sq ft)."
       ],
       "scam": [
         "Low risk",
@@ -3489,6 +3491,60 @@
       "src": "Apartments.com",
       "status": "excluded",
       "excluded_reason": "Listing description calls it a \"Junior One Bedroom\" and mentions no parking (re-checked 2026-11-19), so it fails the true-1BR and designated-parking rules."
+    },
+    {
+      "id": "743-diamond",
+      "name": "743 Diamond St (1BR in a Victorian, Noe Valley)",
+      "hood": "Noe Valley · Diamond St around 22nd–23rd St, between the Castro and Glen Park; ~15–20 min drive to Dogpatch via Cesar Chavez",
+      "lat": 37.7535,
+      "lng": -122.4366,
+      "approx": true,
+      "url": "https://www.zumper.com/address/743-diamond-st-san-francisco-ca-94114-usa",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-12-06",
+      "rent": 4695,
+      "allin": "$4,695 + parking if any fee (Zumper tags assigned parking; fee not shown) · upper-OK tier",
+      "tags": [
+        [
+          "Assigned parking (Zumper tag; fee and spot size not shown)",
+          "maybe"
+        ],
+        [
+          "In-unit laundry (Zumper tag)",
+          "yes"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Sq ft not shown: confirm ≥575",
+          "maybe"
+        ],
+        [
+          "Victorian, likely pre-1979: possibly rent-controlled (confirm)",
+          "maybe"
+        ],
+        [
+          "Outside the priority areas (Noe Valley)",
+          "maybe"
+        ],
+        [
+          "Price dropped $300",
+          "yes"
+        ]
+      ],
+      "notes": [
+        "Victorian-style 1BR/1BA with hardwood floors and a black-and-white tiled kitchen, $4,695 after a $300 price drop, available since about Nov 25. Zumper tags it with assigned parking and in-unit laundry, the two features that rule out most listings. Noe Valley isn't on your area list, but it's sunny, quiet and residential, next to the Castro and Glen Park, with a short drive to Dogpatch.",
+        "<span class='flag'>Only the Zumper search card could be read this run (the detail page wasn't reachable). Before touring, confirm: (1) the parking is a designated spot that fits a Mazda 3, and its fee (anything over ~$300 pushes this past $5,000 all-in); (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft. At this price it should be good enough for a 3-year stay.</span>"
+      ],
+      "scam": [
+        "Some caution",
+        "lister isn't named on the search card; the price is at market for Noe Valley and it has been listed for over a week with a price drop, which looks normal. Tour in person before paying anything."
+      ],
+      "who": "Not shown on the Zumper card",
+      "src": "Zumper"
     }
   ],
   "complexes": [
