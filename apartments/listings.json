@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-06",
-  "search_at": "2026-12-07T01:56:47Z",
-  "checked_at": "2026-12-07T13:38:48Z",
+  "asof": "2026-12-07",
+  "search_at": "2026-12-07T13:58:13Z",
+  "checked_at": "2026-12-07T13:58:13Z",
   "unique": [
     {
       "id": "117-germania-a",
@@ -124,7 +124,7 @@
       "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "rent": 3895,
       "allin": "$3,895 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
@@ -159,7 +159,8 @@
         "Dec 3 afternoon check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "Dec 3 evening check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "Dec 4 check: still on Zumper's Alamo Square and Cole Valley pages at $3,895 with assigned parking and in-unit laundry.",
-        "Dec 5 check: the PadMapper detail page (same listing) was readable: $3,895, assigned parking, in-unit + on-site laundry, 12-month lease, 700+ credit and 3x income required, live online tour via 415-237-1083. Listed appliances are fridge, microwave, stainless appliances and disposal, with <span class='flag'>no dishwasher mentioned, so ask before touring</span>. (PadMapper's NoPa search card showed $5,395 for this unit, which looks like a stale or wrong figure; the detail page says $3,895.)"
+        "Dec 5 check: the PadMapper detail page (same listing) was readable: $3,895, assigned parking, in-unit + on-site laundry, 12-month lease, 700+ credit and 3x income required, live online tour via 415-237-1083. Listed appliances are fridge, microwave, stainless appliances and disposal, with <span class='flag'>no dishwasher mentioned, so ask before touring</span>. (PadMapper's NoPa search card showed $5,395 for this unit, which looks like a stale or wrong figure; the detail page says $3,895.)",
+        "Dec 7 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -178,7 +179,7 @@
       "rent": 4295,
       "allin": "$4,495 all-in ($4,295 + $200 assigned parking)",
       "posted": null,
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "tags": [
         [
           "Assigned parking, +$200/mo",
@@ -215,7 +216,8 @@
         "Dec 3 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
         "Dec 4 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
         "Dec 5 evening check: still on Zumper's Glen Park page at $4,295 with assigned parking (description: +$200/mo), so still about $4,495 all-in.",
-        "Dec 6 evening check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200)."
+        "Dec 6 evening check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
+        "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200)."
       ],
       "scam": [
         "Low risk",
@@ -922,7 +924,7 @@
       "allin": "$4,995 all-in on Redfin (assigned garage space included; an earlier listing of this unit asked $5,500) · upper-OK tier",
       "posted": "2026-11-18",
       "posted_approx": true,
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "tags": [
         [
           "True 1BR/1BA, ~884 sq ft: room for a desk and a 4–6 person dining table",
@@ -959,7 +961,8 @@
         "Dec 2 check: Redfin's Potrero 1BR list shows 310 Carolina St again as new (~27 hrs before this run) at $4,995, 900 sq ft, with parking.",
         "Dec 3 afternoon check: Redfin still lists 310 Carolina at $4,995 (900 sq ft, parking, in-unit laundry).",
         "Dec 5 check: Redfin's Potrero 1BR page shows it as NEW 27 hrs ago at $4,995 (900 sq ft), so it was reposted on Dec 4.",
-        "Dec 6 evening check: Redfin's Potrero 1BR page still shows 310 Carolina St at $4,995 (900 sq ft)."
+        "Dec 6 evening check: Redfin's Potrero 1BR page still shows 310 Carolina St at $4,995 (900 sq ft).",
+        "Dec 7 check: still on Redfin's Potrero 1BR page at $4,995 (900 sq ft, parking)."
       ],
       "scam": [
         "Low risk",
@@ -3502,7 +3505,7 @@
       "url": "https://www.zumper.com/address/743-diamond-st-san-francisco-ca-94114-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "rent": 4695,
       "allin": "$4,695 + parking if any fee (Zumper tags assigned parking; fee not shown) · upper-OK tier",
       "tags": [
@@ -3537,7 +3540,8 @@
       ],
       "notes": [
         "Victorian-style 1BR/1BA with hardwood floors and a black-and-white tiled kitchen, $4,695 after a $300 price drop, available since about Nov 25. Zumper tags it with assigned parking and in-unit laundry, the two features that rule out most listings. Noe Valley isn't on your area list, but it's sunny, quiet and residential, next to the Castro and Glen Park, with a short drive to Dogpatch.",
-        "<span class='flag'>Only the Zumper search card could be read this run (the detail page wasn't reachable). Before touring, confirm: (1) the parking is a designated spot that fits a Mazda 3, and its fee (anything over ~$300 pushes this past $5,000 all-in); (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft. At this price it should be good enough for a 3-year stay.</span>"
+        "<span class='flag'>Only the Zumper search card could be read this run (the detail page wasn't reachable). Before touring, confirm: (1) the parking is a designated spot that fits a Mazda 3, and its fee (anything over ~$300 pushes this past $5,000 all-in); (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft. At this price it should be good enough for a 3-year stay.</span>",
+        "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,695 with assigned parking and in-unit laundry."
       ],
       "scam": [
         "Some caution",
@@ -3556,8 +3560,8 @@
       "lat": 37.7655,
       "lng": -122.4712,
       "posted": null,
-      "updated": "2026-12-04",
-      "price": "$4,039–$4,079 base · 644 sq ft (Zumper, Dec 4 evening; Redfin earlier advertised 1BRs from $3,469)",
+      "updated": "2026-12-07",
+      "price": "$4,039–$4,079 base · 644 sq ft (Zumper, Dec 7; Redfin earlier advertised 1BRs from $3,469)",
       "parking": "Assigned parking (cost not listed)",
       "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park.",
       "seen": "Zumper",
@@ -3629,7 +3633,7 @@
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-12-03"
+      "updated": "2026-12-07"
     },
     {
       "id": "one-henry-adams",
@@ -3645,7 +3649,7 @@
       "seen": "Zumper",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/one-henry-adams/CkBVH9/",
       "status": "active",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "id": "potrero-1010",
@@ -3661,7 +3665,7 @@
       "seen": "Zumper + Redfin",
       "url": "https://hotpads.com/potrero-1010-san-francisco-ca-94107-wdhq8z/pad",
       "status": "active",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "id": "sunset-towers",
@@ -3677,7 +3681,7 @@
       "seen": "Zumper + PadMapper + Redfin + Craigslist",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/avalon-sunset-towers/5XjLKv/",
       "status": "active",
-      "updated": "2026-12-04"
+      "updated": "2026-12-07"
     },
     {
       "id": "1720-golden-gate",
@@ -3757,7 +3761,7 @@
       "lat": 37.7768,
       "lng": -122.4194,
       "posted": null,
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
       "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking.",
@@ -3774,7 +3778,7 @@
       "lng": -122.4247,
       "approx": true,
       "posted": null,
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "price": "$3,815–$5,478 · 631–788 sq ft (Redfin Dec 4: 3 one-bedrooms from $3,815, 676–788 sq ft; earlier #0115 671 sq ft $4,497; gated garage ~$300/mo)",
       "parking": "Garage parking listed; assignment and monthly fee not shown, so confirm an assigned space",
       "notes": "Newer mid-size building with in-unit laundry (dishwasher not listed on HotPads, confirm). Best values: #0115 (671 sq ft, $4,562, available now) and #0413 (681 sq ft, $4,753, Dec 13). Walkable to Hayes Valley, Duboce Park and the Lower Haight, quick to the 101/280 on-ramp at Octavia. <span class='flag'>Parking would push all-in near or over $5,000; confirm the space is assigned and the fee.</span>",
