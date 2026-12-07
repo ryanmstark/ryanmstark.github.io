@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-06",
-  "search_at": "2026-12-06T22:52:53Z",
-  "checked_at": "2026-12-07T00:18:42Z",
+  "search_at": "2026-12-07T01:56:47Z",
+  "checked_at": "2026-12-07T01:56:47Z",
   "unique": [
     {
       "id": "117-germania-a",
@@ -3641,11 +3641,11 @@
       "posted": null,
       "price": "$4,396–$4,932 · 653–771 sq ft (N-309 679 sq ft $4,396 Nov 27; S-608 701 sq ft $4,468 Dec 4)",
       "parking": "Garage, $275/mo",
-      "notes": "Five 1BR floor plans, in-unit W/D. About $4,715–$5,027 all-in.",
+      "notes": "Five 1BR floor plans, in-unit W/D. About $4,715–$5,027 all-in. Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior.",
       "seen": "Zumper",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/one-henry-adams/CkBVH9/",
       "status": "active",
-      "updated": "2026-11-24"
+      "updated": "2026-12-06"
     },
     {
       "id": "potrero-1010",
@@ -3657,11 +3657,11 @@
       "posted": null,
       "price": "$4,308–$4,434 · 648–733 sq ft full 1BRs (648 sq ft with balcony $4,308–$4,383; 733 sq ft $4,434; junior 1BRs skipped)",
       "parking": "Assigned garage, $250/mo (confirm)",
-      "notes": "True 1BR plans only; the cheaper “junior” 1BRs are excluded. In-unit W/D, some with balconies. About $4,410–$4,585 all-in. Redfin (Nov 16) shows 1BR plans from $3,513, so pricing may have dropped; confirm the plan isn't a junior 1BR.",
+      "notes": "True 1BR plans only; the cheaper “junior” 1BRs are excluded. In-unit W/D, some with balconies. About $4,410–$4,585 all-in. Redfin (Nov 16) shows 1BR plans from $3,513, so pricing may have dropped; confirm the plan isn't a junior 1BR. Dec 6 (Redfin, marked new 17 hrs ago): 1BRs advertised from $3,687 base, 10 units listed; the low end may be a junior 1BR, so confirm the floor plan.",
       "seen": "Zumper + Redfin",
       "url": "https://hotpads.com/potrero-1010-san-francisco-ca-94107-wdhq8z/pad",
       "status": "active",
-      "updated": "2026-11-24"
+      "updated": "2026-12-06"
     },
     {
       "id": "sunset-towers",
@@ -3741,10 +3741,10 @@
       "lng": -122.4329,
       "approx": true,
       "posted": null,
-      "updated": "2026-11-24",
+      "updated": "2026-12-06",
       "price": "$5,111–$5,629 total monthly · 705–785 sq ft (5 one-bedrooms; now above $5k)",
       "parking": "Reserved spaces in controlled-access garage (fee not listed)",
-      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring.",
+      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee.",
       "seen": "Zillow + Craigslist + Redfin",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy",
       "status": "active"
