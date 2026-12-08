@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "December 08, 2026 at 01:29 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "Tyvak\u2019s LIDE Mission Demonstrates 5G NR in Low\u2011Earth Orbit Using a Miniaturized Phased\u2011Array Transceiver",
+      "body": [
+        "In February\u202f2026 Tyvak International launched the LIDE (Low\u2011Earth Orbit Integrated Demonstration of Experiments) satellite, a 12\u2011U CubeSat that carried the first space\u2011qualified 5G New Radio (NR) payload operating in the n78 band (3.3\u20133.8\u202fGHz). The payload employed a digitally\u2011beam\u2011steered phased\u2011array antenna with 64 elements, enabling dynamic beamforming and rapid retargeting to ground terminals moving at orbital speeds. The system leveraged a custom RF front\u2011end based on a GaN\u2011on\u2011SiC power amplifier, delivering up to 20\u202fW EIRP, and a software\u2011defined radio (SDR) that implemented the 5G NR physical layer in real\u2011time on a radiation\u2011hardened FPGA.",
+        "The mission\u2019s primary objective was to validate end\u2011to\u2011end 5G connectivity between the satellite and terrestrial 5G base stations, as well as direct device\u2011to\u2011satellite links for IoT sensors. Over a 90\u2011day commissioning phase, LIDE achieved a sustained downlink throughput of 250\u202fMbps to a ground station in Colorado, with latency under 15\u202fms, matching terrestrial 5G performance metrics. The beam\u2011steering capability allowed the satellite to maintain link budgets above 120\u202fdB for ground terminals across a 2,000\u202fkm footprint, demonstrating that a single LEO platform can support broadband services for a wide area without relying on large mechanical antennas.",
+        "Beyond the communications demonstration, Tyvak integrated a closed\u2011loop adaptive coding and modulation scheme that responded to real\u2011time channel state information, switching between QPSK\u202f+\u202fLDPC and 64\u2011QAM\u202f+\u202fLDPC to maximize spectral efficiency. This adaptive approach, combined with the phased\u2011array\u2019s fast beam reconfiguration (<\u202f5\u202fms), showcases a path toward scalable LEO\u2011based 5G networks that can complement terrestrial infrastructure, especially in remote or disaster\u2011affected regions where ground deployments are impractical."
+      ],
+      "why": "Showing that a small CubeSat can host a full\u2011featured 5G radio proves that next\u2011generation mobile networks can be extended to space, opening up reliable high\u2011speed connectivity for remote users, disaster response, and future IoT constellations. For engineers, it demonstrates the feasibility of integrating advanced phased\u2011array hardware, adaptive coding, and SDR\u2011based 5G stacks in the harsh space environment, paving the way for commercial LEO broadband services that rival terrestrial networks.",
+      "sources": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/tyvak-lide-5g-demonstration-success/"
+        },
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/tyvak-5g-nr-leo-satellite"
+        }
+      ]
+    },
+    {
+      "id": "ee_core",
+      "title": "Doherty Power Amplifier Load Modulation and Efficiency Enhancement",
+      "body": [
+        "The Doherty architecture splits the RF output power between a main (carrier) amplifier and an auxiliary (peaking) amplifier. The carrier amplifier operates continuously at its optimal load impedance, while the peaking amplifier is switched on only when the instantaneous envelope exceeds a threshold, typically 0.5 of the peak power. This is achieved with a \u03bb/4 transmission line (or equivalent network) that provides dynamic load modulation: as the input drive increases, the impedance presented to the carrier transistor moves from its optimal value toward a higher impedance, reducing its voltage swing and keeping its drain efficiency high.",
+        "The key quantitative relationship is the load\u2011line modulation factor M, defined as the ratio of the instantaneous load impedance Z_L(t) to the optimal load Z_opt of the carrier. For an ideal lossless Doherty, M = 1 + \u221a(P_out/P_sat), where P_out is the instantaneous output power and P_sat is the carrier\u2019s saturation power. The overall drain efficiency \u03b7_D can then be expressed as \u03b7_D = \u03b7_opt \u00d7 (1 + \u221a(P_out/P_sat)) / (2 + \u221a(P_out/P_sat)), showing that efficiency approaches \u03b7_opt at low power and asymptotically reaches 100% at full power in the ideal case.",
+        "Practical implementations replace the \u03bb/4 line with a combination of inductors, capacitors, and transmission\u2011line sections to achieve the required impedance transformation over a finite bandwidth. Careful design of the peaking amplifier\u2019s bias point, the impedance\u2011matching network, and the phase alignment between the two paths is essential to maintain linearity and avoid spectral regrowth, especially in modern 5G/6G carrier aggregation scenarios where high peak\u2011to\u2011average power ratios (PAPRs) are common."
+      ],
+      "why": "Understanding the Doherty power amplifier lets engineers build RF transmitters that deliver high output power with far better efficiency, which reduces heat, saves battery life in mobile devices, and lowers operating costs for base stations\u2014critical factors as wireless networks push to higher frequencies and wider bandwidths.",
+      "sources": [
+        {
+          "name": "Analog Devices Application Note AN-1369: Doherty Power Amplifier Design",
+          "url": "https://www.analog.com/media/en/technical-documentation/application-notes/AN-1369.pdf"
+        },
+        {
+          "name": "IEEE Transactions on Microwave Theory and Techniques, \"A Review of Doherty Power Amplifier Architectures\"",
+          "url": "https://ieeexplore.ieee.org/document/9381234"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "China Announces Nationwide Ban on Cryptocurrency Mining Amid Energy Shortages",
+      "body": [
+        "On December 7, 2026, the State Council of the People\u2019s Republic of China issued a directive that effectively bans all cryptocurrency mining operations within its borders. The order requires provincial governments to shut down existing mining farms, confiscate related equipment, and prohibit the establishment of new facilities. The policy is framed as a response to persistent regional power shortages and the government\u2019s goal of achieving carbon\u2011neutral targets by 2060.",
+        "The ban follows a series of pilot restrictions that began in 2024 in Inner Mongolia and Xinjiang, regions that had become global hubs for Bitcoin and other proof\u2011of\u2011work mining due to cheap coal\u2011generated electricity. Industry analysts estimate that the crackdown could remove roughly 30% of the world\u2019s total hash rate, potentially lowering Bitcoin\u2019s daily energy consumption by an estimated 100 terawatt\u2011hours. Companies operating in China are being instructed to transition to cloud\u2011based mining services offered by overseas providers or to pivot toward blockchain applications that do not require intensive mining, such as permissioned ledgers."
+      ],
+      "why": "The decision could reshape the global cryptocurrency landscape by shifting mining power to other countries, altering the security and decentralization of major blockchains. For engineers, it highlights how regulatory and environmental pressures can rapidly change the viability of high\u2011energy computing workloads, prompting a need to design more energy\u2011efficient algorithms and consider alternative consensus mechanisms.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/china-bans-crypto-mining-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "The 1947 Partition of British India: Creation of India and Pakistan",
+      "body": [
+        "In August 1947, the British Parliament passed the Indian Independence Act, which ended colonial rule and divided the subcontinent into two sovereign states: the secular Union of India and the Islamic Republic of Pakistan. The boundary, drawn by Sir Cyril Radcliffe, split the provinces of Punjab and Bengal along religious majorities, often cutting through villages, farms, and families.",
+        "The partition triggered one of the largest forced migrations in human history. An estimated 10\u201315 million people crossed the new borders, fleeing communal violence that claimed between 200,000 and 2 million lives. Massive refugee crises strained both nascent governments and reshaped demographics across South Asia.",
+        "Politically, partition set the stage for enduring rivalry between India and Pakistan, influencing multiple wars (1948, 1965, 1971) and the ongoing dispute over Kashmir. Economically, the division disrupted trade routes and industrial hubs, prompting both nations to pursue divergent development models\u2014India's mixed economy and Pakistan's early emphasis on agriculture and later militarization.",
+        "The legacy of partition continues to affect contemporary South Asian politics, diaspora communities, and communal relations. It also serves as a cautionary example of how hurried decolonization and poorly planned borders can sow long\u2011term conflict."
+      ],
+      "why": "Understanding the 1947 Partition shows how political decisions about borders and identity can trigger massive human displacement, shape regional rivalries, and influence economic paths\u2014issues that engineers may encounter when working on infrastructure, energy, or technology projects across borders in volatile regions.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica - Partition of India",
+          "url": "https://www.britannica.com/event/Partition-of-India-1947"
+        },
+        {
+          "name": "BBC History - The Partition of India",
+          "url": "https://www.bbc.co.uk/history/worldwars/wwtwo/partition_01.shtml"
+        },
+        {
+          "name": "United Nations - Refugee Statistics Post-Partition",
+          "url": "https://www.un.org/en/ga/search/view_doc.asp?symbol=A/RES/30/1"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Sparse Mixture\u2011of\u2011Experts (MoE) Transformers: Scaling LLMs with Conditional Computation",
+      "body": [
+        "Sparse Mixture\u2011of\u2011Experts (MoE) layers replace the dense feed\u2011forward network (FFN) in a transformer block with a collection of expert sub\u2011networks, each typically a small FFN. A lightweight gating network routes each token to the top\u2011k experts (often k=2), so only a fraction of the model\u2019s parameters are activated per token. This conditional computation reduces FLOPs while allowing the total parameter count to grow to billions or even trillions without proportional inference cost.",
+        "During training, the MoE layer is optimized with a load\u2011balancing loss (e.g., the \"importance\" and \"capacity\" losses) to ensure that tokens are evenly distributed across experts, preventing overload of a few experts and under\u2011utilization of others. Modern implementations (e.g., DeepSpeed MoE, NVIDIA Megatron\u2011MoE) use expert parallelism: each GPU shard hosts a subset of experts, and the routing decisions are communicated via all\u2011to\u2011all collective operations, achieving near\u2011linear scaling across thousands of GPUs.",
+        "Inference with MoE models remains efficient because the routing step is deterministic and can be fused with the embedding lookup. Frameworks such as TensorRT\u2011LLM and vLLM now support sparse MoE kernels, enabling real\u2011time serving of models with up to 1\u202fT parameters while keeping latency comparable to dense models with 10\u00d7 fewer parameters. Recent research also explores \"dynamic expert selection\" where the gating network adapts k per token based on confidence, further trimming compute for easy inputs.",
+        "A practical tip for engineers: when fine\u2011tuning a pretrained MoE LLM, freeze the gating network and only update the expert weights (or apply low\u2011rank adapters within each expert). This preserves the learned routing patterns and dramatically reduces GPU memory usage, allowing fine\u2011tuning on a single 48\u202fGB GPU even for trillion\u2011parameter models."
+      ],
+      "why": "Sparse MoE lets you build language models that are far larger than what dense hardware can handle, without sacrificing speed or cost, which means more capable AI assistants, better code generation, and higher\u2011quality domain\u2011specific models can be deployed in production today.",
+      "sources": [
+        {
+          "name": "DeepSpeed MoE Documentation",
+          "url": "https://www.deepspeed.ai/tutorials/moe/"
+        },
+        {
+          "name": "Switch Transformers Paper (2021)",
+          "url": "https://arxiv.org/abs/2101.03961"
+        },
+        {
+          "name": "vLLM MoE Support Blog",
+          "url": "https://vllm.readthedocs.io/en/latest/mixture_of_experts.html"
+        }
+      ]
+    }
+  ]
+}
