@@ -1,8 +1,58 @@
 {
-  "asof": "2026-12-07",
-  "search_at": "2026-12-08T02:02:15Z",
-  "checked_at": "2026-12-08T04:26:16Z",
+  "asof": "2026-12-08",
+  "search_at": "2026-12-08T13:52:55Z",
+  "checked_at": "2026-12-08T13:52:55Z",
   "unique": [
+    {
+      "id": "2111-26th-102",
+      "name": "2111 26th St #102 (loft-style 1BR condo, gated small building, Potrero Hill)",
+      "hood": "Potrero Hill · south slope, 26th St near Vermont/Kansas, next door to 2121 26th; ~5 min drive to Dogpatch",
+      "lat": 37.7506,
+      "lng": -122.4049,
+      "approx": true,
+      "rent": 3695,
+      "allin": "$3,695 + parking if any fee (sister units in this Chandler-managed building include a private garage; confirm for #102)",
+      "posted": null,
+      "updated": "2026-12-08",
+      "tags": [
+        [
+          "Parking listed; sister units include a private individual garage: confirm #102 has its own",
+          "maybe"
+        ],
+        [
+          "In-unit washer/dryer",
+          "yes"
+        ],
+        [
+          "~1,600 sq ft, 1.5 baths: lots of room for a desk and a dining table for 4–6",
+          "yes"
+        ],
+        [
+          "Dishwasher: sister units have one, confirm",
+          "maybe"
+        ],
+        [
+          "Loft-style: confirm the bedroom is an enclosed room with an exterior window",
+          "maybe"
+        ],
+        [
+          "Gated building on a quiet block near 101/280 and 22nd St Caltrain",
+          "yes"
+        ]
+      ],
+      "notes": [
+        "Redfin's Potrero Hill condo page shows #102 as a 1BR/1.5BA, about 1,600 sq ft, with in-unit laundry at $3,695 (it appears to be the listing marked “new 3 hrs ago”). That's well inside your “excellent” range for a very large unit, about 5 minutes from work. Units next door at 2121 26th St and #101 in this building (Chandler Properties) come with a private garage, in-unit W/D, dishwasher, fireplace and floor-to-ceiling windows; water and garbage included.",
+        "<span class='flag'>Before touring, confirm three things: a private garage or assigned space comes with #102 and fits the Mazda 3, there's a dishwasher, and the loft-style bedroom is a real enclosed room with an exterior window (not an open mezzanine). Redfin doesn't link a detail page; an older HotPads listing for #102 (Oct, $3,275) had expired. Chandler requires an in-person viewing before applying ($45 application fee).</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Chandler Properties is an established SF manager that requires an in-person viewing before applying; the price is at market for a big loft-style condo, and nothing asks for money up front."
+      ],
+      "who": "Chandler Properties (per the building's other listings)",
+      "url": "https://www.redfin.com/neighborhood/2190/CA/San-Francisco/Potrero-Hill/condos-for-rent",
+      "src": "Redfin",
+      "status": "active"
+    },
     {
       "id": "117-germania-a",
       "name": "117 Germania St #A (condo in a 2-unit 1991 building, Lower Haight / Duboce Triangle)",
