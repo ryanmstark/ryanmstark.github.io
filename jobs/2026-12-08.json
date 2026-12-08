@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-08",
+  "postings": [
+    {
+      "title": "5G/LTE Modem Test Engineer",
+      "company": "Transcend Softech LLC",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5990439294?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$123K\u2013$123K",
+      "top_requirements": [
+        "Demonstrated experience testing 5G NR and LTE modem stacks against North American carrier certification requirements.",
+        "Proficiency using modem logging and analysis tools such as MediaTek and ShannonDM to debug protocol and RF performance issues.",
+        "Hands\u2011on operation of RF test equipment (e.g., Anritsu, Amarisoft) for over\u2011the\u2011air (OTA) and baseband verification."
+      ],
+      "bonus_skills": [
+        "Python scripting for automated test",
+        "Familiarity with CI/CD test frameworks",
+        "Knowledge of RF front\u2011end calibration"
+      ],
+      "summary": "The role focuses on validating 5G/LTE modem functionality and carrier compliance in a lab environment. It matches the candidate\u2019s extensive modem test background and desire for hands\u2011on engineering work.",
+      "is_startup": false,
+      "adzuna_id": "5990439294"
+    },
+    {
+      "title": "5G Modem / UE Test Engineer",
+      "company": "Tech3pillars Technologies",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5989004785?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$100K\u2013$100K",
+      "top_requirements": [
+        "Execute comprehensive UE\u2011level testing of 5G NR and LTE modem implementations, including link\u2011budget and throughput measurements.",
+        "Develop and run automated test scripts to capture and analyze modem stack logs for protocol compliance.",
+        "Operate RF test hardware and perform carrier certification test procedures to validate over\u2011the\u2011air performance."
+      ],
+      "bonus_skills": [
+        "Experience with OTA chambers",
+        "Scripting in Bash or Python",
+        "Familiarity with 3GPP test specifications"
+      ],
+      "summary": "This contract position requires hands\u2011on testing of 5G/ LTE modem hardware and software, aligning with the candidate\u2019s expertise in modem validation. It offers immediate technical contribution without managerial duties.",
+      "is_startup": false,
+      "adzuna_id": "5989004785"
+    },
+    {
+      "title": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
+      "company": "Apple",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5896362681?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$221K\u2013$221K",
+      "top_requirements": [
+        "Lead system\u2011level test campaigns for Apple\u2019s cellular modem platforms, covering RF performance, link\u2011budget, and interoperability.",
+        "Develop and maintain automated test frameworks that integrate hardware\u2011in\u2011the\u2011loop (HIL) and software\u2011in\u2011the\u2011loop (SIL) validation.",
+        "Collaborate with hardware and firmware teams to debug and resolve OTA failures, using spectrum analyzers and vector signal generators."
+      ],
+      "bonus_skills": [
+        "C++/Python for test automation",
+        "Experience with Apple\u2019s internal test infrastructure",
+        "Knowledge of 5G NR SA/NSA specifications"
+      ],
+      "summary": "The position is a senior test engineering role focused on end\u2011to\u2011end validation of Apple\u2019s modem products, offering deep technical involvement. It leverages the candidate\u2019s modem test and RF expertise while staying within a large\u2011tech environment.",
+      "is_startup": false,
+      "adzuna_id": "5896362681"
+    },
+    {
+      "title": "Principal Digital Signal Processing Systems Engineer",
+      "company": "GCR Professional Services",
+      "location_label": "Boston, MA",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com/details/5993843754?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$130K\u2013$130K",
+      "top_requirements": [
+        "Design and implement advanced digital signal processing algorithms for mission\u2011critical communication systems, including adaptive filtering and channel estimation.",
+        "Integrate DSP blocks into FPGA/ASIC prototypes and verify functional performance against system\u2011level specifications.",
+        "Collaborate with customers to translate high\u2011level requirements into detailed DSP architecture and documentation."
+      ],
+      "bonus_skills": [
+        "MATLAB/Simulink modeling",
+        "HDL coding (VHDL/Verilog)",
+        "Experience with high\u2011speed serial interfaces"
+      ],
+      "summary": "The contract position calls for hands\u2011on DSP system design and prototype validation, directly aligning with the candidate\u2019s signal\u2011processing experience. It offers exposure to defense\u2011grade projects without a long\u2011term managerial focus.",
+      "is_startup": false,
+      "adzuna_id": "5993843754"
+    },
+    {
+      "title": "Communications Engineer, Senior - Secret",
+      "company": "DCS Corp",
+      "location_label": "Boston, MA",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com/details/5993843328?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$90K\u2013$165K",
+      "top_requirements": [
+        "Develop and analyze communication link budgets and waveform performance for airborne warning and control system (AWACS) platforms.",
+        "Perform hardware\u2011in\u2011the\u2011loop testing of RF subsystems, ensuring compliance with MIL\u2011STD requirements.",
+        "Provide technical guidance on integration of secure communication protocols within mission\u2011critical avionics."
+      ],
+      "bonus_skills": [
+        "Clearance (Secret) eligibility",
+        "Familiarity with DoD communication standards",
+        "Experience with MATLAB/Simulink for link analysis"
+      ],
+      "summary": "This senior communications engineer role supports defense\u2011grade airborne systems, leveraging the candidate\u2019s satellite communications and RF test background while moving away from pure space work. It remains a hands\u2011on technical position with moderate seniority.",
+      "is_startup": false,
+      "adzuna_id": "5993843328"
+    },
+    {
+      "title": "Senior RF Integration & Test Engineer",
+      "company": "Draper Laboratory",
+      "location_label": "Boston, MA",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com/details/5946755739?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$116K\u2013$116K",
+      "top_requirements": [
+        "Lead RF integration activities, including PCB layout, component selection, and signal\u2011chain validation for high\u2011frequency subsystems.",
+        "Execute comprehensive RF test plans covering S\u2011parameters, noise figure, linearity, and OTA performance on prototype hardware.",
+        "Develop test automation scripts to capture and analyze RF measurement data, feeding results back into design iterations."
+      ],
+      "bonus_skills": [
+        "Experience with RF simulation tools (ADS, HFSS)",
+        "Python for data analysis",
+        "Knowledge of microwave packaging"
+      ],
+      "summary": "The role focuses on hands\u2011on RF integration and testing for advanced research projects, matching the candidate\u2019s RF systems expertise. It provides a technical path without a primary management focus.",
+      "is_startup": false,
+      "adzuna_id": "5946755739"
+    }
+  ]
+}
