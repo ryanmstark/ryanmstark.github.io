@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-08",
-  "search_at": "2026-12-09T01:51:44Z",
-  "checked_at": "2026-12-09T05:51:39Z",
+  "asof": "2026-12-09",
+  "search_at": "2026-12-09T13:58:19Z",
+  "checked_at": "2026-12-09T13:58:19Z",
   "unique": [
     {
       "id": "2111-26th-102",
@@ -97,7 +97,8 @@
       "notes": [
         "Quiet one-block residential street between Fillmore and Steiner, a block off Duboce Park and steps from Lower Haight and the Wiggle. Condo with in-unit washer/dryer and dishwasher, available December 15. Easy run to the Panhandle and GGP; Dogpatch commute via Duboce/101 is about 15–20 minutes.",
         "<span class='flag'>At $5,000 this is at the top of the OK range, so it only makes sense if the unit is a clear step up. HotPads lists parking but no details: confirm it's a designated garage space that fits the Mazda 3 and that it's included. Square footage isn't listed (an earlier 2BR listing here was 900 sq ft for the whole unit), so confirm the 1BR is at least ~575 sq ft and the bedroom has an exterior window.</span>",
-        "Public records show a 2-unit 1991 building with a detached garage, so this is effectively a by-owner condo rental."
+        "Public records show a 2-unit 1991 building with a detached garage, so this is effectively a by-owner condo rental.",
+        "Dec 9 check: HotPads listing refreshed within the last day, still $5,000, available Dec 15; parking still listed without detail."
       ],
       "scam": [
         "Some caution",
@@ -210,7 +211,8 @@
         "Dec 3 evening check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "Dec 4 check: still on Zumper's Alamo Square and Cole Valley pages at $3,895 with assigned parking and in-unit laundry.",
         "Dec 5 check: the PadMapper detail page (same listing) was readable: $3,895, assigned parking, in-unit + on-site laundry, 12-month lease, 700+ credit and 3x income required, live online tour via 415-237-1083. Listed appliances are fridge, microwave, stainless appliances and disposal, with <span class='flag'>no dishwasher mentioned, so ask before touring</span>. (PadMapper's NoPa search card showed $5,395 for this unit, which looks like a stale or wrong figure; the detail page says $3,895.)",
-        "Dec 7 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry."
+        "Dec 7 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
+        "Dec 9 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -229,7 +231,7 @@
       "rent": 4295,
       "allin": "$4,495 all-in ($4,295 + $200 assigned parking)",
       "posted": null,
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "tags": [
         [
           "Assigned parking, +$200/mo",
@@ -267,7 +269,8 @@
         "Dec 4 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
         "Dec 5 evening check: still on Zumper's Glen Park page at $4,295 with assigned parking (description: +$200/mo), so still about $4,495 all-in.",
         "Dec 6 evening check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
-        "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200)."
+        "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
+        "Dec 9 check: still on Zumper's Glen Park 1BR page (refreshed ~1 day earlier) at $4,295 with assigned parking (+$200), so still about $4,495 all-in."
       ],
       "scam": [
         "Low risk",
@@ -951,7 +954,8 @@
       ],
       "notes": [
         "Renovated, sunny south-facing 1BR condo with a deck, fireplace and dishwasher on Potrero Hill; pets OK. Price dropped $300 to $4,200 on Zumper (Nov 21), and Zumper now tags the parking as assigned.",
-        "<span class='flag'>HotPads lists “parking” without details. Confirm it is an assigned/deeded space that fits a sedan, its cost, laundry, and that the bedroom has an exterior window; drop it if parking is unassigned.</span>"
+        "<span class='flag'>HotPads lists “parking” without details. Confirm it is an assigned/deeded space that fits a sedan, its cost, laundry, and that the bedroom has an exterior window; drop it if parking is unassigned.</span>",
+        "Dec 9: reposted on Zumper as 2244 23rd St #3A at $3,995 with an \"assigned\" parking tag; kept excluded because Zillow's listing for this unit says street parking only. Worth asking the landlord directly if you're curious."
       ],
       "scam": [
         "Low risk",
@@ -3610,8 +3614,8 @@
       "lat": 37.7655,
       "lng": -122.4712,
       "posted": null,
-      "updated": "2026-12-07",
-      "price": "$4,039–$4,079 base · 644 sq ft (Zumper, Dec 7; Redfin earlier advertised 1BRs from $3,469)",
+      "updated": "2026-12-08",
+      "price": "$3,979–$4,079 base · 644 sq ft (Zumper, Dec 8; Redfin earlier advertised 1BRs from $3,469)",
       "parking": "Assigned parking (cost not listed)",
       "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park.",
       "seen": "Zumper",
@@ -3683,7 +3687,7 @@
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "id": "one-henry-adams",
