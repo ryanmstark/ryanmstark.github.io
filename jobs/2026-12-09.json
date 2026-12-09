@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "postings": [
+    {
+      "title": "RF Engineering Expert - Antennas",
+      "company": "Mercor",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5939224934?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$165K\u2013$165K (contract hourly rate $80\u2013$95 \u2248 $165K annualized)",
+      "top_requirements": [
+        "Design and validate complex RF and electromagnetic models for high\u2011frequency components, including full\u2011wave simulation and S\u2011parameter extraction.",
+        "Develop and execute measurement plans using vector network analyzers, spectrum analyzers, and chamber test equipment to characterize gain, noise figure, linearity and EVM of prototype circuits.",
+        "Create detailed technical documentation and scripts (Python/Matlab) to automate RF performance analysis and integrate results into system\u2011level simulations."
+      ],
+      "bonus_skills": [
+        "Experience with HFSS or CST microwave simulators",
+        "Proficiency in Python for data processing",
+        "Familiarity with RF PCB layout and component selection"
+      ],
+      "summary": "The role is a short\u2011term contract focused on solving advanced RF and electromagnetic engineering problems for AI research labs. It matches the candidate\u2019s hands\u2011on RF system design background while offering high compensation.",
+      "is_startup": true,
+      "adzuna_id": "5939224934"
+    },
+    {
+      "title": "RF System Integration Engineer \u2014 Cellular Technology",
+      "company": "Apple",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5879783122?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$196K\u2013$197K",
+      "top_requirements": [
+        "Lead the architecture and development of automated RF test systems for Apple\u2019s cellular products, including hardware\u2011in\u2011the\u2011loop and software control.",
+        "Perform hands\u2011on RF system integration, troubleshooting, and performance optimization across multiple frequency bands (sub\u20116\u202fGHz and mmWave).",
+        "Mentor junior engineers while staying deeply involved in the design, build, and validation of RF front\u2011end modules and test fixtures."
+      ],
+      "bonus_skills": [
+        "Python/Swift automation",
+        "Experience with Apple\u2019s RF test infrastructure",
+        "Knowledge of 5G NR specifications"
+      ],
+      "summary": "A senior, hands\u2011on RF system integration role at Apple that blends technical leadership with deep RF hardware work, fitting the candidate\u2019s expertise in RF system design and test.",
+      "is_startup": false,
+      "adzuna_id": "5879783122"
+    }
+  ]
+}
