@@ -1,8 +1,63 @@
 {
   "asof": "2026-12-09",
-  "search_at": "2026-12-09T13:58:19Z",
-  "checked_at": "2026-12-09T13:58:19Z",
+  "search_at": "2026-12-09T16:52:50Z",
+  "checked_at": "2026-12-09T16:52:50Z",
   "unique": [
+    {
+      "id": "1230-clayton",
+      "name": "1230 Clayton St #7 and #4 (two 1BRs in an 8-unit rent-controlled building)",
+      "hood": "Corona Heights / Ashbury Heights · Clayton St near 17th St, above Cole Valley; ~20 min drive to Dogpatch",
+      "lat": 37.7612,
+      "lng": -122.4472,
+      "approx": true,
+      "url": "https://www.redfin.com/CA/San-Francisco/1230-Clayton-St-94114/unit-7/apartment/194941428",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-12-03",
+      "rent": 4375,
+      "allin": "$4,375 (#7) or $4,250 (#4), one carport space included per the building's ad (confirm)",
+      "tags": [
+        [
+          "One carport space included in rent (building ad; confirm)",
+          "maybe"
+        ],
+        [
+          "8-unit 1958 building, listed as rent controlled",
+          "yes"
+        ],
+        [
+          "City views; deck or balcony",
+          "yes"
+        ],
+        [
+          "Dishwasher not listed: confirm",
+          "no"
+        ],
+        [
+          "Shared laundry in the building, no in-unit",
+          "maybe"
+        ],
+        [
+          "Sq ft not shown: confirm ≥575",
+          "maybe"
+        ],
+        [
+          "Bedroom window: confirm",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "Small hillside building between Cole Valley and Corona Heights, with two 1BRs up on Redfin: #7 at $4,375 and #4 at $4,250. The building's Zillow page says rent includes one carport space, so either one should land in your &ldquo;happy&rdquo; range with no parking add-on. That page describes a large living room opening onto a deck with city views, an updated kitchen with quartz counters, and a roughly 12 × 11 ft bedroom (Rentable).",
+        "<span class='flag'>Ask about the dishwasher first: no listing mentions one, so this may fail that requirement. Then confirm that the carport space is assigned and fits the Mazda 3 (Redfin shows &ldquo;outdoor parking&rdquo; for #7 and nothing for #4), the square footage, and the bedroom window. The deck and kitchen details come from the building ad, not these exact units.</span>",
+        "<span class='flag'>Availability is mixed: Redfin shows both as for rent (updated 12/03) and Zumper still lists the building at $4,250–$4,375, but Trulia calls it off market and Rentable shows its units rented (undated, at older prices). Call before planning a tour.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Priced at market, and older listings name a real local manager (Cybus Management). The current Redfin page doesn't name the lister, so confirm who you're dealing with."
+      ],
+      "who": "Property manager via Redfin, (415) 471-0419; Cybus Management on older listings",
+      "src": "Redfin"
+    },
     {
       "id": "2111-26th-102",
       "name": "2111 26th St #102 (loft-style 1BR condo, gated small building, Potrero Hill)",
@@ -63,7 +118,7 @@
       "rent": 5000,
       "allin": "$5,000 + parking if any fee (parking listed; whether it's an assigned garage space and any fee not shown) · upper-OK tier",
       "posted": null,
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "tags": [
         [
           "Parking listed (building has a garage): confirm assigned",
@@ -3713,13 +3768,13 @@
       "lat": 37.7663,
       "lng": -122.3962,
       "posted": null,
-      "price": "$4,308–$4,434 · 648–733 sq ft full 1BRs (648 sq ft with balcony $4,308–$4,383; 733 sq ft $4,434; junior 1BRs skipped)",
+      "price": "$4,012–$4,334 · 586–733 sq ft full 1BRs (586+ sq ft $4,012–$4,082; 689 sq ft with patio $4,189; 733 sq ft $4,334; junior 1BR skipped)",
       "parking": "Assigned garage, $250/mo (confirm)",
-      "notes": "True 1BR plans only; the cheaper “junior” 1BRs are excluded. In-unit W/D, some with balconies. About $4,410–$4,585 all-in. Redfin (Nov 16) shows 1BR plans from $3,513, so pricing may have dropped; confirm the plan isn't a junior 1BR. Dec 6 (Redfin, marked new 17 hrs ago): 1BRs advertised from $3,687 base, 10 units listed; the low end may be a junior 1BR, so confirm the floor plan.",
+      "notes": "True 1BR plans only; the cheaper “junior” 1BRs are excluded. In-unit W/D, some with balconies. About $4,262–$4,584 all-in with $250 parking (Dec 9, Zumper). Redfin (Nov 16) shows 1BR plans from $3,513, so pricing may have dropped; confirm the plan isn't a junior 1BR. Dec 6 (Redfin, marked new 17 hrs ago): 1BRs advertised from $3,687 base, 10 units listed; the low end may be a junior 1BR, so confirm the floor plan.",
       "seen": "Zumper + Redfin",
       "url": "https://hotpads.com/potrero-1010-san-francisco-ca-94107-wdhq8z/pad",
       "status": "active",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "id": "sunset-towers",
