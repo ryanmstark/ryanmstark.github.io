@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-09",
-  "search_at": "2026-12-09T16:52:50Z",
-  "checked_at": "2026-12-09T16:52:50Z",
+  "search_at": "2026-12-09T20:09:55Z",
+  "checked_at": "2026-12-09T20:09:55Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -267,7 +267,8 @@
         "Dec 4 check: still on Zumper's Alamo Square and Cole Valley pages at $3,895 with assigned parking and in-unit laundry.",
         "Dec 5 check: the PadMapper detail page (same listing) was readable: $3,895, assigned parking, in-unit + on-site laundry, 12-month lease, 700+ credit and 3x income required, live online tour via 415-237-1083. Listed appliances are fridge, microwave, stainless appliances and disposal, with <span class='flag'>no dishwasher mentioned, so ask before touring</span>. (PadMapper's NoPa search card showed $5,395 for this unit, which looks like a stale or wrong figure; the detail page says $3,895.)",
         "Dec 7 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
-        "Dec 9 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry."
+        "Dec 9 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
+        "<span class='flag'>Dec 9 check: still on Zumper (page dated Dec 8) at $3,895. An old PadMapper listing for another rental at this address said street parking only, and Zumper's assigned-parking tag was wrong on another listing checked today (289 Lexington). Make parking your first question.</span>"
       ],
       "scam": [
         "Low risk",
@@ -325,7 +326,8 @@
         "Dec 5 evening check: still on Zumper's Glen Park page at $4,295 with assigned parking (description: +$200/mo), so still about $4,495 all-in.",
         "Dec 6 evening check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
         "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
-        "Dec 9 check: still on Zumper's Glen Park 1BR page (refreshed ~1 day earlier) at $4,295 with assigned parking (+$200), so still about $4,495 all-in."
+        "Dec 9 check: still on Zumper's Glen Park 1BR page (refreshed ~1 day earlier) at $4,295 with assigned parking (+$200), so still about $4,495 all-in.",
+        "Dec 9 afternoon check: still on Zumper (page dated Dec 9) at $4,295 plus $200 assigned parking."
       ],
       "scam": [
         "Low risk",
@@ -3650,7 +3652,8 @@
       "notes": [
         "Victorian-style 1BR/1BA with hardwood floors and a black-and-white tiled kitchen, $4,695 after a $300 price drop, available since about Nov 25. Zumper tags it with assigned parking and in-unit laundry, the two features that rule out most listings. Noe Valley isn't on your area list, but it's sunny, quiet and residential, next to the Castro and Glen Park, with a short drive to Dogpatch.",
         "<span class='flag'>Only the Zumper search card could be read this run (the detail page wasn't reachable). Before touring, confirm: (1) the parking is a designated spot that fits a Mazda 3, and its fee (anything over ~$300 pushes this past $5,000 all-in); (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft. At this price it should be good enough for a 3-year stay.</span>",
-        "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,695 with assigned parking and in-unit laundry."
+        "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,695 with assigned parking and in-unit laundry.",
+        "<span class='flag'>Dec 9 check: no longer on the Zumper Glen Park 1BR page where it showed on Dec 7, so it may be rented. Not confirmed, because the detail page couldn't be opened. Check that it's still available before spending time on it.</span>"
       ],
       "scam": [
         "Some caution",
@@ -3742,7 +3745,7 @@
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09"
     },
     {
       "id": "one-henry-adams",
@@ -3752,13 +3755,13 @@
       "lat": 37.7689,
       "lng": -122.4037,
       "posted": null,
-      "price": "$4,396–$4,932 · 653–771 sq ft (N-309 679 sq ft $4,396 Nov 27; S-608 701 sq ft $4,468 Dec 4)",
+      "price": "$4,447–$4,810 for 1BRs (Zumper, Dec 8; earlier $4,396–$4,932 · 653–771 sq ft)",
       "parking": "Garage, $275/mo",
-      "notes": "Five 1BR floor plans, in-unit W/D. About $4,715–$5,027 all-in. Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior.",
+      "notes": "Five 1BR floor plans, in-unit W/D. About $4,722–$5,085 all-in with the $275 garage spot (Dec 8 prices). Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior.",
       "seen": "Zumper",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/one-henry-adams/CkBVH9/",
       "status": "active",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "id": "potrero-1010",
@@ -3784,13 +3787,13 @@
       "lat": 37.759,
       "lng": -122.4626,
       "posted": "2026-11-02T17:23:00-08:00",
-      "price": "$3,940–$4,445+ · 650–767 sq ft (Redfin Dec 7 shows a 1BR from $4,065; earlier $3,940; parking $250/mo)",
+      "price": "$4,233–$5,033 for 1BRs (Zumper, Dec 9; earlier $3,940–$4,445 · 650–767 sq ft; parking $250/mo)",
       "parking": "Garage (cost not listed)",
       "notes": "Balconies, dishwasher. Nov 2 Craigslist post: 1BR, ~665 sq ft, $4,669, garage parking, but it lists an on-site laundry room rather than in-unit W/D — confirm per unit. On the far western edge of your range.",
       "seen": "Zumper + PadMapper + Redfin + Craigslist",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/avalon-sunset-towers/5XjLKv/",
       "status": "active",
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "id": "1720-golden-gate",
