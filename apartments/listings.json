@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-09",
-  "search_at": "2026-12-09T20:09:55Z",
-  "checked_at": "2026-12-09T21:11:29Z",
+  "search_at": "2026-12-09T22:54:49Z",
+  "checked_at": "2026-12-09T22:54:49Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -83,21 +83,22 @@
           "yes"
         ],
         [
-          "Dishwasher: sister units have one, confirm",
-          "maybe"
-        ],
-        [
           "Loft-style: confirm the bedroom is an enclosed room with an exterior window",
           "maybe"
         ],
         [
           "Gated building on a quiet block near 101/280 and 22nd St Caltrain",
           "yes"
+        ],
+        [
+          "Dishwasher (per Redfin)",
+          "yes"
         ]
       ],
       "notes": [
         "Redfin's Potrero Hill condo page shows #102 as a 1BR/1.5BA, about 1,600 sq ft, with in-unit laundry at $3,695 (it appears to be the listing marked “new 3 hrs ago”). That's well inside your “excellent” range for a very large unit, about 5 minutes from work. Units next door at 2121 26th St and #101 in this building (Chandler Properties) come with a private garage, in-unit W/D, dishwasher, fireplace and floor-to-ceiling windows; water and garbage included.",
-        "<span class='flag'>Before touring, confirm three things: a private garage or assigned space comes with #102 and fits the Mazda 3, there's a dishwasher, and the loft-style bedroom is a real enclosed room with an exterior window (not an open mezzanine). Redfin doesn't link a detail page; an older HotPads listing for #102 (Oct, $3,275) had expired. Chandler requires an in-person viewing before applying ($45 application fee).</span>"
+        "<span class='flag'>Before touring, confirm three things: a private garage or assigned space comes with #102 and fits the Mazda 3, there's a dishwasher, and the loft-style bedroom is a real enclosed room with an exterior window (not an open mezzanine). Redfin doesn't link a detail page; an older HotPads listing for #102 (Oct, $3,275) had expired. Chandler requires an in-person viewing before applying ($45 application fee).</span>",
+        "Dec 9 check: Redfin's Potrero Hill condo page lists a dishwasher and in-unit laundry for #102, so parking and the enclosed bedroom are the main things left to confirm (Redfin shows no parking detail)."
       ],
       "scam": [
         "Low risk",
@@ -230,9 +231,9 @@
       "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-07",
-      "rent": 3895,
-      "allin": "$3,895 + parking if any fee (Zumper tags assigned parking; fee not shown)",
+      "updated": "2026-12-09",
+      "rent": 3795,
+      "allin": "$3,795 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
         [
           "Assigned parking (Zumper tag; fee and spot size not shown)",
@@ -257,6 +258,10 @@
         [
           "Pre-1979 multi-unit building on this block: likely rent-controlled (confirm)",
           "maybe"
+        ],
+        [
+          "Price dropped $100",
+          "yes"
         ]
       ],
       "notes": [
@@ -268,7 +273,8 @@
         "Dec 5 check: the PadMapper detail page (same listing) was readable: $3,895, assigned parking, in-unit + on-site laundry, 12-month lease, 700+ credit and 3x income required, live online tour via 415-237-1083. Listed appliances are fridge, microwave, stainless appliances and disposal, with <span class='flag'>no dishwasher mentioned, so ask before touring</span>. (PadMapper's NoPa search card showed $5,395 for this unit, which looks like a stale or wrong figure; the detail page says $3,895.)",
         "Dec 7 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "Dec 9 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
-        "<span class='flag'>Dec 9 check: still on Zumper (page dated Dec 8) at $3,895. An old PadMapper listing for another rental at this address said street parking only, and Zumper's assigned-parking tag was wrong on another listing checked today (289 Lexington). Make parking your first question.</span>"
+        "<span class='flag'>Dec 9 check: still on Zumper (page dated Dec 8) at $3,895. An old PadMapper listing for another rental at this address said street parking only, and Zumper's assigned-parking tag was wrong on another listing checked today (289 Lexington). Make parking your first question.</span>",
+        "<span class='flag'>Dec 9 afternoon check: price cut to $3,795 on Zumper, still tagged assigned parking. But Zumper's building page for 1743 Golden Gate says \"street parking only\" on its older 1BR and 2BR listings, so there's a real chance #14 has no spot. Ask about parking before anything else.</span>"
       ],
       "scam": [
         "Low risk",
@@ -1073,7 +1079,8 @@
         "Dec 3 afternoon check: Redfin still lists 310 Carolina at $4,995 (900 sq ft, parking, in-unit laundry).",
         "Dec 5 check: Redfin's Potrero 1BR page shows it as NEW 27 hrs ago at $4,995 (900 sq ft), so it was reposted on Dec 4.",
         "Dec 6 evening check: Redfin's Potrero 1BR page still shows 310 Carolina St at $4,995 (900 sq ft).",
-        "Dec 7 check: still on Redfin's Potrero 1BR page at $4,995 (900 sq ft, parking)."
+        "Dec 7 check: still on Redfin's Potrero 1BR page at $4,995 (900 sq ft, parking).",
+        "Negotiating comp: SF City Rents' page for #402 in this building (top floor, 881 sq ft, in-unit W/D) is marked rented at $3,995 plus $300 optional parking, about $700 a month less all-in. The page is undated, so ask rather than assume."
       ],
       "scam": [
         "Low risk",
