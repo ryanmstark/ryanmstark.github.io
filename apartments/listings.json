@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-09",
-  "search_at": "2026-12-10T01:55:08Z",
-  "checked_at": "2026-12-10T09:43:53Z",
+  "asof": "2026-12-10",
+  "search_at": "2026-12-10T13:53:15Z",
+  "checked_at": "2026-12-10T13:53:15Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -13,7 +13,7 @@
       "url": "https://www.redfin.com/CA/San-Francisco/1230-Clayton-St-94114/unit-7/apartment/194941428",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "rent": 4375,
       "allin": "$4,375 (#7) or $4,250 (#4), one carport space included per the building's ad (confirm)",
       "tags": [
@@ -50,7 +50,8 @@
         "Small hillside building between Cole Valley and Corona Heights, with two 1BRs up on Redfin: #7 at $4,375 and #4 at $4,250. The building's Zillow page says rent includes one carport space, so either one should land in your &ldquo;happy&rdquo; range with no parking add-on. That page describes a large living room opening onto a deck with city views, an updated kitchen with quartz counters, and a roughly 12 × 11 ft bedroom (Rentable).",
         "<span class='flag'>Ask about the dishwasher first: no listing mentions one, so this may fail that requirement. Then confirm that the carport space is assigned and fits the Mazda 3 (Redfin shows &ldquo;outdoor parking&rdquo; for #7 and nothing for #4), the square footage, and the bedroom window. The deck and kitchen details come from the building ad, not these exact units.</span>",
         "<span class='flag'>Availability is mixed: Redfin shows both as for rent (updated 12/03) and Zumper still lists the building at $4,250–$4,375, but Trulia calls it off market and Rentable shows its units rented (undated, at older prices). Call before planning a tour.</span>",
-        "Dec 9 evening check: Redfin still lists #7 for rent at $4,375, and Zumper tags the building with assigned parking ($4,250–$4,375), which is a good sign for the carport spot. No dishwasher is listed on either."
+        "Dec 9 evening check: Redfin still lists #7 for rent at $4,375, and Zumper tags the building with assigned parking ($4,250–$4,375), which is a good sign for the carport spot. No dishwasher is listed on either.",
+        "Dec 10 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking."
       ],
       "scam": [
         "Low risk",
@@ -3669,6 +3670,114 @@
       ],
       "who": "Not shown on the Zumper card",
       "src": "Zumper"
+    },
+    {
+      "id": "900-potrero-7",
+      "name": "900 Potrero Ave #7 (top-floor 1BR, small apartment building)",
+      "hood": "Potrero / Mission edge · Potrero Ave near 21st St, by SF General; ~5 min drive to Dogpatch, close to the 101",
+      "lat": 37.757,
+      "lng": -122.4066,
+      "approx": true,
+      "url": "https://www.zumper.com/address/900-potrero-ave-san-francisco-ca-94110-usa",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-12-09",
+      "rent": 4200,
+      "allin": "$4,200 + parking if any fee (Zumper tags garage parking; assignment and fee not shown)",
+      "tags": [
+        [
+          "Garage parking (Zumper tag): confirm it's an assigned space",
+          "maybe"
+        ],
+        [
+          "In-unit laundry (Zumper tag)",
+          "yes"
+        ],
+        [
+          "~600 sq ft (Zillow)",
+          "yes"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Bedroom window: confirm",
+          "maybe"
+        ],
+        [
+          "Air conditioning (Zumper tag)",
+          "yes"
+        ],
+        [
+          "Price dropped $300",
+          "yes"
+        ]
+      ],
+      "notes": [
+        "Top-floor 1BR/1BA, about 600 sq ft, with in-unit laundry and garage parking tagged on Zumper. The price was just cut $300 to $4,200, so it stays in your “happy” range if parking is free or under $300. It has been available since Nov 16 on a 12-month lease, and it's a very short drive to Dogpatch.",
+        "<span class='flag'>Ask about parking first: only the Zumper search card could be read, and an older Zillow page for #1 in this building says no parking. Also confirm the dishwasher and the bedroom window. Potrero Ave is a busy street, so ask which side the unit faces.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Priced at market and listed on both Zumper and Zillow at the same rent. The lister's name wasn't visible, so confirm who you're dealing with."
+      ],
+      "who": "Lister not shown on the search card; contact through Zumper",
+      "src": "Zumper"
+    },
+    {
+      "id": "3448-18th",
+      "name": "3448 18th St (1BR condo in a 1916 Edwardian, Mission)",
+      "hood": "Inner Mission · 18th St near Valencia, ~4 blocks from Dolores Park; ~10–15 min drive to Dogpatch",
+      "lat": 37.7618,
+      "lng": -122.4203,
+      "approx": true,
+      "url": "https://www.zumper.com/address/3448-18th-st-san-francisco-ca-94110-usa",
+      "status": "active",
+      "posted": null,
+      "updated": null,
+      "rent": 4550,
+      "allin": "$4,550 + parking if any fee (Zumper tags assigned parking; fee not shown) · upper-OK tier",
+      "tags": [
+        [
+          "Assigned parking (Zumper tag; Redfin records show 1 space)",
+          "maybe"
+        ],
+        [
+          "In-unit washer/dryer",
+          "yes"
+        ],
+        [
+          "~700 sq ft (Redfin public records, unverified)",
+          "maybe"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Bedroom window: confirm",
+          "maybe"
+        ],
+        [
+          "1916 Edwardian",
+          "yes"
+        ],
+        [
+          "Condo: may have no rent cap (confirm)",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "A classic Edwardian condo with in-unit laundry and assigned parking tagged on Zumper, and Redfin's property records back up one parking space. At $4,550 it's just over your “happy” range, but it's the kind of small older building you prefer, a short walk from Dolores Park and the Valencia restaurants.",
+        "<span class='flag'>Available since Oct 23 and not updated in 5+ days on Zumper, so first check it's still open (you may have room to negotiate). Only the search card could be read: confirm that the space is yours and fits the Mazda 3, any parking fee, the dishwasher and the bedroom window.</span>"
+      ],
+      "scam": [
+        "Some caution",
+        "Price and property details look consistent with public records, but the lister isn't visible and the posting is old. Tour before paying anything."
+      ],
+      "who": "Lister not shown on the search card; contact through Zumper",
+      "src": "Zumper"
     }
   ],
   "complexes": [
@@ -3680,8 +3789,8 @@
       "lat": 37.7655,
       "lng": -122.4712,
       "posted": null,
-      "updated": "2026-12-08",
-      "price": "$3,979–$4,079 base · 644 sq ft (Zumper, Dec 8; Redfin earlier advertised 1BRs from $3,469)",
+      "updated": "2026-12-10",
+      "price": "$4,039–$4,079 base · 644 sq ft (Zumper, Dec 10; $3,979–$4,079 on Dec 9)",
       "parking": "Assigned parking (cost not listed)",
       "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park.",
       "seen": "Zumper",
