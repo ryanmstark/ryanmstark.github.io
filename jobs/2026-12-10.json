@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-10",
+  "postings": [
+    {
+      "title": "Semiconductor domain(GPU/Design verification/Mixed Signal/Layout/RTL/GNSS/GPS/DFT/NVME/PCIE/Testing/Infrastructure/Hardware project manager- Austin, TX/San Jose, CA",
+      "company": "Xoriant Corporation",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/land/ad/5996789178?se=dojdE1_08RG44ey76jDM4w&utm_medium=api&utm_source=9349c45d&v=E3F59F15114D21F3AEFAD60BDA5F1F764F9D91EA",
+      "pay_range": "$150K\u2013$180K (estimate for senior mixed\u2011signal/RF design roles in CA)",
+      "top_requirements": [
+        "Design and verify mixed\u2011signal ASIC blocks for RF front\u2011ends, including layout, DFT insertion, and post\u2011silicon validation.",
+        "Develop and execute high\u2011speed PCB test plans for GNSS, GPS, and PCIe interfaces, using vector network analysis and signal integrity simulations.",
+        "Create RTL verification environments and automated test benches for RF\u2011related IP blocks, ensuring compliance with industry standards such as NVMe and PCIe."
+      ],
+      "bonus_skills": [
+        "Python scripting for test automation",
+        "Experience with GNSS signal processing",
+        "Familiarity with Cadence Virtuoso/Allegro"
+      ],
+      "summary": "The role focuses on mixed\u2011signal and RF ASIC design and verification, matching the candidate\u2019s hands\u2011on experience in RF systems and modem design. It offers a senior technical position without aerospace focus.",
+      "is_startup": false,
+      "adzuna_id": "5996789178"
+    },
+    {
+      "title": "Senior RF Filter Design Engineer",
+      "company": "Murata America",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5969526855?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$130K\u2013$150K (estimate for senior RF filter design in CA)",
+      "top_requirements": [
+        "Design high\u2011Q acoustic\u2011wave and dielectric resonator filters for 5G/6G bands, performing EM simulation and layout optimization.",
+        "Validate filter performance across temperature and process corners using vector network analyzer measurements and statistical Monte\u2011Carlo analysis.",
+        "Integrate filter IP into RF front\u2011end modules, creating silicon\u2011level test plans and supporting product qualification for telecom customers."
+      ],
+      "bonus_skills": [
+        "HFSS/ADS simulation",
+        "Knowledge of XBAR\u00ae technology",
+        "Experience with silicon\u2011to\u2011package co\u2011design"
+      ],
+      "summary": "This senior RF filter design role leverages the candidate\u2019s RF and signal\u2011processing background while moving away from satellite work toward telecom ICs. It provides hands\u2011on circuit and layout responsibilities.",
+      "is_startup": false,
+      "adzuna_id": "5969526855"
+    },
+    {
+      "title": "Senior Advanced Wireless/RF Engineer",
+      "company": "Manpower",
+      "location_label": "Edinburgh, Scotland",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.co.uk/jobs/details/5992737849?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "\u00a375\u202f/\u202fhour (~$100K\u2013$120K annualized) \u2013 contract senior RF engineer in UK",
+      "top_requirements": [
+        "Develop and prototype advanced wireless transceiver architectures, including RF front\u2011end topology selection and link\u2011budget analysis.",
+        "Perform full\u2011chain RF measurements (S\u2011parameters, EVM, phase noise) on prototype boards and iterate hardware designs.",
+        "Lead hardware bring\u2011up of custom RF ASICs, creating test fixtures, firmware drivers, and validation test plans."
+      ],
+      "bonus_skills": [
+        "MATLAB RF toolbox",
+        "Experience with mmWave PCB design",
+        "Knowledge of regulatory compliance (ETSI, FCC)"
+      ],
+      "summary": "A senior RF engineering contract focusing on wireless transceiver development, offering hands\u2011on hardware design that aligns with the candidate\u2019s expertise while moving into commercial wireless markets.",
+      "is_startup": false,
+      "adzuna_id": "5992737849"
+    },
+    {
+      "title": "Senior Advanced Wireless/RF Engineer",
+      "company": "Manpower UK",
+      "location_label": "Edinburgh, Scotland",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5981220823?se=eKfVGF_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=9349c45d&v=111CFD26156EF19FC51CAFC7244CC08E2F9E9954",
+      "pay_range": "\u00a375\u202f/\u202fhour (~$100K\u2013$120K annualized) \u2013 contract senior RF engineer in UK",
+      "top_requirements": [
+        "Design and prototype high\u2011performance RF front\u2011ends for broadband wireless systems, including component selection and schematic capture.",
+        "Execute OTA and chamber testing to verify compliance with emission and immunity standards, documenting results for certification.",
+        "Collaborate with firmware teams to integrate RF drivers and perform real\u2011time performance tuning on prototype platforms."
+      ],
+      "bonus_skills": [
+        "RF simulation (ADS/EMX)",
+        "Experience with 5G NR waveforms",
+        "Familiarity with Agile hardware development"
+      ],
+      "summary": "Similar to the previous posting, this contract role emphasizes hands\u2011on RF hardware development for commercial wireless, fitting the candidate\u2019s skill set and desire to leave aerospace.",
+      "is_startup": false,
+      "adzuna_id": "5981220823"
+    },
+    {
+      "title": "Senior RF Engineer",
+      "company": "Holt Engineering",
+      "location_label": "Edinburgh, Scotland",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977106895?se=eKfVGF_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=9349c45d&v=A8E67729DB5718E5FE5D09911FBC653A162070D2",
+      "pay_range": "$150K\u2013$170K (estimate for senior RF hardware engineer in Scotland)",
+      "top_requirements": [
+        "Design, prototype, and test RF/microwave hardware covering UHF to Ka\u2011band for telemetry and datalink applications.",
+        "Perform high\u2011frequency PCB layout, component placement, and electromagnetic simulation to meet stringent gain and noise\u2011figure targets.",
+        "Lead hardware verification, including environmental testing, compliance certification, and production hand\u2011off."
+      ],
+      "bonus_skills": [
+        "Experience with space\u2011qualified components",
+        "Knowledge of RF shielding and thermal management",
+        "Proficiency in CST Microwave Studio"
+      ],
+      "summary": "A senior RF hardware role that focuses on communications systems without requiring antenna design, suitable for the candidate\u2019s RF and modem background while staying out of pure aerospace program management.",
+      "is_startup": false,
+      "adzuna_id": "5977106895"
+    }
+  ]
+}
