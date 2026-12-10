@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-10",
-  "search_at": "2026-12-10T13:53:15Z",
-  "checked_at": "2026-12-10T13:53:15Z",
+  "search_at": "2026-12-10T17:01:57Z",
+  "checked_at": "2026-12-10T17:01:57Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -51,7 +51,8 @@
         "<span class='flag'>Ask about the dishwasher first: no listing mentions one, so this may fail that requirement. Then confirm that the carport space is assigned and fits the Mazda 3 (Redfin shows &ldquo;outdoor parking&rdquo; for #7 and nothing for #4), the square footage, and the bedroom window. The deck and kitchen details come from the building ad, not these exact units.</span>",
         "<span class='flag'>Availability is mixed: Redfin shows both as for rent (updated 12/03) and Zumper still lists the building at $4,250–$4,375, but Trulia calls it off market and Rentable shows its units rented (undated, at older prices). Call before planning a tour.</span>",
         "Dec 9 evening check: Redfin still lists #7 for rent at $4,375, and Zumper tags the building with assigned parking ($4,250–$4,375), which is a good sign for the carport spot. No dishwasher is listed on either.",
-        "Dec 10 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking."
+        "Dec 10 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
+        "Dec 10 midday check: Redfin still lists #7 for rent at $4,375 and shows the parking as outdoor (last updated Dec 3). Zumper's listing was refreshed within the last day."
       ],
       "scam": [
         "Low risk",
@@ -295,7 +296,7 @@
       "rent": 4295,
       "allin": "$4,495 all-in ($4,295 + $200 assigned parking)",
       "posted": null,
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "tags": [
         [
           "Assigned parking, +$200/mo",
@@ -335,7 +336,8 @@
         "Dec 6 evening check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
         "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking (+$200).",
         "Dec 9 check: still on Zumper's Glen Park 1BR page (refreshed ~1 day earlier) at $4,295 with assigned parking (+$200), so still about $4,495 all-in.",
-        "Dec 9 afternoon check: still on Zumper (page dated Dec 9) at $4,295 plus $200 assigned parking."
+        "Dec 9 afternoon check: still on Zumper (page dated Dec 9) at $4,295 plus $200 assigned parking.",
+        "Dec 10 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking."
       ],
       "scam": [
         "Low risk",
@@ -2325,7 +2327,8 @@
       "notes": [
         "701 sq ft 1BR/1BA condo with in-unit laundry, dishwasher, bay windows, a big private patio and a built-in dining booth (good for hosting). About $3,775 with the garage spot, under your $4,000 &ldquo;excellent&rdquo; line, two blocks from Alamo Square.",
         "<span class='flag'>The underground garage space is run by the HOA for an extra $280; ask whether it's an assigned spot. Ground-level (#1xx) unit, so ask about light and street noise. Pet policy is contradictory on the listing. Some units in this building are BMR, so confirm this one has no special restrictions.</span>",
-        "<span class='flag'>Nov 24 check: Zumper shows $3,595 + $280 garage ($3,875 all-in), 701 sq ft, but that listing looks stale; confirm the current price.</span>"
+        "<span class='flag'>Nov 24 check: Zumper shows $3,595 + $280 garage ($3,875 all-in), 701 sq ft, but that listing looks stale; confirm the current price.</span>",
+        "<span class='flag'>Dec 10 check: Zumper marks #125 as occupied, with no 1BRs for rent in the building, so this may well be rented. The Apartments.com link wasn't re-checked, so ask Ziprent before spending time on it.</span>"
       ],
       "scam": [
         "Low risk",
@@ -2384,7 +2387,9 @@
       "who": "Ziprent, agent for the owner",
       "url": "https://www.apartments.com/1235-mcallister-st-san-francisco-ca/mp301gl/",
       "src": "Apartments.com",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-10T17:01:57Z",
+      "removed_reason": "Zumper's building page marks the matching unit (#124: 659 sq ft, $3,500, garage included) as occupied, in a posting about 2.5 years old (2026-12-10 check)"
     },
     {
       "id": "1350-divisadero",
@@ -3662,7 +3667,8 @@
         "Victorian-style 1BR/1BA with hardwood floors and a black-and-white tiled kitchen, $4,695 after a $300 price drop, available since about Nov 25. Zumper tags it with assigned parking and in-unit laundry, the two features that rule out most listings. Noe Valley isn't on your area list, but it's sunny, quiet and residential, next to the Castro and Glen Park, with a short drive to Dogpatch.",
         "<span class='flag'>Only the Zumper search card could be read this run (the detail page wasn't reachable). Before touring, confirm: (1) the parking is a designated spot that fits a Mazda 3, and its fee (anything over ~$300 pushes this past $5,000 all-in); (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft. At this price it should be good enough for a 3-year stay.</span>",
         "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,695 with assigned parking and in-unit laundry.",
-        "<span class='flag'>Dec 9 check: no longer on the Zumper Glen Park 1BR page where it showed on Dec 7, so it may be rented. Not confirmed, because the detail page couldn't be opened. Check that it's still available before spending time on it.</span>"
+        "<span class='flag'>Dec 9 check: no longer on the Zumper Glen Park 1BR page where it showed on Dec 7, so it may be rented. Not confirmed, because the detail page couldn't be opened. Check that it's still available before spending time on it.</span>",
+        "Dec 10 check: still missing from Zumper's Glen Park 1BR page, so probably rented, but not confirmed."
       ],
       "scam": [
         "Some caution",
@@ -3681,7 +3687,7 @@
       "url": "https://www.zumper.com/address/900-potrero-ave-san-francisco-ca-94110-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "rent": 4200,
       "allin": "$4,200 + parking if any fee (Zumper tags garage parking; assignment and fee not shown)",
       "tags": [
@@ -3716,7 +3722,8 @@
       ],
       "notes": [
         "Top-floor 1BR/1BA, about 600 sq ft, with in-unit laundry and garage parking tagged on Zumper. The price was just cut $300 to $4,200, so it stays in your “happy” range if parking is free or under $300. It has been available since Nov 16 on a 12-month lease, and it's a very short drive to Dogpatch.",
-        "<span class='flag'>Ask about parking first: only the Zumper search card could be read, and an older Zillow page for #1 in this building says no parking. Also confirm the dishwasher and the bedroom window. Potrero Ave is a busy street, so ask which side the unit faces.</span>"
+        "<span class='flag'>Ask about parking first: only the Zumper search card could be read, and an older Zillow page for #1 in this building says no parking. Also confirm the dishwasher and the bedroom window. Potrero Ave is a busy street, so ask which side the unit faces.</span>",
+        "Dec 10 check: still on Zumper at $4,200, tagged garage parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -3770,7 +3777,8 @@
       ],
       "notes": [
         "A classic Edwardian condo with in-unit laundry and assigned parking tagged on Zumper, and Redfin's property records back up one parking space. At $4,550 it's just over your “happy” range, but it's the kind of small older building you prefer, a short walk from Dolores Park and the Valencia restaurants.",
-        "<span class='flag'>Available since Oct 23 and not updated in 5+ days on Zumper, so first check it's still open (you may have room to negotiate). Only the search card could be read: confirm that the space is yours and fits the Mazda 3, any parking fee, the dishwasher and the bedroom window.</span>"
+        "<span class='flag'>Available since Oct 23 and not updated in 5+ days on Zumper, so first check it's still open (you may have room to negotiate). Only the search card could be read: confirm that the space is yours and fits the Mazda 3, any parking fee, the dishwasher and the bedroom window.</span>",
+        "Dec 10 check: still on Zumper's Mission page (dated Dec 9) at $4,550, tagged assigned parking."
       ],
       "scam": [
         "Some caution",
