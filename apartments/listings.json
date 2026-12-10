@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-10",
-  "search_at": "2026-12-10T19:58:27Z",
-  "checked_at": "2026-12-10T19:58:27Z",
+  "search_at": "2026-12-10T22:51:10Z",
+  "checked_at": "2026-12-10T22:51:10Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -234,7 +234,7 @@
       "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "rent": 3795,
       "allin": "$3,795 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
@@ -277,7 +277,8 @@
         "Dec 7 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "Dec 9 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "<span class='flag'>Dec 9 check: still on Zumper (page dated Dec 8) at $3,895. An old PadMapper listing for another rental at this address said street parking only, and Zumper's assigned-parking tag was wrong on another listing checked today (289 Lexington). Make parking your first question.</span>",
-        "<span class='flag'>Dec 9 afternoon check: price cut to $3,795 on Zumper, still tagged assigned parking. But Zumper's building page for 1743 Golden Gate says \"street parking only\" on its older 1BR and 2BR listings, so there's a real chance #14 has no spot. Ask about parking before anything else.</span>"
+        "<span class='flag'>Dec 9 afternoon check: price cut to $3,795 on Zumper, still tagged assigned parking. But Zumper's building page for 1743 Golden Gate says \"street parking only\" on its older 1BR and 2BR listings, so there's a real chance #14 has no spot. Ask about parking before anything else.</span>",
+        "Dec 10 evening check: still on Zumper's NoPa and Alamo Square pages at $3,795 (dropped $100), tagged assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
