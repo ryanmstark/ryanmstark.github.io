@@ -1,0 +1,544 @@
+{
+ "id": "2026-12-10-midday",
+ "date": "2026-12-10",
+ "slot": "midday",
+ "generated_at": "2026-12-11T05:58:34.131257+00:00",
+ "label": "Thu Dec 10 · 11:30 AM",
+ "categories": {
+  "social": [
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c",
+    "title": "On Sep 15 China launched Qianfan group 26 to a 780 km parking orbit with 8 Qianfan sats and one 'EUHT Tech Test sat'. The Qianfans are now reaching their 1050 km operational altitu",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-09T19:06:56.030000+00:00",
+    "eng_label": "23 likes · 4 reposts · 0 replies",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "China launched Qianfan‑26, moving eight 780 km parking‑orbit satellites to their 1050 km operational altitude.",
+    "repeat": false,
+    "score": 2.1767,
+    "rank_norm": 1.0,
+    "category": "social"
+   },
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4bnlopsas25",
+    "title": "Mio and MPO (BepiColombo Mercury Planetary Orbiter) separated at 2247 UTC Dec 9; they are in a 590 x 11636 km x 90.1 deg orbit around Mercury",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-10T00:45:11.159000+00:00",
+    "eng_label": "58 likes · 12 reposts · 2 replies",
+    "rumor": false,
+    "why": "BepiColombo’s Mio and MPO modules separated, entering a 590 × 11 636 km, 90.1° orbit around Mercury.",
+    "repeat": false,
+    "score": 1.3261,
+    "rank_norm": 0.667,
+    "category": "social"
+   },
+   {
+    "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p",
+    "title": "At a town hall during #AGU26, Voyager project manager Suzanne Dodd confirms they have regained \"frame sync\" and telemetry from Voyager 1. They solved the issue by doing the equival",
+    "source": "Jeff Foust (Bluesky)",
+    "published": "2026-12-11T02:23:47.766000+00:00",
+    "eng_label": "17 likes · 3 reposts · 1 replies",
+    "rumor": false,
+    "why": "Voyager 1 regained frame‑sync and telemetry after a ground‑command reset, confirming health of its deep‑space link.",
+    "repeat": false,
+    "score": 0.9444,
+    "rank_norm": 0.333,
+    "category": "social"
+   }
+  ],
+  "blogs": [
+   {
+    "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "source": "SemiAnalysis",
+    "published": "2026-12-10T02:40:53+00:00",
+    "eng_label": "54 likes · 0 comments",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": false,
+    "why": "Provides the latest details on TSMC, Intel, and Samsung advanced process nodes, including high‑NA EUV and CFETs.",
+    "repeat": false,
+    "score": 3.9746,
+    "rank_norm": 1.0,
+    "category": "blogs"
+   },
+   {
+    "url": "https://blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html",
+    "title": "The Evolution of High Power UE (HPUE) from LTE to 5G-Advanced",
+    "source": "3G4G Blog",
+    "published": "2026-12-08T07:35:00+00:00",
+    "topics": [
+     "3GPP"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.824,
+    "rank_norm": 0.5,
+    "category": "blogs"
+   }
+  ],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
+    "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
+    "source": "Via Satellite",
+    "published": "2026-12-10T20:27:22+00:00",
+    "topics": [
+     "Optical ISL",
+     "Satcom operators",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Kepler and SES demonstrated a multi‑orbit, multi‑vendor laser communications link in space.",
+    "repeat": false,
+    "score": 4.3418,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/10/gps-jamming-reached-amsterdams-approaches-buyers-are-starting-to-pay-for-backup/",
+    "title": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup.",
+    "source": "SatNews",
+    "published": "2026-12-10T11:00:00+00:00",
+    "topics": [
+     "GNSS / jamming",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Confirmed GPS jamming over the North Sea disrupted aircraft approaches to Schiphol.",
+    "repeat": false,
+    "score": 3.4404,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/09/autonomy-in-orbit-has-to-earn-trust-before-speed-space-force-testers-and-industry-say/",
+    "title": "Autonomy in Orbit Has to Earn Trust Before Speed, Space Force Testers and Industry Say",
+    "source": "SatNews",
+    "published": "2026-12-09T20:00:00+00:00",
+    "topics": [
+     "Constellation health",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Delta 12 and industry leaders said orbital autonomy must earn operator trust before speed.",
+    "repeat": false,
+    "score": 2.8636,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
+    "title": "True Anomaly Unveils Flight Autonomy Software",
+    "source": "Payload",
+    "published": "2026-12-09T16:10:43+00:00",
+    "topics": [
+     "Constellation health"
+    ],
+    "rumor": false,
+    "why": "True Anomaly released its ACE flight autonomy software for fully autonomous satellite operations.",
+    "repeat": false,
+    "score": 2.1756,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
+    "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
+    "source": "Via Satellite",
+    "published": "2026-12-10T21:08:20+00:00",
+    "topics": [
+     "Direct-to-device"
+    ],
+    "rumor": false,
+    "why": "Elveo CEO announced a contiguous spectrum approach to lower costs for direct‑to‑device services.",
+    "repeat": false,
+    "score": 3.1449,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
+    "title": "Equatys targets mobile satellite services by end 2029",
+    "source": "Light Reading",
+    "published": "2026-12-09T16:56:55+00:00",
+    "topics": [
+     "Direct-to-device",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Equatys joint venture set a target to launch mobile satellite services by the end of 2029.",
+    "repeat": false,
+    "score": 2.6551,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+    "title": "Amazon Leo to ride Relativity's 'Terran R' rocket for 70-plus launches",
+    "source": "Light Reading",
+    "published": "2026-12-10T20:00:00+00:00",
+    "topics": [
+     "Direct-to-device",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Amazon Leo secured a launch agreement with Relativity’s Terran R for over 70 missions.",
+    "repeat": false,
+    "score": 3.743,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+    "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+    "source": "NASASpaceflight",
+    "published": "2026-12-11T01:46:57+00:00",
+    "topics": [
+     "Satcom operators",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Relativity plans a second Cape Canaveral pad dedicated to Terran R launches.",
+    "repeat": false,
+    "score": 3.1987,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46532-psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing",
+    "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing",
+    "source": "Microwave Journal",
+    "published": "2026-12-09T21:22:11+00:00",
+    "topics": [
+     "Photonics / HCF / CPO",
+     "Quantum"
+    ],
+    "rumor": false,
+    "why": "PsiQuantum and GlobalFoundries extended their silicon‑photonic partnership for utility‑scale quantum chips.",
+    "repeat": false,
+    "score": 3.1804,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+    "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+    "source": "Tom's Hardware",
+    "published": "2026-12-10T11:00:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "Rapidus partnered with Nvidia to use a digital‑twin approach to accelerate chip development.",
+    "repeat": false,
+    "score": 2.6878,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+    "title": "UK selects Anduril for Apache drone wingman project",
+    "source": "Breaking Defense",
+    "published": "2026-12-10T18:44:14+00:00",
+    "topics": [
+     "Robotics / drones",
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "The U.K. selected Anduril to develop wing‑man drones for Apache helicopters.",
+    "repeat": false,
+    "score": 2.6359,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://www.lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series",
+    "title": "Trusty kicks off FCC's '6G NOW Innovation Series'",
+    "source": "Light Reading",
+    "published": "2026-12-09T17:03:11+00:00",
+    "topics": [
+     "6G",
+     "Satcom operators",
+     "Filings"
+    ],
+    "rumor": false,
+    "why": "FCC Commissioner launched the ‘6G NOW Innovation Series’ to engage researchers and industry.",
+    "repeat": false,
+    "score": 2.8747,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [
+   {
+    "url": "https://news.ycombinator.com/item?id=50835699",
+    "title": "Ask HN: Where Is the AI Productivity?",
+    "source": "Hacker News",
+    "published": "2026-12-10T09:25:20+00:00",
+    "eng_label": "37 points · 87 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50835699",
+    "topics": [
+     "Satcom operators",
+     "Launch"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.2487,
+    "rank_norm": 1.0,
+    "category": "forums"
+   },
+   {
+    "url": "https://www.tomshardware.com/news/intel-visa-undocumented-feature-chipsets-cpus,38954.html",
+    "title": "VISA: undocumented logic signal analyzer in Intel Platform Controller Hub",
+    "source": "Lobsters",
+    "published": "2019-03-31T11:10:13-05:00",
+    "eng_label": "19 points · 2 comments",
+    "discussion": "https://lobste.rs/s/weukfo/visa_undocumented_logic_signal_analyzer",
+    "topics": [
+     "Test & measurement",
+     "RF / HW security"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 1.533,
+    "rank_norm": 0.5,
+    "category": "forums"
+   }
+  ],
+  "youtube": [
+   {
+    "url": "https://www.youtube.com/watch?v=9SaA12dPc2s",
+    "title": "Boosters On The Move - Starbase Summary",
+    "source": "NASASpaceflight",
+    "published": "2026-12-11T00:44:24+00:00",
+    "eng_label": "37,293 views · 1,671 likes",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 3.6441,
+    "rank_norm": 1.0,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
+    "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
+    "source": "Scott Manley",
+    "published": "2026-12-09T18:45:16+00:00",
+    "eng_label": "190,862 views · 4,636 likes",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 3.4534,
+    "rank_norm": 0.875,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SxKTwwmowts",
+    "title": "Yes, Starship's Next Launch is Almost Here! | Starship Update",
+    "source": "NASASpaceflight",
+    "published": "2026-12-10T00:01:10+00:00",
+    "eng_label": "257,642 views · 6,706 likes",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 3.292,
+    "rank_norm": 0.75,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gBIsbm_9sQ4",
+    "title": "#422: Can you use a VNA-based TDR to measure Cat5, Cat6, etc. Ethernet cables? Yes, you can...",
+    "source": "w2aew",
+    "published": "2026-12-11T02:37:38+00:00",
+    "eng_label": "1,522 views · 138 likes",
+    "topics": [
+     "Test & measurement"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.6247,
+    "rank_norm": 0.625,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
+    "title": "What We Know About China's Secret Satellite Weapon Test",
+    "source": "Scott Manley",
+    "published": "2026-12-05T17:59:26+00:00",
+    "eng_label": "400,472 views · 6,792 likes",
+    "topics": [
+     "Constellation health"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.507,
+    "rank_norm": 0.5,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gGIgqcPabI0",
+    "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1",
+    "source": "EEVblog",
+    "published": "2026-12-09T12:44:07+00:00",
+    "eng_label": "40,026 views · 704 likes",
+    "topics": [
+     "Teardowns",
+     "Power electronics"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.3451,
+    "rank_norm": 0.375,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
+    "title": "The Soviet UNIX Connected a Dying Country",
+    "source": "Asianometry",
+    "published": "2026-12-10T23:00:06+00:00",
+    "eng_label": "41,907 views · 1,179 likes",
+    "rumor": false,
+    "repeat": false,
+    "score": 1.6663,
+    "rank_norm": 0.25,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kRz14Y0_JNc",
+    "title": "TSP #350 - CRYSOUND CRY8124 Advanced Acoustic & Thermal Camera Teardown, Review & Experiments",
+    "source": "The Signal Path",
+    "published": "2026-12-04T04:41:57+00:00",
+    "eng_label": "40,721 views · 687 likes",
+    "topics": [
+     "Teardowns"
+    ],
+    "rumor": true,
+    "repeat": false,
+    "score": 1.6477,
+    "rank_norm": 0.125,
+    "category": "youtube"
+   }
+  ]
+ },
+ "notes": {
+  "reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."
+ },
+ "log": [
+  "Generating 2026-12-10-midday at 2026-12-10 21:58 PST",
+  "Fetching sources…",
+  "  ✓ Via Satellite: 10",
+  "  ✓ Ars Technica: 20",
+  "  ✓ SpaceNews: 4",
+  "  ✓ EE Times: 9",
+  "  ✓ SatNews: 10",
+  "  ✓ Breaking Defense: 15",
+  "  ✓ Payload: 6",
+  "  ✓ Optics & Photonics News: 1",
+  "  ✓ Microwave Journal: 3",
+  "  ✓ IEEE Spectrum: 2",
+  "  ✓ Light Reading: 16",
+  "  ✓ MacRumors: 20",
+  "  ✓ CnEVPost: 19",
+  "  ✓ NASASpaceflight: 1",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ Tom's Hardware: 37",
+  "  ✓ TeleGeography Blog: 0",
+  "  ✓ Hackaday: 7",
+  "  ✓ Shtetl-Optimized: 2",
+  "  ✓ The Register: 39",
+  "  ✓ Lobsters: 25",
+  "  ✓ Bluesky planet4589.bsky.social: 2",
+  "  ✓ TeleGeography Explains the Internet (podcast): 0",
+  "  ✓ SatNOGS / Libre Space: 6",
+  "  ✓ Bluesky djsnm.bsky.social: 0",
+  "  ✓ EEVblog Forum: 4",
+  "  ✓ Bluesky sciguyspace.bsky.social: 0",
+  "  ✓ Bluesky jfoust.bsky.social: 2",
+  "  ✓ Bluesky cjhandmer.bsky.social: 0",
+  "  ✓ Bluesky chenryspace.bsky.social: 0",
+  "  ✓ Bluesky righto.com: 0",
+  "  ✓ Bluesky jeffgeerling.com: 2",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ Hacker News: 136 stories >15 pts",
+  "  ✓ Ken Shirriff: 1",
+  "  ✓ YouTube @EEVblog: 1",
+  "  ✓ YouTube @TheSignalPath: 1",
+  "  ✓ SemiAnalysis: 2",
+  "  ✓ YouTube @scottmanley: 4",
+  "  ✓ YouTube @Asianometry: 3",
+  "  ✓ YouTube @HighYield: 0",
+  "  ✓ YouTube @NASASpaceflight: 9",
+  "  ✓ YouTube @kenkeiter: 0",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ YouTube @TechTechPotato: 0",
+  "  ✓ YouTube @w2aew: 2",
+  "  ✓ YouTube @mkbhd: 1",
+  "  ✓ YouTube @BranchEducation: 0",
+  "  ✓ YouTube @CuriousMarc: 1",
+  "  ✓ 3G4G Blog: 1",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 8",
+  "  Groq (social): 3 picks from 8",
+  "social: 8 candidates → 3 picks",
+  "  Groq (blogs): 1 picks from 8",
+  "blogs: 8 candidates → 2 picks",
+  "reddit: 0 candidates → 0 picks",
+  "  Groq (news): 12 picks from 35",
+  "news: 35 candidates → 12 picks",
+  "  Groq (forums): 0 picks from 10",
+  "forums: 10 candidates → 2 picks",
+  "  ✗ Groq (youtube): Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kqqh4q42fxa87ts341jcd3va` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6196, Requested 1820. Please try again in 120ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+  "youtube: 11 candidates → 8 picks"
+ ]
+}

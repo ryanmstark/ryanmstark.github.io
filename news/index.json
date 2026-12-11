@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-11T05:58:34.131257+00:00",
+ "runs": [
+  {
+   "id": "2026-12-10-midday",
+   "label": "Thu Dec 10 \u00b7 11:30 AM",
+   "counts": {
+    "social": 3,
+    "blogs": 2,
+    "reddit": 0,
+    "news": 12,
+    "forums": 2,
+    "youtube": 8
+   }
+  }
+ ]
+}
