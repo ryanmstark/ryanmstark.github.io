@@ -196,7 +196,7 @@ def rss_items(category: str, cfg: dict, max_age_h: float) -> list[dict]:
         if pub and (NOW - pub).total_seconds() / 3600 > max_age_h:
             continue
         link = e.get("link") or ""
-        if not link or (category == "forums" and e.get("title", "").startswith("Re:")):
+        if not link or (category == "forums" and re.match(r"(Re:|\[\w+\]\s*(FS|WTB|FT)\b|FS:|WTB:)", e.get("title", ""))):
             continue
         snippet = e.get("summary") or ""
         out.append(item(category, cfg["name"], link, e.get("title", ""), pub, snippet, cfg.get("prior", 0)))
@@ -525,6 +525,7 @@ def score_all(items: list[dict]) -> list[dict]:
     for it in items:
         rel, topics = relevance(f"{it['title']} {it['snippet']} {it.get('flair') or ''}")
         it["topics"] = topics
+        it["rel"] = rel
         it["rumor"] = bool(RUMOR_RE.search(f"{it['title']} {it['snippet']}"))
         base = rel + it["prior"] + (1.0 if it["rumor"] and rel > 0 else 0)
         if rel == 0 and it["prior"] < 1.0:
@@ -742,9 +743,10 @@ def main() -> None:
         picks = groq_pick(cat, pool, k)
         if picks is None:
             picks = [{**p, "why": ""} for p in pool[:k]]
-        elif len(picks) < min(4, len(pool)):        # LLM was too strict: backfill by heuristic score
+        elif len(picks) < 3:     # LLM was very strict: backfill only direct high-interest topic matches
             have = {p["key"] for p in picks}
-            picks += [{**p, "why": ""} for p in pool if p["key"] not in have][:min(4, len(pool)) - len(picks)]
+            strong = [p for p in pool if p["key"] not in have and p.get("rel", 0) >= 3 and p["eng_group"] != "forums:EEVblog Forum"]
+            picks += [{**p, "why": ""} for p in strong][:3 - len(picks)]
         for r, p in enumerate(picks):
             p["rank_norm"] = round(1 - r / max(len(picks), 1), 3)
         # release keys that weren't picked so they can surface in a later run
