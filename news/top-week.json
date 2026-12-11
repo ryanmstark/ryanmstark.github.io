@@ -1,0 +1,405 @@
+{
+ "generated_at": "2026-12-11T05:55:27.959387+00:00",
+ "since": "2026-12-04",
+ "items": [
+  {
+   "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
+   "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
+   "source": "Via Satellite",
+   "published": "2026-12-10T20:27:22+00:00",
+   "topics": [
+    "Optical ISL",
+    "Satcom operators",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Demonstrated multi-orbit, multi-vendor laser communications between satellites in space.",
+   "repeat": false,
+   "score": 4.3452,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3621,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+   "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+   "source": "SemiAnalysis",
+   "published": "2026-12-10T02:40:53+00:00",
+   "eng_label": "54 likes · 0 comments",
+   "topics": [
+    "Semiconductors"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.9762,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.33135,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://community.libre.space/t/station-5371-sf-gs-tallinn-could-you-schedule-a-few-pretty-passes/15720",
+   "title": "Station 5371 (sf_GS, Tallinn): could you schedule a few PRETTY passes?",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-11T01:52:15.923000+00:00",
+   "eng_label": "17 replies · 4 likes · 229 views",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.4995,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.291625,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
+   "title": "What We Know About China's Secret Satellite Weapon Test",
+   "source": "Scott Manley",
+   "published": "2026-12-05T17:59:26+00:00",
+   "eng_label": "400,431 views · 6,791 likes",
+   "topics": [
+    "Constellation health"
+   ],
+   "rumor": false,
+   "why": "Reveals details of China's on‑orbit kinetic weapon test from the Shiyan‑33 platform.",
+   "repeat": false,
+   "score": 2.5074,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.20895,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+   "title": "Amazon Leo to ride Relativity's 'Terran R' rocket for 70-plus launches",
+   "source": "Light Reading",
+   "published": "2026-12-10T20:00:00+00:00",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Amazon Leo secured launch capacity on Relativity’s Terran R for over 70 broadband/D2D missions.",
+   "repeat": false,
+   "score": 3.7459,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.2032491916666668,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c",
+   "title": "On Sep 15 China launched Qianfan group 26 to a 780 km parking orbit with 8 Qianfan sats and one 'EUHT Tech Test sat'. The Qianfans are now reaching their 1050 km operational altitu",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-09T19:06:56.030000+00:00",
+   "eng_label": "23 likes · 4 reposts · 0 replies",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "China launched Qianfan‑26, moving eight 780 km parking‑orbit satellites to their 1050 km operational altitude.",
+   "repeat": false,
+   "score": 2.1779,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.1814916666666666,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/10/gps-jamming-reached-amsterdams-approaches-buyers-are-starting-to-pay-for-backup/",
+   "title": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup.",
+   "source": "SatNews",
+   "published": "2026-12-10T11:00:00+00:00",
+   "topics": [
+    "GNSS / jamming",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Documented GPS jamming over the North Sea and Space Force’s purchase of LEO backup PNT service.",
+   "repeat": false,
+   "score": 3.4428,
+   "rank_norm": 0.833,
+   "category": "news",
+   "week_score": 1.0719877,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.microwavejournal.com/articles/46532-psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing",
+   "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing",
+   "source": "Microwave Journal",
+   "published": "2026-12-09T21:22:11+00:00",
+   "topics": [
+    "Photonics / HCF / CPO",
+    "Quantum"
+   ],
+   "rumor": false,
+   "why": "PsiQuantum and GlobalFoundries extended a silicon‑photonic partnership to scale utility‑grade quantum chips.",
+   "repeat": false,
+   "score": 3.1822,
+   "rank_norm": 0.75,
+   "category": "news",
+   "week_score": 0.9488875,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html",
+   "title": "The Evolution of High Power UE (HPUE) from LTE to 5G-Advanced",
+   "source": "3G4G Blog",
+   "published": "2026-12-08T07:35:00+00:00",
+   "topics": [
+    "3GPP"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.8248,
+   "rank_norm": 0.75,
+   "category": "blogs",
+   "week_score": 0.92655,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gBIsbm_9sQ4",
+   "title": "#422: Can you use a VNA-based TDR to measure Cat5, Cat6, etc. Ethernet cables? Yes, you can...",
+   "source": "w2aew",
+   "published": "2026-12-11T02:37:38+00:00",
+   "eng_label": "1,431 views · 135 likes",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "why": "Demonstrates VNA‑based TDR measurements on Cat5/6 Ethernet cables with practical setup steps.",
+   "repeat": false,
+   "score": 2.6259,
+   "rank_norm": 0.75,
+   "category": "youtube",
+   "week_score": 0.9141187500000001,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736",
+   "title": "Not possible to open an observation link without a Satnogs User and password",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-09T10:32:11.038000+00:00",
+   "eng_label": "15 replies · 5 likes · 111 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.3927,
+   "rank_norm": 0.75,
+   "category": "forums",
+   "week_score": 0.89954375,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
+   "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
+   "source": "Via Satellite",
+   "published": "2026-12-10T21:08:20+00:00",
+   "topics": [
+    "Direct-to-device"
+   ],
+   "rumor": false,
+   "why": "Elveo Mobile announced its contiguous‑spectrum D2D approach promising lower costs and broader coverage.",
+   "repeat": false,
+   "score": 3.1473,
+   "rank_norm": 0.667,
+   "category": "news",
+   "week_score": 0.841937425,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4bnlopsas25",
+   "title": "Mio and MPO (BepiColombo Mercury Planetary Orbiter) separated at 2247 UTC Dec 9; they are in a 590 x 11636 km x 90.1 deg orbit around Mercury",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-10T00:45:11.159000+00:00",
+   "eng_label": "58 likes · 12 reposts · 2 replies",
+   "rumor": false,
+   "why": "BepiColombo’s Mio and MPO modules separated, entering a 590 × 11 636 km, 90.1° orbit around Mercury.",
+   "repeat": false,
+   "score": 1.3269,
+   "rank_norm": 0.75,
+   "category": "social",
+   "week_score": 0.8329312500000001,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/09/autonomy-in-orbit-has-to-earn-trust-before-speed-space-force-testers-and-industry-say/",
+   "title": "Autonomy in Orbit Has to Earn Trust Before Speed, Space Force Testers and Industry Say",
+   "source": "SatNews",
+   "published": "2026-12-09T20:00:00+00:00",
+   "topics": [
+    "Constellation health",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Space Delta 12 and industry leaders said orbital autonomy must earn operator trust before speed gains.",
+   "repeat": false,
+   "score": 2.8653,
+   "rank_norm": 0.583,
+   "category": "news",
+   "week_score": 0.722205825,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+   "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+   "source": "SemiAnalysis",
+   "published": "2026-12-04T22:19:30+00:00",
+   "eng_label": "143 likes · 0 comments",
+   "topics": [
+    "AI hardware"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.2531,
+   "rank_norm": 0.5,
+   "category": "blogs",
+   "week_score": 0.5938791666666666,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50835699",
+   "title": "Ask HN: Where Is the AI Productivity?",
+   "source": "Hacker News",
+   "published": "2026-12-10T09:25:20+00:00",
+   "eng_label": "37 points · 87 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50835699",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.2502,
+   "rank_norm": 0.5,
+   "category": "forums",
+   "week_score": 0.5937583333333334,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=b-CG0c5_gzE",
+   "title": "#421: How to use the TDR on a SV4401A VNA (Vector Network Analyzer)",
+   "source": "w2aew",
+   "published": "2026-12-04T03:28:50+00:00",
+   "eng_label": "19,199 views · 498 likes",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "why": "Shows how to operate the TDR function on the SV4401A VNA, covering calibration and measurement techniques.",
+   "repeat": false,
+   "score": 0.9806,
+   "rank_norm": 0.5,
+   "category": "youtube",
+   "week_score": 0.5408583333333333,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p",
+   "title": "At a town hall during #AGU26, Voyager project manager Suzanne Dodd confirms they have regained \"frame sync\" and telemetry from Voyager 1. They solved the issue by doing the equival",
+   "source": "Jeff Foust (Bluesky)",
+   "published": "2026-12-11T02:23:47.766000+00:00",
+   "eng_label": "17 likes · 3 reposts · 1 replies",
+   "rumor": false,
+   "why": "Voyager 1 regained frame‑sync and telemetry after a ground‑based reset procedure.",
+   "repeat": false,
+   "score": 0.9451,
+   "rank_norm": 0.5,
+   "category": "social",
+   "week_score": 0.5393791666666666,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.eevblog.com/forum/buysellwanted/(nz)-fs-agilentkeysight-mso9104a-1-ghz-oscilloscope/msg6423449/#msg6423449",
+   "title": "[NZ] FS: Agilent/Keysight MSO9104A 1 GHz Oscilloscope",
+   "source": "EEVblog Forum",
+   "published": "2026-12-11T03:07:38+00:00",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.0891,
+   "rank_norm": 0.25,
+   "category": "forums",
+   "week_score": 0.2935229166666667,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
+   "title": "Interfacing with Neurons Using an Artificial Post-Synaptic Neuron",
+   "source": "Hackaday",
+   "published": "2026-12-11T03:00:25+00:00",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 1.851,
+   "rank_norm": 0.25,
+   "category": "blogs",
+   "week_score": 0.2885625,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kRz14Y0_JNc",
+   "title": "TSP #350 - CRYSOUND CRY8124 Advanced Acoustic & Thermal Camera Teardown, Review & Experiments",
+   "source": "The Signal Path",
+   "published": "2026-12-04T04:41:57+00:00",
+   "eng_label": "40,721 views · 687 likes",
+   "topics": [
+    "Teardowns"
+   ],
+   "rumor": true,
+   "why": "Teardown and analysis of the CRYSOUND CRY8124 acoustic/thermal imaging camera, detailing sensor architecture.",
+   "repeat": false,
+   "score": 1.6479,
+   "rank_norm": 0.25,
+   "category": "youtube",
+   "week_score": 0.28433125,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/jeffgeerling.com/post/3n4e2ziwvqs2i",
+   "title": "Little Terminal trick of the day (TIL): You can press Command+↑ and Command+↓ to move up and down by prompt (skipping over output). I always used ↑/↓ to cycle through commands on",
+   "source": "Jeff Geerling (Bluesky)",
+   "published": "2026-12-10T23:50:52.983000+00:00",
+   "eng_label": "32 likes · 3 reposts · 1 replies",
+   "rumor": false,
+   "repeat": false,
+   "score": 1.5897,
+   "rank_norm": 0.25,
+   "category": "social",
+   "week_score": 0.28311875,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  }
+ ]
+}
