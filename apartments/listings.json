@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-11",
-  "search_at": "2026-12-11T16:52:29Z",
-  "checked_at": "2026-12-11T16:52:29Z",
+  "search_at": "2026-12-11T19:57:12Z",
+  "checked_at": "2026-12-11T19:57:12Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -280,7 +280,8 @@
         "<span class='flag'>Dec 9 check: still on Zumper (page dated Dec 8) at $3,895. An old PadMapper listing for another rental at this address said street parking only, and Zumper's assigned-parking tag was wrong on another listing checked today (289 Lexington). Make parking your first question.</span>",
         "<span class='flag'>Dec 9 afternoon check: price cut to $3,795 on Zumper, still tagged assigned parking. But Zumper's building page for 1743 Golden Gate says \"street parking only\" on its older 1BR and 2BR listings, so there's a real chance #14 has no spot. Ask about parking before anything else.</span>",
         "Dec 10 evening check: still on Zumper's NoPa and Alamo Square pages at $3,795 (dropped $100), tagged assigned parking and in-unit laundry.",
-        "Dec 11 check: still on Zumper's Alamo Square page (updated 1 day earlier) at $3,795, tagged assigned parking and in-unit laundry."
+        "Dec 11 check: still on Zumper's Alamo Square page (updated 1 day earlier) at $3,795, tagged assigned parking and in-unit laundry.",
+        "Dec 11 afternoon check: still on Zumper's NoPa and Alamo Square pages at $3,795, tagged assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -3871,11 +3872,11 @@
       "posted": null,
       "price": "$4,140 · 620 sq ft (#207; #105 at $6,900 skipped)",
       "parking": "Garage (optional fee)",
-      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27). Dec 11: Zumper's Western Addition page now shows the range starting at $3,949 (refreshed ~13 hrs earlier); confirm the $3,949 unit is a true 1BR of 575+ sq ft.",
+      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27). Dec 11: Zumper's Western Addition page now shows the range starting at $3,949 (refreshed ~13 hrs earlier); confirm the $3,949 unit is a true 1BR of 575+ sq ft. Dec 11 afternoon: Zumper's NoPa and Western Addition pages now show the building's 1–2BR range starting at $3,949 (was $4,140), tagged garage parking; ask which 1BR that is and its size.",
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "one-henry-adams",
