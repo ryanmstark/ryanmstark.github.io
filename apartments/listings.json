@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-10",
-  "search_at": "2026-12-11T02:01:25Z",
-  "checked_at": "2026-12-11T05:56:01Z",
+  "asof": "2026-12-11",
+  "search_at": "2026-12-11T13:58:11Z",
+  "checked_at": "2026-12-11T13:58:11Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -52,7 +52,8 @@
         "<span class='flag'>Availability is mixed: Redfin shows both as for rent (updated 12/03) and Zumper still lists the building at $4,250–$4,375, but Trulia calls it off market and Rentable shows its units rented (undated, at older prices). Call before planning a tour.</span>",
         "Dec 9 evening check: Redfin still lists #7 for rent at $4,375, and Zumper tags the building with assigned parking ($4,250–$4,375), which is a good sign for the carport spot. No dishwasher is listed on either.",
         "Dec 10 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
-        "Dec 10 midday check: Redfin still lists #7 for rent at $4,375 and shows the parking as outdoor (last updated Dec 3). Zumper's listing was refreshed within the last day."
+        "Dec 10 midday check: Redfin still lists #7 for rent at $4,375 and shows the parking as outdoor (last updated Dec 3). Zumper's listing was refreshed within the last day.",
+        "Dec 11 check: Zumper's Cole Valley page still shows the building at $4,250–$4,375 with assigned parking (refreshed ~8 hrs earlier)."
       ],
       "scam": [
         "Low risk",
@@ -278,7 +279,8 @@
         "Dec 9 check: still on Zumper's Alamo Square page at $3,895 with assigned parking and in-unit laundry.",
         "<span class='flag'>Dec 9 check: still on Zumper (page dated Dec 8) at $3,895. An old PadMapper listing for another rental at this address said street parking only, and Zumper's assigned-parking tag was wrong on another listing checked today (289 Lexington). Make parking your first question.</span>",
         "<span class='flag'>Dec 9 afternoon check: price cut to $3,795 on Zumper, still tagged assigned parking. But Zumper's building page for 1743 Golden Gate says \"street parking only\" on its older 1BR and 2BR listings, so there's a real chance #14 has no spot. Ask about parking before anything else.</span>",
-        "Dec 10 evening check: still on Zumper's NoPa and Alamo Square pages at $3,795 (dropped $100), tagged assigned parking and in-unit laundry."
+        "Dec 10 evening check: still on Zumper's NoPa and Alamo Square pages at $3,795 (dropped $100), tagged assigned parking and in-unit laundry.",
+        "Dec 11 check: still on Zumper's Alamo Square page (updated 1 day earlier) at $3,795, tagged assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -1046,7 +1048,7 @@
       "allin": "$4,995 all-in on Redfin (assigned garage space included; an earlier listing of this unit asked $5,500) · upper-OK tier",
       "posted": "2026-11-18",
       "posted_approx": true,
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "tags": [
         [
           "True 1BR/1BA, ~884 sq ft: room for a desk and a 4–6 person dining table",
@@ -1085,7 +1087,8 @@
         "Dec 5 check: Redfin's Potrero 1BR page shows it as NEW 27 hrs ago at $4,995 (900 sq ft), so it was reposted on Dec 4.",
         "Dec 6 evening check: Redfin's Potrero 1BR page still shows 310 Carolina St at $4,995 (900 sq ft).",
         "Dec 7 check: still on Redfin's Potrero 1BR page at $4,995 (900 sq ft, parking).",
-        "Negotiating comp: SF City Rents' page for #402 in this building (top floor, 881 sq ft, in-unit W/D) is marked rented at $3,995 plus $300 optional parking, about $700 a month less all-in. The page is undated, so ask rather than assume."
+        "Negotiating comp: SF City Rents' page for #402 in this building (top floor, 881 sq ft, in-unit W/D) is marked rented at $3,995 plus $300 optional parking, about $700 a month less all-in. The page is undated, so ask rather than assume.",
+        "Dec 11 check: Redfin's Potrero page shows it re-marked new (~27 hrs) at $4,995, 900 sq ft, in-unit laundry, parking listed, so it's still available."
       ],
       "scam": [
         "Low risk",
@@ -3802,7 +3805,7 @@
       "updated": "2026-12-10",
       "price": "$4,039–$4,079 base · 644 sq ft (Zumper, Dec 10; $3,979–$4,079 on Dec 9)",
       "parking": "Assigned parking (cost not listed)",
-      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park.",
+      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special.",
       "seen": "Zumper",
       "url": "https://www.rentable.co/san-francisco-ca/park-west",
       "status": "active"
@@ -3868,11 +3871,11 @@
       "posted": null,
       "price": "$4,140 · 620 sq ft (#207; #105 at $6,900 skipped)",
       "parking": "Garage (optional fee)",
-      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27).",
+      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27). Dec 11: Zumper's Western Addition page now shows the range starting at $3,949 (refreshed ~13 hrs earlier); confirm the $3,949 unit is a true 1BR of 575+ sq ft.",
       "seen": "Zumper + HotPads + Zillow + 8+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     {
       "id": "one-henry-adams",
@@ -3884,11 +3887,11 @@
       "posted": null,
       "price": "$4,447–$4,810 for 1BRs (Zumper, Dec 8; earlier $4,396–$4,932 · 653–771 sq ft)",
       "parking": "Garage, $275/mo",
-      "notes": "Five 1BR floor plans, in-unit W/D. About $4,722–$5,085 all-in with the $275 garage spot (Dec 8 prices). Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior.",
+      "notes": "Five 1BR floor plans, in-unit W/D. About $4,722–$5,085 all-in with the $275 garage spot (Dec 8 prices). Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior. Dec 11: Redfin marks 1BRs new (~22 hrs) from $3,773 base, 651–771 sq ft; ask whether that's net of a concession.",
       "seen": "Zumper",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/one-henry-adams/CkBVH9/",
       "status": "active",
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     },
     {
       "id": "potrero-1010",
@@ -3987,7 +3990,7 @@
       "updated": "2026-12-08",
       "price": "$5,111–$5,629 total monthly · 705–785 sq ft (5 one-bedrooms; now above $5k)",
       "parking": "Reserved spaces in controlled-access garage (fee not listed)",
-      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee. Dec 8: Redfin flags a price cut (\"new 1 hr ago\", deal) with 1BRs now advertised from $3,148 base across 550–785 sq ft; the cheapest are likely the 550 sq ft plans, below your 575 minimum, so ask for 700+ sq ft 1BR pricing and the garage fee.",
+      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee. Dec 8: Redfin flags a price cut (\"new 1 hr ago\", deal) with 1BRs now advertised from $3,148 base across 550–785 sq ft; the cheapest are likely the 550 sq ft plans, below your 575 minimum, so ask for 700+ sq ft 1BR pricing and the garage fee. Dec 11: Redfin now shows 1BRs from $2,864 base (550–861 sq ft, refreshed ~19 hrs earlier); that's far below the earlier $5,111+ total monthly, so ask what's included and skip any plan under 575 sq ft.",
       "seen": "Zillow + Craigslist + Redfin",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy",
       "status": "active"
@@ -4000,10 +4003,10 @@
       "lat": 37.7768,
       "lng": -122.4194,
       "posted": null,
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
-      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking.",
+      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan).",
       "seen": "Zumper + Apartments.com",
       "url": "https://www.zumper.com/apartment-buildings/p208890/150-van-ness-civic-center-san-francisco-ca",
       "status": "active"
