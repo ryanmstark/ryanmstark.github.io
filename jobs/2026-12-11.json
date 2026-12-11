@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-11",
+  "postings": [
+    {
+      "title": "Staff Electrical Engineer",
+      "company": "NuevoSono, Inc.",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/5998943985?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$122K\u2013$122K",
+      "top_requirements": [
+        "Design, develop, and integrate high\u2011frequency analog front\u2011end circuits for intravascular ultrasound transducers.",
+        "Perform PCB layout, signal integrity analysis, and hardware bring\u2011up including verification of noise figure and gain across the ultrasound bandwidth.",
+        "Create and execute test plans, debug hardware issues, and iterate designs to meet stringent medical imaging specifications."
+      ],
+      "bonus_skills": [
+        "Altium Designer",
+        "Medical device regulatory knowledge",
+        "Python for test automation"
+      ],
+      "summary": "The role leads end\u2011to\u2011end electrical design for a next\u2011generation IVUS platform, matching the candidate's RF and circuit expertise. It offers hands\u2011on hardware work while staying in a high\u2011tech medical environment.",
+      "is_startup": true,
+      "adzuna_id": "5998943985"
+    },
+    {
+      "title": "Electrical Engineer (Signal Processing & Analog)",
+      "company": "Cquent Systems, Inc.",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/land/ad/5994979541?se=3sns1jf18RGsCakKyoKxvg&utm_medium=api&utm_source=9349c45d&v=AA23A58E8AEB0D195F2CF4B4FF63325C7DD39828",
+      "pay_range": "$102K\u2013$102K",
+      "top_requirements": [
+        "Design analog front\u2011end circuits for signal\u2011processing blocks, including low\u2011noise amplifiers and mixers.",
+        "Develop and validate Python\u2011based simulation models for analog performance (gain, noise, linearity).",
+        "Prototype and test circuit boards, performing bench measurements and iterating layouts to meet spec."
+      ],
+      "bonus_skills": [
+        "Cadence Virtuoso",
+        "MATLAB/Simulink",
+        "RF PCB layout"
+      ],
+      "summary": "An early\u2011career role focused on analog and signal\u2011processing circuit design, which leverages the candidate\u2019s RF and modem experience. The position is hands\u2011on and offers direct hardware development.",
+      "is_startup": false,
+      "adzuna_id": "5994979541"
+    },
+    {
+      "title": "Firmware Developer",
+      "company": "TEKsystems c/o Allegis Group",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/land/ad/5993329714?se=3sns1jf18RGsCakKyoKxvg&utm_medium=api&utm_source=9349c45d&v=F82FB2BD61BF56AC7EA00288E50E4A6C6B08B5D9",
+      "pay_range": "$176K\u2013$176K",
+      "top_requirements": [
+        "Write low\u2011level firmware for test and measurement instruments supporting 5G, Wi\u2011Fi, Bluetooth, UWB, NFC, and mmWave.",
+        "Develop drivers and calibration routines that interface with RF front\u2011ends and perform automated performance characterization.",
+        "Debug embedded systems using oscilloscopes, spectrum analyzers, and software\u2011based test frameworks."
+      ],
+      "bonus_skills": [
+        "C++14/17",
+        "RTOS (FreeRTOS, VxWorks)",
+        "Python for test automation"
+      ],
+      "summary": "The role creates firmware for cutting\u2011edge wireless test equipment, matching the candidate\u2019s RF and modem background while staying in a pure engineering capacity.",
+      "is_startup": false,
+      "adzuna_id": "5993329714"
+    },
+    {
+      "title": "Software Engineer - Embedded & AI/ML",
+      "company": "Cleared ICT",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5972380602?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$120K\u2013$160K",
+      "top_requirements": [
+        "Develop embedded firmware for defense\u2011grade sensing platforms, integrating AI inference kernels on constrained microcontrollers.",
+        "Implement real\u2011time signal\u2011processing algorithms (filtering, FFT, detection) and optimize them for low latency and power.",
+        "Create hardware\u2011software test frameworks to validate sensor performance against mission requirements."
+      ],
+      "bonus_skills": [
+        "MISRA C compliance",
+        "Secure coding practices",
+        "FPGA prototyping"
+      ],
+      "summary": "An embedded\u2011software role that blends AI/ML with signal processing for defense applications, providing hands\u2011on development that matches the candidate\u2019s expertise.",
+      "is_startup": false,
+      "adzuna_id": "5972380602"
+    },
+    {
+      "title": "Systems Engineer",
+      "company": "Kinexus",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5987237567?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$208K\u2013$260K",
+      "top_requirements": [
+        "Design and integrate secure communications subsystems for defence\u2011grade platforms, including RF front\u2011ends and digital baseband.",
+        "Perform system\u2011level link\u2011budget analysis, EMI/EMC testing, and hardware validation in field trials.",
+        "Lead hardware bring\u2011up, troubleshooting, and documentation for multi\u2011disciplinary engineering teams."
+      ],
+      "bonus_skills": [
+        "DO\u2011254/DO\u2011178C",
+        "Cryptographic protocol implementation",
+        "Experience with MIL\u2011STD standards"
+      ],
+      "summary": "A senior systems engineer role focused on defense communications, offering extensive hands\u2011on hardware and RF work that aligns with the candidate\u2019s satellite communications background.",
+      "is_startup": false,
+      "adzuna_id": "5987237567"
+    },
+    {
+      "title": "Engineer (Electrical/Communications) - Design Services",
+      "company": "BAE Systems",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5985582712?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "estimate $150K\u2013$180K (senior engineer level, location Australia)",
+      "top_requirements": [
+        "Develop electrical and RF designs for communications payloads, including schematics, PCB layout, and component selection.",
+        "Conduct hardware verification, test\u2011bed development, and performance validation against mission specifications.",
+        "Collaborate with cross\u2011functional teams to integrate designs into larger defence systems and ensure compliance with standards."
+      ],
+      "bonus_skills": [
+        "Altium Designer",
+        "Space\u2011qualified component knowledge",
+        "System engineering documentation"
+      ],
+      "summary": "A design\u2011focused electrical engineering role at BAE Systems, providing hands\u2011on work on communications hardware while moving away from pure satellite program management.",
+      "is_startup": false,
+      "adzuna_id": "5985582712"
+    }
+  ]
+}
