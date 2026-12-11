@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EE &amp; Satcom Radar</title>
+  <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f4f5f7; color: #14213d; min-height: 100vh;
+}
+header {
+  background: #14213d; color: white; padding: 14px 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap; border-bottom: 4px solid #e07a1f;
+}
+header h1 { font-size: 1.1rem; font-weight: 700; letter-spacing: 0.02em; }
+header h1 a { color: inherit; text-decoration: none; opacity: 0.6; margin-right: 8px; }
+.run-nav { display: flex; align-items: center; gap: 8px; }
+.run-nav button, .run-nav select {
+  background: rgba(255,255,255,0.15); border: none; color: white;
+  padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem;
+}
+.run-nav select option { color: #14213d; }
+.run-nav button:hover { background: rgba(255,255,255,0.27); }
+.run-nav button:disabled { opacity: 0.3; cursor: default; }
+.tabs {
+  display: flex; gap: 6px; flex-wrap: wrap; padding: 14px 16px 0;
+  max-width: 1000px; margin: 0 auto;
+}
+.tab {
+  border: 1px solid #d9dce4; background: white; color: #333; border-radius: 18px;
+  padding: 7px 14px; font-size: 0.85rem; cursor: pointer; display: flex; gap: 6px; align-items: center;
+}
+.tab .n { font-size: 0.72rem; color: #888; }
+.tab.active { background: #14213d; color: white; border-color: #14213d; }
+.tab.active .n { color: #f2b37a; }
+.tab.week { border-color: #e07a1f; color: #b45309; }
+.tab.week.active { background: #e07a1f; color: white; }
+.tab.week.active .n { color: #fff3e6; }
+main { max-width: 1000px; margin: 0 auto; padding: 16px 16px 48px; }
+.blurb { font-size: 0.8rem; color: #666; margin: 2px 2px 14px; line-height: 1.5; }
+.card {
+  background: white; border-radius: 10px; padding: 14px 16px; border: 1px solid #e4e5ef;
+  margin-bottom: 10px; display: grid; grid-template-columns: 30px 1fr; gap: 4px 10px;
+}
+.card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.07); }
+.rank { font-size: 0.8rem; font-weight: 700; color: #e07a1f; padding-top: 2px; }
+.title { font-size: 0.97rem; font-weight: 600; line-height: 1.35; }
+.title a { color: #14213d; text-decoration: none; }
+.title a:hover { color: #1f5fad; text-decoration: underline; }
+.why { font-size: 0.86rem; color: #3a4252; line-height: 1.5; margin-top: 4px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 7px; font-size: 0.76rem; color: #666; }
+.src { font-weight: 600; color: #333; }
+.eng { color: #166534; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 1px 8px; }
+.chip { background: #eef2ff; color: #3730a3; border-radius: 10px; padding: 1px 8px; }
+.rumor { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 10px; padding: 1px 8px; font-weight: 600; }
+.repeat { background: #f5f5f5; color: #777; border-radius: 10px; padding: 1px 8px; }
+.cat { background: #fff7ed; color: #9a3412; border-radius: 10px; padding: 1px 8px; }
+.meta a { color: #1f5fad; text-decoration: none; }
+.meta a:hover { text-decoration: underline; }
+.empty, .loading { text-align: center; color: #999; padding: 60px 0; font-size: 0.9rem; }
+details.log { margin-top: 28px; font-size: 0.75rem; color: #777; }
+details.log pre { white-space: pre-wrap; background: #fff; border: 1px solid #e4e5ef; padding: 10px; border-radius: 8px; margin-top: 6px; max-height: 320px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="/">&larr;</a>EE &amp; Satcom Radar</h1>
+    <div class="run-nav" id="run-nav"></div>
+  </header>
+  <div class="tabs" id="tabs"></div>
+  <main id="main"><div class="loading">Loading&hellip;</div></main>
+<script>
+const CATS = [
+  ["social",  "Twitter / Social", "Posts from people worth following (Bluesky; X when available), plus X/Bluesky posts that are taking off on Reddit and Hacker News."],
+  ["blogs",   "Blogs & Substacks", "Analyst newsletters, lab blogs and engineering write-ups. Activity = Substack likes/comments plus any Reddit/HN discussion."],
+  ["reddit",  "Reddit", "Top threads of the day from satcom, RF, semis, photonics and telecom subreddits, ranked against each subreddit's own activity."],
+  ["news",    "News", "Trade press and tech news. Activity = how many outlets are covering the story, plus Reddit/HN discussion."],
+  ["forums",  "Forums & HN", "Hacker News (keyword-filtered, weighted by points), Lobsters, SatNOGS/Libre Space, NASASpaceflight and EEVblog forums."],
+  ["youtube", "YouTube", "New videos from technical channels, ranked by views and likes per hour since upload."],
+];
+let INDEX = null, RUN = null, WEEK = null, runIdx = 0, tab = "news";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function ago(iso) {
+  if (!iso) return "";
+  const h = (Date.now() - new Date(iso)) / 36e5;
+  if (h < 1) return "just now";
+  if (h < 24) return `${Math.round(h)}h ago`;
+  return `${Math.round(h / 24)}d ago`;
+}
+const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
+
+function card(it, i, showCat) {
+  const extra = [];
+  if (it.discussion && it.discussion !== it.url) extra.push(`<a href="${esc(it.discussion)}" target="_blank" rel="noopener">discussion &rarr;</a>`);
+  if (it.linked) extra.push(`<a href="${esc(it.linked)}" target="_blank" rel="noopener">linked article &rarr;</a>`);
+  return `<div class="card">
+    <div class="rank">${i + 1}</div>
+    <div>
+      <div class="title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+      ${it.why ? `<div class="why">${esc(it.why)}</div>` : ""}
+      <div class="meta">
+        <span class="src">${esc(it.source)}</span>
+        ${it.published ? `<span>${ago(it.published)}</span>` : ""}
+        ${showCat ? `<span class="cat">${esc(catName(it.category))}</span>` : ""}
+        ${it.rumor ? `<span class="rumor">rumor / unconfirmed</span>` : ""}
+        ${it.repeat ? `<span class="repeat">also in 6:30 update</span>` : ""}
+        ${it.eng_label ? `<span class="eng">${esc(it.eng_label)}</span>` : ""}
+        ${(it.topics || []).map(t => `<span class="chip">${esc(t)}</span>`).join("")}
+        ${extra.join("")}
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderNav() {
+  const runs = INDEX.runs;
+  document.getElementById("run-nav").innerHTML = `
+    <button onclick="go(1)" ${runIdx >= runs.length - 1 ? "disabled" : ""} title="Older">&larr;</button>
+    <select onchange="pick(this.value)">${runs.map((r, i) => `<option value="${i}" ${i === runIdx ? "selected" : ""}>${esc(r.label)}</option>`).join("")}</select>
+    <button onclick="go(-1)" ${runIdx <= 0 ? "disabled" : ""} title="Newer">&rarr;</button>`;
+}
+
+function renderTabs() {
+  const counts = RUN ? RUN.categories : {};
+  document.getElementById("tabs").innerHTML =
+    CATS.map(([id, name]) => `<button class="tab ${tab === id ? "active" : ""}" onclick="setTab('${id}')">${name}<span class="n">${(counts[id] || []).length}</span></button>`).join("") +
+    `<button class="tab week ${tab === "week" ? "active" : ""}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>`;
+}
+
+function renderMain() {
+  const m = document.getElementById("main");
+  if (tab === "week") {
+    if (!WEEK) { m.innerHTML = `<div class="empty">No weekly roundup yet.</div>`; return; }
+    m.innerHTML = `<div class="blurb">The best links from every update since ${esc(WEEK.since)}, across all sources, in case you missed something. Links that made several updates rank higher.</div>` +
+      WEEK.items.map((it, i) => card(it, i, true)).join("");
+    return;
+  }
+  const meta = CATS.find(c => c[0] === tab);
+  const items = (RUN && RUN.categories[tab]) || [];
+  m.innerHTML = `<div class="blurb">${meta[2]}</div>` +
+    (items.length ? items.map((it, i) => card(it, i, false)).join("") : `<div class="empty">Nothing new and relevant here this update.</div>`) +
+    (RUN && RUN.log ? `<details class="log"><summary>Source log for this update</summary><pre>${esc(RUN.log.join("\n"))}</pre></details>` : "");
+}
+
+function setTab(t) { tab = t; history.replaceState(null, "", "#" + t); renderTabs(); renderMain(); }
+function go(d) { pick(runIdx + d); }
+async function pick(i) {
+  runIdx = Number(i);
+  renderNav();
+  document.getElementById("main").innerHTML = `<div class="loading">Loading&hellip;</div>`;
+  try {
+    RUN = await (await fetch(`runs/${INDEX.runs[runIdx].id}.json`, {cache: "no-cache"})).json();
+  } catch { RUN = null; }
+  renderTabs(); renderMain();
+}
+
+(async () => {
+  const h = location.hash.slice(1);
+  if (h === "week" || CATS.some(c => c[0] === h)) tab = h;
+  try {
+    INDEX = await (await fetch("index.json", {cache: "no-cache"})).json();
+  } catch {
+    document.getElementById("main").innerHTML = `<div class="empty">No updates yet. The first one runs at 6:30 AM or 11:30 AM Pacific.</div>`;
+    return;
+  }
+  try { WEEK = await (await fetch("top-week.json", {cache: "no-cache"})).json(); } catch {}
+  if (!INDEX.runs.length) { renderTabs(); renderMain(); return; }
+  pick(0);
+})();
+</script>
+</body>
+</html>
