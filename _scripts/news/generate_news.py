@@ -44,7 +44,7 @@ TZ = ZoneInfo("America/Los_Angeles")
 NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; ryanmstark-news-digest/1.0; +https://ryanmstark.github.io/news/)"
 KEEP_DAYS = 8          # run files kept for the history selector
-SOURCE_CAP = {"social": 3, "blogs": 3, "reddit": 4, "news": 4, "forums": 5, "youtube": 2}
+SOURCE_CAP = {"social": 3, "blogs": 3, "reddit": 4, "news": 3, "forums": 4, "youtube": 2}
 PER_CATEGORY = {"social": 10, "blogs": 10, "reddit": 12, "news": 12, "forums": 12, "youtube": 8}
 CATEGORIES = ["social", "blogs", "reddit", "news", "forums", "youtube"]
 LOG: list[str] = []
@@ -600,7 +600,9 @@ technical depth, credible rumors, and items with real community activity. Drop d
 Do not stretch relevance: if an item only matters to the reader by a long chain of reasoning, skip it.
 The "why" must state what is actually new; never claim a connection to the reader's field that the item does not make.
 
-Return ONLY JSON: {{"picks": [{{"idx": N, "why": "one plain sentence, max 25 words: what happened and why it matters to this reader", "rumor": true/false}}]}}
+Aim for breadth across the reader's interests rather than several items on one theme.
+
+Return ONLY JSON: {{"picks": [{{"idx": N, "why": "one plain factual sentence, max 25 words, saying what is new or notable in the item itself (no speculation about why it matters)", "rumor": true/false}}]}}
 ordered best first.
 
 {chr(10).join(lines)}"""
