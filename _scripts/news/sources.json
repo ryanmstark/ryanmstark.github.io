@@ -1,97 +1,320 @@
 {
   "_comment": "Edit freely. 'prior' = built-in relevance of the source (0 = generalist, must match a topic keyword to be considered).",
-
   "news": [
-    {"name": "SatNews",            "url": "https://satnews.com/feed/",                                 "prior": 1.5},
-    {"name": "SpaceNews",          "url": "https://spacenews.com/feed/",                               "prior": 1.5},
-    {"name": "Via Satellite",      "url": "https://www.satellitetoday.com/feed/",                      "prior": 1.5},
-    {"name": "Payload",            "url": "https://payloadspace.com/feed/",                            "prior": 1.2},
-    {"name": "NASASpaceflight",    "url": "https://www.nasaspaceflight.com/feed/",                     "prior": 1.0},
-    {"name": "Light Reading",      "url": "https://www.lightreading.com/rss.xml",                      "prior": 1.0},
-    {"name": "RCR Wireless",       "url": "https://www.rcrwireless.com/feed",                          "prior": 1.0},
-    {"name": "Breaking Defense",   "url": "https://breakingdefense.com/feed/",                         "prior": 0.5},
-    {"name": "IEEE Spectrum",      "url": "https://spectrum.ieee.org/feeds/feed.rss",                  "prior": 1.0},
-    {"name": "Ars Technica",       "url": "https://feeds.arstechnica.com/arstechnica/index",           "prior": 0},
-    {"name": "optics.org",         "url": "https://optics.org/rss",                                    "prior": 1.5},
-    {"name": "GPS World",          "url": "https://www.gpsworld.com/feed/",                            "prior": 1.2},
-    {"name": "CnEVPost",           "url": "https://cnevpost.com/feed/",                                "prior": 0},
-    {"name": "EE Times",           "url": "https://www.eetimes.com/feed/",                             "prior": 0.8},
-    {"name": "Microwave Journal",  "url": "https://www.microwavejournal.com/rss/topic/2213",           "prior": 1.5},
-    {"name": "Tom's Hardware",     "url": "https://www.tomshardware.com/feeds/all",                    "prior": 0},
-    {"name": "MacRumors",          "url": "https://feeds.macrumors.com/MacRumors-All",                 "prior": 0},
-    {"name": "The Register",       "url": "https://www.theregister.com/headlines.atom",                "prior": 0}
+    {
+      "name": "SatNews",
+      "url": "https://satnews.com/feed/",
+      "prior": 1.5
+    },
+    {
+      "name": "SpaceNews",
+      "url": "https://spacenews.com/feed/",
+      "prior": 1.5
+    },
+    {
+      "name": "Via Satellite",
+      "url": "https://www.satellitetoday.com/feed/",
+      "prior": 1.5
+    },
+    {
+      "name": "Payload",
+      "url": "https://payloadspace.com/feed/",
+      "prior": 1.2
+    },
+    {
+      "name": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/feed/",
+      "prior": 1.0
+    },
+    {
+      "name": "Light Reading",
+      "url": "https://www.lightreading.com/rss.xml",
+      "prior": 1.0
+    },
+    {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/feed/",
+      "prior": 0.5
+    },
+    {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "prior": 1.0
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "prior": 0
+    },
+    {
+      "name": "Optics & Photonics News",
+      "url": "https://www.optica-opn.org/home/rssfeed/?rss=News",
+      "prior": 1.5
+    },
+    {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/feed/",
+      "prior": 0
+    },
+    {
+      "name": "EE Times",
+      "url": "https://www.eetimes.com/feed/",
+      "prior": 0.8
+    },
+    {
+      "name": "Microwave Journal",
+      "url": "https://www.microwavejournal.com/rss/articles",
+      "prior": 1.0
+    },
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/feeds/all",
+      "prior": 0
+    },
+    {
+      "name": "MacRumors",
+      "url": "https://feeds.macrumors.com/MacRumors-All",
+      "prior": 0
+    },
+    {
+      "name": "The Register",
+      "url": "https://www.theregister.com/headlines.atom",
+      "prior": 0
+    }
   ],
-
   "blogs": [
-    {"name": "Trip's Substack (N5TTT)",   "url": "https://n5ttt.substack.com/feed",                      "prior": 2.0},
-    {"name": "TMF Associates (Tim Farrar)","url": "https://tmfassociates.com/blog/feed/",                 "prior": 2.5},
-    {"name": "SemiAnalysis",              "url": "https://newsletter.semianalysis.com/feed",             "prior": 2.0},
-    {"name": "Fabricated Knowledge",      "url": "https://www.fabricatedknowledge.com/feed",             "prior": 1.5},
-    {"name": "The Chip Letter",           "url": "https://thechipletter.substack.com/feed",              "prior": 1.0},
-    {"name": "Chips and Cheese",          "url": "https://chipsandcheese.com/feed/",                     "prior": 1.0},
-    {"name": "Space Ambition",            "url": "https://spaceambition.substack.com/feed",              "prior": 2.0},
-    {"name": "Casey Handmer",             "url": "https://caseyhandmer.wordpress.com/feed/",             "prior": 1.0},
-    {"name": "UT Radionavigation Lab",    "url": "https://radionavlab.ae.utexas.edu/feed/",              "prior": 2.5},
-    {"name": "TeleGeography Blog",        "url": "https://blog.telegeography.com/rss.xml",               "prior": 2.0},
-    {"name": "3G4G Blog",                 "url": "https://blog.3g4g.co.uk/feeds/posts/default?alt=rss",  "prior": 2.0},
-    {"name": "Disruptive Analysis (Dean Bubley)", "url": "https://disruptivewireless.blogspot.com/feeds/posts/default?alt=rss", "prior": 1.5},
-    {"name": "Ken Shirriff",              "url": "https://www.righto.com/feeds/posts/default",           "prior": 1.0},
-    {"name": "Shtetl-Optimized",          "url": "https://scottaaronson.blog/?feed=rss2",                "prior": 0.5},
-    {"name": "Hackaday",                  "url": "https://hackaday.com/feed/",                           "prior": 0}
+    {
+      "name": "TMF Associates (Tim Farrar)",
+      "url": "https://tmfassociates.com/blog/feed/",
+      "prior": 2.5
+    },
+    {
+      "name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/feed",
+      "prior": 2.0
+    },
+    {
+      "name": "Fabricated Knowledge",
+      "url": "https://www.fabricatedknowledge.com/feed",
+      "prior": 1.5
+    },
+    {
+      "name": "Chips and Cheese",
+      "url": "https://chipsandcheese.com/feed/",
+      "prior": 1.0
+    },
+    {
+      "name": "Casey Handmer",
+      "url": "https://caseyhandmer.wordpress.com/feed/",
+      "prior": 1.0
+    },
+    {
+      "name": "UT Radionavigation Lab",
+      "url": "https://radionavlab.ae.utexas.edu/feed/",
+      "prior": 2.5
+    },
+    {
+      "name": "3G4G Blog",
+      "url": "https://blog.3g4g.co.uk/feeds/posts/default?alt=rss",
+      "prior": 2.0
+    },
+    {
+      "name": "Disruptive Analysis (Dean Bubley)",
+      "url": "https://disruptivewireless.blogspot.com/feeds/posts/default?alt=rss",
+      "prior": 1.5
+    },
+    {
+      "name": "Ken Shirriff",
+      "url": "https://www.righto.com/feeds/posts/default",
+      "prior": 1.0
+    },
+    {
+      "name": "Shtetl-Optimized",
+      "url": "https://scottaaronson.blog/?feed=rss2",
+      "prior": 0.5
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/feed/",
+      "prior": 0
+    },
+    {
+      "name": "TeleGeography Blog",
+      "url": "https://resources.telegeography.com/rss.xml",
+      "prior": 2.0
+    },
+    {
+      "name": "TeleGeography Explains the Internet (podcast)",
+      "url": "https://feed.podbean.com/telegeography/feed.xml",
+      "prior": 2.0
+    }
   ],
-
   "reddit": [
-    {"sub": "ASTSpaceMobile",       "prior": 2.0},
-    {"sub": "Starlink",             "prior": 1.2},
-    {"sub": "SpaceXLounge",         "prior": 1.0},
-    {"sub": "satellites",           "prior": 1.5},
-    {"sub": "rfelectronics",        "prior": 2.0},
-    {"sub": "ElectricalEngineering","prior": 0.8},
-    {"sub": "amateurradio",         "prior": 1.0},
-    {"sub": "RTLSDR",               "prior": 1.0},
-    {"sub": "5GTechnology",         "prior": 1.5},
-    {"sub": "telecom",              "prior": 1.5},
-    {"sub": "photonics",            "prior": 2.0},
-    {"sub": "Semiconductors",       "prior": 2.0},
-    {"sub": "hardware",             "prior": 0.3},
-    {"sub": "QuantumComputing",     "prior": 1.0},
-    {"sub": "fusion",               "prior": 1.2},
-    {"sub": "AerospaceEngineering", "prior": 1.0},
-    {"sub": "space",                "prior": 0},
-    {"sub": "apple",                "prior": 0}
+    {
+      "sub": "ASTSpaceMobile",
+      "prior": 2.0
+    },
+    {
+      "sub": "Starlink",
+      "prior": 1.2
+    },
+    {
+      "sub": "SpaceXLounge",
+      "prior": 1.0
+    },
+    {
+      "sub": "satellites",
+      "prior": 1.5
+    },
+    {
+      "sub": "rfelectronics",
+      "prior": 2.0
+    },
+    {
+      "sub": "ElectricalEngineering",
+      "prior": 0.8
+    },
+    {
+      "sub": "amateurradio",
+      "prior": 1.0
+    },
+    {
+      "sub": "RTLSDR",
+      "prior": 1.0
+    },
+    {
+      "sub": "5GTechnology",
+      "prior": 1.5
+    },
+    {
+      "sub": "telecom",
+      "prior": 1.5
+    },
+    {
+      "sub": "photonics",
+      "prior": 2.0
+    },
+    {
+      "sub": "Semiconductors",
+      "prior": 2.0
+    },
+    {
+      "sub": "hardware",
+      "prior": 0.3
+    },
+    {
+      "sub": "QuantumComputing",
+      "prior": 1.0
+    },
+    {
+      "sub": "fusion",
+      "prior": 1.2
+    },
+    {
+      "sub": "AerospaceEngineering",
+      "prior": 1.0
+    },
+    {
+      "sub": "space",
+      "prior": 0
+    },
+    {
+      "sub": "apple",
+      "prior": 0
+    }
   ],
-
   "youtube": [
-    {"handle": "Asianometry",      "prior": 1.5},
-    {"handle": "TheSignalPath",    "prior": 2.0},
-    {"handle": "scottmanley",      "prior": 1.5},
-    {"handle": "EEVblog",          "prior": 1.0},
-    {"handle": "NASASpaceflight",  "prior": 1.0},
-    {"handle": "TechTechPotato",   "prior": 1.5},
-    {"handle": "HighYield",        "prior": 1.5},
-    {"handle": "CuriousMarc",      "prior": 1.0},
-    {"handle": "w2aew",            "prior": 1.5},
-    {"handle": "BranchEducation",  "prior": 1.0},
-    {"handle": "kenkeiter",        "prior": 2.0},
-    {"handle": "mkbhd",            "prior": 0}
+    {
+      "handle": "Asianometry",
+      "prior": 1.5
+    },
+    {
+      "handle": "TheSignalPath",
+      "prior": 2.0
+    },
+    {
+      "handle": "scottmanley",
+      "prior": 1.5
+    },
+    {
+      "handle": "EEVblog",
+      "prior": 1.0
+    },
+    {
+      "handle": "NASASpaceflight",
+      "prior": 1.0
+    },
+    {
+      "handle": "TechTechPotato",
+      "prior": 1.5
+    },
+    {
+      "handle": "HighYield",
+      "prior": 1.5
+    },
+    {
+      "handle": "CuriousMarc",
+      "prior": 1.0
+    },
+    {
+      "handle": "w2aew",
+      "prior": 1.5
+    },
+    {
+      "handle": "BranchEducation",
+      "prior": 1.0
+    },
+    {
+      "handle": "kenkeiter",
+      "prior": 2.0
+    },
+    {
+      "handle": "mkbhd",
+      "prior": 0
+    }
   ],
-
   "forums": {
     "hn_min_points": 15,
     "discourse": [
-      {"name": "SatNOGS / Libre Space", "base": "https://community.libre.space", "prior": 2.0}
+      {
+        "name": "SatNOGS / Libre Space",
+        "base": "https://community.libre.space",
+        "prior": 2.0
+      }
     ],
     "rss": [
-      {"name": "NASASpaceflight Forum", "url": "https://forum.nasaspaceflight.com/index.php?action=.xml;type=rss2;limit=40", "prior": 0.8},
-      {"name": "EEVblog Forum",         "url": "https://www.eevblog.com/forum/index.php?action=.xml;type=rss2;limit=40",      "prior": 0.3}
+      {
+        "name": "EEVblog Forum",
+        "url": "https://www.eevblog.com/forum/index.php?action=.xml;type=rss2;limit=40",
+        "prior": 0.3
+      }
     ],
     "lobsters": true
   },
-
   "social": {
-    "bluesky": ["planet4589.bsky.social"],
-    "x_users": ["TMFAssociates", "planet4589", "markgurman", "mingchikuo", "dylan522p", "SemiAnalysis_",
-                "DJSnM", "SciGuySpace", "thesheetztweetz", "mikepuchol"],
-    "nitter_instances": ["https://nitter.net", "https://xcancel.com"]
+    "bluesky": [
+      "planet4589.bsky.social",
+      "djsnm.bsky.social",
+      "sciguyspace.bsky.social",
+      "jfoust.bsky.social",
+      "chenryspace.bsky.social",
+      "cjhandmer.bsky.social",
+      "righto.com",
+      "jeffgeerling.com",
+      "spectrum.ieee.org",
+      "spacenewsinc.bsky.social"
+    ],
+    "x_users": [
+      "TMFAssociates",
+      "planet4589",
+      "markgurman",
+      "mingchikuo",
+      "dylan522p",
+      "SemiAnalysis_",
+      "DJSnM",
+      "SciGuySpace",
+      "thesheetztweetz",
+      "mikepuchol"
+    ]
   }
 }
