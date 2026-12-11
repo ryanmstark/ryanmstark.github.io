@@ -4,37 +4,37 @@
     {
       "name": "SatNews",
       "url": "https://satnews.com/feed/",
-      "prior": 1.5
+      "prior": 0.8
     },
     {
       "name": "SpaceNews",
       "url": "https://spacenews.com/feed/",
-      "prior": 1.5
+      "prior": 0.8
     },
     {
       "name": "Via Satellite",
       "url": "https://www.satellitetoday.com/feed/",
-      "prior": 1.5
+      "prior": 0.8
     },
     {
       "name": "Payload",
       "url": "https://payloadspace.com/feed/",
-      "prior": 1.2
+      "prior": 0.8
     },
     {
       "name": "NASASpaceflight",
       "url": "https://www.nasaspaceflight.com/feed/",
-      "prior": 1.0
+      "prior": 0.6
     },
     {
       "name": "Light Reading",
       "url": "https://www.lightreading.com/rss.xml",
-      "prior": 1.0
+      "prior": 0.6
     },
     {
       "name": "Breaking Defense",
       "url": "https://breakingdefense.com/feed/",
-      "prior": 0.5
+      "prior": 0.3
     },
     {
       "name": "IEEE Spectrum",
@@ -279,7 +279,7 @@
       {
         "name": "SatNOGS / Libre Space",
         "base": "https://community.libre.space",
-        "prior": 2.0
+        "prior": 0.8
       }
     ],
     "rss": [
@@ -300,9 +300,7 @@
       "chenryspace.bsky.social",
       "cjhandmer.bsky.social",
       "righto.com",
-      "jeffgeerling.com",
-      "spectrum.ieee.org",
-      "spacenewsinc.bsky.social"
+      "jeffgeerling.com"
     ],
     "x_users": [
       "TMFAssociates",
