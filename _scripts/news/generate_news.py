@@ -613,9 +613,13 @@ ordered best first.
             model="openai/gpt-oss-120b", temperature=0.2, max_tokens=6000,
             extra_body={"reasoning_effort": "low"},
             messages=[{"role": "user", "content": prompt}])
-        text = resp.choices[0].message.content
+        text = resp.choices[0].message.content or ""
         m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            log(f"  ✗ Groq ({category}): no JSON in reply: {text[:200]!r} finish={resp.choices[0].finish_reason}")
+            return None
         picks = json.loads(m.group(0))["picks"]
+        log(f"  Groq ({category}): {len(picks)} picks from {len(cands)}")
         out, used = [], set()
         for p in picks:
             i = int(p["idx"])
