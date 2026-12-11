@@ -1,0 +1,60 @@
+name: EE & Satcom Radar
+
+on:
+  schedule:
+    # 6:30 AM and 11:30 AM America/Los_Angeles. Both UTC offsets are scheduled
+    # (PDT = UTC-7, PST = UTC-8); the script skips the one that lands at the
+    # wrong local time or after the slot was already generated.
+    - cron: '30 13 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 18 * * *'
+    - cron: '30 19 * * *'
+  push:
+    branches: [news-radar]   # TEMP: test runs on the branch; removed before merge
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Force a slot (am / midday); blank = pick from current Pacific time'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-radar
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r _scripts/news/requirements.txt
+
+      - name: Generate digest
+        run: python _scripts/news/generate_news.py
+        env:
+          SLOT: ${{ github.event.inputs.slot }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A news _scripts/news
+          git diff --staged --quiet || git commit -m "Update EE & Satcom Radar"
+          git pull --rebase --autostash -X theirs
+          git push
