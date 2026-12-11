@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-11",
-  "search_at": "2026-12-11T19:57:12Z",
-  "checked_at": "2026-12-11T19:57:12Z",
+  "search_at": "2026-12-11T22:57:06Z",
+  "checked_at": "2026-12-11T22:57:06Z",
   "unique": [
     {
       "id": "1230-clayton",
@@ -13,7 +13,7 @@
       "url": "https://www.redfin.com/CA/San-Francisco/1230-Clayton-St-94114/unit-7/apartment/194941428",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "rent": 4375,
       "allin": "$4,375 (#7) or $4,250 (#4), one carport space included per the building's ad (confirm)",
       "tags": [
@@ -235,7 +235,7 @@
       "url": "https://www.zumper.com/address/1743-golden-gte-ave-san-francisco-ca-94115-usa",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "rent": 3795,
       "allin": "$3,795 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
