@@ -44,6 +44,7 @@ TZ = ZoneInfo("America/Los_Angeles")
 NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; ryanmstark-news-digest/1.0; +https://ryanmstark.github.io/news/)"
 KEEP_DAYS = 8          # run files kept for the history selector
+SOURCE_CAP = {"social": 3, "blogs": 3, "reddit": 4, "news": 4, "forums": 5, "youtube": 2}
 PER_CATEGORY = {"social": 10, "blogs": 10, "reddit": 12, "news": 12, "forums": 12, "youtube": 8}
 CATEGORIES = ["social", "blogs", "reddit", "news", "forums", "youtube"]
 LOG: list[str] = []
@@ -195,7 +196,7 @@ def rss_items(category: str, cfg: dict, max_age_h: float) -> list[dict]:
         if pub and (NOW - pub).total_seconds() / 3600 > max_age_h:
             continue
         link = e.get("link") or ""
-        if not link:
+        if not link or (category == "forums" and e.get("title", "").startswith("Re:")):
             continue
         snippet = e.get("summary") or ""
         out.append(item(category, cfg["name"], link, e.get("title", ""), pub, snippet, cfg.get("prior", 0)))
@@ -267,18 +268,21 @@ def lobsters_items() -> list[dict]:
 
 def discourse_items(cfg: dict) -> list[dict]:
     try:
-        data = fetch_json(f"{cfg['base']}/latest.json?order=activity")
+        data = fetch_json(f"{cfg['base']}/top.json?period=weekly")
     except Exception as exc:
         log(f"  ✗ {cfg['name']}: {exc}")
         return []
     out = []
-    for t in data.get("topic_list", {}).get("topics", []):
+    topics = data.get("topic_list", {}).get("topics", [])
+    for rank, t in enumerate(topics):
+        created = datetime.fromisoformat(t["created_at"].replace("Z", "+00:00")) if t.get("created_at") else None
         last = datetime.fromisoformat(t["last_posted_at"].replace("Z", "+00:00")) if t.get("last_posted_at") else None
-        if last and (NOW - last) > timedelta(hours=72):
+        # long-running megathreads (launch threads etc.) only count if started this week
+        if not created or (NOW - created) > timedelta(days=7) or (last and NOW - last > timedelta(hours=72)):
             continue
         replies, likes, views = t.get("posts_count", 1) - 1, t.get("like_count", 0), t.get("views", 0)
         out.append(item("forums", cfg["name"], f"{cfg['base']}/t/{t['slug']}/{t['id']}", t["title"], last,
-                        t.get("excerpt", ""), cfg.get("prior", 0), replies * 3 + likes * 2 + views / 50,
+                        t.get("excerpt", ""), cfg.get("prior", 0), len(topics) - rank,
                         f"{replies} replies · {likes} likes · {views} views", f"forums:{cfg['name']}"))
     log(f"  ✓ {cfg['name']}: {len(out)}")
     return out
@@ -287,6 +291,7 @@ def discourse_items(cfg: dict) -> list[dict]:
 # Reddit: OAuth app credentials if present (reliable from CI), else public JSON, else RSS.
 _REDDIT_TOKEN = None
 REDDIT_EXTERNAL: dict[str, dict] = {}
+REDDIT_BLOCKED: list[str] = []
 
 
 def _reddit_token():
@@ -316,6 +321,7 @@ def reddit_items(cfg: dict) -> list[dict]:
         else:
             posts = fetch_json(f"https://www.reddit.com/r/{sub}/top.json?t=day&limit=30&raw_json=1")["data"]["children"]
     except Exception as exc:
+        REDDIT_BLOCKED.append(sub)
         log(f"  … r/{sub} JSON failed ({exc}); trying RSS")
     out = []
     if posts is not None:
@@ -375,9 +381,9 @@ def youtube_items(cfg: dict, cache: dict) -> list[dict]:
         log(f"  ✗ YouTube @{cfg['handle']}: {exc}")
         return []
     out = []
-    for e in feed.entries[:8]:
+    for e in feed.entries[:10]:
         pub = parse_time(e)
-        if pub and NOW - pub > timedelta(days=4):
+        if pub and NOW - pub > timedelta(days=10):
             continue
         views = int(e.get("media_statistics", {}).get("views", 0) or 0)
         likes = int(e.get("media_starrating", {}).get("count", 0) or 0)
@@ -445,35 +451,6 @@ def x_api_items(users: list[str]) -> list[dict]:
     except Exception as exc:
         log(f"  ✗ X API: {exc}")
     return out
-
-
-def nitter_items(users: list[str], instances: list[str]) -> list[dict]:
-    """Best-effort: public Nitter mirrors come and go. Stops at the first instance that works."""
-    for inst in instances:
-        out, ok = [], False
-        for u in users:
-            try:
-                feed = feedparser.parse(fetch(f"{inst}/{u}/rss", timeout=8))
-                if not feed.entries:
-                    continue
-                ok = True
-                for e in feed.entries[:15]:
-                    pub = parse_time(e)
-                    if pub and NOW - pub > timedelta(hours=36):
-                        continue
-                    if e.get("title", "").startswith("RT by") or e.get("title", "").startswith("R to"):
-                        continue
-                    link = re.sub(r"^https?://[^/]+", "https://x.com", e.link).split("#")[0]
-                    out.append(item("social", f"@{u} (X)", link, e.get("title", "")[:180], pub,
-                                    e.get("summary", ""), 1.5, None, "", "social:x"))
-            except Exception:
-                if not ok:
-                    break
-        if ok:
-            log(f"  ✓ X via {inst}: {len(out)}")
-            return out
-    log("  ✗ X mirrors: none reachable (expected; add X_BEARER_TOKEN for direct X)")
-    return []
 
 
 def x_links_shared(hn: list[dict]) -> list[dict]:
@@ -619,7 +596,9 @@ def groq_pick(category: str, cands: list[dict], k: int) -> list[dict] | None:
 Below are {len(cands)} candidate items for the "{category}" section of their news digest, pre-ranked by a
 relevance x activity heuristic. Pick the best {k} (fewer if the rest are weak). Prefer genuinely new information,
 technical depth, credible rumors, and items with real community activity. Drop duplicates of the same story
-(keep the best version), press-release fluff, listicles, deals, and off-topic items.
+(keep the best version), press-release fluff, routine product announcements, listicles, deals, and off-topic items.
+Do not stretch relevance: if an item only matters to the reader by a long chain of reasoning, skip it.
+The "why" must state what is actually new; never claim a connection to the reader's field that the item does not make.
 
 Return ONLY JSON: {{"picks": [{{"idx": N, "why": "one plain sentence, max 25 words: what happened and why it matters to this reader", "rumor": true/false}}]}}
 ordered best first.
@@ -709,7 +688,7 @@ def main() -> None:
     log("Fetching sources…")
     with ThreadPoolExecutor(max_workers=12) as ex:
         news_f = [ex.submit(rss_items, "news", c, 48) for c in SOURCES["news"]]
-        blog_f = [ex.submit(rss_items, "blogs", c, 24 * 5) for c in SOURCES["blogs"]]
+        blog_f = [ex.submit(rss_items, "blogs", c, 24 * 7) for c in SOURCES["blogs"]]
         forum_f = [ex.submit(discourse_items, c) for c in SOURCES["forums"].get("discourse", [])]
         forum_f += [ex.submit(rss_items, "forums", c, 48) for c in SOURCES["forums"].get("rss", [])]
         if SOURCES["forums"].get("lobsters"):
@@ -728,8 +707,6 @@ def main() -> None:
         reddit += reddit_items(c)
         time.sleep(1.2)
     social += x_api_items(SOURCES["social"].get("x_users", []))
-    if not os.environ.get("X_BEARER_TOKEN"):
-        social += nitter_items(SOURCES["social"].get("x_users", []), SOURCES["social"].get("nitter_instances", []))
     social += x_links_shared(hn)
     for b in blogs:
         if "/p/" in b["url"]:
@@ -752,6 +729,8 @@ def main() -> None:
             ok, rep = allowed(it["key"], seen, today)
             if not ok:
                 continue
+            if sum(1 for p in pool if p["source"] == it["source"]) >= SOURCE_CAP.get(cat, 4):
+                continue
             it["repeat"] = rep
             pool.append(it)
             used_keys.add(it["key"])
@@ -760,9 +739,10 @@ def main() -> None:
         k = PER_CATEGORY[cat]
         picks = groq_pick(cat, pool, k)
         if picks is None:
-            picks = pool[:k]
-            for p in picks:
-                p["why"] = ""
+            picks = [{**p, "why": ""} for p in pool[:k]]
+        elif len(picks) < min(4, len(pool)):        # LLM was too strict: backfill by heuristic score
+            have = {p["key"] for p in picks}
+            picks += [{**p, "why": ""} for p in pool if p["key"] not in have][:min(4, len(pool)) - len(picks)]
         for r, p in enumerate(picks):
             p["rank_norm"] = round(1 - r / max(len(picks), 1), 3)
         # release keys that weren't picked so they can surface in a later run
@@ -782,6 +762,9 @@ def main() -> None:
         "id": run_id, "date": today, "slot": slot, "generated_at": NOW.isoformat(),
         "label": f"{local:%a %b} {local.day} · {'6:30 AM' if slot == 'am' else '11:30 AM'}",
         "categories": {c: [public(i) for i in v] for c, v in categories.items()},
+        "notes": ({"reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and "
+                              "REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."}
+                  if len(REDDIT_BLOCKED) == len(SOURCES["reddit"]) and not os.environ.get("REDDIT_CLIENT_ID") else {}),
         "log": LOG[-120:],
     }
     (RUNS / f"{run_id}.json").write_text(json.dumps(run, indent=1, ensure_ascii=False) + "\n")
