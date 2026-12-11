@@ -609,10 +609,18 @@ ordered best first.
 {chr(10).join(lines)}"""
     try:
         client = Groq(api_key=key)
-        resp = client.chat.completions.create(
-            model="openai/gpt-oss-120b", temperature=0.2, max_tokens=6000,
-            extra_body={"reasoning_effort": "low"},
-            messages=[{"role": "user", "content": prompt}])
+        for attempt in range(4):           # free tier is 8k tokens/min: wait out 429s
+            try:
+                resp = client.chat.completions.create(
+                    model="openai/gpt-oss-120b", temperature=0.2, max_tokens=6000,
+                    extra_body={"reasoning_effort": "low"},
+                    messages=[{"role": "user", "content": prompt}])
+                break
+            except Exception as exc:
+                if "429" not in str(exc) or attempt == 3:
+                    raise
+                log(f"  … Groq rate limit ({category}), waiting 20s")
+                time.sleep(20)
         text = resp.choices[0].message.content or ""
         m = re.search(r"\{.*\}", text, re.S)
         if not m:
@@ -745,6 +753,7 @@ def main() -> None:
                 break
         k = PER_CATEGORY[cat]
         picks = groq_pick(cat, pool, k)
+        time.sleep(8)                      # spread calls under Groq's per-minute token limit
         if picks is None:
             picks = [{**p, "why": ""} for p in pool[:k]]
         elif len(picks) < 3:     # LLM was very strict: backfill only direct high-interest topic matches

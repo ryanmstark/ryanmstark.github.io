@@ -9,8 +9,6 @@ on:
     - cron: '30 14 * * *'
     - cron: '30 18 * * *'
     - cron: '30 19 * * *'
-  push:
-    branches: [news-radar]   # TEMP: test runs on the branch; removed before merge
   workflow_dispatch:
     inputs:
       slot:
