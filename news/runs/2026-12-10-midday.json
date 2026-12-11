@@ -1,0 +1,517 @@
+{
+ "id": "2026-12-10-midday",
+ "date": "2026-12-10",
+ "slot": "midday",
+ "generated_at": "2026-12-11T05:32:47.693485+00:00",
+ "label": "Thu Dec 10 · 11:30 AM",
+ "categories": {
+  "social": [
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c",
+    "title": "On Sep 15 China launched Qianfan group 26 to a 780 km parking orbit with 8 Qianfan sats and one 'EUHT Tech Test sat'. The Qianfans are now reaching their 1050 km operational altitu",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-09T19:06:56.030000+00:00",
+    "eng_label": "23 likes · 4 reposts · 0 replies",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "China's Qianfan 26 launch adds 8 LEO sats, showing rapid constellation expansion and new orbital slot usage.",
+    "repeat": false,
+    "score": 2.1869,
+    "rank_norm": 1.0,
+    "category": "social"
+   }
+  ],
+  "blogs": [
+   {
+    "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "source": "SemiAnalysis",
+    "published": "2026-12-10T02:40:53+00:00",
+    "eng_label": "53 likes · 0 comments",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": true,
+    "why": "Details new EUV stitching, CFETs, and advanced DRAM/NAND nodes crucial for next‑gen RF/photonic chips.",
+    "repeat": false,
+    "score": 4.3867,
+    "rank_norm": 1.0,
+    "category": "blogs"
+   },
+   {
+    "url": "https://blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html",
+    "title": "The Evolution of High Power UE (HPUE) from LTE to 5G-Advanced",
+    "source": "3G4G Blog",
+    "published": "2026-12-08T07:35:00+00:00",
+    "topics": [
+     "3GPP"
+    ],
+    "rumor": false,
+    "why": "Explores HPUE evolution to 5G‑Advanced, relevant for high‑power satellite UE and ground‑segment design.",
+    "repeat": false,
+    "score": 2.8309,
+    "rank_norm": 0.5,
+    "category": "blogs"
+   }
+  ],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
+    "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
+    "source": "Via Satellite",
+    "published": "2026-12-10T20:27:22+00:00",
+    "topics": [
+     "Optical ISL",
+     "Satcom operators",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "First multi‑orbit, multi‑vendor laser link demo, showing viable inter‑satellite optics for constellations.",
+    "repeat": false,
+    "score": 4.9468,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/10/gps-jamming-reached-amsterdams-approaches-buyers-are-starting-to-pay-for-backup/",
+    "title": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup.",
+    "source": "SatNews",
+    "published": "2026-12-10T11:00:00+00:00",
+    "topics": [
+     "GNSS / jamming",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Recent GPS jamming over the North Sea spurs interest in LEO backup PNT services.",
+    "repeat": false,
+    "score": 3.9649,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
+    "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
+    "source": "Via Satellite",
+    "published": "2026-12-10T21:08:20+00:00",
+    "topics": [
+     "Direct-to-device"
+    ],
+    "rumor": false,
+    "why": "Elveo’s contiguous spectrum claim could reshape D2D satellite business models.",
+    "repeat": false,
+    "score": 3.7482,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/09/autonomy-in-orbit-has-to-earn-trust-before-speed-space-force-testers-and-industry-say/",
+    "title": "Autonomy in Orbit Has to Earn Trust Before Speed, Space Force Testers and Industry Say",
+    "source": "SatNews",
+    "published": "2026-12-09T20:00:00+00:00",
+    "topics": [
+     "Constellation health",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Force stresses trust before autonomy, highlighting operational hurdles for on‑orbit AI.",
+    "repeat": false,
+    "score": 3.2969,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/10/fight-the-first-100000-wars-in-space-virtually-space-force-builds-training-for-a-war-no-one-has-fought/",
+    "title": "“Fight the First 100,000 Wars in Space Virtually”: Space Force Builds Training for a War No One Has Fought",
+    "source": "SatNews",
+    "published": "2026-12-10T21:30:00+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "New virtual war‑gaming training for Space Force reveals focus on large‑scale conflict simulation.",
+    "repeat": false,
+    "score": 2.9312,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/launch/2026/12/10/amazons-launch-buying-continues-with-relativity-deal/",
+    "title": "Amazon’s Launch Buying Continues With Relativity Deal",
+    "source": "Via Satellite",
+    "published": "2026-12-10T20:08:04+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Amazon Leo secures 70+ Terran R launches, accelerating its broadband/D2D constellation rollout.",
+    "repeat": false,
+    "score": 2.8719,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/10/running-out-of-land-at-the-cape-space-force-weighs-a-third-launch-site-as-texas-offers-to-quarterback-one/",
+    "title": "Running Out of Land at the Cape, Space Force Weighs a Third Launch Site as Texas Offers to “Quarterback” One",
+    "source": "SatNews",
+    "published": "2026-12-10T20:00:00+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Force evaluates a third launch site as Cape capacity stalls, indicating infrastructure bottlenecks.",
+    "repeat": false,
+    "score": 2.8661,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/10/spacex-built-sb-amti-constellation-begins-data-collection-as-space-data-network-nears-activation/",
+    "title": "SpaceX-Built SB-AMTI Constellation Begins Data Collection as Space Data Network Nears Activation",
+    "source": "SatNews",
+    "published": "2026-12-10T15:55:09+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "SB‑AMTI constellation enters data‑collection phase, marking a key step for Space Data Network.",
+    "repeat": false,
+    "score": 2.701,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+    "title": "Space Force targets budget and procurement rules in next phase of reforms",
+    "source": "SpaceNews",
+    "published": "2026-12-10T15:36:06+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Upcoming Space Force budget reforms aim to loosen procurement rules, affecting satellite program timelines.",
+    "repeat": false,
+    "score": 2.6889,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
+    "title": "True Anomaly Unveils Flight Autonomy Software",
+    "source": "Payload",
+    "published": "2026-12-09T16:10:43+00:00",
+    "topics": [
+     "Constellation health"
+    ],
+    "rumor": false,
+    "why": "True Anomaly releases ACE flight software, a concrete step toward fully autonomous satellites.",
+    "repeat": false,
+    "score": 2.4155,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+    "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+    "source": "Tom's Hardware",
+    "published": "2026-12-10T11:00:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "Rapidus partners with Nvidia to challenge TSMC, promising faster chip cycles for RF/6G silicon.",
+    "repeat": false,
+    "score": 2.7033,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+    "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls",
+    "source": "Tom's Hardware",
+    "published": "2026-12-09T22:00:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "ASML warns US export‑control changes could disrupt EUV tool supply, impacting advanced photonics.",
+    "repeat": false,
+    "score": 2.4525,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [
+   {
+    "url": "https://community.libre.space/t/transporter-18-rideshare-vsfb-slc-4e-2026-10-01-18-32-utc/14924",
+    "title": "Transporter-18 Rideshare: VSFB SLC-4E : 2026-10-01 18:32 UTC",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-09T16:30:42.988000+00:00",
+    "eng_label": "454 replies · 949 likes · 10423 views",
+    "rumor": false,
+    "why": "Transporter‑18 rideshare details 2026‑10‑01 show many payloads, indicating growing commercial LEO demand and slot availability.",
+    "repeat": false,
+    "score": 1.8226,
+    "rank_norm": 1.0,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/cz-6c-launches-jamx01-by70-4-2026-08-25-03-30utc/15173",
+    "title": "CZ-6C Launches: JAMX01 + BY70-4:2026-08-25 03:30UTC",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-09T14:34:06.867000+00:00",
+    "eng_label": "313 replies · 682 likes · 5184 views",
+    "rumor": false,
+    "why": "CZ‑6C launch of JAMX01 + BY70‑4 highlights China’s rapid small‑sat deployment and new launch cadence for constellations.",
+    "repeat": false,
+    "score": 1.6536,
+    "rank_norm": 0.917,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/transporter-17-rideshare-vsfb-slc-4e-2026-07-07-07-10-utc/14950",
+    "title": "Transporter-17 Rideshare: VSFB SLC-4E : 2026-07-07 07:10 UTC",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-08T19:46:50.620000+00:00",
+    "eng_label": "373 replies · 653 likes · 8264 views",
+    "rumor": false,
+    "why": "Transporter‑17 rideshare (2026‑07‑07) lists numerous customers, useful for tracking upcoming LEO launch capacity and market trends.",
+    "repeat": false,
+    "score": 1.4542,
+    "rank_norm": 0.833,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/kslv-2-launch-planned-2026-10-07-03-25-utc/15296",
+    "title": "KSLV-2 Launch Planned : 2026-10-07 03:25 UTC",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-10T05:02:40.093000+00:00",
+    "eng_label": "154 replies · 285 likes · 3080 views",
+    "rumor": false,
+    "why": "KSLV‑2 launch scheduled for Oct 2026 provides insight into South Korea’s emerging launch capability for regional satellites.",
+    "repeat": false,
+    "score": 1.8727,
+    "rank_norm": 0.75,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/soyuz-2-1b-fregat-vostochny-2026-11-14-01-16-utc/15659",
+    "title": "Soyuz-2-1b Fregat - Vostochny 2026-11-14 01:16 UTC",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-10T03:59:57.979000+00:00",
+    "eng_label": "45 replies · 79 likes · 810 views",
+    "rumor": false,
+    "why": "Soyuz‑2‑1b/Fregat launch (Nov 2026) confirms continued Russian heavy‑lift availability for GEO/MEO missions.",
+    "repeat": false,
+    "score": 1.6945,
+    "rank_norm": 0.667,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/luca-1-rs90s-transmissions/15451",
+    "title": "Luča-1 (RS90S) Transmissions",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-10T18:59:29.677000+00:00",
+    "eng_label": "33 replies · 78 likes · 609 views",
+    "rumor": false,
+    "why": "Luča‑1 (RS90S) transmission logs give real‑world RF performance data for a new Russian LEO payload.",
+    "repeat": false,
+    "score": 1.9816,
+    "rank_norm": 0.583,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/observation-15280322-crimson-1-98238/15550",
+    "title": "Observation 15280322: CRIMSON-1 (98238)",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-10T21:22:16.051000+00:00",
+    "eng_label": "21 replies · 7 likes · 296 views",
+    "rumor": false,
+    "why": "CRIMSON‑1 observation thread shares telemetry and health metrics of a new experimental satellite.",
+    "repeat": false,
+    "score": 1.7597,
+    "rank_norm": 0.5,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/unne-1b-so-131-fm-a-fsk-transponder-active/15651",
+    "title": "UNNE-1B (SO-131): FM + (A)FSK Transponder Active",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-09T21:45:46.796000+00:00",
+    "eng_label": "47 replies · 79 likes · 925 views",
+    "rumor": false,
+    "why": "UNNE‑1B transponder activity confirms FM/AFSK beacon operation, useful for link budget validation.",
+    "repeat": false,
+    "score": 1.6449,
+    "rank_norm": 0.417,
+    "category": "forums"
+   },
+   {
+    "url": "https://www.eevblog.com/forum/testgear/another-dsodmm-zeeweii-dso3d12-claimed-120mhz250msps/msg6423471/#msg6423471",
+    "title": "Re: Another DSO+DMM - Zeeweii DSO3D12, claimed 120MHz/250MSps (june 2023)",
+    "source": "EEVblog Forum",
+    "published": "2026-12-11T04:51:49+00:00",
+    "topics": [
+     "Teardowns"
+    ],
+    "rumor": false,
+    "why": "Zeeweii DSO3D12 reverse‑engineered firmware reveals 120 MHz bandwidth, valuable for high‑speed oscilloscope design insights.",
+    "repeat": false,
+    "score": 2.6307,
+    "rank_norm": 0.333,
+    "category": "forums"
+   },
+   {
+    "url": "https://www.eevblog.com/forum/testgear/owon-hds-200-handheld-oscilloscope-w-builtin-dmmawg/msg6423483/#msg6423483",
+    "title": "Re: OWON HDS 200 Handheld Oscilloscope w/ builtin DMM/AWG",
+    "source": "EEVblog Forum",
+    "published": "2026-12-11T05:28:23+00:00",
+    "topics": [
+     "Test & measurement"
+    ],
+    "rumor": false,
+    "why": "OWON HDS‑200 handheld oscilloscope firmware update adds AWG and DMM features, showing trends in portable test gear.",
+    "repeat": false,
+    "score": 2.1674,
+    "rank_norm": 0.25,
+    "category": "forums"
+   },
+   {
+    "url": "https://www.eevblog.com/forum/projects/10khz-dynamic-load/msg6423467/#msg6423467",
+    "title": "Re: 10Khz Dynamic load",
+    "source": "EEVblog Forum",
+    "published": "2026-12-11T04:19:19+00:00",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "10 kHz dynamic load discussion uncovers practical input‑filter design tricks for high‑speed converters.",
+    "repeat": false,
+    "score": 2.1422,
+    "rank_norm": 0.167,
+    "category": "forums"
+   },
+   {
+    "url": "https://awill.co/uwb-pt1",
+    "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+    "source": "Hacker News",
+    "published": "2026-12-10T05:26:16+00:00",
+    "eng_label": "65 points · 19 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50833907",
+    "topics": [
+     "Wi-Fi / BT / UWB"
+    ],
+    "rumor": false,
+    "why": "Show HN ultra‑wideband explainer offers deep technical overview of UWB, relevant for emerging 6G and IoT links.",
+    "repeat": false,
+    "score": 1.2386,
+    "rank_norm": 0.083,
+    "category": "forums"
+   }
+  ],
+  "youtube": []
+ },
+ "log": [
+  "Generating 2026-12-10-midday at 2026-12-10 21:32 PST",
+  "Fetching sources…",
+  "  ✗ RCR Wireless: HTTP Error 403: Forbidden",
+  "  ✓ Breaking Defense: 15",
+  "  ✓ SpaceNews: 4",
+  "  ✓ Via Satellite: 10",
+  "  ✓ Payload: 6",
+  "  ✗ GPS World: HTTP Error 403: Forbidden",
+  "  ✓ Ars Technica: 20",
+  "  ✓ SatNews: 10",
+  "  ✗ optics.org: HTTP Error 404: Not Found",
+  "  ✗ Trip's Substack (N5TTT): HTTP Error 403: Forbidden",
+  "  ✓ IEEE Spectrum: 2",
+  "  ✓ MacRumors: 20",
+  "  ✗ Microwave Journal: HTTP Error 404: Not Found",
+  "  ✓ Light Reading: 16",
+  "  ✗ The Chip Letter: HTTP Error 403: Forbidden",
+  "  ✓ EE Times: 9",
+  "  ✗ Space Ambition: HTTP Error 403: Forbidden",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ NASASpaceflight: 1",
+  "  ✓ CnEVPost: 19",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ Tom's Hardware: 37",
+  "  ✓ Hackaday: 7",
+  "  ✗ NASASpaceflight Forum: HTTP Error 403: Forbidden",
+  "  ✓ Shtetl-Optimized: 0",
+  "  ✓ 3G4G Blog: 1",
+  "  ✗ TeleGeography Blog: HTTP Error 404: Not Found",
+  "  ✓ Lobsters: 25",
+  "  ✓ Bluesky planet4589.bsky.social: 2",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ Ken Shirriff: 1",
+  "  ✓ EEVblog Forum: 40",
+  "  ✓ SatNOGS / Libre Space: 18",
+  "  ✓ The Register: 38",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ SemiAnalysis: 1",
+  "  ✓ Hacker News: 137 stories >15 pts",
+  "  ✓ YouTube @CuriousMarc: 0",
+  "  ✓ YouTube @Asianometry: 1",
+  "  ✓ YouTube @kenkeiter: 0",
+  "  ✓ YouTube @NASASpaceflight: 6",
+  "  ✓ YouTube @EEVblog: 1",
+  "  ✓ YouTube @TheSignalPath: 0",
+  "  ✓ YouTube @TechTechPotato: 0",
+  "  ✓ YouTube @scottmanley: 2",
+  "  ✓ YouTube @BranchEducation: 0",
+  "  ✓ YouTube @HighYield: 0",
+  "  ✓ YouTube @w2aew: 1",
+  "  ✓ YouTube @mkbhd: 0",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✗ X mirrors: none reachable (expected; add X_BEARER_TOKEN for direct X)",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 7",
+  "social: 4 candidates → 1 picks",
+  "blogs: 6 candidates → 2 picks",
+  "reddit: 0 candidates → 0 picks",
+  "news: 35 candidates → 12 picks",
+  "forums: 35 candidates → 12 picks",
+  "youtube: 11 candidates → 0 picks"
+ ]
+}
