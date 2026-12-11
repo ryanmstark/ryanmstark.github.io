@@ -1,0 +1,2 @@
+groq>=0.12.0
+feedparser>=6.0

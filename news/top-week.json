@@ -1,0 +1,355 @@
+{
+ "generated_at": "2026-12-11T05:58:34.131257+00:00",
+ "since": "2026-12-04",
+ "items": [
+  {
+   "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
+   "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
+   "source": "Via Satellite",
+   "published": "2026-12-10T20:27:22+00:00",
+   "topics": [
+    "Optical ISL",
+    "Satcom operators",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Kepler and SES demonstrated a multi‑orbit, multi‑vendor laser communications link in space.",
+   "repeat": false,
+   "score": 4.3418,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3618166666666667,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+   "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+   "source": "SemiAnalysis",
+   "published": "2026-12-10T02:40:53+00:00",
+   "eng_label": "54 likes · 0 comments",
+   "topics": [
+    "Semiconductors"
+   ],
+   "rumor": false,
+   "why": "Provides the latest details on TSMC, Intel, and Samsung advanced process nodes, including high‑NA EUV and CFETs.",
+   "repeat": false,
+   "score": 3.9746,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.3312166666666667,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9SaA12dPc2s",
+   "title": "Boosters On The Move - Starbase Summary",
+   "source": "NASASpaceflight",
+   "published": "2026-12-11T00:44:24+00:00",
+   "eng_label": "37,293 views · 1,671 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.6441,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.303675,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50835699",
+   "title": "Ask HN: Where Is the AI Productivity?",
+   "source": "Hacker News",
+   "published": "2026-12-10T09:25:20+00:00",
+   "eng_label": "37 points · 87 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50835699",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.2487,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1873916666666666,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c",
+   "title": "On Sep 15 China launched Qianfan group 26 to a 780 km parking orbit with 8 Qianfan sats and one 'EUHT Tech Test sat'. The Qianfans are now reaching their 1050 km operational altitu",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-09T19:06:56.030000+00:00",
+   "eng_label": "23 likes · 4 reposts · 0 replies",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "China launched Qianfan‑26, moving eight 780 km parking‑orbit satellites to their 1050 km operational altitude.",
+   "repeat": false,
+   "score": 2.1767,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.1813916666666666,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/10/gps-jamming-reached-amsterdams-approaches-buyers-are-starting-to-pay-for-backup/",
+   "title": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup.",
+   "source": "SatNews",
+   "published": "2026-12-10T11:00:00+00:00",
+   "topics": [
+    "GNSS / jamming",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Confirmed GPS jamming over the North Sea disrupted aircraft approaches to Schiphol.",
+   "repeat": false,
+   "score": 3.4404,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.1799039,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
+   "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
+   "source": "Scott Manley",
+   "published": "2026-12-09T18:45:16+00:00",
+   "eng_label": "190,862 views · 4,636 likes",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.4534,
+   "rank_norm": 0.875,
+   "category": "youtube",
+   "week_score": 1.1268104166666666,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/09/autonomy-in-orbit-has-to-earn-trust-before-speed-space-force-testers-and-industry-say/",
+   "title": "Autonomy in Orbit Has to Earn Trust Before Speed, Space Force Testers and Industry Say",
+   "source": "SatNews",
+   "published": "2026-12-09T20:00:00+00:00",
+   "topics": [
+    "Constellation health",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Space Delta 12 and industry leaders said orbital autonomy must earn operator trust before speed.",
+   "repeat": false,
+   "score": 2.8636,
+   "rank_norm": 0.833,
+   "category": "news",
+   "week_score": 1.0317815666666665,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SxKTwwmowts",
+   "title": "Yes, Starship's Next Launch is Almost Here! | Starship Update",
+   "source": "NASASpaceflight",
+   "published": "2026-12-10T00:01:10+00:00",
+   "eng_label": "257,642 views · 6,706 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.292,
+   "rank_norm": 0.75,
+   "category": "youtube",
+   "week_score": 0.95575,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
+   "title": "True Anomaly Unveils Flight Autonomy Software",
+   "source": "Payload",
+   "published": "2026-12-09T16:10:43+00:00",
+   "topics": [
+    "Constellation health"
+   ],
+   "rumor": false,
+   "why": "True Anomaly released its ACE flight autonomy software for fully autonomous satellite operations.",
+   "repeat": false,
+   "score": 2.1756,
+   "rank_norm": 0.75,
+   "category": "news",
+   "week_score": 0.885975,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
+   "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
+   "source": "Via Satellite",
+   "published": "2026-12-10T21:08:20+00:00",
+   "topics": [
+    "Direct-to-device"
+   ],
+   "rumor": false,
+   "why": "Elveo CEO announced a contiguous spectrum approach to lower costs for direct‑to‑device services.",
+   "repeat": false,
+   "score": 3.1449,
+   "rank_norm": 0.667,
+   "category": "news",
+   "week_score": 0.8418040250000001,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gBIsbm_9sQ4",
+   "title": "#422: Can you use a VNA-based TDR to measure Cat5, Cat6, etc. Ethernet cables? Yes, you can...",
+   "source": "w2aew",
+   "published": "2026-12-11T02:37:38+00:00",
+   "eng_label": "1,522 views · 138 likes",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.6247,
+   "rank_norm": 0.625,
+   "category": "youtube",
+   "week_score": 0.761703125,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4bnlopsas25",
+   "title": "Mio and MPO (BepiColombo Mercury Planetary Orbiter) separated at 2247 UTC Dec 9; they are in a 590 x 11636 km x 90.1 deg orbit around Mercury",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-10T00:45:11.159000+00:00",
+   "eng_label": "58 likes · 12 reposts · 2 replies",
+   "rumor": false,
+   "why": "BepiColombo’s Mio and MPO modules separated, entering a 590 × 11 636 km, 90.1° orbit around Mercury.",
+   "repeat": false,
+   "score": 1.3261,
+   "rank_norm": 0.667,
+   "category": "social",
+   "week_score": 0.7407090583333334,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
+   "title": "Equatys targets mobile satellite services by end 2029",
+   "source": "Light Reading",
+   "published": "2026-12-09T16:56:55+00:00",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Equatys joint venture set a target to launch mobile satellite services by the end of 2029.",
+   "repeat": false,
+   "score": 2.6551,
+   "rank_norm": 0.583,
+   "category": "news",
+   "week_score": 0.7119936083333332,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html",
+   "title": "The Evolution of High Power UE (HPUE) from LTE to 5G-Advanced",
+   "source": "3G4G Blog",
+   "published": "2026-12-08T07:35:00+00:00",
+   "topics": [
+    "3GPP"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.824,
+   "rank_norm": 0.5,
+   "category": "blogs",
+   "week_score": 0.6176666666666667,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
+   "title": "What We Know About China's Secret Satellite Weapon Test",
+   "source": "Scott Manley",
+   "published": "2026-12-05T17:59:26+00:00",
+   "eng_label": "400,472 views · 6,792 likes",
+   "topics": [
+    "Constellation health"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.507,
+   "rank_norm": 0.5,
+   "category": "youtube",
+   "week_score": 0.6044583333333333,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.tomshardware.com/news/intel-visa-undocumented-feature-chipsets-cpus,38954.html",
+   "title": "VISA: undocumented logic signal analyzer in Intel Platform Controller Hub",
+   "source": "Lobsters",
+   "published": "2019-03-31T11:10:13-05:00",
+   "eng_label": "19 points · 2 comments",
+   "discussion": "https://lobste.rs/s/weukfo/visa_undocumented_logic_signal_analyzer",
+   "topics": [
+    "Test & measurement",
+    "RF / HW security"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 1.533,
+   "rank_norm": 0.5,
+   "category": "forums",
+   "week_score": 0.563875,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gGIgqcPabI0",
+   "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1",
+   "source": "EEVblog",
+   "published": "2026-12-09T12:44:07+00:00",
+   "eng_label": "40,026 views · 704 likes",
+   "topics": [
+    "Teardowns",
+    "Power electronics"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.3451,
+   "rank_norm": 0.375,
+   "category": "youtube",
+   "week_score": 0.44828437499999996,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p",
+   "title": "At a town hall during #AGU26, Voyager project manager Suzanne Dodd confirms they have regained \"frame sync\" and telemetry from Voyager 1. They solved the issue by doing the equival",
+   "source": "Jeff Foust (Bluesky)",
+   "published": "2026-12-11T02:23:47.766000+00:00",
+   "eng_label": "17 likes · 3 reposts · 1 replies",
+   "rumor": false,
+   "why": "Voyager 1 regained frame‑sync and telemetry after a ground‑command reset, confirming health of its deep‑space link.",
+   "repeat": false,
+   "score": 0.9444,
+   "rank_norm": 0.333,
+   "category": "social",
+   "week_score": 0.3592071,
+   "appearances": 1,
+   "first_run": "2026-12-10-midday"
+  }
+ ]
+}
