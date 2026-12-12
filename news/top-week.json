@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T06:40:16.536118+00:00",
- "since": "2026-12-04",
+ "generated_at": "2026-12-12T06:42:13.670072+00:00",
+ "since": "2026-12-05",
  "items": [
   {
    "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
@@ -58,6 +58,43 @@
    "week_score": 1.2084583333333334,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpuekabk2c",
+   "title": "LAUNCH at 1400 UTC Dec 11 of a Falcon 9 from Vandenberg with the US National Reconnaissance Office NROL-53 mission, likely a Block 2 TOPAZ radar sat",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-11T15:36:28.918000+00:00",
+   "eng_label": "15 likes · 2 reposts · 1 replies",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": true,
+   "why": "Launch of NROL-53 likely carrying a Block 2 TOPAZ radar satellite.",
+   "repeat": false,
+   "score": 2.1881,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.1823416666666666,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
+   "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+   "source": "SatNews",
+   "published": "2026-12-11T17:56:45+00:00",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "EU procures 22 Ariane 6 launches for the IRIS² secure multi‑orbit satellite constellation.",
+   "repeat": false,
+   "score": 2.1878,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.1823166666666667,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
   },
   {
    "url": "https://news.ycombinator.com/item?id=50835699",
@@ -118,6 +155,45 @@
    "first_run": "2026-12-10-midday"
   },
   {
+   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "source": "Hacker News",
+   "published": "2026-12-11T15:58:02+00:00",
+   "eng_label": "239 points · 105 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50854844",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Reports that Iran is leveraging Starlink terminals to jam and target U.S. forces.",
+   "repeat": false,
+   "score": 2.0885,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1740416666666667,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
+  },
+  {
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+   "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+   "source": "Ars Technica",
+   "published": "2026-12-11T13:34:23+00:00",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Starlink plans to retire Falcon 9 use, shifting payloads to SpaceX's Super Heavy launch vehicle.",
+   "repeat": false,
+   "score": 2.2047,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.085475825,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
+  },
+  {
    "url": "https://www.microwavejournal.com/articles/46532-psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing",
    "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing",
    "source": "Microwave Journal",
@@ -135,6 +211,24 @@
    "week_score": 1.052058175,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.microwavejournal.com/articles/46536-spectrum-control-introduces-mission-configurable-rf-front-ends-for-wideband-direct-sampling",
+   "title": "Spectrum Control Introduces Mission-Configurable RF Front Ends for Wideband Direct Sampling",
+   "source": "Microwave Journal",
+   "published": "2026-12-11T15:47:06+00:00",
+   "topics": [
+    "RF / mmWave ICs"
+   ],
+   "rumor": false,
+   "why": "Spectrum Control unveils mission‑configurable wideband RF front‑ends for direct‑sampling radar and EW.",
+   "repeat": false,
+   "score": 3.0311,
+   "rank_norm": 0.833,
+   "category": "news",
+   "week_score": 1.0434088583333332,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
@@ -156,41 +250,23 @@
    "first_run": "2026-12-10-midday"
   },
   {
-   "url": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/",
-   "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
-   "source": "Via Satellite",
-   "published": "2026-12-10T21:08:20+00:00",
+   "url": "https://community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736",
+   "title": "Not possible to open an observation link without a Satnogs User and password",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-09T10:32:11.038000+00:00",
+   "eng_label": "15 replies · 5 likes · 122 views",
    "topics": [
-    "Direct-to-device"
+    "Ham / SDR"
    ],
    "rumor": false,
-   "why": "Elveo CEO outlines contiguous‑spectrum D2D approach promising lower costs and broader coverage.",
+   "why": "SatNOGS users cannot access observation links without proper credentials, highlighting access control issues.",
    "repeat": false,
-   "score": 3.1124,
-   "rank_norm": 0.75,
-   "category": "news",
-   "week_score": 0.9445250000000001,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://satnews.com/2026/12/09/autonomy-in-orbit-has-to-earn-trust-before-speed-space-force-testers-and-industry-say/",
-   "title": "Autonomy in Orbit Has to Earn Trust Before Speed, Space Force Testers and Industry Say",
-   "source": "SatNews",
-   "published": "2026-12-09T20:00:00+00:00",
-   "topics": [
-    "Constellation health",
-    "Defense space"
-   ],
-   "rumor": false,
-   "why": "Space Delta 12 and industry leaders stress trust‑first approach for orbital autonomy.",
-   "repeat": false,
-   "score": 2.8418,
+   "score": 1.9666,
    "rank_norm": 0.667,
-   "category": "news",
-   "week_score": 0.8249567166666667,
+   "category": "forums",
+   "week_score": 0.7763101833333335,
    "appearances": 1,
-   "first_run": "2026-12-10-midday"
+   "first_run": "2026-12-11-midday"
   },
   {
    "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p",
@@ -205,25 +281,6 @@
    "rank_norm": 0.667,
    "category": "social",
    "week_score": 0.7189203916666667,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
-   "title": "Equatys targets mobile satellite services by end 2029",
-   "source": "Light Reading",
-   "published": "2026-12-09T16:56:55+00:00",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Equatys joint venture announced to deliver mobile satellite services with 160‑satellite order by 2029.",
-   "repeat": false,
-   "score": 2.6357,
-   "rank_norm": 0.583,
-   "category": "news",
-   "week_score": 0.7110510916666667,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
   },
@@ -262,6 +319,41 @@
    "week_score": 0.6086875,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpsbmmzk2c",
+   "title": "LAUNCH at 2327 UTC Dec 9 of six Yaogan-56 sigint sats on a Chang Zheng 4B from Jiuquan to 512 x 522 km x 45 deg orbit LAUNCH at 0311 UTC Dec 11 of Gao Fen 7-02 on a Chang Zheng 4B",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-11T15:35:18.742000+00:00",
+   "eng_label": "12 likes · 2 reposts · 0 replies",
+   "rumor": false,
+   "why": "Launch of six Yaogan‑56 SIGINT satellites into a 512 × 522 km, 45° orbit.",
+   "repeat": false,
+   "score": 0.767,
+   "rank_norm": 0.5,
+   "category": "social",
+   "week_score": 0.5319583333333333,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
+  },
+  {
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "title": "What insurance claims say about Waymo safety",
+   "source": "Hacker News",
+   "published": "2026-12-11T18:51:46+00:00",
+   "eng_label": "199 points · 194 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50857341",
+   "topics": [
+    "Constellation health"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.4046,
+   "rank_norm": 0.333,
+   "category": "forums",
+   "week_score": 0.42747765,
+   "appearances": 1,
+   "first_run": "2026-12-11-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4bnlopsas25",
