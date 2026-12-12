@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-12",
+  "postings": [
+    {
+      "title": "Metrology & Measurement Engineer",
+      "company": "Cerebras Systems",
+      "location_label": "San Francisco Bay Area",
+      "region": "sf",
+      "url": "https://www.adzuna.com/details/6000646772?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$190K\u2013$230K",
+      "top_requirements": [
+        "Develop and execute test methodologies to characterize reliability and performance of large\u2011scale AI silicon, including high\u2011speed I/O, power delivery, and thermal behavior.",
+        "Design and build custom test hardware and instrumentation rigs, write automated test software, and analyze large data sets to identify failure mechanisms.",
+        "Collaborate with circuit designers and layout engineers to provide feedback on silicon architecture and drive iterative improvements."
+      ],
+      "bonus_skills": [
+        "Python or MATLAB for data analysis",
+        "Experience with high\u2011frequency signal integrity",
+        "Knowledge of AI accelerator architectures"
+      ],
+      "summary": "The role creates test infrastructure and validates the reliability of Cerebras' massive AI chips. It matches the candidate's hands\u2011on hardware test background and senior engineering experience.",
+      "is_startup": false,
+      "adzuna_id": "6000646772"
+    },
+    {
+      "title": "Senior Staff Engineer \u2013 Audio/Video DSP & ML on Edge",
+      "company": "Dolby",
+      "location_label": "Sydney, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5937594466?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$180K\u2013$260K",
+      "top_requirements": [
+        "Design and implement high\u2011performance audio and video DSP algorithms in C/C++ for embedded edge devices, targeting low latency and low power consumption.",
+        "Develop and integrate machine\u2011learning models for real\u2011time signal enhancement, including training pipelines and on\u2011device inference optimization.",
+        "Lead architecture reviews, perform profiling and optimization of code paths, and mentor junior engineers on DSP best practices."
+      ],
+      "bonus_skills": [
+        "CUDA/OpenCL GPU acceleration",
+        "Audio codec standards (AAC, Dolby)",
+        "Real\u2011time operating systems"
+      ],
+      "summary": "Dolby seeks a senior staff engineer to drive next\u2011generation audio/video signal processing and on\u2011device ML, a perfect fit for the candidate\u2019s RF/modem and signal\u2011processing expertise.",
+      "is_startup": false,
+      "adzuna_id": "5937594466"
+    },
+    {
+      "title": "Systems Engineer",
+      "company": "Kinexus",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5987237567?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$208K\u2013$260K",
+      "top_requirements": [
+        "Design, develop, and integrate secure communications subsystems for defence applications, including RF front\u2011ends, baseband processing, and protocol stacks.",
+        "Perform end\u2011to\u2011end link\u2011budget analysis, RF performance verification, and hardware bring\u2011up on custom test benches.",
+        "Lead cross\u2011functional teams to deliver system\u2011level specifications, conduct trade studies, and ensure compliance with defence standards."
+      ],
+      "bonus_skills": [
+        "Clearance (NV1/NV2)",
+        "Experience with MIL\u2011STD 1553/802.11",
+        "Python scripting for test automation"
+      ],
+      "summary": "This contract role focuses on defence communications system engineering, leveraging the candidate\u2019s satellite communications and RF design background while moving away from pure aerospace.",
+      "is_startup": false,
+      "adzuna_id": "5987237567"
+    },
+    {
+      "title": "Engineer (Electrical/Communications) - Design Services",
+      "company": "BAE Systems",
+      "location_label": "Melbourne, Australia",
+      "region": "outside_sf",
+      "url": "https://www.adzuna.com.au/details/5985582712?utm_medium=api&utm_source=9349c45d",
+      "pay_range": "$180K\u2013$220K (estimate)",
+      "top_requirements": [
+        "Lead the design of high\u2011frequency RF and mixed\u2011signal circuits for defence and aerospace communications equipment.",
+        "Create detailed schematics, perform simulation (ADS/HFSS), and oversee PCB layout and prototype fabrication.",
+        "Validate designs through lab testing, S\u2011parameter measurements, and compliance with EMC and MIL\u2011SPEC requirements."
+      ],
+      "bonus_skills": [
+        "Mentor junior engineers",
+        "Experience with RF shielding and packaging",
+        "Familiarity with Agile hardware development"
+      ],
+      "summary": "BAE Systems needs a senior electrical engineer to drive RF/communications hardware projects, aligning with the candidate\u2019s extensive satellite RF experience.",
+      "is_startup": false,
+      "adzuna_id": "5985582712"
+    }
+  ]
+}
