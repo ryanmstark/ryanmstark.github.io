@@ -1,0 +1,390 @@
+{
+ "id": "2026-12-11-midday",
+ "date": "2026-12-11",
+ "slot": "midday",
+ "generated_at": "2026-12-12T06:42:13.670072+00:00",
+ "label": "Fri Dec 11 · 11:30 AM",
+ "categories": {
+  "social": [
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpuekabk2c",
+    "title": "LAUNCH at 1400 UTC Dec 11 of a Falcon 9 from Vandenberg with the US National Reconnaissance Office NROL-53 mission, likely a Block 2 TOPAZ radar sat",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-11T15:36:28.918000+00:00",
+    "eng_label": "15 likes · 2 reposts · 1 replies",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": true,
+    "why": "Launch of NROL-53 likely carrying a Block 2 TOPAZ radar satellite.",
+    "repeat": false,
+    "score": 2.1881,
+    "rank_norm": 1.0,
+    "category": "social"
+   },
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpsbmmzk2c",
+    "title": "LAUNCH at 2327 UTC Dec 9 of six Yaogan-56 sigint sats on a Chang Zheng 4B from Jiuquan to 512 x 522 km x 45 deg orbit LAUNCH at 0311 UTC Dec 11 of Gao Fen 7-02 on a Chang Zheng 4B",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-11T15:35:18.742000+00:00",
+    "eng_label": "12 likes · 2 reposts · 0 replies",
+    "rumor": false,
+    "why": "Launch of six Yaogan‑56 SIGINT satellites into a 512 × 522 km, 45° orbit.",
+    "repeat": false,
+    "score": 0.767,
+    "rank_norm": 0.5,
+    "category": "social"
+   }
+  ],
+  "blogs": [],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
+    "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+    "source": "SatNews",
+    "published": "2026-12-11T17:56:45+00:00",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "EU procures 22 Ariane 6 launches for the IRIS² secure multi‑orbit satellite constellation.",
+    "repeat": false,
+    "score": 2.1878,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+    "source": "Ars Technica",
+    "published": "2026-12-11T13:34:23+00:00",
+    "topics": [
+     "Satcom operators",
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "Starlink plans to retire Falcon 9 use, shifting payloads to SpaceX's Super Heavy launch vehicle.",
+    "repeat": false,
+    "score": 2.2047,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46536-spectrum-control-introduces-mission-configurable-rf-front-ends-for-wideband-direct-sampling",
+    "title": "Spectrum Control Introduces Mission-Configurable RF Front Ends for Wideband Direct Sampling",
+    "source": "Microwave Journal",
+    "published": "2026-12-11T15:47:06+00:00",
+    "topics": [
+     "RF / mmWave ICs"
+    ],
+    "rumor": false,
+    "why": "Spectrum Control unveils mission‑configurable wideband RF front‑ends for direct‑sampling radar and EW.",
+    "repeat": false,
+    "score": 3.0311,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+    "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+    "source": "Tom's Hardware",
+    "published": "2026-12-10T11:00:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "Rapidus partners with Nvidia, using a digital‑twin approach to accelerate chip‑to‑market speed.",
+    "repeat": false,
+    "score": 2.0234,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+    "title": "Amazon Leo to ride Relativity's 'Terran R' rocket for 70-plus launches",
+    "source": "Light Reading",
+    "published": "2026-12-10T20:00:00+00:00",
+    "eng_label": "covered by 2 outlets",
+    "topics": [
+     "Direct-to-device",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Amazon Leo signs a deal for up to 70 Terran R launches from Relativity Space to deploy broadband/D2D satellites.",
+    "repeat": false,
+    "score": 3.403,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+    "title": "What comes next for the Space Development Agency",
+    "source": "SpaceNews",
+    "published": "2026-12-12T01:10:18+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Development Agency director discusses upcoming architecture and acquisition priorities.",
+    "repeat": false,
+    "score": 2.4367,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+    "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+    "source": "EE Times",
+    "published": "2026-12-11T20:53:28+00:00",
+    "topics": [
+     "Launch",
+     "AI hardware",
+     "Power electronics"
+    ],
+    "rumor": false,
+    "why": "Wolfspeed CEO outlines crystal‑to‑chip vertical integration strategy for silicon‑carbide power devices.",
+    "repeat": false,
+    "score": 3.0995,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+    "title": "Why Materials Will Decide the Next Chip Era",
+    "source": "EE Times",
+    "published": "2026-12-11T21:02:24+00:00",
+    "topics": [
+     "Chiplets / packaging"
+    ],
+    "rumor": false,
+    "why": "EE Times article explains how atomic‑purity materials will shape the next generation of semiconductor chips.",
+    "repeat": false,
+    "score": 3.1064,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46539-modelithics-complete-library-v268-for-keysight-ads",
+    "title": "Modelithics COMPLETE Library v26.8 for Keysight ADS",
+    "source": "Microwave Journal",
+    "published": "2026-12-11T17:26:11+00:00",
+    "topics": [
+     "Test & measurement"
+    ],
+    "rumor": false,
+    "why": "Modelithics releases COMPLETE Library v26.8 for Keysight ADS, adding 31,800+ component models.",
+    "repeat": false,
+    "score": 2.3271,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+    "title": "A new test for Space Force acquisition",
+    "source": "SpaceNews",
+    "published": "2026-12-10T15:03:03+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Force acquisition chief describes a new testing framework aimed at speeding procurement.",
+    "repeat": false,
+    "score": 1.5726,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+    "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+    "source": "EE Times",
+    "published": "2026-12-11T08:41:41+00:00",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": false,
+    "why": "EE Times analysis questions the reliability of semiconductor order books amid a $2.6 T market outlook.",
+    "repeat": false,
+    "score": 2.617,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/11/not-really-worried-yet-but-its-a-concern-schiess-on-launch-and-a-third-launch-site-study-with-nasa/",
+    "title": "“Not Really Worried Yet, but It’s a Concern”: Schiess on Launch, and a Third Launch Site Study With NASA",
+    "source": "SatNews",
+    "published": "2026-12-11T11:00:00+00:00",
+    "topics": [
+     "Launch",
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Force chief Schiess notes launch‑capacity concerns and a study of a third launch site with NASA.",
+    "repeat": false,
+    "score": 2.6973,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [
+   {
+    "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+    "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+    "source": "Hacker News",
+    "published": "2026-12-11T15:58:02+00:00",
+    "eng_label": "239 points · 105 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50854844",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Reports that Iran is leveraging Starlink terminals to jam and target U.S. forces.",
+    "repeat": false,
+    "score": 2.0885,
+    "rank_norm": 1.0,
+    "category": "forums"
+   },
+   {
+    "url": "https://community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736",
+    "title": "Not possible to open an observation link without a Satnogs User and password",
+    "source": "SatNOGS / Libre Space",
+    "published": "2026-12-09T10:32:11.038000+00:00",
+    "eng_label": "15 replies · 5 likes · 122 views",
+    "topics": [
+     "Ham / SDR"
+    ],
+    "rumor": false,
+    "why": "SatNOGS users cannot access observation links without proper credentials, highlighting access control issues.",
+    "repeat": false,
+    "score": 1.9666,
+    "rank_norm": 0.667,
+    "category": "forums"
+   },
+   {
+    "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+    "title": "What insurance claims say about Waymo safety",
+    "source": "Hacker News",
+    "published": "2026-12-11T18:51:46+00:00",
+    "eng_label": "199 points · 194 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50857341",
+    "topics": [
+     "Constellation health"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 3.4046,
+    "rank_norm": 0.333,
+    "category": "forums"
+   }
+  ],
+  "youtube": []
+ },
+ "notes": {
+  "reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."
+ },
+ "log": [
+  "Generating 2026-12-11-midday at 2026-12-11 22:42 PST",
+  "Fetching sources…",
+  "  ✓ SpaceNews: 3",
+  "  ✓ Via Satellite: 10",
+  "  ✓ Breaking Defense: 15",
+  "  ✓ Ars Technica: 20",
+  "  ✓ SatNews: 10",
+  "  ✓ EE Times: 10",
+  "  ✓ Payload: 4",
+  "  ✓ Microwave Journal: 7",
+  "  ✓ CnEVPost: 13",
+  "  ✓ IEEE Spectrum: 2",
+  "  ✓ MacRumors: 20",
+  "  ✓ Optics & Photonics News: 1",
+  "  ✓ Light Reading: 16",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ Shtetl-Optimized: 1",
+  "  ✓ NASASpaceflight: 2",
+  "  ✓ Tom's Hardware: 31",
+  "  ✓ Hackaday: 7",
+  "  ✓ The Register: 33",
+  "  ✓ SatNOGS / Libre Space: 6",
+  "  ✓ TeleGeography Explains the Internet (podcast): 0",
+  "  ✓ Bluesky djsnm.bsky.social: 0",
+  "  ✓ Bluesky planet4589.bsky.social: 2",
+  "  ✓ Bluesky sciguyspace.bsky.social: 0",
+  "  ✓ Lobsters: 25",
+  "  ✓ EEVblog Forum: 2",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ Bluesky cjhandmer.bsky.social: 0",
+  "  ✓ Bluesky jfoust.bsky.social: 2",
+  "  ✓ Bluesky chenryspace.bsky.social: 0",
+  "  ✗ YouTube @TheSignalPath: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @Asianometry: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @scottmanley: HTTP Error 503: Service Unavailable",
+  "  ✓ Bluesky jeffgeerling.com: 3",
+  "  ✓ Bluesky righto.com: 0",
+  "  ✗ YouTube @EEVblog: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @TechTechPotato: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @NASASpaceflight: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @w2aew: HTTP Error 503: Service Unavailable",
+  "  ✓ Hacker News: 120 stories >15 pts",
+  "  ✗ YouTube @CuriousMarc: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @HighYield: HTTP Error 503: Service Unavailable",
+  "  ✓ Ken Shirriff: 1",
+  "  ✗ YouTube @BranchEducation: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @kenkeiter: HTTP Error 503: Service Unavailable",
+  "  ✗ YouTube @mkbhd: HTTP Error 503: Service Unavailable",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ 3G4G Blog: 1",
+  "  ✓ TeleGeography Blog: 0",
+  "  ✓ SemiAnalysis: 1",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 9",
+  "  Groq (social): 2 picks from 6",
+  "social: 6 candidates → 2 picks",
+  "  Groq (blogs): 0 picks from 5",
+  "blogs: 5 candidates → 0 picks",
+  "reddit: 0 candidates → 0 picks",
+  "  Groq (news): 12 picks from 35",
+  "news: 35 candidates → 12 picks",
+  "  Groq (forums): 2 picks from 6",
+  "forums: 6 candidates → 3 picks",
+  "youtube: 0 candidates → 0 picks"
+ ]
+}
