@@ -1,8 +1,62 @@
 {
   "asof": "2026-12-11",
-  "search_at": "2026-12-11T22:57:06Z",
-  "checked_at": "2026-12-11T23:39:22Z",
+  "search_at": "2026-12-12T01:53:23Z",
+  "checked_at": "2026-12-12T01:53:23Z",
   "unique": [
+    {
+      "id": "289-lexington",
+      "name": "289 Lexington St (furnished 1BR condo, Mission; unit # not shown)",
+      "hood": "Mission · Lexington St between 20th & 21st (quiet one-way side street between Valencia & Mission); ~12 min drive to Dogpatch",
+      "lat": 37.7577,
+      "lng": -122.4199,
+      "approx": true,
+      "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/mission/1-beds",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-12-10",
+      "rent": 4500,
+      "allin": "$4,500 + parking if any fee (Zumper tags assigned parking; fee not shown), furnished",
+      "tags": [
+        [
+          "Assigned parking (Zumper tag; confirm it fits the Mazda 3 and any fee)",
+          "maybe"
+        ],
+        [
+          "In-unit washer/dryer",
+          "yes"
+        ],
+        [
+          "Condo with updated kitchen (stone counters, stainless appliances)",
+          "yes"
+        ],
+        [
+          "Furnished: ask about unfurnished and a 12-month lease",
+          "maybe"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Sq ft not shown: confirm ≥575",
+          "maybe"
+        ],
+        [
+          "Condo: likely no rent cap",
+          "no"
+        ]
+      ],
+      "notes": [
+        "Brown &amp; Patki Inc. lists this as a furnished 1BR/1BA condo &ldquo;in the heart of the Mission&rdquo; with in-unit W/D and assigned parking, $4,500, available Dec 9 (posted ~2 days before Dec 10 on Zumper). Description mentions hardwood floors, wainscoting, crown molding, stone counters, stainless appliances and a tub with glass doors. At $4,500 it sits at the top of your &ldquo;happy&rdquo; range if parking has no extra fee.",
+        "<span class='flag'>Furnished listings are often short-term: confirm lease length, whether it can be unfurnished, the dishwasher, square footage, bedroom window, and that the parking space is assigned to the unit and fits the Mazda 3. Zumper's detail page couldn't be opened this run, so the link goes to Zumper's Mission 1BR list (search &ldquo;289 Lexington&rdquo;).</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Listed by Brown & Patki Inc., an established SF leasing brokerage; set showing times, no upfront payment requests."
+      ],
+      "who": "Brown & Patki Inc. (leasing agent for the condo owner)",
+      "src": "Zumper"
+    },
     {
       "id": "1230-clayton",
       "name": "1230 Clayton St #7 and #4 (two 1BRs in an 8-unit rent-controlled building)",
@@ -1026,7 +1080,8 @@
       "notes": [
         "Renovated, sunny south-facing 1BR condo with a deck, fireplace and dishwasher on Potrero Hill; pets OK. Price dropped $300 to $4,200 on Zumper (Nov 21), and Zumper now tags the parking as assigned.",
         "<span class='flag'>HotPads lists “parking” without details. Confirm it is an assigned/deeded space that fits a sedan, its cost, laundry, and that the bedroom has an exterior window; drop it if parking is unassigned.</span>",
-        "Dec 9: reposted on Zumper as 2244 23rd St #3A at $3,995 with an \"assigned\" parking tag; kept excluded because Zillow's listing for this unit says street parking only. Worth asking the landlord directly if you're curious."
+        "Dec 9: reposted on Zumper as 2244 23rd St #3A at $3,995 with an \"assigned\" parking tag; kept excluded because Zillow's listing for this unit says street parking only. Worth asking the landlord directly if you're curious.",
+        "Dec 11 late: reposted on Zumper as #3A at $3,995, tagged assigned parking. Still excluded per your earlier call."
       ],
       "scam": [
         "Low risk",
@@ -1485,7 +1540,8 @@
         "<span class='flag'>Re-activated Nov 18: Rentler shows it &ldquo;Available Now&rdquo; at $4,995 with tandem garage parking, and Redfin lists it as new again (~3 hrs before this run). The manager keeps relisting it, so it may have been sitting for a while: room to negotiate.</span>",
         "<span class='flag'>Re-listed: Redfin marked this unit &ldquo;new 3 hrs ago&rdquo; on Nov 26 at the same $4,995 (tandem garage space included, ~960 sq ft, shared laundry, dishwasher). Listed by SF City Rents (DRE 02187202). Rentler shows a &ldquo;flagged for review&rdquo; notice, so verify the brokerage and see the unit in person before paying anything.</span>",
         "<span class='flag'>Re-activated Nov 27: Rentler again shows #6 &ldquo;Available Now&rdquo; at $4,995 (listed ~4 days), and Redfin's Cole Valley page still shows it with parking. It keeps cycling on and off the sites, so the manager may be flexible on price; Rentler's &ldquo;flagged for review&rdquo; note is still there, so book through SF City Rents directly and pay nothing before touring.</span>",
-        "<span class='flag'>Re-activated Nov 27 (evening): Redfin's Cole Valley page shows #6 &ldquo;new 3 hrs ago&rdquo; again at $4,995 with parking, 960 sq ft. The link opens Redfin's Cole Valley rentals list; find 135 Carl St there.</span>"
+        "<span class='flag'>Re-activated Nov 27 (evening): Redfin's Cole Valley page shows #6 &ldquo;new 3 hrs ago&rdquo; again at $4,995 with parking, 960 sq ft. The link opens Redfin's Cole Valley rentals list; find 135 Carl St there.</span>",
+        "Dec 11 late: Redfin's Cole Valley page again shows #6 at $4,995 (tandem garage parking, 960 sq ft) and Rentler says &ldquo;Available Now&rdquo;, but SF City Rents marked it rented on Dec 1. Left as removed; worth one call if you liked it."
       ],
       "scam": [
         "Low risk",
@@ -3445,7 +3501,8 @@
       ],
       "notes": [
         "A 1BR/1BA in a condo building on the quiet east edge of Buena Vista Park, with a parking space in a gated carport included in the $4,100 rent, so it lands in your “happy” range with no add-ons. Buena Vista Park is right there and the Panhandle, Lower Haight and Duboce Park are a short walk downhill. Available around Nov 25, which fits getting out of Airbnbs soon.",
-        "<span class='flag'>Confirm before touring: whether the kitchen has a dishwasher (none is listed), the square footage, that the carport space is assigned to this unit, and that the bedroom has an exterior window. Laundry is shared on the same floor, not in the unit.</span>"
+        "<span class='flag'>Confirm before touring: whether the kitchen has a dishwasher (none is listed), the square footage, that the carport space is assigned to this unit, and that the bedroom has an exterior window. Laundry is shared on the same floor, not in the unit.</span>",
+        "<span class='flag'>Dec 11 late check: a furnished Avail listing for this same unit (#202W, $4,600, 3-month minimum, one side-by-side parking spot) now says &ldquo;Off market, removed by the landlord.&rdquo; The $4,100 posting may be gone too; call before planning a tour.</span>"
       ],
       "scam": [
         "Low risk",
@@ -3991,7 +4048,7 @@
       "updated": "2026-12-08",
       "price": "$5,111–$5,629 total monthly · 705–785 sq ft (5 one-bedrooms; now above $5k)",
       "parking": "Reserved spaces in controlled-access garage (fee not listed)",
-      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee. Dec 8: Redfin flags a price cut (\"new 1 hr ago\", deal) with 1BRs now advertised from $3,148 base across 550–785 sq ft; the cheapest are likely the 550 sq ft plans, below your 575 minimum, so ask for 700+ sq ft 1BR pricing and the garage fee. Dec 11: Redfin now shows 1BRs from $2,864 base (550–861 sq ft, refreshed ~19 hrs earlier); that's far below the earlier $5,111+ total monthly, so ask what's included and skip any plan under 575 sq ft.",
+      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee. Dec 8: Redfin flags a price cut (\"new 1 hr ago\", deal) with 1BRs now advertised from $3,148 base across 550–785 sq ft; the cheapest are likely the 550 sq ft plans, below your 575 minimum, so ask for 700+ sq ft 1BR pricing and the garage fee. Dec 11: Redfin now shows 1BRs from $2,864 base (550–861 sq ft, refreshed ~19 hrs earlier); that's far below the earlier $5,111+ total monthly, so ask what's included and skip any plan under 575 sq ft. Dec 11 late: Redfin marks it new (~1 hr) from $3,148 base for 550–785 sq ft 1BRs (23 units); Redfin base prices run well below Zumper's total-monthly figures, so ask for the all-in number on a 700+ sq ft plan.",
       "seen": "Zillow + Craigslist + Redfin",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy",
       "status": "active"
