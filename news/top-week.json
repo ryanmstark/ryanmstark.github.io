@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T06:42:13.670072+00:00",
- "since": "2026-12-05",
+ "generated_at": "2026-12-13T05:20:43.783279+00:00",
+ "since": "2026-12-06",
  "items": [
   {
    "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
@@ -21,6 +21,25 @@
    "week_score": 1.3581166666666666,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/12/kepler-communications-and-ses-complete-multi-orbit-multi-vendor-laser-link-demonstration/",
+   "title": "Kepler Communications and SES Complete Multi-Orbit, Multi-Vendor Laser Link Demonstration",
+   "source": "SatNews",
+   "published": "2026-12-13T00:52:48+00:00",
+   "topics": [
+    "Optical ISL",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Kepler and SES demonstrated on‑orbit laser links between different orbital regimes using separate vendors.",
+   "repeat": false,
+   "score": 4.2469,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3539083333333333,
+   "appearances": 1,
+   "first_run": "2026-12-12-midday"
   },
   {
    "url": "https://newsletter.semianalysis.com/p/vlsi2026",
@@ -58,6 +77,26 @@
    "week_score": 1.2084583333333334,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+   "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+   "source": "Hacker News",
+   "published": "2026-12-13T01:03:29+00:00",
+   "eng_label": "48 points · 8 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50871717",
+   "topics": [
+    "Semiconductors"
+   ],
+   "rumor": false,
+   "why": "Graphene transistor pilot line reports 99.86% wafer yield, indicating near‑production viability.",
+   "repeat": false,
+   "score": 2.3649,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.197075,
+   "appearances": 1,
+   "first_run": "2026-12-12-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpuekabk2c",
@@ -175,6 +214,44 @@
    "first_run": "2026-12-11-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/12/gsma-sees-direct-to-device-spectrum-compromise-ahead-of-wrc-27-following-bogota-talks/",
+   "title": "GSMA Sees Direct-to-Device Spectrum Compromise Ahead of WRC-27 Following Bogotá Talks",
+   "source": "SatNews",
+   "published": "2026-12-13T00:45:46+00:00",
+   "topics": [
+    "Direct-to-device"
+   ],
+   "rumor": false,
+   "why": "GSMA reports a potential regulatory pathway to resolve the direct‑to‑device satellite spectrum impasse.",
+   "repeat": false,
+   "score": 3.356,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.1734543333333334,
+   "appearances": 1,
+   "first_run": "2026-12-12-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TwZoHKItTq8",
+   "title": "Insanely Cold, Insanely Bright: X-Ray Free Electron Laser",
+   "source": "Scott Manley",
+   "published": "2026-12-03T18:38:52+00:00",
+   "eng_label": "168,406 views · 3,123 likes",
+   "topics": [
+    "Teardowns",
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.0336,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.1694666666666667,
+   "appearances": 1,
+   "first_run": "2026-12-12-midday"
+  },
+  {
    "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
    "source": "Ars Technica",
@@ -190,43 +267,6 @@
    "rank_norm": 0.917,
    "category": "news",
    "week_score": 1.085475825,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
-  },
-  {
-   "url": "https://www.microwavejournal.com/articles/46532-psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing",
-   "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing",
-   "source": "Microwave Journal",
-   "published": "2026-12-09T21:22:11+00:00",
-   "topics": [
-    "Photonics / HCF / CPO",
-    "Quantum"
-   ],
-   "rumor": false,
-   "why": "PsiQuantum and GlobalFoundries extend silicon‑photonic partnership to scale utility‑grade quantum chips.",
-   "repeat": false,
-   "score": 3.1557,
-   "rank_norm": 0.833,
-   "category": "news",
-   "week_score": 1.052058175,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://www.microwavejournal.com/articles/46536-spectrum-control-introduces-mission-configurable-rf-front-ends-for-wideband-direct-sampling",
-   "title": "Spectrum Control Introduces Mission-Configurable RF Front Ends for Wideband Direct Sampling",
-   "source": "Microwave Journal",
-   "published": "2026-12-11T15:47:06+00:00",
-   "topics": [
-    "RF / mmWave ICs"
-   ],
-   "rumor": false,
-   "why": "Spectrum Control unveils mission‑configurable wideband RF front‑ends for direct‑sampling radar and EW.",
-   "repeat": false,
-   "score": 3.0311,
-   "rank_norm": 0.833,
-   "category": "news",
-   "week_score": 1.0434088583333332,
    "appearances": 1,
    "first_run": "2026-12-11-midday"
   },
@@ -248,6 +288,25 @@
    "week_score": 0.9647374999999999,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "source": "Hacker News",
+   "published": "2026-12-12T17:42:47+00:00",
+   "eng_label": "306 points · 91 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50867581",
+   "topics": [
+    "Apple / Qualcomm modems"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.6239,
+   "rank_norm": 0.667,
+   "category": "forums",
+   "week_score": 0.8684284416666667,
+   "appearances": 1,
+   "first_run": "2026-12-12-midday"
   },
   {
    "url": "https://community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736",
@@ -319,6 +378,25 @@
    "week_score": 0.6086875,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gGIgqcPabI0",
+   "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1",
+   "source": "EEVblog",
+   "published": "2026-12-09T12:44:07+00:00",
+   "eng_label": "47,823 views · 855 likes",
+   "topics": [
+    "Teardowns",
+    "Power electronics"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 1.7707,
+   "rank_norm": 0.5,
+   "category": "youtube",
+   "week_score": 0.5737791666666666,
+   "appearances": 1,
+   "first_run": "2026-12-12-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpsbmmzk2c",
