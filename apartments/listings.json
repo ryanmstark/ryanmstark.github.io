@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-13",
-  "search_at": "2026-12-13T13:56:58Z",
-  "checked_at": "2026-12-13T13:56:58Z",
+  "search_at": "2026-12-13T17:02:24Z",
+  "checked_at": "2026-12-13T17:02:24Z",
   "unique": [
     {
       "id": "289-lexington",
@@ -4033,15 +4033,13 @@
       "lng": -122.4296,
       "approx": true,
       "posted": null,
-      "updated": "2026-11-09",
-      "price": "$5,156–$5,600 · 630–760 sq ft (over budget; parking fee not listed)",
+      "updated": "2026-12-13",
+      "price": "$5,156–$5,600 · 630–760 sq ft (#305 $5,156 / 630, #506 $5,172 / 630, #411 $5,600 / 760; stretch before parking)",
       "parking": "Zumper lists assigned parking for the building; fee and whether every unit gets a spot not stated — confirm",
-      "notes": "Several 1BRs reposted by RentingSF (#305 $5,156 / 630 sq ft, #506 $5,172 / 630 sq ft avail. Nov 17, #411 $5,600 / 760 sq ft avail. Nov 16). Dishwasher and in-unit laundry listed. Great location for your priority areas (Duboce Park, Lower Haight, Hayes Valley all walkable; easy 101/280 access), but Church & Market is a busy, noisy intersection and pricing is in stretch territory before parking. Newer building, so no rent control. One #411 description mentions 2BR/2BA; verify the layout.",
-      "seen": "3 posts (Zumper + Rentable)",
-      "url": "https://www.rentable.co/san-francisco-ca/2112-market-st",
-      "status": "removed",
-      "removed_at": "2026-11-17T01:58:47Z",
-      "removed_reason": "Only 1BR now listed is #607 at 552 sq ft, under the size minimum (2026-11-16 check)"
+      "notes": "Several 1BRs reposted by RentingSF (#305 $5,156 / 630 sq ft, #506 $5,172 / 630 sq ft avail. Nov 17, #411 $5,600 / 760 sq ft avail. Nov 16). Dishwasher and in-unit laundry listed. Great location for your priority areas (Duboce Park, Lower Haight, Hayes Valley all walkable; easy 101/280 access), but Church & Market is a busy, noisy intersection and pricing is in stretch territory before parking. Newer building, so no rent control. One #411 description mentions 2BR/2BA; verify the layout. Dec 13: reposted on Zumper (listed ~1 day ago, assigned parking tag) and Zillow again shows #305, #506 and #411 available now, so re-activated. <span class='flag'>All-in will be above $5,000 once parking is added: stretch tier only. Ask the parking fee and confirm #411 is a 1BR.</span>",
+      "seen": "4 posts (Zumper ×2 + Rentable + Zillow)",
+      "url": "https://www.zillow.com/apartments/san-francisco-ca/2100-market-church-llc./BZ3GqZ/",
+      "status": "active"
     },
     {
       "id": "fillmore-center",
