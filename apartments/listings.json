@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-12",
-  "search_at": "2026-12-13T01:57:33Z",
-  "checked_at": "2026-12-13T05:59:04Z",
+  "asof": "2026-12-13",
+  "search_at": "2026-12-13T13:56:58Z",
+  "checked_at": "2026-12-13T13:56:58Z",
   "unique": [
     {
       "id": "289-lexington",
@@ -108,7 +108,8 @@
         "Dec 9 evening check: Redfin still lists #7 for rent at $4,375, and Zumper tags the building with assigned parking ($4,250–$4,375), which is a good sign for the carport spot. No dishwasher is listed on either.",
         "Dec 10 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
         "Dec 10 midday check: Redfin still lists #7 for rent at $4,375 and shows the parking as outdoor (last updated Dec 3). Zumper's listing was refreshed within the last day.",
-        "Dec 11 check: Zumper's Cole Valley page still shows the building at $4,250–$4,375 with assigned parking (refreshed ~8 hrs earlier)."
+        "Dec 11 check: Zumper's Cole Valley page still shows the building at $4,250–$4,375 with assigned parking (refreshed ~8 hrs earlier).",
+        "Dec 13 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking."
       ],
       "scam": [
         "Low risk",
@@ -337,7 +338,8 @@
         "Dec 10 evening check: still on Zumper's NoPa and Alamo Square pages at $3,795 (dropped $100), tagged assigned parking and in-unit laundry.",
         "Dec 11 check: still on Zumper's Alamo Square page (updated 1 day earlier) at $3,795, tagged assigned parking and in-unit laundry.",
         "Dec 11 afternoon check: still on Zumper's NoPa and Alamo Square pages at $3,795, tagged assigned parking and in-unit laundry.",
-        "Dec 12 evening check: still on Zumper's Alamo Square page at $3,795 (down $100), tagged assigned parking and in-unit laundry; parking is still the first question to ask."
+        "Dec 12 evening check: still on Zumper's Alamo Square page at $3,795 (down $100), tagged assigned parking and in-unit laundry; parking is still the first question to ask.",
+        "Dec 13 check: still on Zumper's Alamo Square page at $3,795, tagged assigned parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -398,7 +400,8 @@
         "Dec 9 check: still on Zumper's Glen Park 1BR page (refreshed ~1 day earlier) at $4,295 with assigned parking (+$200), so still about $4,495 all-in.",
         "Dec 9 afternoon check: still on Zumper (page dated Dec 9) at $4,295 plus $200 assigned parking.",
         "Dec 10 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking.",
-        "Dec 12 evening check: still on Zumper's Glen Park 1BR page at $4,295 (posted ~4 days earlier), tagged assigned parking with a dishwasher in the description; Zillow still shows #17 available with parking +$200/mo."
+        "Dec 12 evening check: still on Zumper's Glen Park 1BR page at $4,295 (posted ~4 days earlier), tagged assigned parking with a dishwasher in the description; Zillow still shows #17 available with parking +$200/mo.",
+        "Dec 13 check: PadMapper still shows #17 available at $4,295 with parking +$200/mo (water and garbage included)."
       ],
       "scam": [
         "Low risk",
@@ -3864,10 +3867,10 @@
       "lat": 37.7655,
       "lng": -122.4712,
       "posted": null,
-      "updated": "2026-12-10",
-      "price": "$4,039–$4,079 base · 644 sq ft (Zumper, Dec 10; $3,979–$4,079 on Dec 9)",
+      "updated": "2026-12-12",
+      "price": "$4,059–$4,099 base · 644 sq ft (Zumper, Dec 12; $4,039–$4,079 on Dec 10)",
       "parking": "Assigned parking (cost not listed)",
-      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special. Dec 12 evening: Redfin's Inner Sunset page marks it new (~6 hrs) with a 644 sq ft 1BR from $3,469+ base; Redfin base prices run below Zumper's, so ask for the all-in number.",
+      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special. Dec 12 evening: Redfin's Inner Sunset page marks it new (~6 hrs) with a 644 sq ft 1BR from $3,469+ base; Redfin base prices run below Zumper's, so ask for the all-in number. Dec 13: Zumper's Inner Sunset and Cole Valley pages show $4,059–$4,099, in-unit laundry.",
       "seen": "Zumper",
       "url": "https://www.rentable.co/san-francisco-ca/park-west",
       "status": "active"
@@ -4068,7 +4071,7 @@
       "updated": "2026-12-10",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
-      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan).",
+      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space.",
       "seen": "Zumper + Apartments.com",
       "url": "https://www.zumper.com/apartment-buildings/p208890/150-van-ness-civic-center-san-francisco-ca",
       "status": "active"
