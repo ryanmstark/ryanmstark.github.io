@@ -1,0 +1,383 @@
+{
+ "id": "2026-12-12-midday",
+ "date": "2026-12-12",
+ "slot": "midday",
+ "generated_at": "2026-12-13T05:20:43.783279+00:00",
+ "label": "Sat Dec 12 · 11:30 AM",
+ "categories": {
+  "social": [],
+  "blogs": [],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://satnews.com/2026/12/12/kepler-communications-and-ses-complete-multi-orbit-multi-vendor-laser-link-demonstration/",
+    "title": "Kepler Communications and SES Complete Multi-Orbit, Multi-Vendor Laser Link Demonstration",
+    "source": "SatNews",
+    "published": "2026-12-13T00:52:48+00:00",
+    "topics": [
+     "Optical ISL",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Kepler and SES demonstrated on‑orbit laser links between different orbital regimes using separate vendors.",
+    "repeat": false,
+    "score": 4.2469,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/12/gsma-sees-direct-to-device-spectrum-compromise-ahead-of-wrc-27-following-bogota-talks/",
+    "title": "GSMA Sees Direct-to-Device Spectrum Compromise Ahead of WRC-27 Following Bogotá Talks",
+    "source": "SatNews",
+    "published": "2026-12-13T00:45:46+00:00",
+    "topics": [
+     "Direct-to-device"
+    ],
+    "rumor": false,
+    "why": "GSMA reports a potential regulatory pathway to resolve the direct‑to‑device satellite spectrum impasse.",
+    "repeat": false,
+    "score": 3.356,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/11/amazon-leo-contracts-relativity-space-for-up-to-70-terran-r-launches/",
+    "title": "Amazon Leo Contracts Relativity Space for Up to 70 Terran R Launches",
+    "source": "SatNews",
+    "published": "2026-12-11T17:30:04+00:00",
+    "eng_label": "covered by 2 outlets",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Amazon Leo signed a contract with Relativity Space for up to 70 Terran R launches.",
+    "repeat": false,
+    "score": 2.0459,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+    "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+    "source": "Tom's Hardware",
+    "published": "2026-12-12T11:05:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "Filings"
+    ],
+    "rumor": true,
+    "why": "Reports claim TSMC and Elon Musk's TeraFab are actively recruiting Samsung Texas chip engineers.",
+    "repeat": false,
+    "score": 3.4374,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/11/viasat-boosts-asian-airlines-ifc-capabilities/",
+    "title": "Viasat Boosts Asian Airline’s IFC Capabilities",
+    "source": "Via Satellite",
+    "published": "2026-12-11T16:30:58+00:00",
+    "topics": [
+     "Satcom operators",
+     "Carriers"
+    ],
+    "rumor": false,
+    "why": "Viasat announced upgraded in‑flight connectivity capabilities for Asian airline STARLUX.",
+    "repeat": false,
+    "score": 2.1979,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
+    "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+    "source": "Tom's Hardware",
+    "published": "2026-12-12T21:05:00+00:00",
+    "topics": [
+     "Robotics / drones"
+    ],
+    "rumor": false,
+    "why": "FAA data shows drone noise complaints have tripled as delivery drones proliferate.",
+    "repeat": false,
+    "score": 1.6695,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/technology/2026/12/11/meridian-space-and-ses-partner-to-target-sovereign-space-market/",
+    "title": "Meridian Space and SES Partner to Target Sovereign Space Market",
+    "source": "Via Satellite",
+    "published": "2026-12-11T16:33:27+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Meridian Space and SES formed a partnership targeting the sovereign‑space market.",
+    "repeat": false,
+    "score": 1.6202,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46540-atek-midas-rf-cascade-calculator",
+    "title": "ATEK MIDAS RF Cascade Calculator",
+    "source": "Microwave Journal",
+    "published": "2026-12-11T20:42:46+00:00",
+    "rumor": false,
+    "why": "ATEK released a new RF cascade calculator tool for microwave system design.",
+    "repeat": false,
+    "score": 0.6056,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46538-pickering-interfaces-expands-lxi-switching-range-with-25-kv-modules",
+    "title": "Pickering Interfaces Expands LXI Switching Range with 2.5 kV Modules",
+    "source": "Microwave Journal",
+    "published": "2026-12-11T16:45:28+00:00",
+    "rumor": false,
+    "why": "Pickering Interfaces introduced LXI switching modules rated up to 2.5 kV.",
+    "repeat": false,
+    "score": 0.5799,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46537-werbel-microwave-offers-5-to-500-mhz-2-way-power-dividers-with-sma-n-and-bnc-connector-options",
+    "title": "Werbel Microwave Offers 5 to 500 MHz 2-Way Power Dividers with SMA, N and BNC Connector Options",
+    "source": "Microwave Journal",
+    "published": "2026-12-11T16:05:19+00:00",
+    "rumor": false,
+    "why": "Werbel Microwave announced broadband 2‑way power dividers covering 5 MHz–500 MHz.",
+    "repeat": false,
+    "score": 0.5758,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
+    "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
+    "source": "Payload",
+    "published": "2026-12-11T13:27:41+00:00",
+    "topics": [
+     "Defense space"
+    ],
+    "rumor": false,
+    "why": "Space Force officials outlined war‑planning priorities amid ongoing budget negotiations.",
+    "repeat": false,
+    "score": 1.5689,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+    "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+    "source": "Breaking Defense",
+    "published": "2026-12-11T19:58:00+00:00",
+    "topics": [
+     "Robotics / drones"
+    ],
+    "rumor": false,
+    "why": "The Army awarded Carnegie Robotics a $606 M contract for autonomous logistics vehicles.",
+    "repeat": false,
+    "score": 1.3813,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [
+   {
+    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+    "source": "Hacker News",
+    "published": "2026-12-13T01:03:29+00:00",
+    "eng_label": "48 points · 8 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50871717",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": false,
+    "why": "Graphene transistor pilot line reports 99.86% wafer yield, indicating near‑production viability.",
+    "repeat": false,
+    "score": 2.3649,
+    "rank_norm": 1.0,
+    "category": "forums"
+   },
+   {
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "source": "Hacker News",
+    "published": "2026-12-12T17:42:47+00:00",
+    "eng_label": "306 points · 91 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50867581",
+    "topics": [
+     "Apple / Qualcomm modems"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 3.6239,
+    "rank_norm": 0.667,
+    "category": "forums"
+   },
+   {
+    "url": "https://subjective.work/blog/saenguine/en.html",
+    "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
+    "source": "Lobsters",
+    "published": "2026-12-12T17:29:40.418000-06:00",
+    "eng_label": "3 points · 0 comments",
+    "discussion": "https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on",
+    "topics": [
+     "Apple / Qualcomm modems"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 1.6955,
+    "rank_norm": 0.333,
+    "category": "forums"
+   }
+  ],
+  "youtube": [
+   {
+    "url": "https://www.youtube.com/watch?v=TwZoHKItTq8",
+    "title": "Insanely Cold, Insanely Bright: X-Ray Free Electron Laser",
+    "source": "Scott Manley",
+    "published": "2026-12-03T18:38:52+00:00",
+    "eng_label": "168,406 views · 3,123 likes",
+    "topics": [
+     "Teardowns",
+     "Satcom operators",
+     "Launch"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.0336,
+    "rank_norm": 1.0,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gGIgqcPabI0",
+    "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1",
+    "source": "EEVblog",
+    "published": "2026-12-09T12:44:07+00:00",
+    "eng_label": "47,823 views · 855 likes",
+    "topics": [
+     "Teardowns",
+     "Power electronics"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 1.7707,
+    "rank_norm": 0.5,
+    "category": "youtube"
+   }
+  ]
+ },
+ "notes": {
+  "reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."
+ },
+ "log": [
+  "Generating 2026-12-12-midday at 2026-12-12 21:20 PST",
+  "Fetching sources…",
+  "  ✓ SpaceNews: 1",
+  "  ✓ Breaking Defense: 9",
+  "  ✓ Payload: 3",
+  "  ✓ Via Satellite: 3",
+  "  ✓ Ars Technica: 16",
+  "  ✓ SatNews: 7",
+  "  ✓ EE Times: 7",
+  "  ✓ Optics & Photonics News: 0",
+  "  ✓ Microwave Journal: 5",
+  "  ✓ IEEE Spectrum: 2",
+  "  ✓ MacRumors: 15",
+  "  ✓ CnEVPost: 7",
+  "  ✓ Light Reading: 8",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ NASASpaceflight: 1",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ The Register: 18",
+  "  ✓ Hackaday: 7",
+  "  ✓ Tom's Hardware: 31",
+  "  ✓ Shtetl-Optimized: 0",
+  "  ✓ TeleGeography Blog: 0",
+  "  ✓ Bluesky djsnm.bsky.social: 0",
+  "  ✓ TeleGeography Explains the Internet (podcast): 0",
+  "  ✓ Lobsters: 25",
+  "  ✓ SatNOGS / Libre Space: 5",
+  "  ✓ Bluesky planet4589.bsky.social: 2",
+  "  ✓ EEVblog Forum: 5",
+  "  ✓ Bluesky cjhandmer.bsky.social: 0",
+  "  ✓ Bluesky chenryspace.bsky.social: 1",
+  "  ✓ Bluesky sciguyspace.bsky.social: 0",
+  "  ✓ Bluesky jfoust.bsky.social: 0",
+  "  ✓ Hacker News: 109 stories >15 pts",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ Bluesky righto.com: 0",
+  "  ✓ YouTube @Asianometry: 3",
+  "  ✓ YouTube @TheSignalPath: 1",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ YouTube @scottmanley: 4",
+  "  ✓ Bluesky jeffgeerling.com: 2",
+  "  ✓ YouTube @NASASpaceflight: 9",
+  "  ✓ YouTube @w2aew: 2",
+  "  ✓ YouTube @EEVblog: 2",
+  "  ✓ YouTube @HighYield: 0",
+  "  ✓ YouTube @kenkeiter: 0",
+  "  ✓ YouTube @mkbhd: 1",
+  "  ✓ YouTube @CuriousMarc: 1",
+  "  ✓ YouTube @TechTechPotato: 1",
+  "  ✓ SemiAnalysis: 2",
+  "  ✓ YouTube @BranchEducation: 1",
+  "  ✓ 3G4G Blog: 1",
+  "  ✓ Ken Shirriff: 1",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 3",
+  "  Groq (social): 0 picks from 3",
+  "social: 3 candidates → 0 picks",
+  "  Groq (blogs): 0 picks from 4",
+  "blogs: 4 candidates → 0 picks",
+  "reddit: 0 candidates → 0 picks",
+  "  Groq (news): 12 picks from 29",
+  "news: 29 candidates → 12 picks",
+  "  Groq (forums): 1 picks from 6",
+  "forums: 6 candidates → 3 picks",
+  "  Groq (youtube): 0 picks from 11",
+  "youtube: 11 candidates → 2 picks"
+ ]
+}
