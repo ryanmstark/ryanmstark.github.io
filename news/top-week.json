@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-13T05:20:43.783279+00:00",
- "since": "2026-12-06",
+ "generated_at": "2026-12-14T04:32:23.363838+00:00",
+ "since": "2026-12-07",
  "items": [
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4l6byxbqk23",
+   "title": "The mysterious ROSE satellite launched on Dec 4 is now on Space-Track with the name AMZLFG. So sounds like an Amazon sat that's not part of Amazon Leo..",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-13T19:37:57.603000+00:00",
+   "eng_label": "43 likes · 6 reposts · 7 replies",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": true,
+   "why": "Identifies the mysterious ROSE launch as Amazon's AMZLFG satellite, linking it to the Leo program.",
+   "repeat": false,
+   "score": 4.5688,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.3807333333333334,
+   "appearances": 1,
+   "first_run": "2026-12-13-midday"
+  },
   {
    "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
    "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
@@ -60,6 +79,25 @@
    "first_run": "2026-12-10-midday"
   },
   {
+   "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+   "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
+   "source": "Hackaday",
+   "published": "2026-12-13T15:00:17+00:00",
+   "topics": [
+    "GNSS / jamming",
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Demonstrates a practical RTL‑SDR method for time‑delay‑of‑arrival direction finding using GPS timing.",
+   "repeat": false,
+   "score": 3.3767,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.2813916666666667,
+   "appearances": 1,
+   "first_run": "2026-12-13-midday"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
    "title": "What We Know About China's Secret Satellite Weapon Test",
    "source": "Scott Manley",
@@ -77,6 +115,24 @@
    "week_score": 1.2084583333333334,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
+   "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+   "source": "SatNews",
+   "published": "2026-12-13T22:00:00+00:00",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "EU Commission booked 22 Ariane 6 launches to deploy the multi‑orbit IRIS² secure communications constellation.",
+   "repeat": false,
+   "score": 2.3992,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.1999333333333333,
+   "appearances": 1,
+   "first_run": "2026-12-13-midday"
   },
   {
    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
@@ -252,23 +308,59 @@
    "first_run": "2026-12-12-midday"
   },
   {
-   "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-   "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-   "source": "Ars Technica",
-   "published": "2026-12-11T13:34:23+00:00",
+   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "source": "Hacker News",
+   "published": "2026-12-13T04:34:55+00:00",
+   "eng_label": "190 points · 23 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50872883",
    "topics": [
-    "Satcom operators",
+    "RF / HW security"
+   ],
+   "rumor": false,
+   "why": "Demonstrates a new EM fault injection method to extract firmware from smart‑home devices.",
+   "repeat": false,
+   "score": 1.7914,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1492833333333334,
+   "appearances": 1,
+   "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gLWCeRRRf2I",
+   "title": "NASA Is Speed Running Their Nuclear Powered Space Mission",
+   "source": "Scott Manley",
+   "published": "2026-12-10T18:07:45+00:00",
+   "eng_label": "285,650 views · 7,293 likes",
+   "rumor": false,
+   "why": "NASA provides new details on its nuclear thermal propulsion system development and test plans.",
+   "repeat": false,
+   "score": 1.0442,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.0870166666666667,
+   "appearances": 1,
+   "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4CcgHzvZv0k",
+   "title": "First Starship Super Heavy Booster Moves to Florida GigaBay",
+   "source": "NASASpaceflight",
+   "published": "2026-12-13T15:23:19+00:00",
+   "eng_label": "149,662 views · 2,829 likes",
+   "topics": [
     "Launch"
    ],
    "rumor": false,
-   "why": "Starlink plans to retire Falcon 9 use, shifting payloads to SpaceX's Super Heavy launch vehicle.",
+   "why": "SpaceX moves a Super Heavy booster to Florida, showing infrastructure progress for Starship launches.",
    "repeat": false,
-   "score": 2.2047,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.085475825,
+   "score": 3.5659,
+   "rank_norm": 0.833,
+   "category": "youtube",
+   "week_score": 1.0805328916666668,
    "appearances": 1,
-   "first_run": "2026-12-11-midday"
+   "first_run": "2026-12-13-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
@@ -328,6 +420,25 @@
    "first_run": "2026-12-11-midday"
   },
   {
+   "url": "https://www.youtube.com/watch?v=kRz14Y0_JNc",
+   "title": "TSP #350 - CRYSOUND CRY8124 Advanced Acoustic & Thermal Camera Teardown, Review & Experiments",
+   "source": "The Signal Path",
+   "published": "2026-12-04T04:41:57+00:00",
+   "eng_label": "42,157 views · 704 likes",
+   "topics": [
+    "Teardowns"
+   ],
+   "rumor": true,
+   "why": "The Signal Path teardown reveals the architecture of the CRYSOUND CRY8124 acoustic‑thermal imaging camera.",
+   "repeat": false,
+   "score": 1.283,
+   "rank_norm": 0.667,
+   "category": "youtube",
+   "week_score": 0.7383134166666667,
+   "appearances": 1,
+   "first_run": "2026-12-13-midday"
+  },
+  {
    "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p",
    "title": "At a town hall during #AGU26, Voyager project manager Suzanne Dodd confirms they have regained \"frame sync\" and telemetry from Voyager 1. They solved the issue by doing the equival",
    "source": "Jeff Foust (Bluesky)",
@@ -344,129 +455,23 @@
    "first_run": "2026-12-10-midday"
   },
   {
-   "url": "https://blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html",
-   "title": "The Evolution of High Power UE (HPUE) from LTE to 5G-Advanced",
-   "source": "3G4G Blog",
-   "published": "2026-12-08T07:35:00+00:00",
-   "topics": [
-    "3GPP"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.8128,
-   "rank_norm": 0.5,
-   "category": "blogs",
-   "week_score": 0.6172,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gBIsbm_9sQ4",
-   "title": "#422: Can you use a VNA-based TDR to measure Cat5, Cat6, etc. Ethernet cables? Yes, you can...",
-   "source": "w2aew",
-   "published": "2026-12-11T02:37:38+00:00",
-   "eng_label": "1,921 views · 151 likes",
-   "topics": [
-    "Test & measurement"
-   ],
-   "rumor": false,
-   "why": "Demonstrates VNA‑based TDR measurements on Ethernet cables, showing practical RF test techniques.",
-   "repeat": false,
-   "score": 2.6085,
-   "rank_norm": 0.5,
-   "category": "youtube",
-   "week_score": 0.6086875,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gGIgqcPabI0",
-   "title": "EEVblog 1789 - Sharp X68000 Restoration - Part 1",
-   "source": "EEVblog",
-   "published": "2026-12-09T12:44:07+00:00",
-   "eng_label": "47,823 views · 855 likes",
-   "topics": [
-    "Teardowns",
-    "Power electronics"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 1.7707,
-   "rank_norm": 0.5,
-   "category": "youtube",
-   "week_score": 0.5737791666666666,
-   "appearances": 1,
-   "first_run": "2026-12-12-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpsbmmzk2c",
-   "title": "LAUNCH at 2327 UTC Dec 9 of six Yaogan-56 sigint sats on a Chang Zheng 4B from Jiuquan to 512 x 522 km x 45 deg orbit LAUNCH at 0311 UTC Dec 11 of Gao Fen 7-02 on a Chang Zheng 4B",
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4kxblikcs2f",
+   "title": "NOAA's Suomi-NPP weather satellite was launched in 2011 Oct; on Dec 1 at 1630 UTC it began a series of orbit lowering burns for retirerment and disposal. Reentry was scheduled on",
    "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-11T15:35:18.742000+00:00",
-   "eng_label": "12 likes · 2 reposts · 0 replies",
-   "rumor": false,
-   "why": "Launch of six Yaogan‑56 SIGINT satellites into a 512 × 522 km, 45° orbit.",
-   "repeat": false,
-   "score": 0.767,
-   "rank_norm": 0.5,
-   "category": "social",
-   "week_score": 0.5319583333333333,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
-  },
-  {
-   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-   "title": "What insurance claims say about Waymo safety",
-   "source": "Hacker News",
-   "published": "2026-12-11T18:51:46+00:00",
-   "eng_label": "199 points · 194 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50857341",
+   "published": "2026-12-13T17:32:27.295000+00:00",
+   "eng_label": "24 likes · 4 reposts · 3 replies",
    "topics": [
     "Constellation health"
    ],
    "rumor": false,
+   "why": "Reports the start of orbit‑lowering burns for NOAA's Suomi‑NPP satellite and its planned re‑entry schedule.",
    "repeat": false,
-   "score": 3.4046,
-   "rank_norm": 0.333,
-   "category": "forums",
-   "week_score": 0.42747765,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4bnlopsas25",
-   "title": "Mio and MPO (BepiColombo Mercury Planetary Orbiter) separated at 2247 UTC Dec 9; they are in a 590 x 11636 km x 90.1 deg orbit around Mercury",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-10T00:45:11.159000+00:00",
-   "eng_label": "58 likes · 12 reposts · 2 replies",
-   "rumor": false,
-   "why": "BepiColombo’s Mio and MPO modules separated, entering a 590 × 11 636 km, 90.1° orbit around Mercury.",
-   "repeat": false,
-   "score": 1.3153,
-   "rank_norm": 0.333,
+   "score": 3.4171,
+   "rank_norm": 0.5,
    "category": "social",
-   "week_score": 0.369499575,
+   "week_score": 0.6423791666666667,
    "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=b-CG0c5_gzE",
-   "title": "#421: How to use the TDR on a SV4401A VNA (Vector Network Analyzer)",
-   "source": "w2aew",
-   "published": "2026-12-04T03:28:50+00:00",
-   "eng_label": "19,199 views · 498 likes",
-   "topics": [
-    "Test & measurement"
-   ],
-   "rumor": false,
-   "why": "Shows how to use the TDR function on a SV4401A VNA, covering calibration and measurement steps.",
-   "repeat": false,
-   "score": 0.9791,
-   "rank_norm": 0.25,
-   "category": "youtube",
-   "week_score": 0.2703979166666667,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
+   "first_run": "2026-12-13-midday"
   }
  ]
 }
