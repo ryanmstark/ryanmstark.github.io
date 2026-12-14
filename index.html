@@ -3,215 +3,179 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0E1116">
   <title>Sandbox Apps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
   <style>
+    :root {
+      --bg: #0E1116;
+      --surface: #171B22;
+      --border: #242A35;
+      --text: #E8EAEE;
+      --muted: #9AA3B2;
+      --accent: #F2A65A;
+      --display: 'Space Grotesk', Arial, sans-serif;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
-      font-family: monospace;
-      background: #f8f8f8;
-      color: #000;
-      padding: 28px 20px 48px;
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
       min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
     }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; display: flex; flex-direction: column; gap: 14px; }
+    a { color: inherit; text-decoration: none; }
 
-    h1 { font-size: 1.4rem; margin-bottom: 28px; }
+    header { padding: 0 4px 6px; }
+    .date { font-size: 13px; color: var(--muted); margin-bottom: 4px; min-height: 18px; }
+    h1 { font-family: var(--display); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
 
-    .section-label {
-      font-size: 0.75rem;
-      font-weight: bold;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: #777;
-      margin-bottom: 12px;
-    }
-
-    .section { margin-bottom: 36px; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 16px;
-    }
-
-    .app-card {
-      border: 1px solid #ccc;
-      border-top: 4px solid var(--game-color);
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      color: #000;
-      background: #fff;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
-    }
-    .app-card:hover .card-link {
-      background: var(--game-color);
-      color: #fff;
-      border-top-color: var(--game-color);
-    }
-
-    .art {
-      height: 130px;
+    .tile {
+      border-radius: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 18px;
+      position: relative;
       overflow: hidden;
+      transition: transform 0.15s ease, border-color 0.15s ease;
     }
-    .art svg { width: 100%; height: 100%; display: block; }
+    .tile:hover { transform: translateY(-2px); border-color: #3A4252; }
+    .tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .tile h2 { font-family: var(--display); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+    .tile p { font-size: 13px; line-height: 1.4; color: var(--muted); }
 
-    .card-info { padding: 12px 14px 10px; flex: 1; }
-    .card-info h2 { font-size: 1rem; margin-bottom: 5px; }
-    .card-info p  { font-size: 0.8rem; line-height: 1.45; color: #555; }
-
-    .card-link {
-      padding: 9px 14px;
-      font-size: 0.85rem;
-      border-top: 1px solid #ddd;
-      color: #333;
+    /* Radar: hero tile */
+    .hero {
+      min-height: 200px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: #14213D; border-color: #23345A;
     }
+    .hero h2 { font-size: 24px; margin-bottom: 6px; }
+    .hero p { color: #C5CEDD; font-size: 14px; max-width: 240px; position: relative; }
+    .hero .rings { position: absolute; right: -80px; bottom: -120px; width: 220px; height: 220px; }
+    .badge {
+      align-self: flex-start; padding: 5px 10px; border-radius: 999px;
+      background: rgba(242,166,90,0.16); color: var(--accent);
+      font-size: 12px; font-weight: 600;
+    }
+
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .square { min-height: 172px; display: flex; flex-direction: column; justify-content: space-between; }
+    .icon {
+      width: 40px; height: 40px; border-radius: 12px; background: #232A36;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .stock { background: #15402B; border-color: #1F5A3D; }
+    .stock p { color: #B9DCC7; }
+
+    .row { display: flex; align-items: center; gap: 16px; }
+    .row .grow { flex: 1; min-width: 0; }
+    .row .big-icon {
+      width: 56px; height: 56px; flex-shrink: 0; border-radius: 16px; background: #7A3B14;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .label {
+      margin: 14px 4px 0; font-size: 12px; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    }
+
+    .games { display: flex; flex-direction: column; gap: 16px; }
+    .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .chip {
+      height: 64px; border-radius: 14px; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+    }
+    .chip-names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: -8px; font-size: 11px; color: var(--muted); text-align: center; }
   </style>
 </head>
 <body>
-  <h1>Sandbox Apps</h1>
+  <main>
+    <header>
+      <p class="date" id="today"></p>
+      <h1>Sandbox Apps</h1>
+    </header>
 
-  <div class="section">
-    <div class="section-label">Reports</div>
-    <div class="grid">
+    <!-- EE & Satcom Radar -->
+    <a class="tile hero" href="/news/">
+      <svg class="rings" viewBox="0 0 220 220" aria-hidden="true">
+        <g fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5">
+          <circle cx="110" cy="110" r="40"/><circle cx="110" cy="110" r="75"/><circle cx="110" cy="110" r="108"/>
+        </g>
+        <line x1="110" y1="110" x2="190" y2="40" stroke="#F2A65A" stroke-width="2.5"/>
+        <circle cx="168" cy="62" r="5" fill="#F2A65A"/>
+      </svg>
+      <span class="badge">Updates 6:30 &amp; 11:30 AM PT</span>
+      <div>
+        <h2>EE &amp; Satcom Radar</h2>
+        <p>Satcom, RF, chips and photonics from X, blogs, Reddit, news and YouTube.</p>
+      </div>
+    </a>
 
-      <!-- Flashcards: slate blue -->
-      <a class="app-card" href="/flashcards/" style="--game-color:#37474f">
-        <div class="art">
-          <svg viewBox="0 0 300 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="300" height="130" fill="#37474f"/>
-            <rect x="52" y="22" width="196" height="86" rx="4" fill="rgba(255,255,255,0.08)" stroke="#fff" stroke-width="1.5" opacity="0.5"/>
-            <rect x="62" y="32" width="176" height="66" rx="3" fill="rgba(255,255,255,0.08)" stroke="#fff" stroke-width="1.5" opacity="0.4"/>
-            <rect x="72" y="42" width="156" height="46" rx="2" fill="rgba(255,255,255,0.12)" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
-            <line x1="92"  y1="60" x2="208" y2="60" stroke="#fff" stroke-width="1.5" opacity="0.5"/>
-            <line x1="92"  y1="72" x2="188" y2="72" stroke="#fff" stroke-width="1.5" opacity="0.35"/>
-          </svg>
+    <div class="pair">
+      <!-- Flashcards -->
+      <a class="tile square" href="/flashcards/">
+        <div class="icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#C3CCD8" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="15" height="12" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v10"/></svg>
         </div>
-        <div class="card-info">
-          <h2>Daily Flashcards</h2>
-          <p>5 cards across EE, news, history, and AI. New deck every morning.</p>
+        <div>
+          <h2>Flashcards</h2>
+          <p>5 new cards every morning</p>
         </div>
-        <div class="card-link">Open →</div>
       </a>
 
-      <!-- EE & Satcom Radar: navy + orange -->
-      <a class="app-card" href="/news/" style="--game-color:#14213d">
-        <div class="art">
-          <svg viewBox="0 0 300 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="300" height="130" fill="#14213d"/>
-            <g fill="none" stroke="#fff" stroke-width="1.5" opacity="0.35">
-              <path d="M150,118 m-30,0 a30,30 0 0,1 60,0"/>
-              <path d="M150,118 m-60,0 a60,60 0 0,1 120,0"/>
-              <path d="M150,118 m-90,0 a90,90 0 0,1 180,0"/>
-            </g>
-            <line x1="150" y1="118" x2="220" y2="48" stroke="#e07a1f" stroke-width="2.5" opacity="0.9"/>
-            <g fill="#e07a1f">
-              <circle cx="205" cy="70" r="4"/>
-              <circle cx="104" cy="64" r="3" opacity="0.6"/>
-              <circle cx="182" cy="40" r="3" opacity="0.6"/>
-            </g>
-            <circle cx="150" cy="118" r="4" fill="#fff"/>
-          </svg>
-        </div>
-        <div class="card-info">
-          <h2>EE &amp; Satcom Radar</h2>
-          <p>Best of X, blogs, Reddit, news, forums and YouTube on satcom, RF, chips and photonics. Updated 6:30 and 11:30 AM PT.</p>
-        </div>
-        <div class="card-link">Open →</div>
-      </a>
-
-      <!-- Stock Report: financial green -->
-      <a class="app-card" href="/stock-report/" style="--game-color:#1a6640">
-        <div class="art">
-          <svg viewBox="0 0 300 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="300" height="130" fill="#1a6640"/>
-            <polyline points="20,100 60,80 100,90 140,55 180,65 220,30 260,40 290,20"
-              fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-            <polyline points="20,100 60,80 100,90 140,55 180,65 220,30 260,40 290,20"
-              fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-            <g fill="#fff" opacity="0.9">
-              <circle cx="140" cy="55" r="3.5"/>
-              <circle cx="220" cy="30" r="3.5"/>
-              <circle cx="290" cy="20" r="3.5"/>
-            </g>
-            <g font-family="monospace" font-size="11" fill="#fff" opacity="0.6" text-anchor="middle">
-              <text x="60"  y="122">Mon</text>
-              <text x="140" y="122">Wed</text>
-              <text x="220" y="122">Thu</text>
-            </g>
-          </svg>
-        </div>
-        <div class="card-info">
+      <!-- Stock Report -->
+      <a class="tile square stock" href="/stock-report/">
+        <svg width="100%" height="48" viewBox="0 0 140 48" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,40 20,30 40,34 60,18 80,24 100,8 120,12 140,4" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+        <div>
           <h2>Stock Report</h2>
-          <p>Daily AI-generated digest of watchlist performance, news, and earnings. Updated at 10 AM and 4 PM ET.</p>
+          <p>10 AM &amp; 4 PM ET</p>
         </div>
-        <div class="card-link">Open →</div>
       </a>
-
-      <!-- Apartment Summary: brick / Victorian red -->
-      <a class="app-card" href="/apartments/" style="--game-color:#7a3b14">
-        <div class="art">
-          <svg viewBox="0 0 300 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="300" height="130" fill="#7a3b14"/>
-            <g fill="rgba(255,255,255,0.08)" stroke="#fff" stroke-width="1.5" opacity="0.6">
-              <polygon points="40,50 70,24 100,50"/>
-              <rect x="44" y="50" width="52" height="66"/>
-              <polygon points="104,50 134,24 164,50"/>
-              <rect x="108" y="50" width="52" height="66"/>
-              <polygon points="168,50 198,24 228,50"/>
-              <rect x="172" y="50" width="52" height="66"/>
-            </g>
-            <g fill="#f4c430" opacity="0.55">
-              <rect x="54" y="60" width="12" height="16"/><rect x="74" y="60" width="12" height="16"/>
-              <rect x="118" y="60" width="12" height="16"/><rect x="138" y="60" width="12" height="16"/>
-              <rect x="182" y="60" width="12" height="16"/><rect x="202" y="60" width="12" height="16"/>
-            </g>
-            <g stroke="#fff" stroke-width="1.5" fill="none" opacity="0.5">
-              <rect x="240" y="84" width="44" height="32" rx="2"/>
-              <circle cx="262" cy="100" r="9"/>
-            </g>
-            <text x="258" y="105" font-family="monospace" font-size="14" fill="#fff" opacity="0.7">P</text>
-          </svg>
-        </div>
-        <div class="card-info">
-          <h2>Apartment Summary</h2>
-          <p>SF 1BR hunt: unique small-landlord finds ranked first, repeat-posting complexes grouped separately.</p>
-        </div>
-        <div class="card-link">Open →</div>
-      </a>
-
     </div>
-  </div>
 
-  <div class="section">
-    <div class="section-label">Games</div>
-    <div class="grid">
+    <!-- Apartment Summary -->
+    <a class="tile row" href="/apartments/">
+      <div class="big-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F4C430" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><rect x="10" y="14" width="4" height="6"/></svg>
+      </div>
+      <div class="grow">
+        <h2>Apartment Summary</h2>
+        <p>SF 1BR hunt, small landlords first</p>
+      </div>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
 
-      <!-- Game Scorekeepers: one tile for all scorekeeping apps -->
-      <a class="app-card" href="/games/" style="--game-color:#4a1878">
-        <div class="art">
-          <svg viewBox="0 0 300 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="0"   y="0" width="75" height="130" fill="#4a1878"/>
-            <rect x="75"  y="0" width="75" height="130" fill="#1565c0"/>
-            <rect x="150" y="0" width="75" height="130" fill="#0277bd"/>
-            <rect x="225" y="0" width="75" height="130" fill="#d84315"/>
-            <g text-anchor="middle" fill="#fff" opacity="0.6">
-              <text x="37"  y="78" font-size="40" font-family="Georgia,serif" fill="#f4c430">♛</text>
-              <text x="112" y="76" font-size="26" font-family="monospace">10</text>
-              <text x="187" y="76" font-size="26" font-family="monospace">-2</text>
-              <text x="262" y="76" font-size="26" font-family="monospace">7</text>
-            </g>
-          </svg>
-        </div>
-        <div class="card-info">
+    <p class="label">Games</p>
+
+    <!-- Game Scorekeepers -->
+    <a class="tile games" href="/games/">
+      <div class="row">
+        <div class="grow">
           <h2>Game Scorekeepers</h2>
-          <p>Score trackers for Five Crowns, Phase 10, Skyjo and Flip 7.</p>
+          <p>4 games</p>
         </div>
-        <div class="card-link">Open →</div>
-      </a>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+      </div>
+      <div class="chips" aria-hidden="true">
+        <div class="chip" style="background:#4A1878; color:#F4C430; font-family:Georgia,serif; font-size:26px; font-weight:400">♛</div>
+        <div class="chip" style="background:#1565C0">10</div>
+        <div class="chip" style="background:#0277BD">-2</div>
+        <div class="chip" style="background:#D84315">7</div>
+      </div>
+      <div class="chip-names">
+        <span>Five Crowns</span><span>Phase 10</span><span>Skyjo</span><span>Flip 7</span>
+      </div>
+    </a>
+  </main>
 
-    </div>
-  </div>
-
+  <script>
+    document.getElementById('today').textContent =
+      new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' });
+  </script>
 </body>
 </html>
