@@ -53,6 +53,18 @@
    "2026-12-11-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4kxblikcs2f": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4l6byxbqk23": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
  "community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736": {
   "first": "2026-12-11",
   "runs": [
@@ -75,6 +87,18 @@
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
+  ]
+ },
+ "github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
+ "hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
   ]
  },
  "lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches": {
@@ -245,6 +269,18 @@
    "2026-12-12-midday"
   ]
  },
+ "satnews.com/2026/12/13/amazon-leo-contracts-relativity-space-for-up-to-70-terran-r-launches": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
+ "satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
   "first": "2026-12-11",
   "runs": [
@@ -281,6 +317,12 @@
    "2026-12-11-midday"
   ]
  },
+ "tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps": {
   "first": "2026-12-12",
   "runs": [
@@ -293,16 +335,40 @@
    "2026-12-12-midday"
   ]
  },
+ "tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
   ]
  },
+ "youtube.com/watch?v=4CcgHzvZv0k": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
  "youtube.com/watch?v=MFZAQYwqqZo": {
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "youtube.com/watch?v=N6XxeM5maYs": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
+ "youtube.com/watch?v=QRvHsN0J4jY": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
   ]
  },
  "youtube.com/watch?v=TwZoHKItTq8": {
@@ -329,10 +395,28 @@
    "2026-12-12-midday"
   ]
  },
+ "youtube.com/watch?v=gLWCeRRRf2I": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
+ "youtube.com/watch?v=kRz14Y0_JNc": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
+  ]
+ },
  "youtube.com/watch?v=u8V1trxeehk": {
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "youtube.com/watch?v=xLMwPl33QMU": {
+  "first": "2026-12-13",
+  "runs": [
+   "2026-12-13-midday"
   ]
  }
 }
