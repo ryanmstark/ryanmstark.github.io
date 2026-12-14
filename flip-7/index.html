@@ -4,99 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flip 7</title>
+  <meta name="theme-color" content="#0E1116">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/games/scorekeeper.css">
   <style>
     :root {
-      --primary:       #d84315;
-      --primary-dark:  #bf360c;
-      --primary-light: #fff3e0;
+      --primary:      #D84315;
+      --primary-dark: #BF360C;
+      --tint:         #F2A27F;
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: monospace; background: #fff; color: #000; }
-
-    .page-header { background: var(--primary); padding: 12px 20px 16px; }
-    .back-link { display: block; color: rgba(255,255,255,0.7); font-size: 0.8rem; text-decoration: none; margin-bottom: 6px; }
-    .back-link:hover { color: #fff; }
-    .page-header h1 { color: #fff; font-size: 1.4rem; }
-
-    main { padding: 20px; max-width: 760px; margin: 0 auto; }
-
-    button {
-      border: 1px solid #000; background: #fff; color: #000;
-      padding: 4px 12px; cursor: pointer; font-family: monospace; font-size: 0.9rem; min-height: 36px;
-    }
-    button:hover:not(:disabled) { background: #000; color: #fff; }
-    button:disabled { opacity: 0.35; cursor: default; }
-    button.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
-    button.primary:hover:not(:disabled) { background: var(--primary-dark); border-color: var(--primary-dark); }
-
-    input[type="text"] {
-      border: 1px solid #000; padding: 4px 8px; font-family: monospace;
-      font-size: 0.9rem; width: 160px; height: 36px;
-    }
-    .entry-table input {
-      border: 1px solid #ccc; padding: 4px 6px; font-family: monospace;
-      font-size: 1rem; width: 72px; text-align: center;
-    }
-    select {
-      border: 1px solid #000; padding: 4px 6px; font-family: monospace;
-      font-size: 0.9rem; background: #fff; height: 36px;
-    }
-
-    .top-bar    { display: flex; gap: 8px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
-    .add-row    { display: flex; gap: 6px; align-items: center; margin-bottom: 10px; }
-    .player-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; min-height: 28px; }
-    .player-tag {
-      border: 1px solid var(--primary); background: var(--primary-light);
-      padding: 2px 8px; display: flex; align-items: center; gap: 6px; font-size: 0.9rem;
-    }
-    .rm-btn { border: none; background: none; cursor: pointer; font-size: 1rem; padding: 0 2px; line-height: 1; font-family: monospace; color: var(--primary); min-height: unset; }
-    .rm-btn:hover { background: var(--primary); color: #fff; }
-    .dealer-row { display: flex; gap: 8px; align-items: center; margin-bottom: 14px; font-size: 0.9rem; }
-    .hint { font-size: 0.85rem; margin-top: 8px; color: #555; }
-    .note {
-      font-size: 0.8rem; margin-bottom: 16px; padding: 8px 12px;
-      border-left: 3px solid var(--primary); background: var(--primary-light); color: #333;
-    }
-
-    /* Score entry */
-    .round-info {
-      font-size: 0.9rem; font-weight: bold; padding: 8px 12px; margin-bottom: 10px;
-      background: var(--primary-light); border-left: 3px solid var(--primary); color: var(--primary);
-    }
-    .entry-table { border-collapse: collapse; margin-bottom: 10px; }
-    .entry-table td { border: 1px solid #ccc; padding: 6px 10px; }
-    .entry-name { background: var(--primary-light); text-align: left; min-width: 100px; }
-    .submit-row { display: flex; justify-content: flex-end; margin-bottom: 20px; }
-
-    /* History table */
-    .table-wrapper { overflow-x: auto; }
-    table.score-history { border-collapse: collapse; min-width: 100%; }
-    table.score-history th, table.score-history td { border: 1px solid #ccc; padding: 6px 10px; text-align: center; white-space: nowrap; }
-    table.score-history thead th { background: var(--primary); color: #fff; border-color: var(--primary-dark); }
-    table.score-history .player-name { text-align: left; }
-    table.score-history .player-total { font-weight: bold; background: var(--primary-light); }
-    table.score-history tbody tr:nth-child(even) { background: #fafafa; }
-
-    .winner {
-      border: 2px solid var(--primary); background: var(--primary);
-      color: #fff; padding: 12px 16px; margin-bottom: 16px;
-      font-weight: bold; font-size: 1.05rem;
-    }
-
-    table.score-history td.editable-score { cursor: pointer; }
-    table.score-history td.editable-score:hover:not(:has(input)) { background: rgba(0,0,0,0.04); }
-    .score-edit-input { width: 54px; border: 1px solid #999; padding: 2px 4px; font-family: monospace; font-size: 0.85rem; text-align: center; background: #fff; }
-    .dealer-hist td { font-size: 0.8rem; color: #555; font-style: italic; }
-    .next-player-btn { border: 1px solid #ccc; background: #f0f0f0; color: #555; padding: 2px 8px; font-family: monospace; font-size: 0.9rem; min-height: 36px; margin-left: 4px; cursor: pointer; vertical-align: middle; }
-    .next-player-btn:hover { background: #000; color: #fff; border-color: #000; }
-
-    @media (max-width: 480px) { main { padding: 14px; } }
   </style>
 </head>
 <body>
   <header class="page-header">
-    <a href="/games/" class="back-link">← Games</a>
+    <a href="/games/" class="back-link">‹ Games</a>
     <h1>Flip 7</h1>
   </header>
 
