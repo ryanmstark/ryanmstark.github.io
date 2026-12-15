@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-14",
-  "search_at": "2026-12-15T01:47:15Z",
-  "checked_at": "2026-12-15T12:02:33Z",
+  "asof": "2026-12-15",
+  "search_at": "2026-12-15T13:56:26Z",
+  "checked_at": "2026-12-15T13:56:26Z",
   "unique": [
     {
       "id": "2120-24th-6",
@@ -4202,6 +4202,23 @@
       "status": "removed",
       "removed_at": "2026-11-24T23:05:00Z",
       "removed_reason": "Only 1BRs listed are 563 and 451 sq ft, under the 575 sq ft minimum (2026-11-24 check)"
+    },
+    {
+      "id": "1290-grove",
+      "name": "Brick + Timber building",
+      "addr": "1290 Grove St (at Broderick St)",
+      "area": "Alamo Square / NoPa · Grove between Divisadero & Broderick, 2 blocks from Alamo Square Park",
+      "lat": 37.7765,
+      "lng": -122.4393,
+      "approx": true,
+      "posted": null,
+      "updated": "2026-12-15",
+      "price": "$4,495 · #601 top-floor corner 1BR (sq ft not listed); #203 1BR seen at $3,295 but with no parking mentioned",
+      "parking": "One garage space included in rent for the first year (#601; fee after year one not stated)",
+      "notes": "Rent-controlled elevator building with an on-site manager. #601 is a top-floor corner unit with bay windows, remodeled kitchen with dishwasher, new in-unit washer/dryer, high ceilings; 12-month lease then month-to-month; pets OK. Listed by Brick + Timber (also behind 1395 Golden Gate and 520 Buchanan). Zumper says \"updated 5+ days ago\", so confirm it's still available, the parking cost after year one, and that the space fits the Mazda 3.",
+      "seen": "Zumper (2 units)",
+      "url": "https://www.zumper.com/apartments-for-rent/34400956/1-bedroom-alamo-square-san-francisco-ca",
+      "status": "active"
     }
   ]
 }
