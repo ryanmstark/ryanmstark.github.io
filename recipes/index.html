@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0E1116">
+  <title>Recipes</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0E1116; --line: #242A35; --hover: #1A1F27;
+      --text: #E8EAEE; --muted: #9AA3B2; --accent: #F2B27F;
+      --surface: #171B22; --display: 'Space Grotesk', Arial, sans-serif;
+    }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: Inter, -apple-system, Arial, sans-serif;
+      min-height: 100vh; padding: 32px 16px 56px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .back { margin-left: 4px; font-size: 13px; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--text); }
+    h1 { margin: 10px 0 18px 4px; font-family: var(--display); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .toc a {
+      padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 500;
+      background: #2A1A0F; color: var(--accent); text-decoration: none;
+    }
+    .toc a:hover { filter: brightness(1.35); }
+
+    .recipe {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 24px;
+      padding: 20px 18px; margin-bottom: 12px; scroll-margin-top: 16px;
+    }
+    .recipe h2 { font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 4px; }
+    .recipe h3 {
+      font-size: 12px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--muted); margin: 20px 0 8px;
+    }
+    .recipe h4 { font-size: 14px; font-weight: 600; margin: 14px 0 6px; color: var(--accent); }
+    .recipe ul, .recipe ol { padding-left: 22px; }
+    .recipe li { font-size: 15px; line-height: 1.55; margin-bottom: 4px; }
+    .recipe li::marker { color: var(--muted); }
+    .opt { color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/">← Sandbox Apps</a>
+  <h1>Recipes</h1>
+
+  <nav class="toc">
+    <a href="#burger-sauce">Burger Sauce</a>
+    <a href="#crispy-fries">Crispy Fries</a>
+    <a href="#cookies">Choc Chip Cookies</a>
+  </nav>
+
+  <!-- Guga's Burger Sauce -->
+  <section class="recipe" id="burger-sauce">
+    <h2>Guga’s Burger Sauce</h2>
+
+    <h3>Ingredients</h3>
+    <ul>
+      <li>4 tbsp mayonnaise</li>
+      <li>4 tbsp ketchup</li>
+      <li>1 tbsp yellow mustard</li>
+      <li>1 tbsp ponzu</li>
+      <li>½ tbsp hot sauce</li>
+      <li>1 tsp sweet relish <span class="opt">(optional)</span></li>
+    </ul>
+
+    <h3>Instructions</h3>
+    <ol>
+      <li>Combine all ingredients in a small bowl.</li>
+      <li>Whisk until smooth and evenly mixed.</li>
+      <li>Refrigerate for 20–30 minutes to let the flavors combine.</li>
+      <li>Serve on burgers.</li>
+    </ol>
+  </section>
+
+  <!-- Homemade Crispy Frozen French Fries -->
+  <section class="recipe" id="crispy-fries">
+    <h2>Homemade Crispy Frozen French Fries</h2>
+
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Russet potatoes (about 1 lb)</li>
+      <li>½ tsp baking soda</li>
+      <li>Avocado oil</li>
+      <li>1 tsp kosher salt</li>
+      <li>½ tsp garlic powder</li>
+      <li>½ tsp smoked paprika</li>
+      <li>¼ tsp MSG</li>
+      <li>¼ tsp black pepper</li>
+    </ul>
+
+    <h3>Instructions</h3>
+    <h4>1. Prepare the potatoes</h4>
+    <ol start="1">
+      <li>Peel <span class="opt">(optional)</span> and cut potatoes into evenly sized fries.</li>
+      <li>Bring a pot of water to a boil. Add ½ tsp baking soda per 2 quarts of water.</li>
+      <li>Add potatoes and boil for approximately 5–7 minutes, until the outsides are beginning to soften but the fries are still holding their shape.</li>
+    </ol>
+    <h4>2. Dry and season</h4>
+    <ol start="4">
+      <li>Drain carefully. Do not use an ice bath or rinse.</li>
+      <li>Let potatoes steam-dry for 5–10 minutes.</li>
+      <li>Gently toss or shake in the pot to rough up the outside surfaces.</li>
+      <li>Toss with avocado oil, salt, garlic powder, smoked paprika, MSG, and black pepper.</li>
+    </ol>
+    <h4>3. Freeze</h4>
+    <ol start="8">
+      <li>Spread fries in a single layer on a parchment-lined baking sheet.</li>
+      <li>Freeze until solid.</li>
+      <li>Transfer to a freezer bag for storage.</li>
+    </ol>
+    <h4>4. Air-fry</h4>
+    <ol start="11">
+      <li>Cook directly from frozen at 380°F for 8 minutes.</li>
+      <li>Shake the basket.</li>
+      <li>Increase temperature to 400°F and cook another 5–8 minutes, until golden and crispy.</li>
+    </ol>
+
+    <h3>Key techniques</h3>
+    <ul>
+      <li>Baking soda helps break down the exterior and create a rough, starchy surface.</li>
+      <li>Steam-drying prevents excess moisture.</li>
+      <li>Roughing up the edges creates more surface area for crisping.</li>
+      <li>Freeze individually before bagging to prevent sticking.</li>
+    </ul>
+  </section>
+
+  <!-- Chewy Chocolate Chip Cookies with Flaky Salt -->
+  <section class="recipe" id="cookies">
+    <h2>Chewy Chocolate Chip Cookies with Flaky Salt</h2>
+
+    <h3>Ingredients</h3>
+    <ul>
+      <li>½ cup (1 stick / 113g) salted butter, softened</li>
+      <li>1 cup + 2 tbsp all-purpose flour</li>
+      <li>6 tbsp granulated sugar</li>
+      <li>6 tbsp packed light brown sugar</li>
+      <li>1 large egg</li>
+      <li>½ tsp vanilla extract</li>
+      <li>½ tsp baking soda</li>
+      <li>¼ tsp salt</li>
+      <li>⅔ cup semi-sweet chocolate chips or chunks</li>
+      <li>Maldon flaky sea salt, for topping</li>
+    </ul>
+
+    <h3>Instructions</h3>
+    <h4>1. Make the dough</h4>
+    <ol start="1">
+      <li>Cream softened butter, granulated sugar, and brown sugar together for 2–3 minutes until fluffy.</li>
+      <li>Add egg and vanilla. Mix until combined.</li>
+      <li>In a separate bowl, whisk together flour, baking soda, and salt.</li>
+      <li>Gradually add dry ingredients to the wet ingredients. Mix just until combined. Do not overmix.</li>
+      <li>Fold in chocolate chips.</li>
+    </ol>
+    <h4>2. Chill</h4>
+    <ol start="6">
+      <li>Cover dough and refrigerate for 24 hours. This improves flavor and texture.</li>
+    </ol>
+    <h4>3. Bake</h4>
+    <ol start="7">
+      <li>Preheat oven to 350°F.</li>
+      <li>Line a baking sheet with parchment paper.</li>
+      <li>Portion dough into approximately 75–85g balls (roughly ¼ cup each). Keep them relatively tall rather than flattening them.</li>
+      <li>Bake for 12–15 minutes, until edges are golden but centers still look slightly underdone.</li>
+      <li>Immediately sprinkle with Maldon flaky sea salt.</li>
+      <li>Let cookies rest on the baking sheet for 5–10 minutes before transferring.</li>
+    </ol>
+
+    <h3>Target texture</h3>
+    <ul>
+      <li>Chewy middle, approximately 1 cm thick.</li>
+      <li>Slightly crisp edges.</li>
+      <li>Fluffier and less dense than the previous batch.</li>
+      <li>Moderate chocolate rather than chocolate-heavy.</li>
+      <li>Best served warm and fresh.</li>
+    </ul>
+
+    <h3>Important notes</h3>
+    <ul>
+      <li>Use light brown sugar, not dark brown sugar.</li>
+      <li>No cornstarch.</li>
+      <li>Keep the chocolate amount at ⅔ cup to avoid the overly chocolate-heavy earlier batches.</li>
+      <li>Don’t overbake; the centers will continue setting as the cookies cool.</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
