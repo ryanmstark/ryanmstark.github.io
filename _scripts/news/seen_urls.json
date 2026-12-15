@@ -5,6 +5,12 @@
    "2026-12-11-midday"
   ]
  },
+ "arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
  "blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html": {
   "first": "2026-12-10",
   "runs": [
@@ -15,6 +21,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
   ]
  },
  "breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project": {
@@ -65,6 +77,30 @@
    "2026-12-13-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4miiwors22f": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4n7vepd6c2q": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
  "community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736": {
   "first": "2026-12-11",
   "runs": [
@@ -101,6 +137,18 @@
    "2026-12-13-midday"
   ]
  },
+ "hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "lightreading.com/6g/fcc-takes-aim-at-7ghz-band-for-6g": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
  "lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches": {
   "first": "2026-12-11",
   "runs": [
@@ -111,6 +159,24 @@
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "microwavejournal.com/articles/46493-two-gan-power-amplifiers-bring-high-output-efficiency-and-wideband-coverage-to-compact-rf-designs": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "microwavejournal.com/articles/46494-conditioning-the-spectrum-an-integrated-8-ghz-rf-front-end-for-sdr-beamforming-and-advanced-sensing-systems": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "microwavejournal.com/articles/46495-rfhic-introduces-tri-band-gan-power-amplifier-for-multi-band-communications-platforms-through-rfmw": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
   ]
  },
  "microwavejournal.com/articles/46532-psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing": {
@@ -173,6 +239,12 @@
    "2026-12-12-midday"
   ]
  },
+ "payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
  "payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on": {
   "first": "2026-12-12",
   "runs": [
@@ -207,6 +279,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "satellitetoday.com/mobility/2026/12/14/ast-spacemobile-and-att-reach-new-data-handoff-milestone": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
   ]
  },
  "satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors": {
@@ -281,6 +359,18 @@
    "2026-12-13-midday"
   ]
  },
+ "satnews.com/2026/12/14/rocket-lab-seeks-expedited-fcc-approval-for-8-billion-iridium-deal-outlines-1000x-capacity-next-gen-fleet": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
+ "satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
   "first": "2026-12-11",
   "runs": [
@@ -323,6 +413,12 @@
    "2026-12-13-midday"
   ]
  },
+ "tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
+  ]
+ },
  "tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps": {
   "first": "2026-12-12",
   "runs": [
@@ -345,6 +441,12 @@
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
+  ]
+ },
+ "tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
   ]
  },
  "youtube.com/watch?v=4CcgHzvZv0k": {
@@ -405,6 +507,12 @@
   "first": "2026-12-13",
   "runs": [
    "2026-12-13-midday"
+  ]
+ },
+ "youtube.com/watch?v=mxsK54HBU48": {
+  "first": "2026-12-15",
+  "runs": [
+   "2026-12-15-am"
   ]
  },
  "youtube.com/watch?v=u8V1trxeehk": {
