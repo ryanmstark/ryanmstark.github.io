@@ -23,18 +23,28 @@
     .back:hover { color: var(--text); }
     h1 { margin: 10px 0 18px 4px; font-family: var(--display); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
 
-    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-    .toc a {
-      padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 500;
-      background: #2A1A0F; color: var(--accent); text-decoration: none;
-    }
-    .toc a:hover { filter: brightness(1.35); }
 
+    .label {
+      margin: 22px 4px 8px; font-size: 12px; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    }
     .recipe {
       background: var(--surface); border: 1px solid var(--line); border-radius: 24px;
-      padding: 20px 18px; margin-bottom: 12px; scroll-margin-top: 16px;
+      margin-bottom: 12px; scroll-margin-top: 16px; transition: border-color .15s;
     }
-    .recipe h2 { font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 4px; }
+    .recipe:hover, .recipe[open] { border-color: #3A4252; }
+    summary {
+      list-style: none; cursor: pointer; display: flex; align-items: center; gap: 16px;
+      padding: 18px; border-radius: 24px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .grow { flex: 1; min-width: 0; }
+    .recipe h2 { font-family: var(--display); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+    .sub { font-size: 13px; line-height: 1.4; color: var(--muted); }
+    .chev { flex-shrink: 0; transition: transform .2s; }
+    .recipe[open] .chev { transform: rotate(180deg); }
+    .body { padding: 0 18px 20px; border-top: 1px solid var(--line); }
     .recipe h3 {
       font-size: 12px; font-weight: 600; text-transform: uppercase;
       letter-spacing: 0.08em; color: var(--muted); margin: 20px 0 8px;
@@ -51,49 +61,23 @@
   <a class="back" href="/">← Sandbox Apps</a>
   <h1>Recipes</h1>
 
-  <nav class="toc">
-    <a href="#burger-sauce">Burger Sauce</a>
-    <a href="#crispy-fries">Crispy Fries</a>
-    <a href="#cookies">Choc Chip Cookies</a>
-  </nav>
-
-  <!-- Guga's Burger Sauce -->
-  <section class="recipe" id="burger-sauce">
-    <h2>Guga’s Burger Sauce</h2>
-
-    <h3>Ingredients</h3>
-    <ul>
-      <li>4 tbsp mayonnaise</li>
-      <li>4 tbsp ketchup</li>
-      <li>1 tbsp yellow mustard</li>
-      <li>1 tbsp ponzu</li>
-      <li>½ tbsp hot sauce</li>
-      <li>1 tsp sweet relish <span class="opt">(optional)</span></li>
-    </ul>
-
-    <h3>Instructions</h3>
-    <ol>
-      <li>Combine all ingredients in a small bowl.</li>
-      <li>Whisk until smooth and evenly mixed.</li>
-      <li>Refrigerate for 20–30 minutes to let the flavors combine.</li>
-      <li>Serve on burgers.</li>
-    </ol>
-  </section>
-
-  <!-- Homemade Crispy Frozen French Fries -->
-  <section class="recipe" id="crispy-fries">
-    <h2>Homemade Crispy Frozen French Fries</h2>
+  <p class="label">Sides</p>
+  <details class="recipe" id="crispy-fries">
+    <summary>
+      <div class="grow">
+        <h2>Homemade Crispy Frozen French Fries</h2>
+        <p class="sub">Parboil, freeze, air-fry from frozen</p>
+      </div>
+      <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+    </summary>
+    <div class="body">
 
     <h3>Ingredients</h3>
     <ul>
       <li>Russet potatoes (about 1 lb)</li>
-      <li>½ tsp baking soda</li>
+      <li>½ tsp baking soda <span class="opt">(per 2 quarts of parboil water)</span></li>
       <li>Avocado oil</li>
       <li>1 tsp kosher salt</li>
-      <li>½ tsp garlic powder</li>
-      <li>½ tsp smoked paprika</li>
-      <li>¼ tsp MSG</li>
-      <li>¼ tsp black pepper</li>
     </ul>
 
     <h3>Instructions</h3>
@@ -108,7 +92,7 @@
       <li>Drain carefully. Do not use an ice bath or rinse.</li>
       <li>Let potatoes steam-dry for 5–10 minutes.</li>
       <li>Gently toss or shake in the pot to rough up the outside surfaces.</li>
-      <li>Toss with avocado oil, salt, garlic powder, smoked paprika, MSG, and black pepper.</li>
+      <li>Toss with avocado oil and salt.</li>
     </ol>
     <h4>3. Freeze</h4>
     <ol start="8">
@@ -130,11 +114,50 @@
       <li>Roughing up the edges creates more surface area for crisping.</li>
       <li>Freeze individually before bagging to prevent sticking.</li>
     </ul>
-  </section>
+    </div>
+  </details>
 
-  <!-- Chewy Chocolate Chip Cookies with Flaky Salt -->
-  <section class="recipe" id="cookies">
-    <h2>Chewy Chocolate Chip Cookies with Flaky Salt</h2>
+  <p class="label">Sauces</p>
+  <details class="recipe" id="burger-sauce">
+    <summary>
+      <div class="grow">
+        <h2>Guga’s Burger Sauce</h2>
+        <p class="sub">Mayo, ketchup, mustard, ponzu · 30 min chill</p>
+      </div>
+      <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+    </summary>
+    <div class="body">
+
+    <h3>Ingredients</h3>
+    <ul>
+      <li>4 tbsp mayonnaise</li>
+      <li>4 tbsp ketchup</li>
+      <li>1 tbsp yellow mustard</li>
+      <li>1 tbsp ponzu</li>
+      <li>½ tbsp hot sauce</li>
+      <li>1 tsp sweet relish <span class="opt">(optional)</span></li>
+    </ul>
+
+    <h3>Instructions</h3>
+    <ol>
+      <li>Combine all ingredients in a small bowl.</li>
+      <li>Whisk until smooth and evenly mixed.</li>
+      <li>Refrigerate for 20–30 minutes to let the flavors combine.</li>
+      <li>Serve on burgers.</li>
+    </ol>
+    </div>
+  </details>
+
+  <p class="label">Desserts</p>
+  <details class="recipe" id="cookies">
+    <summary>
+      <div class="grow">
+        <h2>Chewy Chocolate Chip Cookies with Flaky Salt</h2>
+        <p class="sub">24-hour chill · Maldon flaky salt</p>
+      </div>
+      <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+    </summary>
+    <div class="body">
 
     <h3>Ingredients</h3>
     <ul>
@@ -189,8 +212,13 @@
       <li>Keep the chocolate amount at ⅔ cup to avoid the overly chocolate-heavy earlier batches.</li>
       <li>Don’t overbake; the centers will continue setting as the cookies cool.</li>
     </ul>
-  </section>
-
+    </div>
+  </details>
 </div>
+<script>
+  // Open a recipe when linked directly, e.g. /recipes/#cookies
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target && target.tagName === 'DETAILS') target.open = true;
+</script>
 </body>
 </html>
