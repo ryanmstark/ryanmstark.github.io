@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-14T04:32:23.363838+00:00",
- "since": "2026-12-07",
+ "generated_at": "2026-12-15T14:15:37.110496+00:00",
+ "since": "2026-12-09",
  "items": [
+  {
+   "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
+   "title": "Starship's Next Era Has Arrived | This Week in Spaceflight",
+   "source": "NASASpaceflight",
+   "published": "2026-12-15T02:04:09+00:00",
+   "eng_label": "76,676 views · 2,866 likes",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 4.7934,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.39945,
+   "appearances": 1,
+   "first_run": "2026-12-15-am"
+  },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4l6byxbqk23",
    "title": "The mysterious ROSE satellite launched on Dec 4 is now on Space-Track with the name AMZLFG. So sounds like an Amazon sat that's not part of Amazon Leo..",
@@ -79,6 +98,26 @@
    "first_run": "2026-12-10-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers/",
+   "title": "SpaceX Outlines Multi-Band Starlink Mobile Strategy to Compete with Major U.S. Wireless Carriers",
+   "source": "SatNews",
+   "published": "2026-12-14T15:31:22+00:00",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators",
+    "Carriers"
+   ],
+   "rumor": false,
+   "why": "SpaceX details its multi‑band Starlink Mobile plan and pending 800 MHz spectrum acquisition.",
+   "repeat": false,
+   "score": 3.616,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3013333333333335,
+   "appearances": 1,
+   "first_run": "2026-12-15-am"
+  },
+  {
    "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
    "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
    "source": "Hackaday",
@@ -98,6 +137,26 @@
    "first_run": "2026-12-13-midday"
   },
   {
+   "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
+   "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
+   "source": "Hackaday",
+   "published": "2026-12-15T00:00:32+00:00",
+   "topics": [
+    "Teardowns",
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Provides detailed setup for gigapixel die‑shot microscopy, enabling higher‑resolution IC reverse‑engineering.",
+   "repeat": false,
+   "score": 3.3564,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.2797,
+   "appearances": 1,
+   "first_run": "2026-12-15-am"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
    "title": "What We Know About China's Secret Satellite Weapon Test",
    "source": "Scott Manley",
@@ -115,6 +174,25 @@
    "week_score": 1.2084583333333334,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
+   "title": "AMZLFG is Amazon Leo For Government; the satellite, formerly called KGS-1 , will support NASA studies on replacing TDRS",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-13T21:30:44.675000+00:00",
+   "eng_label": "39 likes · 5 reposts · 4 replies",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Amazon's Leo Gov satellite (formerly KGS‑1) will be used in NASA studies to replace TDRS.",
+   "repeat": false,
+   "score": 2.4557,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.2046416666666666,
+   "appearances": 1,
+   "first_run": "2026-12-15-am"
   },
   {
    "url": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
@@ -270,24 +348,6 @@
    "first_run": "2026-12-11-midday"
   },
   {
-   "url": "https://satnews.com/2026/12/12/gsma-sees-direct-to-device-spectrum-compromise-ahead-of-wrc-27-following-bogota-talks/",
-   "title": "GSMA Sees Direct-to-Device Spectrum Compromise Ahead of WRC-27 Following Bogotá Talks",
-   "source": "SatNews",
-   "published": "2026-12-13T00:45:46+00:00",
-   "topics": [
-    "Direct-to-device"
-   ],
-   "rumor": false,
-   "why": "GSMA reports a potential regulatory pathway to resolve the direct‑to‑device satellite spectrum impasse.",
-   "repeat": false,
-   "score": 3.356,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.1734543333333334,
-   "appearances": 1,
-   "first_run": "2026-12-12-midday"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=TwZoHKItTq8",
    "title": "Insanely Cold, Insanely Bright: X-Ray Free Electron Laser",
    "source": "Scott Manley",
@@ -326,6 +386,25 @@
    "week_score": 1.1492833333333334,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
+   "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-13T08:09:48.802000+00:00",
+   "eng_label": "0 replies · 2 likes · 44 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Presents preliminary analysis of CubeSat resets correlated with geomagnetic storm events using SatNOGS data.",
+   "repeat": false,
+   "score": 1.7408,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1450666666666667,
+   "appearances": 1,
+   "first_run": "2026-12-15-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=gLWCeRRRf2I",
@@ -399,79 +478,6 @@
    "week_score": 0.8684284416666667,
    "appearances": 1,
    "first_run": "2026-12-12-midday"
-  },
-  {
-   "url": "https://community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736",
-   "title": "Not possible to open an observation link without a Satnogs User and password",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-09T10:32:11.038000+00:00",
-   "eng_label": "15 replies · 5 likes · 122 views",
-   "topics": [
-    "Ham / SDR"
-   ],
-   "rumor": false,
-   "why": "SatNOGS users cannot access observation links without proper credentials, highlighting access control issues.",
-   "repeat": false,
-   "score": 1.9666,
-   "rank_norm": 0.667,
-   "category": "forums",
-   "week_score": 0.7763101833333335,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=kRz14Y0_JNc",
-   "title": "TSP #350 - CRYSOUND CRY8124 Advanced Acoustic & Thermal Camera Teardown, Review & Experiments",
-   "source": "The Signal Path",
-   "published": "2026-12-04T04:41:57+00:00",
-   "eng_label": "42,157 views · 704 likes",
-   "topics": [
-    "Teardowns"
-   ],
-   "rumor": true,
-   "why": "The Signal Path teardown reveals the architecture of the CRYSOUND CRY8124 acoustic‑thermal imaging camera.",
-   "repeat": false,
-   "score": 1.283,
-   "rank_norm": 0.667,
-   "category": "youtube",
-   "week_score": 0.7383134166666667,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p",
-   "title": "At a town hall during #AGU26, Voyager project manager Suzanne Dodd confirms they have regained \"frame sync\" and telemetry from Voyager 1. They solved the issue by doing the equival",
-   "source": "Jeff Foust (Bluesky)",
-   "published": "2026-12-11T02:23:47.766000+00:00",
-   "eng_label": "17 likes · 4 reposts · 1 replies",
-   "rumor": false,
-   "why": "Voyager 1 team restored frame‑sync and telemetry after a deep‑space communications glitch.",
-   "repeat": false,
-   "score": 0.9341,
-   "rank_norm": 0.667,
-   "category": "social",
-   "week_score": 0.7189203916666667,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4kxblikcs2f",
-   "title": "NOAA's Suomi-NPP weather satellite was launched in 2011 Oct; on Dec 1 at 1630 UTC it began a series of orbit lowering burns for retirerment and disposal. Reentry was scheduled on",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-13T17:32:27.295000+00:00",
-   "eng_label": "24 likes · 4 reposts · 3 replies",
-   "topics": [
-    "Constellation health"
-   ],
-   "rumor": false,
-   "why": "Reports the start of orbit‑lowering burns for NOAA's Suomi‑NPP satellite and its planned re‑entry schedule.",
-   "repeat": false,
-   "score": 3.4171,
-   "rank_norm": 0.5,
-   "category": "social",
-   "week_score": 0.6423791666666667,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
   }
  ]
 }
