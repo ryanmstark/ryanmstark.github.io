@@ -1,4 +1,10 @@
 {
+ "00f.net/2026/12/09/post-quantum-jwt": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle": {
   "first": "2026-12-11",
   "runs": [
@@ -103,6 +109,24 @@
    "2026-12-15-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4rveljdic2o": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4rvh72w6c2o": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4swqrhnws2g": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
   "first": "2026-12-15",
   "runs": [
@@ -116,10 +140,22 @@
    "2026-12-11-midday"
   ]
  },
+ "eetimes.com/dutch-photonic-memory-startup-raises-pre-seed": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book": {
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
+  ]
+ },
+ "eetimes.com/tsmc-to-build-22-6b-fab-in-texas": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
   ]
  },
  "eetimes.com/why-materials-will-decide-the-next-chip-era": {
@@ -152,6 +188,12 @@
    "2026-12-15-am"
   ]
  },
+ "hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "home/newsroom/2026/december/new_computational_approach_captures_light_in_flight": {
   "first": "2026-12-15",
   "runs": [
@@ -175,6 +217,18 @@
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "lightreading.com/satellite/skylo-mobile-satellite-is-not-just-insurance-for-no-coverage": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
+ "lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
   ]
  },
  "microwavejournal.com/articles/46493-two-gan-power-amplifiers-bring-high-output-efficiency-and-wideband-coverage-to-compact-rf-designs": {
@@ -237,10 +291,22 @@
    "2026-12-15-midday"
   ]
  },
+ "microwavejournal.com/articles/46546-keysight-powers-tuv-nord-accredited-ng-ecall-test-environment-at-katech": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "microwavejournal.com/articles/46547-cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer": {
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-midday"
+  ]
+ },
+ "microwavejournal.com/articles/46549-imecs-rf-gan-on-silicon-hemts-demonstrate-record-power-density-for-6g-infrastructure-applications": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
   ]
  },
  "nasaspaceflight.com/2026/12/launch-preview-121426": {
@@ -315,6 +381,12 @@
    "2026-12-15-midday"
   ]
  },
+ "resources.telegeography.com/mergers-acquisitions-december-2026": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d": {
   "first": "2026-12-10",
   "runs": [
@@ -325,6 +397,24 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "satellitetoday.com/connectivity/2026/12/16/viasat-and-esa-launch-new-eleosys-initiative-for-european-d2d": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
+ "satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
+ "satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
   ]
  },
  "satellitetoday.com/mobility/2026/12/14/ast-spacemobile-and-att-reach-new-data-handoff-milestone": {
@@ -430,6 +520,12 @@
    "2026-12-15-midday"
   ]
  },
+ "satnews.com/2026/12/16/skylo-launches-full-commercial-direct-to-device-telecommunications-stack-for-carriers-and-satellite-operators": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
   "first": "2026-12-11",
   "runs": [
@@ -466,6 +562,12 @@
    "2026-12-11-midday"
   ]
  },
+ "theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": {
   "first": "2026-12-13",
   "runs": [
@@ -497,6 +599,12 @@
    "2026-12-13-midday"
   ]
  },
+ "tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
   "first": "2026-12-11",
   "runs": [
@@ -508,6 +616,12 @@
   "runs": [
    "2026-12-15-am",
    "2026-12-15-midday"
+  ]
+ },
+ "youtube.com/watch?v=-n7rNvzMmz0": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
   ]
  },
  "youtube.com/watch?v=4CcgHzvZv0k": {
@@ -577,6 +691,12 @@
    "2026-12-15-midday"
   ]
  },
+ "youtube.com/watch?v=tqHdkMiIOcw": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
+  ]
+ },
  "youtube.com/watch?v=u8V1trxeehk": {
   "first": "2026-12-10",
   "runs": [
@@ -587,6 +707,12 @@
   "first": "2026-12-13",
   "runs": [
    "2026-12-13-midday"
+  ]
+ },
+ "youtube.com/watch?v=y1ltvm3biZM": {
+  "first": "2026-12-16",
+  "runs": [
+   "2026-12-16-midday"
   ]
  }
 }

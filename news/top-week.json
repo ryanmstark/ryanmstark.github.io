@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T06:45:02.143153+00:00",
- "since": "2026-12-09",
+ "generated_at": "2026-12-16T21:53:56.630114+00:00",
+ "since": "2026-12-10",
  "items": [
   {
    "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
@@ -20,6 +20,26 @@
    "week_score": 1.54945,
    "appearances": 2,
    "first_run": "2026-12-15-am"
+  },
+  {
+   "url": "https://www.microwavejournal.com/articles/46549-imecs-rf-gan-on-silicon-hemts-demonstrate-record-power-density-for-6g-infrastructure-applications",
+   "title": "Imec's RF GaN-on-Silicon HEMTs Demonstrate Record Power Density for 6G Infrastructure Applications",
+   "source": "Microwave Journal",
+   "published": "2026-12-16T15:30:15+00:00",
+   "topics": [
+    "Semiconductors",
+    "RF / mmWave ICs",
+    "6G"
+   ],
+   "rumor": false,
+   "why": "Imec demonstrated record power density GaN‑on‑Si HEMTs targeting 6G base stations.",
+   "repeat": false,
+   "score": 5.6249,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.4687416666666666,
+   "appearances": 1,
+   "first_run": "2026-12-16-midday"
   },
   {
    "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality",
@@ -135,6 +155,25 @@
    "week_score": 1.3294333333333332,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4rvh72w6c2o",
+   "title": "Suborbital launch at about 1900 UTC Dec 11 of NASA flight 36.406US (Black Brant 9) from White Sands to an apogee of 287 km with a solar EUV payload, SDO EVE Cal flight 10.",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-16T11:48:26.278000+00:00",
+   "eng_label": "20 likes · 0 reposts · 2 replies",
+   "topics": [
+    "Semiconductors"
+   ],
+   "rumor": false,
+   "why": "NASA Black Brant 9 suborbital flight carried a solar EUV calibration payload for SDO EVE.",
+   "repeat": false,
+   "score": 3.8478,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.32065,
+   "appearances": 1,
+   "first_run": "2026-12-16-midday"
   },
   {
    "url": "https://satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers/",
@@ -254,26 +293,6 @@
    "first_run": "2026-12-15-am"
   },
   {
-   "url": "https://satnews.com/2026/12/15/rocket-lab-wins-591-million-viasat-order-for-160-flatellite-buses-for-equatys-constellation/",
-   "title": "Rocket Lab Wins $591 Million Viasat Order for 160 Flatellite Buses for Equatys Constellation",
-   "source": "SatNews",
-   "published": "2026-12-15T15:16:25+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Rocket Lab awarded $591 M to build 160 Flatellite buses for Viasat's Equatys D2D constellation.",
-   "repeat": false,
-   "score": 4.5112,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.2617308666666667,
-   "appearances": 1,
-   "first_run": "2026-12-15-midday"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
    "title": "What We Know About China's Secret Satellite Weapon Test",
    "source": "Scott Manley",
@@ -390,6 +409,26 @@
    "first_run": "2026-12-10-midday"
   },
   {
+   "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+   "title": "Post-quantum JWT and HTTP headers",
+   "source": "Lobsters",
+   "published": "2026-12-16T09:54:06.809000-06:00",
+   "eng_label": "12 points · 2 comments",
+   "discussion": "https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers",
+   "topics": [
+    "Quantum"
+   ],
+   "rumor": false,
+   "why": "Introduces post‑quantum JWT and HTTP header schemes for future‑proof authentication.",
+   "repeat": false,
+   "score": 2.1373,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1781083333333333,
+   "appearances": 1,
+   "first_run": "2026-12-16-midday"
+  },
+  {
    "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
    "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
    "source": "Hacker News",
@@ -446,41 +485,6 @@
    "rank_norm": 1.0,
    "category": "forums",
    "week_score": 1.1492833333333334,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gLWCeRRRf2I",
-   "title": "NASA Is Speed Running Their Nuclear Powered Space Mission",
-   "source": "Scott Manley",
-   "published": "2026-12-10T18:07:45+00:00",
-   "eng_label": "285,650 views · 7,293 likes",
-   "rumor": false,
-   "why": "NASA provides new details on its nuclear thermal propulsion system development and test plans.",
-   "repeat": false,
-   "score": 1.0442,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.0870166666666667,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=4CcgHzvZv0k",
-   "title": "First Starship Super Heavy Booster Moves to Florida GigaBay",
-   "source": "NASASpaceflight",
-   "published": "2026-12-13T15:23:19+00:00",
-   "eng_label": "149,662 views · 2,829 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "SpaceX moves a Super Heavy booster to Florida, showing infrastructure progress for Starship launches.",
-   "repeat": false,
-   "score": 3.5659,
-   "rank_norm": 0.833,
-   "category": "youtube",
-   "week_score": 1.0805328916666668,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
   }
