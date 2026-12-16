@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:15:37.110496+00:00",
+ "generated_at": "2026-12-16T06:45:02.143153+00:00",
  "since": "2026-12-09",
  "items": [
   {
@@ -17,9 +17,48 @@
    "score": 4.7934,
    "rank_norm": 1.0,
    "category": "youtube",
-   "week_score": 1.39945,
-   "appearances": 1,
+   "week_score": 1.54945,
+   "appearances": 2,
    "first_run": "2026-12-15-am"
+  },
+  {
+   "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality",
+   "title": "24 Launches and Counting: How Starlink Turned Direct-to-Cell into a Commercial Reality",
+   "source": "TeleGeography Blog",
+   "published": "2026-12-15T17:29:53+00:00",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Details Starlink’s live direct‑to‑cell service launch and commercial rollout in 2026.",
+   "repeat": false,
+   "score": 5.0771,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.4230916666666666,
+   "appearances": 1,
+   "first_run": "2026-12-15-midday"
+  },
+  {
+   "url": "https://www.microwavejournal.com/articles/46547-cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer",
+   "title": "CEA-Leti Presents First CMOS-Compatible Hybrid Bonding of Active GaN RF Transistors onto a 300 mm Silicon Wafer",
+   "source": "Microwave Journal",
+   "published": "2026-12-15T16:34:38+00:00",
+   "topics": [
+    "Semiconductors",
+    "RF / mmWave ICs",
+    "Chiplets / packaging"
+   ],
+   "rumor": false,
+   "why": "First CMOS‑compatible hybrid bonding of active GaN RF transistors onto 300 mm silicon demonstrated.",
+   "repeat": false,
+   "score": 4.786,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3988333333333334,
+   "appearances": 1,
+   "first_run": "2026-12-15-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4l6byxbqk23",
@@ -118,6 +157,44 @@
    "first_run": "2026-12-15-am"
   },
   {
+   "url": "https://www.lightreading.com/6g/fcc-takes-aim-at-7ghz-band-for-6g",
+   "title": "FCC takes aim at 7GHz band for 6G",
+   "source": "Light Reading",
+   "published": "2026-12-14T17:13:54+00:00",
+   "topics": [
+    "6G",
+    "Filings"
+   ],
+   "rumor": false,
+   "why": "FCC proposes auctioning 275 MHz of 7 GHz spectrum for future 6G services.",
+   "repeat": false,
+   "score": 3.0342,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.29886345,
+   "appearances": 2,
+   "first_run": "2026-12-15-am"
+  },
+  {
+   "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
+   "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-13T08:09:48.802000+00:00",
+   "eng_label": "0 replies · 2 likes · 44 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Presents preliminary analysis of CubeSat resets correlated with geomagnetic storm events using SatNOGS data.",
+   "repeat": false,
+   "score": 1.7408,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.2950666666666666,
+   "appearances": 2,
+   "first_run": "2026-12-15-am"
+  },
+  {
    "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
    "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
    "source": "Hackaday",
@@ -157,6 +234,46 @@
    "first_run": "2026-12-15-am"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4miiwors22f",
+   "title": "Launch at 0210 UTC Feb 14 of a Falcon 9 with the USSF-321 mission for the US Space Force, thought to be the SDNB TH-4 group of airborne-target radar sats.",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-14T08:13:27.264000+00:00",
+   "eng_label": "18 likes · 1 reposts · 0 replies",
+   "topics": [
+    "Launch",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Falcon 9 launch of USSF‑321 likely includes the SDNB TH‑4 airborne‑target radar satellite group.",
+   "repeat": false,
+   "score": 1.7733,
+   "rank_norm": 0.333,
+   "category": "social",
+   "week_score": 1.2796416666666666,
+   "appearances": 2,
+   "first_run": "2026-12-15-am"
+  },
+  {
+   "url": "https://satnews.com/2026/12/15/rocket-lab-wins-591-million-viasat-order-for-160-flatellite-buses-for-equatys-constellation/",
+   "title": "Rocket Lab Wins $591 Million Viasat Order for 160 Flatellite Buses for Equatys Constellation",
+   "source": "SatNews",
+   "published": "2026-12-15T15:16:25+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Rocket Lab awarded $591 M to build 160 Flatellite buses for Viasat's Equatys D2D constellation.",
+   "repeat": false,
+   "score": 4.5112,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.2617308666666667,
+   "appearances": 1,
+   "first_run": "2026-12-15-midday"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
    "title": "What We Know About China's Secret Satellite Weapon Test",
    "source": "Scott Manley",
@@ -193,24 +310,6 @@
    "week_score": 1.2046416666666666,
    "appearances": 1,
    "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
-   "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-   "source": "SatNews",
-   "published": "2026-12-13T22:00:00+00:00",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "EU Commission booked 22 Ariane 6 launches to deploy the multi‑orbit IRIS² secure communications constellation.",
-   "repeat": false,
-   "score": 2.3992,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.1999333333333333,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
   },
   {
    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
@@ -252,24 +351,6 @@
    "first_run": "2026-12-11-midday"
   },
   {
-   "url": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
-   "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-   "source": "SatNews",
-   "published": "2026-12-11T17:56:45+00:00",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "EU procures 22 Ariane 6 launches for the IRIS² secure multi‑orbit satellite constellation.",
-   "repeat": false,
-   "score": 2.1878,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.1823166666666667,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
-  },
-  {
    "url": "https://news.ycombinator.com/item?id=50835699",
    "title": "Ask HN: Where Is the AI Productivity?",
    "source": "Hacker News",
@@ -305,25 +386,6 @@
    "rank_norm": 1.0,
    "category": "social",
    "week_score": 1.180025,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://satnews.com/2026/12/10/gps-jamming-reached-amsterdams-approaches-buyers-are-starting-to-pay-for-backup/",
-   "title": "GPS Jamming Reached Amsterdam’s Approaches. Buyers Are Starting to Pay for Backup.",
-   "source": "SatNews",
-   "published": "2026-12-10T11:00:00+00:00",
-   "topics": [
-    "GNSS / jamming",
-    "Defense space"
-   ],
-   "rumor": false,
-   "why": "Documented GPS jamming over the North Sea and Space Force’s LEO backup PNT purchase.",
-   "repeat": false,
-   "score": 3.4086,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.17747385,
    "appearances": 1,
    "first_run": "2026-12-10-midday"
   },
@@ -388,25 +450,6 @@
    "first_run": "2026-12-13-midday"
   },
   {
-   "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
-   "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-13T08:09:48.802000+00:00",
-   "eng_label": "0 replies · 2 likes · 44 views",
-   "topics": [
-    "Ham / SDR"
-   ],
-   "rumor": false,
-   "why": "Presents preliminary analysis of CubeSat resets correlated with geomagnetic storm events using SatNOGS data.",
-   "repeat": false,
-   "score": 1.7408,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1450666666666667,
-   "appearances": 1,
-   "first_run": "2026-12-15-am"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=gLWCeRRRf2I",
    "title": "NASA Is Speed Running Their Nuclear Powered Space Mission",
    "source": "Scott Manley",
@@ -440,44 +483,6 @@
    "week_score": 1.0805328916666668,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
-   "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
-   "source": "Scott Manley",
-   "published": "2026-12-09T18:45:16+00:00",
-   "eng_label": "191,542 views · 4,644 likes",
-   "topics": [
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Reports the continued delay of Starlink launches, noting operational impacts on the constellation.",
-   "repeat": false,
-   "score": 3.4358,
-   "rank_norm": 0.75,
-   "category": "youtube",
-   "week_score": 0.9647374999999999,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "source": "Hacker News",
-   "published": "2026-12-12T17:42:47+00:00",
-   "eng_label": "306 points · 91 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50867581",
-   "topics": [
-    "Apple / Qualcomm modems"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 3.6239,
-   "rank_norm": 0.667,
-   "category": "forums",
-   "week_score": 0.8684284416666667,
-   "appearances": 1,
-   "first_run": "2026-12-12-midday"
   }
  ]
 }
