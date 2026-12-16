@@ -1,8 +1,62 @@
 {
   "asof": "2026-12-15",
-  "search_at": "2026-12-15T22:53:01Z",
-  "checked_at": "2026-12-15T22:53:01Z",
+  "search_at": "2026-12-16T02:05:00Z",
+  "checked_at": "2026-12-16T02:05:00Z",
   "unique": [
+    {
+      "id": "1310-fillmore-407",
+      "name": "1310 Fillmore St #407 (2007 condo building at Fillmore & Eddy, individually owned unit)",
+      "hood": "Western Addition / Fillmore · Fillmore St at Eddy, ~10 min walk to Alamo Square and Divisadero; ~15–20 min drive to Dogpatch",
+      "lat": 37.7816,
+      "lng": -122.4326,
+      "approx": true,
+      "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/western-addition",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-12-15",
+      "rent": 4020,
+      "allin": "$4,020 + parking if any fee (Zumper tags assigned parking; fee not shown)",
+      "tags": [
+        [
+          "Assigned parking (Zumper tag; Zillow records a detached garage)",
+          "yes"
+        ],
+        [
+          "In-unit washer/dryer",
+          "yes"
+        ],
+        [
+          "744 sq ft",
+          "yes"
+        ],
+        [
+          "About $4,000",
+          "yes"
+        ],
+        [
+          "Dishwasher not listed (a sister unit in the building has one)",
+          "maybe"
+        ],
+        [
+          "Confirm bedroom window and that the spot fits the Mazda 3",
+          "maybe"
+        ],
+        [
+          "2007 condo, no rent control",
+          "no"
+        ]
+      ],
+      "notes": [
+        "Zumper's Western Addition and NoPa pages list #407 as a 744 sq ft 1BR condo at $4,020 with assigned parking and in-unit laundry, refreshed within the last day. The building is a 2007 elevator condo on Fillmore at Eddy; another unit here (PH2D, via Ziprent) advertised a dedicated space in the detached garage, a dishwasher and in-unit W/D, so #407 likely matches. 744 sq ft fits a desk and a dining table for 4–6.",
+        "<span class='flag'>Zumper's search page shows no direct link for this unit, so the link goes to the Western Addition results; search &ldquo;1310 Fillmore&rdquo; there. Confirm the parking spot is assigned and its cost, that there's a dishwasher, and that the bedroom has an exterior window. Fillmore at Eddy is a busy commercial corner; ask which side the unit faces.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Individually owned condo in a known building, market-rate price, listed on Zumper; no upfront payment requests seen."
+      ],
+      "who": "Unit owner / agent (name not shown on Zumper's search page)",
+      "src": "Zumper"
+    },
     {
       "id": "2120-24th-6",
       "name": "2120 24th St #6 (1BR in a small building with a ground-floor garage, Potrero Hill)",
@@ -4107,10 +4161,10 @@
       "lng": -122.4329,
       "approx": true,
       "posted": null,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "price": "$5,111–$5,629 total monthly · 705–785 sq ft (5 one-bedrooms; now above $5k)",
       "parking": "Reserved spaces in controlled-access garage (fee not listed)",
-      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee. Dec 8: Redfin flags a price cut (\"new 1 hr ago\", deal) with 1BRs now advertised from $3,148 base across 550–785 sq ft; the cheapest are likely the 550 sq ft plans, below your 575 minimum, so ask for 700+ sq ft 1BR pricing and the garage fee. Dec 11: Redfin now shows 1BRs from $2,864 base (550–861 sq ft, refreshed ~19 hrs earlier); that's far below the earlier $5,111+ total monthly, so ask what's included and skip any plan under 575 sq ft. Dec 11 late: Redfin marks it new (~1 hr) from $3,148 base for 550–785 sq ft 1BRs (23 units); Redfin base prices run well below Zumper's total-monthly figures, so ask for the all-in number on a 700+ sq ft plan.",
+      "notes": "Big 10-building Greystar complex. In-unit W/D on recent posts, fitness club, dog parks. Dishwasher not stated; confirm. Cheapest 1BR (M20306, 785 sq ft, $4,858) is in the OK range before the parking fee. Garage is off Eddy St, not Oak/Fell. Also reposts on Craigslist at lower teaser prices. Redfin shows 1BRs from $3,148+ (Nov 12 afternoon, 23 units available); that floor likely reflects the smallest/concession-priced unit, so confirm a 575+ sq ft 1BR price. Nov 24: Apartments.com's FAQ says 'Parking is not available' while the description mentions a garage, so confirm an assigned spot exists before touring. Dec 6 (Redfin, Western Addition 1BR page, marked new 1 hr ago): 1BRs advertised from $3,148+ base across 550–785 sq ft; the cheapest are likely the smaller plans, so confirm a ≥575 sq ft unit's price and the garage fee. Dec 8: Redfin flags a price cut (\"new 1 hr ago\", deal) with 1BRs now advertised from $3,148 base across 550–785 sq ft; the cheapest are likely the 550 sq ft plans, below your 575 minimum, so ask for 700+ sq ft 1BR pricing and the garage fee. Dec 11: Redfin now shows 1BRs from $2,864 base (550–861 sq ft, refreshed ~19 hrs earlier); that's far below the earlier $5,111+ total monthly, so ask what's included and skip any plan under 575 sq ft. Dec 11 late: Redfin marks it new (~1 hr) from $3,148 base for 550–785 sq ft 1BRs (23 units); Redfin base prices run well below Zumper's total-monthly figures, so ask for the all-in number on a 700+ sq ft plan. Dec 15: Redfin's Western Addition page shows 1BRs from $4,893 (below the earlier $5,111+), parking available.",
       "seen": "Zillow + Craigslist + Redfin",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy",
       "status": "active"
