@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-17",
-  "search_at": "2026-12-17T13:57:12Z",
-  "checked_at": "2026-12-17T13:57:12Z",
+  "search_at": "2026-12-17T16:51:27Z",
+  "checked_at": "2026-12-17T16:51:27Z",
   "unique": [
     {
       "id": "1816-eddy-104",
@@ -528,13 +528,13 @@
       "lat": 37.7481,
       "lng": -122.4371,
       "approx": true,
-      "rent": 4295,
-      "allin": "$4,495 all-in ($4,295 + $200 assigned parking)",
+      "rent": 3995,
+      "allin": "$4,295 all-in ($3,995 + $300 assigned parking) · price dropped from $4,295",
       "posted": null,
-      "updated": "2026-12-10",
+      "updated": "2026-12-17",
       "tags": [
         [
-          "Assigned parking, +$200/mo",
+          "Assigned parking, +$300/mo",
           "yes"
         ],
         [
@@ -563,7 +563,7 @@
         ]
       ],
       "notes": [
-        "Top-floor 1BR/1BA in a rent-controlled building on Cesar Chavez, listed by Anchor Realty. $4,495 all-in with an assigned $200 space, right at your &ldquo;happy&rdquo; line; water and garbage included. Noe Valley isn't on your list but sits between Glen Park and the Mission, with a quick run to 280/101 for Dogpatch (~15–20 min).",
+        "Top-floor 1BR/1BA in a rent-controlled building on Cesar Chavez, listed by Anchor Realty. now about $4,295 all-in after a price drop (rent $3,995 plus a $300 assigned space), inside your &ldquo;happy&rdquo; range; water and garbage included. Noe Valley isn't on your list but sits between Glen Park and the Mission, with a quick run to 280/101 for Dogpatch (~15–20 min).",
         "<span class='flag'>Cesar Chavez is a busy arterial: ask which side the unit faces. Confirm square footage, that the bedroom has an exterior window, and that the space fits the Mazda 3. Laundry is shared.</span>",
         "Dec 3 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
         "Dec 4 check: Zillow's building page still lists #17 (1BR/1BA, $4,295, available now, parking +$200/mo).",
@@ -574,7 +574,8 @@
         "Dec 9 afternoon check: still on Zumper (page dated Dec 9) at $4,295 plus $200 assigned parking.",
         "Dec 10 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking.",
         "Dec 12 evening check: still on Zumper's Glen Park 1BR page at $4,295 (posted ~4 days earlier), tagged assigned parking with a dishwasher in the description; Zillow still shows #17 available with parking +$200/mo.",
-        "Dec 13 check: PadMapper still shows #17 available at $4,295 with parking +$200/mo (water and garbage included)."
+        "Dec 13 check: PadMapper still shows #17 available at $4,295 with parking +$200/mo (water and garbage included).",
+        "Dec 17 check: Zumper's Glen Park 1BR page shows a price drop to $3,995 (refreshed ~14 hours earlier), with assigned parking now listed as an extra $300, so about $4,295 all-in."
       ],
       "scam": [
         "Low risk",
