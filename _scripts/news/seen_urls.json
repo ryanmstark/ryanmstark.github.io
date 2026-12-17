@@ -17,6 +17,12 @@
    "2026-12-15-am"
   ]
  },
+ "arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
  "blog.3g4g.co.uk/2026/12/the-evolution-of-high-power-ue-hpue.html": {
   "first": "2026-12-10",
   "runs": [
@@ -27,6 +33,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
   ]
  },
  "breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force": {
@@ -127,6 +139,12 @@
    "2026-12-16-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
  "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
   "first": "2026-12-15",
   "runs": [
@@ -170,6 +188,12 @@
    "2026-12-11-midday"
   ]
  },
+ "github.com/RemiFM/USB-LiDAR-VL53L9": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
  "github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
   "first": "2026-12-13",
   "runs": [
@@ -192,6 +216,12 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "home/newsroom/2026/december/a_variable-focus_lens_with_no_moving_parts": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
   ]
  },
  "home/newsroom/2026/december/new_computational_approach_captures_light_in_flight": {
@@ -229,6 +259,12 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "macrumors.com/2026/12/16/apple-strikes-us-memory-deal": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
   ]
  },
  "microwavejournal.com/articles/46493-two-gan-power-amplifiers-bring-high-output-efficiency-and-wideband-coverage-to-compact-rf-designs": {
@@ -307,6 +343,24 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "microwavejournal.com/articles/46559-gan-spdt-rf-switch-fw2006": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
+ "microwavejournal.com/articles/46562-2-kw-solid-state-high-power-amplifier-amp40063": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
+ "microwavejournal.com/articles/46564-rohde-and-schwarz-and-frequentis-mark-validation-milestone-for-5g-mcptt-gcf-work-item": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
   ]
  },
  "nasaspaceflight.com/2026/12/launch-preview-121426": {
@@ -526,6 +580,24 @@
    "2026-12-16-midday"
   ]
  },
+ "satnews.com/2026/12/16/space-force-opens-acquisition-review-of-leo-and-meo-missile-warning-and-tracking-satellites": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
+ "satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
+ "satnews.com/2026/12/17/optech-delivers-caracal-optical-payload-to-u-s-space-force-for-victus-surgo-mission": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
   "first": "2026-12-11",
   "runs": [
@@ -542,6 +614,12 @@
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
+  ]
+ },
+ "spectrum.ieee.org/2026-ieee-future-tech-explorers": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
   ]
  },
  "subjective.work/blog/saenguine/en.html": {
@@ -587,6 +665,12 @@
    "2026-12-12-midday"
   ]
  },
+ "tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
  "tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp": {
   "first": "2026-12-12",
   "runs": [
@@ -630,6 +714,12 @@
    "2026-12-13-midday"
   ]
  },
+ "youtube.com/watch?v=Kj3_epu2cHE": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
+  ]
+ },
  "youtube.com/watch?v=MFZAQYwqqZo": {
   "first": "2026-12-10",
   "runs": [
@@ -652,6 +742,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "youtube.com/watch?v=a4ELHye_mP0": {
+  "first": "2026-12-17",
+  "runs": [
+   "2026-12-17-am"
   ]
  },
  "youtube.com/watch?v=b-CG0c5_gzE": {
