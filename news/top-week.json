@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T21:53:56.630114+00:00",
- "since": "2026-12-10",
+ "generated_at": "2026-12-17T18:35:15.829077+00:00",
+ "since": "2026-12-11",
  "items": [
   {
    "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
@@ -100,24 +100,23 @@
    "first_run": "2026-12-13-midday"
   },
   {
-   "url": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/",
-   "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
-   "source": "Via Satellite",
-   "published": "2026-12-10T20:27:22+00:00",
+   "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
+   "title": "SpaceX rolls First Starship Booster to Launch Complex-39A",
+   "source": "NASASpaceflight",
+   "published": "2026-12-17T15:41:14+00:00",
+   "eng_label": "180,166 views · 2,601 likes",
    "topics": [
-    "Optical ISL",
-    "Satcom operators",
-    "Defense space"
+    "Launch"
    ],
    "rumor": false,
-   "why": "First multi-orbit, multi‑vendor laser‑comm demo linking GEO and LEO satellites.",
+   "why": "First time a Starship Super Heavy booster was rolled to Launch Complex‑39A for pre‑flight tanking tests.",
    "repeat": false,
-   "score": 4.2974,
+   "score": 4.2627,
    "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3581166666666666,
+   "category": "youtube",
+   "week_score": 1.355225,
    "appearances": 1,
-   "first_run": "2026-12-10-midday"
+   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://satnews.com/2026/12/12/kepler-communications-and-ses-complete-multi-orbit-multi-vendor-laser-link-demonstration/",
@@ -137,24 +136,6 @@
    "week_score": 1.3539083333333333,
    "appearances": 1,
    "first_run": "2026-12-12-midday"
-  },
-  {
-   "url": "https://newsletter.semianalysis.com/p/vlsi2026",
-   "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
-   "source": "SemiAnalysis",
-   "published": "2026-12-10T02:40:53+00:00",
-   "eng_label": "54 likes · 0 comments",
-   "topics": [
-    "Semiconductors"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 3.9532,
-   "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.3294333333333332,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4rvh72w6c2o",
@@ -293,23 +274,43 @@
    "first_run": "2026-12-15-am"
   },
   {
-   "url": "https://www.youtube.com/watch?v=MFZAQYwqqZo",
-   "title": "What We Know About China's Secret Satellite Weapon Test",
-   "source": "Scott Manley",
-   "published": "2026-12-05T17:59:26+00:00",
-   "eng_label": "400,816 views · 6,792 likes",
+   "url": "https://satnews.com/2026/12/15/rocket-lab-wins-591-million-viasat-order-for-160-flatellite-buses-for-equatys-constellation/",
+   "title": "Rocket Lab Wins $591 Million Viasat Order for 160 Flatellite Buses for Equatys Constellation",
+   "source": "SatNews",
+   "published": "2026-12-15T15:16:25+00:00",
+   "eng_label": "covered by 2 outlets",
    "topics": [
-    "Constellation health"
+    "Direct-to-device",
+    "Satcom operators"
    ],
    "rumor": false,
-   "why": "Details a recently disclosed Chinese on‑orbit kinetic weapon test, including spacecraft and mission specifics.",
+   "why": "Rocket Lab awarded $591 M to build 160 Flatellite buses for Viasat's Equatys D2D constellation.",
    "repeat": false,
-   "score": 2.5015,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.2084583333333334,
+   "score": 4.5112,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.2617308666666667,
    "appearances": 1,
-   "first_run": "2026-12-10-midday"
+   "first_run": "2026-12-15-midday"
+  },
+  {
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "title": "USB Lidar",
+   "source": "Hacker News",
+   "published": "2026-12-17T15:17:25+00:00",
+   "eng_label": "101 points · 23 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50937027",
+   "topics": [
+    "Automotive radar / lidar"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.8075,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.2339583333333333,
+   "appearances": 1,
+   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
@@ -370,45 +371,6 @@
    "first_run": "2026-12-11-midday"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50835699",
-   "title": "Ask HN: Where Is the AI Productivity?",
-   "source": "Hacker News",
-   "published": "2026-12-10T09:25:20+00:00",
-   "eng_label": "37 points · 88 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50835699",
-   "topics": [
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.1869,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1822416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c",
-   "title": "On Sep 15 China launched Qianfan group 26 to a 780 km parking orbit with 8 Qianfan sats and one 'EUHT Tech Test sat'. The Qianfans are now reaching their 1050 km operational altitu",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-09T19:06:56.030000+00:00",
-   "eng_label": "23 likes · 4 reposts · 0 replies",
-   "topics": [
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "China launched Qianfan‑26, moving eight satellites to their 1050 km operational orbit, indicating progress of a new LEO constellation.",
-   "repeat": false,
-   "score": 2.1603,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.180025,
-   "appearances": 1,
-   "first_run": "2026-12-10-midday"
-  },
-  {
    "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
    "title": "Post-quantum JWT and HTTP headers",
    "source": "Lobsters",
@@ -427,6 +389,25 @@
    "week_score": 1.1781083333333333,
    "appearances": 1,
    "first_run": "2026-12-16-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
+   "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-17T07:11:16.017000+00:00",
+   "eng_label": "12 likes · 1 reposts · 0 replies",
+   "topics": [
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Falcon 9 launched from Vandenberg carrying USSF SBST R‑8 communications satellites.",
+   "repeat": false,
+   "score": 2.1203,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.1766916666666667,
+   "appearances": 1,
+   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
@@ -487,6 +468,24 @@
    "week_score": 1.1492833333333334,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+   "title": "A Modern Alternative to RTL-SDR",
+   "source": "Hackaday",
+   "published": "2026-12-16T12:00:27+00:00",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Introduces a newly discovered method to repurpose a digital TV chipset as a high-performance SDR platform.",
+   "repeat": false,
+   "score": 1.7415,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.145125,
+   "appearances": 1,
+   "first_run": "2026-12-16-midday"
   }
  ]
 }
