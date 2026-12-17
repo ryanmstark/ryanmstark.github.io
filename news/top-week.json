@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:35:15.829077+00:00",
+ "generated_at": "2026-12-17T19:14:14.180157+00:00",
  "since": "2026-12-11",
  "items": [
   {
@@ -81,6 +81,25 @@
    "first_run": "2026-12-15-midday"
   },
   {
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "title": "USB Lidar",
+   "source": "Hacker News",
+   "published": "2026-12-17T15:17:25+00:00",
+   "eng_label": "101 points · 23 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50937027",
+   "topics": [
+    "Automotive radar / lidar"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.8075,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.3839583333333332,
+   "appearances": 2,
+   "first_run": "2026-12-17-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4l6byxbqk23",
    "title": "The mysterious ROSE satellite launched on Dec 4 is now on Space-Track with the name AMZLFG. So sounds like an Amazon sat that's not part of Amazon Leo..",
    "source": "Jonathan McDowell (Bluesky)",
@@ -98,6 +117,25 @@
    "week_score": 1.3807333333333334,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
+   "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
+   "source": "Breaking Defense",
+   "published": "2026-12-17T18:29:00+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Rocket Lab completed acquisition of Iridium, gaining control of a 66‑satellite L‑band constellation.",
+   "repeat": false,
+   "score": 2.7092,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3757666666666666,
+   "appearances": 2,
+   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
@@ -138,6 +176,45 @@
    "first_run": "2026-12-12-midday"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
+   "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-17T07:11:16.017000+00:00",
+   "eng_label": "12 likes · 1 reposts · 0 replies",
+   "topics": [
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "Falcon 9 launched from Vandenberg carrying USSF SBST R‑8 communications satellites.",
+   "repeat": false,
+   "score": 2.1203,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.3266916666666666,
+   "appearances": 2,
+   "first_run": "2026-12-17-am"
+  },
+  {
+   "url": "https://satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval/",
+   "title": "FCC Watchdog Urges Congressional Oversight and Revocation of SpaceX’s Starmind Approval",
+   "source": "SatNews",
+   "published": "2026-12-17T14:33:44+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Filings",
+    "AI hardware"
+   ],
+   "rumor": false,
+   "why": "FCC watchdog publicly called for congressional oversight and revocation of SpaceX’s orbital data center approval.",
+   "repeat": false,
+   "score": 3.3965,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.3265492083333332,
+   "appearances": 2,
+   "first_run": "2026-12-17-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4rvh72w6c2o",
    "title": "Suborbital launch at about 1900 UTC Dec 11 of NASA flight 36.406US (Black Brant 9) from White Sands to an apogee of 287 km with a solar EUV payload, SDO EVE Cal flight 10.",
    "source": "Jonathan McDowell (Bluesky)",
@@ -174,25 +251,6 @@
    "category": "news",
    "week_score": 1.3013333333333335,
    "appearances": 1,
-   "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://www.lightreading.com/6g/fcc-takes-aim-at-7ghz-band-for-6g",
-   "title": "FCC takes aim at 7GHz band for 6G",
-   "source": "Light Reading",
-   "published": "2026-12-14T17:13:54+00:00",
-   "topics": [
-    "6G",
-    "Filings"
-   ],
-   "rumor": false,
-   "why": "FCC proposes auctioning 275 MHz of 7 GHz spectrum for future 6G services.",
-   "repeat": false,
-   "score": 3.0342,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.29886345,
-   "appearances": 2,
    "first_run": "2026-12-15-am"
   },
   {
@@ -274,45 +332,6 @@
    "first_run": "2026-12-15-am"
   },
   {
-   "url": "https://satnews.com/2026/12/15/rocket-lab-wins-591-million-viasat-order-for-160-flatellite-buses-for-equatys-constellation/",
-   "title": "Rocket Lab Wins $591 Million Viasat Order for 160 Flatellite Buses for Equatys Constellation",
-   "source": "SatNews",
-   "published": "2026-12-15T15:16:25+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Rocket Lab awarded $591 M to build 160 Flatellite buses for Viasat's Equatys D2D constellation.",
-   "repeat": false,
-   "score": 4.5112,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.2617308666666667,
-   "appearances": 1,
-   "first_run": "2026-12-15-midday"
-  },
-  {
-   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-   "title": "USB Lidar",
-   "source": "Hacker News",
-   "published": "2026-12-17T15:17:25+00:00",
-   "eng_label": "101 points · 23 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50937027",
-   "topics": [
-    "Automotive radar / lidar"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.8075,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.2339583333333333,
-   "appearances": 1,
-   "first_run": "2026-12-17-am"
-  },
-  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
    "title": "AMZLFG is Amazon Leo For Government; the satellite, formerly called KGS-1 , will support NASA studies on replacing TDRS",
    "source": "Jonathan McDowell (Bluesky)",
@@ -371,6 +390,24 @@
    "first_run": "2026-12-11-midday"
   },
   {
+   "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
+   "title": "Anritsu 37269D - need a viable .bin file for BBRAM",
+   "source": "EEVblog Forum",
+   "published": "2026-12-17T19:04:41+00:00",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "why": "Requests a known‑good .bin firmware file for Anritsu 37269D VNA BBRAM, a rare need for precise test equipment maintenance.",
+   "repeat": false,
+   "score": 2.1674,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1806166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-17-midday"
+  },
+  {
    "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
    "title": "Post-quantum JWT and HTTP headers",
    "source": "Lobsters",
@@ -389,25 +426,6 @@
    "week_score": 1.1781083333333333,
    "appearances": 1,
    "first_run": "2026-12-16-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
-   "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-17T07:11:16.017000+00:00",
-   "eng_label": "12 likes · 1 reposts · 0 replies",
-   "topics": [
-    "Defense space"
-   ],
-   "rumor": false,
-   "why": "Falcon 9 launched from Vandenberg carrying USSF SBST R‑8 communications satellites.",
-   "repeat": false,
-   "score": 2.1203,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.1766916666666667,
-   "appearances": 1,
-   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
@@ -448,26 +466,6 @@
    "week_score": 1.1694666666666667,
    "appearances": 1,
    "first_run": "2026-12-12-midday"
-  },
-  {
-   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-   "source": "Hacker News",
-   "published": "2026-12-13T04:34:55+00:00",
-   "eng_label": "190 points · 23 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50872883",
-   "topics": [
-    "RF / HW security"
-   ],
-   "rumor": false,
-   "why": "Demonstrates a new EM fault injection method to extract firmware from smart‑home devices.",
-   "repeat": false,
-   "score": 1.7914,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1492833333333334,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
   },
   {
    "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
