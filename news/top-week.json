@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:18:05.887460+00:00",
+ "generated_at": "2026-12-18T19:11:35.341911+00:00",
  "since": "2026-12-12",
  "items": [
   {
@@ -40,6 +40,44 @@
    "week_score": 1.4687416666666666,
    "appearances": 1,
    "first_run": "2026-12-16-midday"
+  },
+  {
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "source": "Ars Technica",
+   "published": "2026-12-18T17:59:32+00:00",
+   "topics": [
+    "Subsea cables",
+    "Robotics / drones"
+   ],
+   "rumor": true,
+   "why": "Europe procured Greyshark drones that use dolphin‑like acoustic signaling to conceal communications while hunting submarines.",
+   "repeat": false,
+   "score": 3.7693,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.4641083333333333,
+   "appearances": 2,
+   "first_run": "2026-12-18-am"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=URerum-bNnI",
+   "title": "Checking the final boxes for Starship Flight 16 - Starbase Summary",
+   "source": "NASASpaceflight",
+   "published": "2026-12-18T00:48:28+00:00",
+   "eng_label": "101,751 views · 3,030 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Shows final pre‑launch checks and hardware status for Starship Flight 16, the latest heavy‑lift launch attempt.",
+   "repeat": false,
+   "score": 3.4722,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.43935,
+   "appearances": 2,
+   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality",
@@ -117,6 +155,23 @@
    "week_score": 1.3807333333333334,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+   "source": "Hackaday",
+   "published": "2026-12-18T15:00:11+00:00",
+   "topics": [
+    "Apple / Qualcomm modems"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.767,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.3805833333333333,
+   "appearances": 2,
+   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
@@ -234,25 +289,6 @@
    "first_run": "2026-12-16-midday"
   },
   {
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "source": "Ars Technica",
-   "published": "2026-12-18T17:59:32+00:00",
-   "topics": [
-    "Subsea cables",
-    "Robotics / drones"
-   ],
-   "rumor": true,
-   "why": "Europe procured Greyshark drones that use dolphin‑like acoustic signaling to conceal communications while hunting submarines.",
-   "repeat": false,
-   "score": 3.7693,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3141083333333334,
-   "appearances": 1,
-   "first_run": "2026-12-18-am"
-  },
-  {
    "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
    "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
    "source": "SatNOGS / Libre Space",
@@ -270,25 +306,6 @@
    "week_score": 1.2950666666666666,
    "appearances": 2,
    "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=URerum-bNnI",
-   "title": "Checking the final boxes for Starship Flight 16 - Starbase Summary",
-   "source": "NASASpaceflight",
-   "published": "2026-12-18T00:48:28+00:00",
-   "eng_label": "101,751 views · 3,030 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Shows final pre‑launch checks and hardware status for Starship Flight 16, the latest heavy‑lift launch attempt.",
-   "repeat": false,
-   "score": 3.4722,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.28935,
-   "appearances": 1,
-   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
@@ -348,23 +365,6 @@
    "week_score": 1.2796416666666666,
    "appearances": 2,
    "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
-   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
-   "source": "Hackaday",
-   "published": "2026-12-18T15:00:11+00:00",
-   "topics": [
-    "Apple / Qualcomm modems"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.767,
-   "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.2305833333333334,
-   "appearances": 1,
-   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
