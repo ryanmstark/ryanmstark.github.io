@@ -1,8 +1,54 @@
 {
   "asof": "2026-12-18",
-  "search_at": "2026-12-18T19:53:27Z",
-  "checked_at": "2026-12-18T22:04:37Z",
+  "search_at": "2026-12-18T22:53:15Z",
+  "checked_at": "2026-12-18T22:53:15Z",
   "unique": [
+    {
+      "id": "401-douglass-a",
+      "name": "401 Douglass St #A (1BR, Eureka Valley / Castro)",
+      "hood": "Eureka Valley · Douglass St at 20th St, on the hill above the Castro, a short walk to Duboce Triangle and Noe Valley",
+      "lat": 37.758,
+      "lng": -122.4385,
+      "approx": true,
+      "url": "https://www.zumper.com/address/401-douglass-st-san-francisco-ca-94114-usa",
+      "status": "active",
+      "posted": null,
+      "updated": "2026-12-13",
+      "rent": 4195,
+      "allin": "$4,195 + parking if any fee (Zumper tags assigned parking; fee not shown)",
+      "tags": [
+        [
+          "Assigned parking (Zumper tag; fee and spot size not shown)",
+          "maybe"
+        ],
+        [
+          "Dishwasher not confirmed",
+          "maybe"
+        ],
+        [
+          "Laundry not shown",
+          "maybe"
+        ],
+        [
+          "Sq ft not shown: confirm ≥575",
+          "maybe"
+        ],
+        [
+          "Just outside the priority areas (next to Duboce Triangle / Castro)",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "1BR at $4,195 that Zumper tags with assigned parking, which most listings in this part of town don't have. Douglass at 20th is a quiet, sunny residential block on the hill above the Castro, a few minutes from Duboce Triangle.",
+        "<span class='flag'>Only the Zumper search card could be read this run (it shows on Zumper's Glen Park 1BR feed, updated about Dec 13); the detail page wasn't reachable. Before touring, confirm: (1) the parking is a designated spot that fits a compact sedan, and its fee; (2) there's a dishwasher; (3) laundry; (4) the bedroom has an exterior window; (5) it's at least ~575 sq ft.</span>"
+      ],
+      "scam": [
+        "Some caution",
+        "the lister isn't named on the search card; the price is at market for the area, which looks normal. Tour in person and confirm the landlord before paying anything."
+      ],
+      "who": "Not shown on the Zumper card",
+      "src": "Zumper"
+    },
     {
       "id": "1816-eddy-104",
       "name": "1816 Eddy St #104 (Eddy Heritage condos, Chandler Properties)",
