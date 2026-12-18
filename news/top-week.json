@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T19:14:14.180157+00:00",
- "since": "2026-12-11",
+ "generated_at": "2026-12-18T18:18:05.887460+00:00",
+ "since": "2026-12-12",
  "items": [
   {
    "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
@@ -234,24 +234,23 @@
    "first_run": "2026-12-16-midday"
   },
   {
-   "url": "https://satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers/",
-   "title": "SpaceX Outlines Multi-Band Starlink Mobile Strategy to Compete with Major U.S. Wireless Carriers",
-   "source": "SatNews",
-   "published": "2026-12-14T15:31:22+00:00",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "source": "Ars Technica",
+   "published": "2026-12-18T17:59:32+00:00",
    "topics": [
-    "Direct-to-device",
-    "Satcom operators",
-    "Carriers"
+    "Subsea cables",
+    "Robotics / drones"
    ],
-   "rumor": false,
-   "why": "SpaceX details its multi‑band Starlink Mobile plan and pending 800 MHz spectrum acquisition.",
+   "rumor": true,
+   "why": "Europe procured Greyshark drones that use dolphin‑like acoustic signaling to conceal communications while hunting submarines.",
    "repeat": false,
-   "score": 3.616,
+   "score": 3.7693,
    "rank_norm": 1.0,
    "category": "news",
-   "week_score": 1.3013333333333335,
+   "week_score": 1.3141083333333334,
    "appearances": 1,
-   "first_run": "2026-12-15-am"
+   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
@@ -271,6 +270,25 @@
    "week_score": 1.2950666666666666,
    "appearances": 2,
    "first_run": "2026-12-15-am"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=URerum-bNnI",
+   "title": "Checking the final boxes for Starship Flight 16 - Starbase Summary",
+   "source": "NASASpaceflight",
+   "published": "2026-12-18T00:48:28+00:00",
+   "eng_label": "101,751 views · 3,030 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Shows final pre‑launch checks and hardware status for Starship Flight 16, the latest heavy‑lift launch attempt.",
+   "repeat": false,
+   "score": 3.4722,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.28935,
+   "appearances": 1,
+   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
@@ -332,6 +350,23 @@
    "first_run": "2026-12-15-am"
   },
   {
+   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+   "source": "Hackaday",
+   "published": "2026-12-18T15:00:11+00:00",
+   "topics": [
+    "Apple / Qualcomm modems"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.767,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.2305833333333334,
+   "appearances": 1,
+   "first_run": "2026-12-18-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
    "title": "AMZLFG is Amazon Leo For Government; the satellite, formerly called KGS-1 , will support NASA studies on replacing TDRS",
    "source": "Jonathan McDowell (Bluesky)",
@@ -369,25 +404,6 @@
    "week_score": 1.197075,
    "appearances": 1,
    "first_run": "2026-12-12-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4fpuekabk2c",
-   "title": "LAUNCH at 1400 UTC Dec 11 of a Falcon 9 from Vandenberg with the US National Reconnaissance Office NROL-53 mission, likely a Block 2 TOPAZ radar sat",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-11T15:36:28.918000+00:00",
-   "eng_label": "15 likes · 2 reposts · 1 replies",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": true,
-   "why": "Launch of NROL-53 likely carrying a Block 2 TOPAZ radar satellite.",
-   "repeat": false,
-   "score": 2.1881,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.1823416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
   },
   {
    "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
@@ -428,26 +444,6 @@
    "first_run": "2026-12-16-midday"
   },
   {
-   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
-   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
-   "source": "Hacker News",
-   "published": "2026-12-11T15:58:02+00:00",
-   "eng_label": "239 points · 105 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50854844",
-   "topics": [
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Reports that Iran is leveraging Starlink terminals to jam and target U.S. forces.",
-   "repeat": false,
-   "score": 2.0885,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1740416666666667,
-   "appearances": 1,
-   "first_run": "2026-12-11-midday"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=TwZoHKItTq8",
    "title": "Insanely Cold, Insanely Bright: X-Ray Free Electron Laser",
    "source": "Scott Manley",
@@ -468,22 +464,24 @@
    "first_run": "2026-12-12-midday"
   },
   {
-   "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-   "title": "A Modern Alternative to RTL-SDR",
-   "source": "Hackaday",
-   "published": "2026-12-16T12:00:27+00:00",
+   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "source": "Hacker News",
+   "published": "2026-12-13T04:34:55+00:00",
+   "eng_label": "190 points · 23 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50872883",
    "topics": [
-    "Ham / SDR"
+    "RF / HW security"
    ],
    "rumor": false,
-   "why": "Introduces a newly discovered method to repurpose a digital TV chipset as a high-performance SDR platform.",
+   "why": "Demonstrates a new EM fault injection method to extract firmware from smart‑home devices.",
    "repeat": false,
-   "score": 1.7415,
+   "score": 1.7914,
    "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.145125,
+   "category": "forums",
+   "week_score": 1.1492833333333334,
    "appearances": 1,
-   "first_run": "2026-12-16-midday"
+   "first_run": "2026-12-13-midday"
   }
  ]
 }
