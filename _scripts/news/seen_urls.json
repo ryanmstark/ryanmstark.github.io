@@ -8,13 +8,15 @@
  "arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle": {
@@ -85,10 +87,22 @@
    "2026-12-10-midday"
   ]
  },
+ "bsky.app/profile/chenryspace.bsky.social/post/3n4vugz6uws2z": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
+  ]
+ },
  "bsky.app/profile/jfoust.bsky.social/post/3n4edkwp2rk2p": {
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "bsky.app/profile/jfoust.bsky.social/post/3n4tmwgoff22e": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
   ]
  },
  "bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c": {
@@ -165,6 +179,12 @@
    "2026-12-16-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n4sxf57ues2g": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
+  ]
+ },
  "bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o": {
   "first": "2026-12-17",
   "runs": [
@@ -185,6 +205,12 @@
    "2026-12-11-midday"
   ]
  },
+ "eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
+  ]
+ },
  "eetimes.com/dutch-photonic-memory-startup-raises-pre-seed": {
   "first": "2026-12-16",
   "runs": [
@@ -195,6 +221,12 @@
   "first": "2026-12-17",
   "runs": [
    "2026-12-17-midday"
+  ]
+ },
+ "eetimes.com/the-hidden-cost-of-idle-qubits": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
   ]
  },
  "eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book": {
@@ -261,13 +293,15 @@
  "hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "home/newsroom/2026/december/a_variable-focus_lens_with_no_moving_parts": {
@@ -286,7 +320,8 @@
  "lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "lightreading.com/6g/fcc-takes-aim-at-7ghz-band-for-6g": {
@@ -434,7 +469,14 @@
  "microwavejournal.com/articles/46565-bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
+  ]
+ },
+ "nasaspaceflight.com/2026/12/ariane-6-metop-sgb1": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
   ]
  },
  "nasaspaceflight.com/2026/12/launch-preview-121426": {
@@ -452,7 +494,8 @@
  "nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "news.ycombinator.com/item?id=50835699": {
@@ -560,13 +603,15 @@
  "satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat": {
@@ -694,7 +739,8 @@
  "satnews.com/2026/12/17/eutelsat-ceo-says-oneweb-and-iris%c2%b2-will-rival-spacexs-starshield": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval": {
@@ -726,7 +772,8 @@
  "spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "spacenews.com/what-comes-next-for-the-space-development-agency": {
@@ -873,7 +920,8 @@
  "youtube.com/watch?v=URerum-bNnI": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  },
  "youtube.com/watch?v=ZthkB8Y7GII": {
@@ -925,6 +973,12 @@
    "2026-12-15-midday"
   ]
  },
+ "youtube.com/watch?v=pxkCeRGgvqM": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-midday"
+  ]
+ },
  "youtube.com/watch?v=tqHdkMiIOcw": {
   "first": "2026-12-16",
   "runs": [
@@ -952,7 +1006,8 @@
  "youtube.com/watch?v=zGUsj1yECnQ": {
   "first": "2026-12-18",
   "runs": [
-   "2026-12-18-am"
+   "2026-12-18-am",
+   "2026-12-18-midday"
   ]
  }
 }
