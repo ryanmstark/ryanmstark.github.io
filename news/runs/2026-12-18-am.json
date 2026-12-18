@@ -1,0 +1,421 @@
+{
+ "id": "2026-12-18-am",
+ "date": "2026-12-18",
+ "slot": "am",
+ "generated_at": "2026-12-18T18:18:05.887460+00:00",
+ "label": "Fri Dec 18 · 6:30 AM",
+ "categories": {
+  "social": [],
+  "blogs": [
+   {
+    "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+    "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+    "source": "Hackaday",
+    "published": "2026-12-18T15:00:11+00:00",
+    "topics": [
+     "Apple / Qualcomm modems"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.767,
+    "rank_norm": 1.0,
+    "category": "blogs"
+   },
+   {
+    "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+    "title": "Line Follower Uses Reinforcement Learning",
+    "source": "Hackaday",
+    "published": "2026-12-18T12:00:28+00:00",
+    "topics": [
+     "Satcom operators",
+     "Launch"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.6949,
+    "rank_norm": 0.5,
+    "category": "blogs"
+   }
+  ],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "source": "Ars Technica",
+    "published": "2026-12-18T17:59:32+00:00",
+    "topics": [
+     "Subsea cables",
+     "Robotics / drones"
+    ],
+    "rumor": true,
+    "why": "Europe procured Greyshark drones that use dolphin‑like acoustic signaling to conceal communications while hunting submarines.",
+    "repeat": false,
+    "score": 3.7693,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/17/eutelsat-ceo-says-oneweb-and-iris%c2%b2-will-rival-spacexs-starshield/",
+    "title": "Eutelsat CEO Says OneWeb and IRIS² Will Rival SpaceX’s Starshield",
+    "source": "SatNews",
+    "published": "2026-12-17T22:52:08+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": true,
+    "why": "Eutelsat CEO says OneWeb and IRIS² could eventually rival SpaceX’s Starshield for sovereign LEO services.",
+    "repeat": false,
+    "score": 1.9947,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+    "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+    "source": "NASASpaceflight",
+    "published": "2026-12-17T19:47:35+00:00",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "Relativity Space completed Terran R booster integration and achieved key Florida pad milestones ahead of a 2027 launch.",
+    "repeat": false,
+    "score": 1.7791,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany/",
+    "title": "Airbus to Build 2 GEO Missile Warning Satellites for Germany",
+    "source": "Via Satellite",
+    "published": "2026-12-17T21:26:50+00:00",
+    "topics": [
+     "Defense space",
+     "GEO operators"
+    ],
+    "rumor": false,
+    "why": "Airbus won a contract to build two GEO missile‑warning satellites for the German armed forces.",
+    "repeat": false,
+    "score": 2.3071,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/",
+    "title": "FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity",
+    "source": "Via Satellite",
+    "published": "2026-12-17T21:36:59+00:00",
+    "topics": [
+     "Filings"
+    ],
+    "rumor": false,
+    "why": "The FCC approved a new “light licensing” framework for spectrum sharing, including satellite operators.",
+    "repeat": false,
+    "score": 1.6115,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+    "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+    "source": "Ars Technica",
+    "published": "2026-12-17T19:51:27+00:00",
+    "topics": [
+     "Apple / Qualcomm modems"
+    ],
+    "rumor": false,
+    "why": "Apple and Micron sealed an $8.5 billion agreement to produce U.S.‑made memory for Apple’s in‑house cellular modems.",
+    "repeat": false,
+    "score": 2.0545,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://www.lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward",
+    "title": "FCC's 7GHz auction plan takes a big step forward",
+    "source": "Light Reading",
+    "published": "2026-12-18T14:00:00+00:00",
+    "topics": [
+     "6G",
+     "Carriers",
+     "Filings"
+    ],
+    "rumor": false,
+    "why": "The FCC moved forward with plans for a 2028 auction of the 7 GHz band targeting 5G/6G deployments.",
+    "repeat": false,
+    "score": 4.413,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+    "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
+    "source": "The Register",
+    "published": "2026-12-18T00:34:06+00:00",
+    "topics": [
+     "Constellation health"
+    ],
+    "rumor": false,
+    "why": "Australia approved a new southern‑latitude spaceport offering favorable access to polar and sun‑synchronous orbits.",
+    "repeat": false,
+    "score": 2.1866,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/",
+    "title": "Russia’s refusal to register military satellites raises concerns over space law",
+    "source": "Breaking Defense",
+    "published": "2026-12-17T13:57:00+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Russia announced it will no longer register its military satellites, contravening the UN Registration Convention.",
+    "repeat": false,
+    "score": 1.4639,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46565-bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory",
+    "title": "BAE Systems Awarded Quantum Sensing Research Contract from Air Force Research Laboratory",
+    "source": "Microwave Journal",
+    "published": "2026-12-17T21:26:00+00:00",
+    "topics": [
+     "Quantum"
+    ],
+    "rumor": false,
+    "why": "BAE Systems’ FAST Labs received a $1.8 million Air Force Research Laboratory contract for distributed Rydberg quantum‑sensing development.",
+    "repeat": false,
+    "score": 2.4465,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
+    "title": "FCC Watchdog Urges Congressional Oversight of ODC Approvals",
+    "source": "Payload",
+    "published": "2026-12-17T12:43:51+00:00",
+    "eng_label": "covered by 2 outlets",
+    "topics": [
+     "Filings"
+    ],
+    "rumor": false,
+    "why": "A FCC watchdog called for congressional oversight of orbital‑debris‑clearance (ODC) approvals for space projects.",
+    "repeat": false,
+    "score": 1.8036,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+    "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+    "source": "SpaceNews",
+    "published": "2026-12-17T16:00:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "Spirit Electronics partnered with ForwardEdge ASIC to expand a domestic semiconductor ecosystem for space‑qualified components.",
+    "repeat": false,
+    "score": 3.1317,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [
+   {
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+    "source": "Hacker News",
+    "published": "2026-12-17T09:18:12+00:00",
+    "eng_label": "745 points · 348 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50933107",
+    "topics": [
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "Details a new safety layer for AI queries about Huawei GPUs, revealing restrictions and model handling.",
+    "repeat": false,
+    "score": 1.6158,
+    "rank_norm": 1.0,
+    "category": "forums"
+   },
+   {
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "source": "Hacker News",
+    "published": "2026-12-17T20:30:57+00:00",
+    "eng_label": "477 points · 71 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50942178",
+    "topics": [
+     "Quantum"
+    ],
+    "rumor": false,
+    "why": "Announces Magnolia, a free post‑quantum certificate authority operating under EU jurisdiction.",
+    "repeat": false,
+    "score": 2.7542,
+    "rank_norm": 0.5,
+    "category": "forums"
+   }
+  ],
+  "youtube": [
+   {
+    "url": "https://www.youtube.com/watch?v=URerum-bNnI",
+    "title": "Checking the final boxes for Starship Flight 16 - Starbase Summary",
+    "source": "NASASpaceflight",
+    "published": "2026-12-18T00:48:28+00:00",
+    "eng_label": "101,751 views · 3,030 likes",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "Shows final pre‑launch checks and hardware status for Starship Flight 16, the latest heavy‑lift launch attempt.",
+    "repeat": false,
+    "score": 3.4722,
+    "rank_norm": 1.0,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zGUsj1yECnQ",
+    "title": "No longer \"Pending Regulatory Approval\" - Starship Flight 16 - Countdown to Launch",
+    "source": "NASASpaceflight",
+    "published": "2026-12-16T21:39:28+00:00",
+    "eng_label": "110,385 views · 1,889 likes",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "Provides updated countdown and launch window details for Starship Flight 16, confirming regulatory clearance.",
+    "repeat": false,
+    "score": 2.5026,
+    "rank_norm": 0.667,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZthkB8Y7GII",
+    "title": "The First Space Computer - Can It Really Fly A Spaceship?",
+    "source": "Scott Manley",
+    "published": "2026-12-14T19:34:37+00:00",
+    "eng_label": "112,370 views · 2,414 likes",
+    "rumor": false,
+    "why": "Explores the D17B guidance computer, the earliest known space‑faring processor, with emulator demonstration.",
+    "repeat": false,
+    "score": 0.8471,
+    "rank_norm": 0.333,
+    "category": "youtube"
+   }
+  ]
+ },
+ "notes": {
+  "reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."
+ },
+ "log": [
+  "Generating 2026-12-18-am at 2026-12-18 10:18 PST",
+  "Fetching sources…",
+  "  ✓ Breaking Defense: 15",
+  "  ✓ Ars Technica: 20",
+  "  ✓ SpaceNews: 4",
+  "  ✓ Via Satellite: 9",
+  "  ✓ Payload: 6",
+  "  ✓ SatNews: 10",
+  "  ✓ MacRumors: 20",
+  "  ✓ Microwave Journal: 8",
+  "  ✓ EE Times: 10",
+  "  ✓ IEEE Spectrum: 2",
+  "  ✓ Optics & Photonics News: 1",
+  "  ✓ CnEVPost: 23",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ Tom's Hardware: 45",
+  "  ✓ Light Reading: 16",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ SemiAnalysis: 2",
+  "  ✓ The Register: 43",
+  "  ✓ Hackaday: 7",
+  "  ✓ NASASpaceflight: 3",
+  "  ✓ Shtetl-Optimized: 4",
+  "  ✓ TeleGeography Blog: 3",
+  "  ✓ TeleGeography Explains the Internet (podcast): 1",
+  "  ✓ Lobsters: 25",
+  "  ✓ Bluesky djsnm.bsky.social: 0",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ Bluesky planet4589.bsky.social: 4",
+  "  ✓ Bluesky sciguyspace.bsky.social: 0",
+  "  ✓ EEVblog Forum: 2",
+  "  ✓ Ken Shirriff: 0",
+  "  ✓ SatNOGS / Libre Space: 4",
+  "  ✓ Bluesky cjhandmer.bsky.social: 0",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ YouTube @TheSignalPath: 0",
+  "  ✓ Bluesky jfoust.bsky.social: 1",
+  "  ✓ YouTube @scottmanley: 4",
+  "  ✓ Bluesky chenryspace.bsky.social: 1",
+  "  ✓ Hacker News: 125 stories >15 pts",
+  "  ✓ 3G4G Blog: 0",
+  "  ✓ Bluesky righto.com: 0",
+  "  ✓ Bluesky jeffgeerling.com: 1",
+  "  ✓ YouTube @Asianometry: 3",
+  "  ✓ YouTube @EEVblog: 4",
+  "  ✓ YouTube @NASASpaceflight: 10",
+  "  ✓ YouTube @mkbhd: 1",
+  "  ✓ YouTube @kenkeiter: 0",
+  "  ✓ YouTube @CuriousMarc: 1",
+  "  ✓ YouTube @BranchEducation: 1",
+  "  ✓ YouTube @HighYield: 0",
+  "  ✓ YouTube @w2aew: 1",
+  "  ✓ YouTube @TechTechPotato: 1",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 2",
+  "  Groq (social): 0 picks from 5",
+  "social: 5 candidates → 0 picks",
+  "  Groq (blogs): 0 picks from 8",
+  "blogs: 8 candidates → 2 picks",
+  "reddit: 0 candidates → 0 picks",
+  "  Groq (news): 12 picks from 35",
+  "news: 35 candidates → 12 picks",
+  "  Groq (forums): 2 picks from 6",
+  "forums: 6 candidates → 2 picks",
+  "  Groq (youtube): 3 picks from 9",
+  "youtube: 9 candidates → 3 picks"
+ ]
+}

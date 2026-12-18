@@ -5,6 +5,18 @@
    "2026-12-16-midday"
   ]
  },
+ "arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
+ "arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle": {
   "first": "2026-12-11",
   "runs": [
@@ -30,6 +42,12 @@
    "2026-12-10-midday"
   ]
  },
+ "blog.magnolia-ca.eu/hello": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles": {
   "first": "2026-12-12",
   "runs": [
@@ -41,6 +59,12 @@
   "runs": [
    "2026-12-17-am",
    "2026-12-17-midday"
+  ]
+ },
+ "breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force": {
@@ -234,6 +258,18 @@
    "2026-12-16-midday"
   ]
  },
+ "hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
+ "hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "home/newsroom/2026/december/a_variable-focus_lens_with_no_moving_parts": {
   "first": "2026-12-17",
   "runs": [
@@ -245,6 +281,12 @@
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-midday"
+  ]
+ },
+ "lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "lightreading.com/6g/fcc-takes-aim-at-7ghz-band-for-6g": {
@@ -389,6 +431,12 @@
    "2026-12-17-midday"
   ]
  },
+ "microwavejournal.com/articles/46565-bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "nasaspaceflight.com/2026/12/launch-preview-121426": {
   "first": "2026-12-15",
   "runs": [
@@ -401,10 +449,22 @@
    "2026-12-10-midday"
   ]
  },
+ "nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "news.ycombinator.com/item?id=50835699": {
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "news.ycombinator.com/item?id=50933107": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "newsletter.semianalysis.com/p/vlsi2026": {
@@ -417,6 +477,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites": {
@@ -489,6 +555,18 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
+ "satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat": {
@@ -613,6 +691,12 @@
    "2026-12-17-midday"
   ]
  },
+ "satnews.com/2026/12/17/eutelsat-ceo-says-oneweb-and-iris%c2%b2-will-rival-spacexs-starshield": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval": {
   "first": "2026-12-17",
   "runs": [
@@ -637,6 +721,12 @@
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "spacenews.com/what-comes-next-for-the-space-development-agency": {
@@ -667,6 +757,12 @@
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
+  ]
+ },
+ "theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  },
  "theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845": {
@@ -774,6 +870,18 @@
    "2026-12-12-midday"
   ]
  },
+ "youtube.com/watch?v=URerum-bNnI": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
+ "youtube.com/watch?v=ZthkB8Y7GII": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
+  ]
+ },
  "youtube.com/watch?v=a4ELHye_mP0": {
   "first": "2026-12-17",
   "runs": [
@@ -839,6 +947,12 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "youtube.com/watch?v=zGUsj1yECnQ": {
+  "first": "2026-12-18",
+  "runs": [
+   "2026-12-18-am"
   ]
  }
 }
