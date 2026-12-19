@@ -1,0 +1,445 @@
+{
+ "id": "2026-12-19-midday",
+ "date": "2026-12-19",
+ "slot": "midday",
+ "generated_at": "2026-12-19T21:32:42.122404+00:00",
+ "label": "Sat Dec 19 · 11:30 AM",
+ "categories": {
+  "social": [
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a",
+    "title": "Launch at 1118 UTC Dec 19 of a Falcon 9 from Canaveral with Amazon Leo LF-04",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-19T11:26:39.633000+00:00",
+    "eng_label": "11 likes · 0 reposts · 0 replies",
+    "topics": [
+     "Satcom operators",
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "Falcon 9 launch scheduled for Amazon Leo LF-04 satellite constellation deployment.",
+    "repeat": true,
+    "score": 2.7786,
+    "rank_norm": 1.0,
+    "category": "social"
+   },
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4ya7wsnus2g",
+    "title": "LAUNCH at 1712 UTC Dec 18 of a CZ-6A from Taiyuan with the Yaogan 50-05 satellite",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-19T00:17:12.327000+00:00",
+    "eng_label": "19 likes · 1 reposts · 0 replies",
+    "rumor": false,
+    "why": "CZ-6A launch from Taiyuan carrying Yaogan 50-05 Earth observation satellite.",
+    "repeat": true,
+    "score": 1.0371,
+    "rank_norm": 0.667,
+    "category": "social"
+   },
+   {
+    "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n4ycjlb2r22j",
+    "title": "The Senate passed by unanimous consent the NASA Authorization Act of 2026, sending it to the president for his signature. www.commerce.senate.gov/press/rep/re...",
+    "source": "Jeff Foust (Bluesky)",
+    "published": "2026-12-19T00:58:23.244000+00:00",
+    "eng_label": "31 likes · 5 reposts · 3 replies",
+    "rumor": false,
+    "why": "U.S. Senate passed the NASA Authorization Act of 2026, advancing federal space policy.",
+    "repeat": false,
+    "score": 1.1695,
+    "rank_norm": 0.333,
+    "category": "social"
+   }
+  ],
+  "blogs": [
+   {
+    "url": "https://resources.telegeography.com/ai-and-the-network-what-the-ai-boom-means-for-managing-networks",
+    "title": "AI and the Network: What the AI Boom Means For Managing Networks",
+    "source": "TeleGeography Blog",
+    "published": "2026-12-17T13:15:00+00:00",
+    "rumor": false,
+    "why": "Discusses how AI advances are changing network management architectures and operations.",
+    "repeat": false,
+    "score": 1.2301,
+    "rank_norm": 1.0,
+    "category": "blogs"
+   },
+   {
+    "url": "https://telegeography.podbean.com/e/telecom-troubleshooting-ai-the-network-with-indigo/",
+    "title": "Telecom Troubleshooting | AI & the Network with Indigo",
+    "source": "TeleGeography Explains the Internet (podcast)",
+    "published": "2026-12-17T12:00:00+00:00",
+    "rumor": false,
+    "why": "Podcast reveals insider practices for troubleshooting global telecom infrastructure.",
+    "repeat": false,
+    "score": 1.2203,
+    "rank_norm": 0.5,
+    "category": "blogs"
+   }
+  ],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
+    "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
+    "source": "SatNews",
+    "published": "2026-12-18T20:12:01+00:00",
+    "topics": [
+     "Satcom operators",
+     "Filings"
+    ],
+    "rumor": false,
+    "why": "Rocket Lab completed its $8 bn acquisition of Iridium, consolidating a major LEO communications constellation.",
+    "repeat": true,
+    "score": 2.3437,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/18/cerberus-closes-acquisition-of-airbus-u-s-space-systems-relaunches-unit-as-republic-space/",
+    "title": "Cerberus Closes Acquisition of Airbus U.S. Space Systems, Relaunches Unit as Republic Space",
+    "source": "SatNews",
+    "published": "2026-12-18T20:21:39+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Cerberus finalized purchase of Airbus U.S. Space Systems, rebranding it as Republic Space.",
+    "repeat": true,
+    "score": 1.8522,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+    "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+    "source": "NASASpaceflight",
+    "published": "2026-12-19T06:01:22+00:00",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "SpaceX moved Starship Flight 16 boosters to Pad 2 after Booster 24 completed its first 39‑atm tanking test.",
+    "repeat": true,
+    "score": 1.9536,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/19/wisesat-space-plans-2027-post-quantum-satellite-launches-to-accelerate-orbital-cloud/",
+    "title": "WISeSat.Space Plans 2027 Post-Quantum Satellite Launches to Accelerate Orbital Cloud",
+    "source": "SatNews",
+    "published": "2026-12-19T14:47:36+00:00",
+    "topics": [
+     "Quantum"
+    ],
+    "rumor": false,
+    "why": "WISeSat announced 2027 satellite launches equipped with post‑quantum cryptography hardware.",
+    "repeat": true,
+    "score": 2.8185,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+    "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+    "source": "EE Times",
+    "published": "2026-12-19T01:00:00+00:00",
+    "topics": [
+     "Quantum"
+    ],
+    "rumor": false,
+    "why": "EE Times highlighted the urgency of post‑quantum‑ready silicon for upcoming security deadlines.",
+    "repeat": true,
+    "score": 2.3165,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+    "source": "Tom's Hardware",
+    "published": "2026-12-18T13:20:37+00:00",
+    "topics": [
+     "Chiplets / packaging",
+     "Satcom operators",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "Huawei began requiring customers to supply their own HBM chips for its AI accelerators.",
+    "repeat": true,
+    "score": 2.6625,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+    "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+    "source": "The Register",
+    "published": "2026-12-18T05:24:13+00:00",
+    "topics": [
+     "Chiplets / packaging"
+    ],
+    "rumor": false,
+    "why": "Micron warned that DRAM supply will tighten and memory prices will keep rising through next year.",
+    "repeat": true,
+    "score": 1.6766,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46567-keysight-establishes-certification-body-to-support-eu-cyber-resilience-act-conformity-assessment",
+    "title": "Keysight Establishes Certification Body to Support EU Cyber Resilience Act Conformity Assessment",
+    "source": "Microwave Journal",
+    "published": "2026-12-18T19:32:18+00:00",
+    "topics": [
+     "Test & measurement"
+    ],
+    "rumor": false,
+    "why": "Keysight launched an independent certification body in Delft for EU Cyber Resilience Act compliance.",
+    "repeat": true,
+    "score": 1.9644,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46568-smarter-rf-design-starts-here-new-rf-cascade-calculator-18-ghz-gan-switches",
+    "title": "Smarter RF Design Starts Here: NEW RF Cascade Calculator +18 GHz GaN Switches",
+    "source": "Microwave Journal",
+    "published": "2026-12-18T19:51:49+00:00",
+    "topics": [
+     "RF / mmWave ICs"
+    ],
+    "rumor": false,
+    "why": "ATEK released a new RF Cascade Calculator and 18 GHz GaN switches to aid signal‑chain design.",
+    "repeat": true,
+    "score": 2.6298,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+    "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+    "source": "The Register",
+    "published": "2026-12-18T13:29:00+00:00",
+    "topics": [
+     "Apple / Qualcomm modems",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "Qualcomm announced layoffs at Alphawave following its $2.4 bn datacenter‑chip acquisition.",
+    "repeat": true,
+    "score": 2.2857,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+    "title": "Spain Creates One Semiconductor Company Every Month",
+    "source": "EE Times",
+    "published": "2026-12-18T21:00:00+00:00",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": false,
+    "why": "EE Times reported that Spain has launched a new semiconductor startup roughly every month.",
+    "repeat": false,
+    "score": 2.5339,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+    "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+    "source": "Tom's Hardware",
+    "published": "2026-12-19T15:20:00+00:00",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": true,
+    "why": "Report claims Tesla’s R&D fab cost jumped 167% to $8 bn within eight months.",
+    "repeat": false,
+    "score": 3.4447,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [
+   {
+    "url": "https://subjective.work/blog/piskuit/en.html",
+    "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+    "source": "Hacker News",
+    "published": "2026-12-18T20:51:03+00:00",
+    "eng_label": "58 points · 9 comments",
+    "discussion": "https://news.ycombinator.com/item?id=50957129",
+    "topics": [
+     "Apple / Qualcomm modems",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Details new WPA2/WPA3 bypass techniques on GL.iNet hardware using Mediatek driver modifications.",
+    "repeat": false,
+    "score": 2.3905,
+    "rank_norm": 1.0,
+    "category": "forums"
+   }
+  ],
+  "youtube": [
+   {
+    "url": "https://www.youtube.com/watch?v=HK1onbPc5Uw",
+    "title": "SpaceX conducts Tanking Test of First Florida Starship Booster",
+    "source": "NASASpaceflight",
+    "published": "2026-12-18T19:11:08+00:00",
+    "eng_label": "162,993 views · 2,409 likes",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "SpaceX performed the first tanking test of Starship Booster 24 at LC‑39A, showing progress on the vehicle’s launch‑ready status.",
+    "repeat": true,
+    "score": 3.2474,
+    "rank_norm": 1.0,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ecjTwYS5uLY",
+    "title": "Starships! They're everywhere! - The Flame Trench",
+    "source": "NASASpaceflight",
+    "published": "2026-12-19T01:43:30+00:00",
+    "eng_label": "57,126 views · 1,204 likes",
+    "topics": [
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "The Flame Trench episode covers recent Starship test flights and operational updates, providing fresh details on launch cadence.",
+    "repeat": false,
+    "score": 2.8588,
+    "rank_norm": 0.667,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=14LIgMWdvVw",
+    "title": "TSP #351 - A Dangerous GOYOJO! Teardown, Repair & Improving a Probe Station Vacuum Pump",
+    "source": "The Signal Path",
+    "published": "2026-12-19T04:59:11+00:00",
+    "eng_label": "8,931 views · 359 likes",
+    "topics": [
+     "Semiconductors",
+     "Teardowns"
+    ],
+    "rumor": false,
+    "repeat": true,
+    "score": 4.3122,
+    "rank_norm": 0.333,
+    "category": "youtube"
+   }
+  ]
+ },
+ "notes": {
+  "reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."
+ },
+ "log": [
+  "Generating 2026-12-19-midday at 2026-12-19 13:32 PST",
+  "Fetching sources…",
+  "  ✓ SpaceNews: 0",
+  "  ✓ Ars Technica: 17",
+  "  ✓ SatNews: 4",
+  "  ✓ Via Satellite: 9",
+  "  ✓ Breaking Defense: 9",
+  "  ✓ Payload: 4",
+  "  ✓ Microwave Journal: 4",
+  "  ✓ MacRumors: 19",
+  "  ✓ Optics & Photonics News: 0",
+  "  ✓ EE Times: 4",
+  "  ✓ IEEE Spectrum: 3",
+  "  ✓ CnEVPost: 15",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ Tom's Hardware: 38",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ The Register: 25",
+  "  ✓ SemiAnalysis: 1",
+  "  ✓ NASASpaceflight: 2",
+  "  ✓ Shtetl-Optimized: 4",
+  "  ✓ Light Reading: 6",
+  "  ✓ Hackaday: 7",
+  "  ✓ TeleGeography Explains the Internet (podcast): 1",
+  "  ✓ Bluesky djsnm.bsky.social: 0",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ 3G4G Blog: 0",
+  "  ✓ Bluesky planet4589.bsky.social: 3",
+  "  ✓ TeleGeography Blog: 3",
+  "  ✓ EEVblog Forum: 0",
+  "  ✓ Lobsters: 25",
+  "  ✓ Bluesky cjhandmer.bsky.social: 0",
+  "  ✓ Bluesky sciguyspace.bsky.social: 0",
+  "  ✓ Bluesky righto.com: 1",
+  "  ✓ SatNOGS / Libre Space: 1",
+  "  ✓ Ken Shirriff: 1",
+  "  ✓ Bluesky chenryspace.bsky.social: 1",
+  "  ✓ YouTube @Asianometry: 3",
+  "  ✓ Bluesky jeffgeerling.com: 3",
+  "  ✓ YouTube @scottmanley: 3",
+  "  ✓ Bluesky jfoust.bsky.social: 1",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ Hacker News: 112 stories >15 pts",
+  "  ✓ YouTube @HighYield: 0",
+  "  ✓ YouTube @CuriousMarc: 1",
+  "  ✓ YouTube @EEVblog: 4",
+  "  ✓ YouTube @mkbhd: 2",
+  "  ✓ YouTube @TechTechPotato: 1",
+  "  ✓ YouTube @TheSignalPath: 1",
+  "  ✓ YouTube @BranchEducation: 1",
+  "  ✓ YouTube @kenkeiter: 0",
+  "  ✓ YouTube @w2aew: 1",
+  "  ✓ YouTube @NASASpaceflight: 10",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 7",
+  "  Groq (social): 3 picks from 8",
+  "social: 8 candidates → 3 picks",
+  "  Groq (blogs): 2 picks from 8",
+  "blogs: 8 candidates → 2 picks",
+  "reddit: 0 candidates → 0 picks",
+  "  Groq (news): 12 picks from 28",
+  "news: 28 candidates → 12 picks",
+  "  Groq (forums): 1 picks from 5",
+  "forums: 5 candidates → 1 picks",
+  "  Groq (youtube): 2 picks from 9",
+  "youtube: 9 candidates → 3 picks"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:48:29.886577+00:00",
+ "generated_at": "2026-12-19T21:32:42.122404+00:00",
  "since": "2026-12-13",
  "items": [
   {
@@ -80,6 +80,25 @@
    "first_run": "2026-12-18-am"
   },
   {
+   "url": "https://www.youtube.com/watch?v=HK1onbPc5Uw",
+   "title": "SpaceX conducts Tanking Test of First Florida Starship Booster",
+   "source": "NASASpaceflight",
+   "published": "2026-12-18T19:11:08+00:00",
+   "eng_label": "160,842 views · 2,396 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "SpaceX performed the first tanking test of Starship Booster 24 at LC‑39A, showing new hardware integration and fueling procedures.",
+   "repeat": false,
+   "score": 3.3579,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.429825,
+   "appearances": 2,
+   "first_run": "2026-12-19-am"
+  },
+  {
    "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality",
    "title": "24 Launches and Counting: How Starlink Turned Direct-to-Cell into a Commercial Reality",
    "source": "TeleGeography Blog",
@@ -117,6 +136,26 @@
    "week_score": 1.3988333333333334,
    "appearances": 1,
    "first_run": "2026-12-15-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a",
+   "title": "Launch at 1118 UTC Dec 19 of a Falcon 9 from Canaveral with Amazon Leo LF-04",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-19T11:26:39.633000+00:00",
+   "eng_label": "8 likes · 0 reposts · 0 replies",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Falcon 9 launch scheduled for Amazon Leo LF‑04, a new LEO broadband satellite.",
+   "repeat": false,
+   "score": 2.9393,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.3949416666666665,
+   "appearances": 2,
+   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
@@ -212,6 +251,25 @@
    "first_run": "2026-12-17-am"
   },
   {
+   "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
+   "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
+   "source": "SatNews",
+   "published": "2026-12-18T20:12:01+00:00",
+   "topics": [
+    "Satcom operators",
+    "Filings"
+   ],
+   "rumor": false,
+   "why": "Rocket Lab completed its $8 billion acquisition of Iridium, finalizing the deal in under six months.",
+   "repeat": false,
+   "score": 2.4576,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3548,
+   "appearances": 2,
+   "first_run": "2026-12-19-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
    "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
    "source": "Jonathan McDowell (Bluesky)",
@@ -270,26 +328,6 @@
    "first_run": "2026-12-16-midday"
   },
   {
-   "url": "https://satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers/",
-   "title": "SpaceX Outlines Multi-Band Starlink Mobile Strategy to Compete with Major U.S. Wireless Carriers",
-   "source": "SatNews",
-   "published": "2026-12-14T15:31:22+00:00",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators",
-    "Carriers"
-   ],
-   "rumor": false,
-   "why": "SpaceX details its multi‑band Starlink Mobile plan and pending 800 MHz spectrum acquisition.",
-   "repeat": false,
-   "score": 3.616,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3013333333333335,
-   "appearances": 1,
-   "first_run": "2026-12-15-am"
-  },
-  {
    "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
    "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
    "source": "SatNOGS / Libre Space",
@@ -326,25 +364,6 @@
    "week_score": 1.2813916666666667,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=HK1onbPc5Uw",
-   "title": "SpaceX conducts Tanking Test of First Florida Starship Booster",
-   "source": "NASASpaceflight",
-   "published": "2026-12-18T19:11:08+00:00",
-   "eng_label": "160,842 views · 2,396 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "SpaceX performed the first tanking test of Starship Booster 24 at LC‑39A, showing new hardware integration and fueling procedures.",
-   "repeat": false,
-   "score": 3.3579,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.279825,
-   "appearances": 1,
-   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
@@ -387,26 +406,6 @@
    "first_run": "2026-12-15-am"
   },
   {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a",
-   "title": "Launch at 1118 UTC Dec 19 of a Falcon 9 from Canaveral with Amazon Leo LF-04",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-19T11:26:39.633000+00:00",
-   "eng_label": "8 likes · 0 reposts · 0 replies",
-   "topics": [
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Falcon 9 launch scheduled for Amazon Leo LF‑04, a new LEO broadband satellite.",
-   "repeat": false,
-   "score": 2.9393,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.2449416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-19-am"
-  },
-  {
    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
    "title": "Gitlab.com now supports post-quantum SSH keys",
    "source": "Hacker News",
@@ -446,6 +445,27 @@
    "first_run": "2026-12-15-am"
   },
   {
+   "url": "https://subjective.work/blog/piskuit/en.html",
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+   "source": "Hacker News",
+   "published": "2026-12-18T20:51:03+00:00",
+   "eng_label": "58 points · 9 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50957129",
+   "topics": [
+    "Apple / Qualcomm modems",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Details new WPA2/WPA3 bypass techniques on GL.iNet hardware using Mediatek driver modifications.",
+   "repeat": false,
+   "score": 2.3905,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1992083333333334,
+   "appearances": 1,
+   "first_run": "2026-12-19-midday"
+  },
+  {
    "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
    "title": "Anritsu 37269D - need a viable .bin file for BBRAM",
    "source": "EEVblog Forum",
@@ -462,26 +482,6 @@
    "week_score": 1.1806166666666666,
    "appearances": 1,
    "first_run": "2026-12-17-midday"
-  },
-  {
-   "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
-   "title": "Post-quantum JWT and HTTP headers",
-   "source": "Lobsters",
-   "published": "2026-12-16T09:54:06.809000-06:00",
-   "eng_label": "12 points · 2 comments",
-   "discussion": "https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers",
-   "topics": [
-    "Quantum"
-   ],
-   "rumor": false,
-   "why": "Introduces post‑quantum JWT and HTTP header schemes for future‑proof authentication.",
-   "repeat": false,
-   "score": 2.1373,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1781083333333333,
-   "appearances": 1,
-   "first_run": "2026-12-16-midday"
   }
  ]
 }

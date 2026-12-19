@@ -117,6 +117,12 @@
    "2026-12-18-midday"
   ]
  },
+ "bsky.app/profile/jfoust.bsky.social/post/3n4ycjlb2r22j": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
+  ]
+ },
  "bsky.app/profile/planet4589.bsky.social/post/3n4b2otrmdk2c": {
   "first": "2026-12-10",
   "runs": [
@@ -207,13 +213,15 @@
  "bsky.app/profile/planet4589.bsky.social/post/3n4ya7wsnus2g": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
@@ -247,6 +255,12 @@
    "2026-12-16-midday"
   ]
  },
+ "eetimes.com/spain-creates-one-semiconductor-company-every-month": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
+  ]
+ },
  "eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai": {
   "first": "2026-12-17",
   "runs": [
@@ -262,7 +276,8 @@
  "eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book": {
@@ -524,13 +539,15 @@
  "microwavejournal.com/articles/46567-keysight-establishes-certification-body-to-support-eu-cyber-resilience-act-conformity-assessment": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "microwavejournal.com/articles/46568-smarter-rf-design-starts-here-new-rf-cascade-calculator-18-ghz-gan-switches": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "nasaspaceflight.com/2026/12/ariane-6-metop-sgb1": {
@@ -554,7 +571,8 @@
  "nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027": {
@@ -634,6 +652,12 @@
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-midday"
+  ]
+ },
+ "resources.telegeography.com/ai-and-the-network-what-the-ai-boom-means-for-managing-networks": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
   ]
  },
  "resources.telegeography.com/mergers-acquisitions-december-2026": {
@@ -826,19 +850,22 @@
  "satnews.com/2026/12/18/cerberus-closes-acquisition-of-airbus-u-s-space-systems-relaunches-unit-as-republic-space": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "satnews.com/2026/12/19/wisesat-space-plans-2027-post-quantum-satellite-launches-to-accelerate-orbital-cloud": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
@@ -872,6 +899,12 @@
    "2026-12-17-am"
   ]
  },
+ "subjective.work/blog/piskuit/en.html": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
+  ]
+ },
  "subjective.work/blog/saenguine/en.html": {
   "first": "2026-12-12",
   "runs": [
@@ -890,6 +923,12 @@
    "2026-12-11-midday"
   ]
  },
+ "telegeography.podbean.com/e/telecom-troubleshooting-ai-the-network-with-indigo": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
+  ]
+ },
  "theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566": {
   "first": "2026-12-18",
   "runs": [
@@ -905,13 +944,15 @@
  "theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": {
@@ -949,7 +990,8 @@
  "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment": {
@@ -970,6 +1012,12 @@
    "2026-12-11-midday"
   ]
  },
+ "tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers": {
   "first": "2026-12-15",
   "runs": [
@@ -986,7 +1034,8 @@
  "youtube.com/watch?v=14LIgMWdvVw": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "youtube.com/watch?v=4CcgHzvZv0k": {
@@ -998,7 +1047,8 @@
  "youtube.com/watch?v=HK1onbPc5Uw": {
   "first": "2026-12-19",
   "runs": [
-   "2026-12-19-am"
+   "2026-12-19-am",
+   "2026-12-19-midday"
   ]
  },
  "youtube.com/watch?v=Kj3_epu2cHE": {
@@ -1054,6 +1104,12 @@
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "youtube.com/watch?v=ecjTwYS5uLY": {
+  "first": "2026-12-19",
+  "runs": [
+   "2026-12-19-midday"
   ]
  },
  "youtube.com/watch?v=gBIsbm_9sQ4": {
