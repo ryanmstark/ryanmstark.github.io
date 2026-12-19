@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-18",
   "search_at": "2026-12-19T01:52:04Z",
-  "checked_at": "2026-12-19T01:52:04Z",
+  "checked_at": "2026-12-19T05:21:17Z",
   "unique": [
     {
       "id": "401-douglass-a",
@@ -1904,7 +1904,7 @@
       "lng": -122.4392,
       "approx": true,
       "url": "https://rentler.com/places-for-rent/ca/san-francisco/45-ord-court/10293772",
-      "status": "active",
+      "status": "removed",
       "posted": null,
       "updated": "2026-12-18",
       "rent": 5500,
@@ -1950,7 +1950,8 @@
         "Listed by a named, licensed property manager (OMarshall, Inc.) with phone and address; the two different prices are worth asking about, but nothing asks for money up front."
       ],
       "who": "OMarshall, Inc. (property manager, San Bruno), 650-873-6844",
-      "src": "Rentler (also on Zumper)"
+      "src": "Rentler (also on Zumper)",
+      "removed_at": "2026-12-19T05:21:14Z"
     },
     {
       "id": "1015-ashbury-4",
