@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T19:11:35.341911+00:00",
- "since": "2026-12-12",
+ "generated_at": "2026-12-19T17:48:29.886577+00:00",
+ "since": "2026-12-13",
  "items": [
   {
    "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
@@ -212,25 +212,6 @@
    "first_run": "2026-12-17-am"
   },
   {
-   "url": "https://satnews.com/2026/12/12/kepler-communications-and-ses-complete-multi-orbit-multi-vendor-laser-link-demonstration/",
-   "title": "Kepler Communications and SES Complete Multi-Orbit, Multi-Vendor Laser Link Demonstration",
-   "source": "SatNews",
-   "published": "2026-12-13T00:52:48+00:00",
-   "topics": [
-    "Optical ISL",
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Kepler and SES demonstrated on‑orbit laser links between different orbital regimes using separate vendors.",
-   "repeat": false,
-   "score": 4.2469,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3539083333333333,
-   "appearances": 1,
-   "first_run": "2026-12-12-midday"
-  },
-  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
    "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
    "source": "Jonathan McDowell (Bluesky)",
@@ -289,6 +270,26 @@
    "first_run": "2026-12-16-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers/",
+   "title": "SpaceX Outlines Multi-Band Starlink Mobile Strategy to Compete with Major U.S. Wireless Carriers",
+   "source": "SatNews",
+   "published": "2026-12-14T15:31:22+00:00",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators",
+    "Carriers"
+   ],
+   "rumor": false,
+   "why": "SpaceX details its multi‑band Starlink Mobile plan and pending 800 MHz spectrum acquisition.",
+   "repeat": false,
+   "score": 3.616,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3013333333333335,
+   "appearances": 1,
+   "first_run": "2026-12-15-am"
+  },
+  {
    "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
    "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
    "source": "SatNOGS / Libre Space",
@@ -325,6 +326,25 @@
    "week_score": 1.2813916666666667,
    "appearances": 1,
    "first_run": "2026-12-13-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HK1onbPc5Uw",
+   "title": "SpaceX conducts Tanking Test of First Florida Starship Booster",
+   "source": "NASASpaceflight",
+   "published": "2026-12-18T19:11:08+00:00",
+   "eng_label": "160,842 views · 2,396 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "SpaceX performed the first tanking test of Starship Booster 24 at LC‑39A, showing new hardware integration and fueling procedures.",
+   "repeat": false,
+   "score": 3.3579,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.279825,
+   "appearances": 1,
+   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
@@ -367,6 +387,46 @@
    "first_run": "2026-12-15-am"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a",
+   "title": "Launch at 1118 UTC Dec 19 of a Falcon 9 from Canaveral with Amazon Leo LF-04",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-19T11:26:39.633000+00:00",
+   "eng_label": "8 likes · 0 reposts · 0 replies",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Falcon 9 launch scheduled for Amazon Leo LF‑04, a new LEO broadband satellite.",
+   "repeat": false,
+   "score": 2.9393,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.2449416666666666,
+   "appearances": 1,
+   "first_run": "2026-12-19-am"
+  },
+  {
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "source": "Hacker News",
+   "published": "2026-12-19T03:32:27+00:00",
+   "eng_label": "245 points · 39 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50961089",
+   "topics": [
+    "Quantum"
+   ],
+   "rumor": false,
+   "why": "GitLab now accepts post‑quantum cryptography SSH keys for authentication.",
+   "repeat": false,
+   "score": 2.4938,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.2078166666666665,
+   "appearances": 1,
+   "first_run": "2026-12-19-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
    "title": "AMZLFG is Amazon Leo For Government; the satellite, formerly called KGS-1 , will support NASA studies on replacing TDRS",
    "source": "Jonathan McDowell (Bluesky)",
@@ -384,26 +444,6 @@
    "week_score": 1.2046416666666666,
    "appearances": 1,
    "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-   "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-   "source": "Hacker News",
-   "published": "2026-12-13T01:03:29+00:00",
-   "eng_label": "48 points · 8 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50871717",
-   "topics": [
-    "Semiconductors"
-   ],
-   "rumor": false,
-   "why": "Graphene transistor pilot line reports 99.86% wafer yield, indicating near‑production viability.",
-   "repeat": false,
-   "score": 2.3649,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.197075,
-   "appearances": 1,
-   "first_run": "2026-12-12-midday"
   },
   {
    "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
@@ -442,46 +482,6 @@
    "week_score": 1.1781083333333333,
    "appearances": 1,
    "first_run": "2026-12-16-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=TwZoHKItTq8",
-   "title": "Insanely Cold, Insanely Bright: X-Ray Free Electron Laser",
-   "source": "Scott Manley",
-   "published": "2026-12-03T18:38:52+00:00",
-   "eng_label": "168,406 views · 3,123 likes",
-   "topics": [
-    "Teardowns",
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.0336,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.1694666666666667,
-   "appearances": 1,
-   "first_run": "2026-12-12-midday"
-  },
-  {
-   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-   "source": "Hacker News",
-   "published": "2026-12-13T04:34:55+00:00",
-   "eng_label": "190 points · 23 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50872883",
-   "topics": [
-    "RF / HW security"
-   ],
-   "rumor": false,
-   "why": "Demonstrates a new EM fault injection method to extract firmware from smart‑home devices.",
-   "repeat": false,
-   "score": 1.7914,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1492833333333334,
-   "appearances": 1,
-   "first_run": "2026-12-13-midday"
   }
  ]
 }
