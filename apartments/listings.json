@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-18",
-  "search_at": "2026-12-18T22:53:15Z",
-  "checked_at": "2026-12-18T22:53:15Z",
+  "search_at": "2026-12-19T01:52:04Z",
+  "checked_at": "2026-12-19T01:52:04Z",
   "unique": [
     {
       "id": "401-douglass-a",
@@ -1904,11 +1904,11 @@
       "lng": -122.4392,
       "approx": true,
       "url": "https://rentler.com/places-for-rent/ca/san-francisco/45-ord-court/10293772",
-      "status": "removed",
+      "status": "active",
       "posted": null,
-      "updated": "2026-11-15",
-      "rent": 4000,
-      "allin": "$4,000 on Rentler/Apartments.com (refreshed ~4 hrs before this run; Zumper earlier showed $5,500) · private basement garage, no separate parking fee mentioned",
+      "updated": "2026-12-18",
+      "rent": 5500,
+      "allin": "$5,500 on Zumper (updated Dec 18); Rentler shows $4,000 · private basement garage included · stretch at $5,500",
       "tags": [
         [
           "Full basement garage “designed for parking” (a house, so the space is yours)",
@@ -1935,22 +1935,22 @@
           "maybe"
         ],
         [
-          "$4,000 now listed (was $5,500 on Zumper): confirm the current price",
+          "Zumper says $5,500, Rentler says $4,000: confirm the current price",
           "maybe"
         ]
       ],
       "notes": [
         "A small 1BR house on a quiet cul-de-sac between Corona Heights and Buena Vista Park, with its own basement garage, laundry, a separate dining room and a bonus room that opens onto a rear garden. That's the small-residential, street-level setup you prefer, and it's about a 15-minute walk to the Panhandle and an easy drive down to Dogpatch. Zumper shows it updated about 15 hours before this run at $5,500; Apartments.com and ApartmentFinder show the same house at $4,000 but mark it \"no availability,\" so the $4,000 figure may be an old listing.",
         "<span class='flag'>Stretch: at $5,500 it's only worth it if it really is exceptional. Must confirm: (1) the current rent; (2) there's a dishwasher (the listing only says \"newer appliances\"); (3) square footage and that the bedroom has an exterior window; (4) the garage fits a Mazda 3 (basement garages on steep blocks can be tight).</span>",
-        "<span class='flag'>Update Nov 15: the listing was refreshed on Rentler and Apartments.com at <b>$4,000</b>, which moves it from stretch into your happy range. Confirm the price and ask about a dishwasher and the size before touring.</span>"
+        "<span class='flag'>Update Nov 15: the listing was refreshed on Rentler and Apartments.com at <b>$4,000</b>, which moves it from stretch into your happy range. Confirm the price and ask about a dishwasher and the size before touring.</span>",
+        "<span class='flag'>Re-activated Dec 18: Zumper shows this house again (updated ~6 hrs before this run) at $5,500 with garage parking and in-unit laundry, and Rentler lists it \"Available Now\" at $4,000 through OMarshall, Inc. (San Bruno property manager, DRE# 02066937, 650-873-6844). Ask OMarshall which price is current: at $4,000 it's a strong fit, at $5,500 it's a stretch. Laundry is in the garage, not in the unit itself, and no dishwasher is mentioned, so confirm both. No pets allowed.</span>"
       ],
       "scam": [
         "Low risk",
-        "listed by a licensed brokerage (OMarshall, Inc., DRE #02066937) on several sites with a real address; the price gap between sites looks like an old vs. new listing, not a bait price. Tour before paying anything."
+        "Listed by a named, licensed property manager (OMarshall, Inc.) with phone and address; the two different prices are worth asking about, but nothing asks for money up front."
       ],
-      "who": "OMarshall, Inc. (San Bruno brokerage)",
-      "src": "Zumper",
-      "removed_at": "2026-11-15T16:25:10Z"
+      "who": "OMarshall, Inc. (property manager, San Bruno), 650-873-6844",
+      "src": "Rentler (also on Zumper)"
     },
     {
       "id": "1015-ashbury-4",
@@ -4292,10 +4292,10 @@
       "lat": 37.7768,
       "lng": -122.4194,
       "posted": null,
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
-      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space. Dec 15: Blueground (furnished, flexible-stay operator) lists #2145, a 611 sq ft 1BR with in-unit laundry and dishwasher, at $3,460&ndash;$3,500 base for a Dec 16 move-in; assigned parking is extra and subject to availability. Furnished-rental pricing changes with stay length, so ask about a 12-month rate.",
+      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space. Dec 15: Blueground (furnished, flexible-stay operator) lists #2145, a 611 sq ft 1BR with in-unit laundry and dishwasher, at $3,460&ndash;$3,500 base for a Dec 16 move-in; assigned parking is extra and subject to availability. Furnished-rental pricing changes with stay length, so ask about a 12-month rate. Dec 18: Zumper lists #2179 as a 1BR with assigned parking and in-unit laundry, at $4,090 on one page and $4,820 on another, so ask which is right and whether parking is included.",
       "seen": "Zumper + Apartments.com",
       "url": "https://www.zumper.com/apartment-buildings/p208890/150-van-ness-civic-center-san-francisco-ca",
       "status": "active"
