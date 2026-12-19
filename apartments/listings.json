@@ -1,8 +1,66 @@
 {
   "asof": "2026-12-19",
-  "search_at": "2026-12-19T13:47:02Z",
-  "checked_at": "2026-12-19T13:47:02Z",
+  "search_at": "2026-12-19T16:51:47Z",
+  "checked_at": "2026-12-19T16:51:47Z",
   "unique": [
+    {
+      "id": "55-page-727",
+      "name": "55 Page St #727 (“The Hayes” condo, individually owned 1BR)",
+      "hood": "Hayes Valley / Lower Haight edge (Page St between Franklin & Gough, near Market)",
+      "lat": 37.7746,
+      "lng": -122.4216,
+      "approx": true,
+      "rent": 3995,
+      "allin": "$3,995 all-in on Zumper (one deeded parking space included); ApartmentList shows $3,420 with “first four weeks free” (confirm current price)",
+      "posted": null,
+      "updated": "2026-12-19",
+      "tags": [
+        [
+          "One secure deeded parking space included (confirm it fits a compact sedan)",
+          "yes"
+        ],
+        [
+          "~746 sq ft 1BR/1BA (one description says 905)",
+          "yes"
+        ],
+        [
+          "In-unit washer/dryer",
+          "yes"
+        ],
+        [
+          "Dishwasher; new Bosch/Liebherr appliances",
+          "yes"
+        ],
+        [
+          "Doorman, gym, roof deck with BBQs, storage locker",
+          "yes"
+        ],
+        [
+          "Under $4,000 all-in",
+          "yes"
+        ],
+        [
+          "Bedroom window and which side the unit faces not stated",
+          "maybe"
+        ],
+        [
+          "Big 2008 condo building near Market: no rent cap, more city noise",
+          "no"
+        ]
+      ],
+      "notes": [
+        "A 1BR/1BA in The Hayes, the 2008 doorman condo building where PH818 was listed in November. Zumper's Lower Haight and condo pages list #727 at $3,995 with garage parking and in-unit laundry (about a day old). ApartmentList's listing (updated Dec 19, 12:25 AM, via Propertyware/BanCal Property Management, (209) 659-9296) describes a 746 sq ft 1BR with one secure deeded parking space included, in-unit laundry, dishwasher, new appliances, gym, doorman and roof deck, and advertises the first four weeks free.",
+        "<span class='flag'>Confirm the unit number and price match (Zumper $3,995 vs ApartmentList $3,420 with a move-in special), that the bedroom has an exterior window, and that #727 faces Page St rather than the Oak St side of the block. Zumper had no detail link, so the link goes to the ApartmentList listing.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Professionally managed (BanCal Property Management via Propertyware) in a well-known condo building; price is at market and tours are offered."
+      ],
+      "who": "BanCal Property Management (for the owner)",
+      "url": "https://www.apartmentlist.com/ca/san-francisco/55-page-st--4",
+      "src": "Zumper",
+      "status": "active"
+    },
     {
       "id": "401-douglass-a",
       "name": "401 Douglass St #A (1BR, Eureka Valley / Castro)",
@@ -102,7 +160,8 @@
         "A 1BR/1BA in Eddy Heritage, an elevator condo building two blocks from Alamo Square, at $3,995 with one parking space, in-unit laundry, a dishwasher, a private patio and a shared roof deck. That's under your $4,000 “excellent” line in your top-priority area. Zumper's NoPa page showed it about 8 hours old on Dec 16, and Zillow's building page lists #104 as available now. Sister unit #103 was here in November at $3,595 but its parking was never confirmed.",
         "<span class='flag'>It's a first-floor, rear-facing unit, so ask about light and confirm the bedroom has an exterior window. Also confirm square footage, that the included space is assigned and fits a compact sedan. In-person viewing required before applying; $45 application fee per applicant.</span>",
         "Dec 18 morning check: Zillow's Eddy Heritage page still lists #104 at $3,995 with one parking space included, available now; Zumper's Alamo Square page still shows it.",
-        "Dec 18 midday: Zumper's Alamo Square page still lists #104 at $3,995 with one assigned space included, in-unit laundry and dishwasher."
+        "Dec 18 midday: Zumper's Alamo Square page still lists #104 at $3,995 with one assigned space included, in-unit laundry and dishwasher.",
+        "Dec 19 morning: Zumper's Alamo Square page still lists #104 at $3,995 with one assigned space included."
       ],
       "scam": [
         "Low risk",
@@ -160,7 +219,8 @@
         "Zumper's Western Addition and NoPa pages list #407 as a 744 sq ft 1BR condo at $4,020 with assigned parking and in-unit laundry, refreshed within the last day. The building is a 2007 elevator condo on Fillmore at Eddy; another unit here (PH2D, via Ziprent) advertised a dedicated space in the detached garage, a dishwasher and in-unit W/D, so #407 likely matches. 744 sq ft fits a desk and a dining table for 4–6.",
         "<span class='flag'>Zumper's search page shows no direct link for this unit, so the link goes to the Western Addition results; search &ldquo;1310 Fillmore&rdquo; there. Confirm the parking spot is assigned and its cost, that there's a dishwasher, and that the bedroom has an exterior window. Fillmore at Eddy is a busy commercial corner; ask which side the unit faces.</span>",
         "Dec 17 check: still on Zumper's NoPa page at $4,020 with assigned parking, 744 sq ft per the description.",
-        "Dec 18 morning check: Zumper's Alamo Square page still shows #407 at $4,020, 744 sq ft, assigned parking, in-unit laundry."
+        "Dec 18 morning check: Zumper's Alamo Square page still shows #407 at $4,020, 744 sq ft, assigned parking, in-unit laundry.",
+        "Dec 19 morning: Zumper's Alamo Square and condo pages still list #407 at $4,020, 744 sq ft, assigned parking, in-unit laundry."
       ],
       "scam": [
         "Low risk",
