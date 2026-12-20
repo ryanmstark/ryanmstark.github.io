@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:53:56.728272+00:00",
+ "generated_at": "2026-12-20T21:49:27.643147+00:00",
  "since": "2026-12-14",
  "items": [
   {
@@ -20,6 +20,25 @@
    "week_score": 1.54945,
    "appearances": 2,
    "first_run": "2026-12-15-am"
+  },
+  {
+   "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
+   "title": "SatNOGS 2.0: where we are and what comes next",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-20T16:37:19.216000+00:00",
+   "eng_label": "12 replies · 9 likes · 139 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Announces SatNOGS 2.0 release with new features and roadmap for ground‑station network.",
+   "repeat": false,
+   "score": 4.1142,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.49285,
+   "appearances": 2,
+   "first_run": "2026-12-20-am"
   },
   {
    "url": "https://www.microwavejournal.com/articles/46549-imecs-rf-gan-on-silicon-hemts-demonstrate-record-power-density-for-6g-infrastructure-applications",
@@ -213,6 +232,26 @@
    "first_run": "2026-12-17-am"
   },
   {
+   "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
+   "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
+   "source": "NASASpaceflight",
+   "published": "2026-12-15T22:15:52+00:00",
+   "eng_label": "54,896 views · 2,733 likes",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Starship Flight 16 will deploy 24 new Starlink v3 satellites, marking the first launch of the upgraded constellation batch.",
+   "repeat": false,
+   "score": 1.6727,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.36855,
+   "appearances": 2,
+   "first_run": "2026-12-20-am"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
    "title": "SpaceX rolls First Starship Booster to Launch Complex-39A",
    "source": "NASASpaceflight",
@@ -249,25 +288,6 @@
    "week_score": 1.3548,
    "appearances": 2,
    "first_run": "2026-12-19-am"
-  },
-  {
-   "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
-   "title": "SatNOGS 2.0: where we are and what comes next",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-20T16:37:19.216000+00:00",
-   "eng_label": "12 replies · 9 likes · 139 views",
-   "topics": [
-    "Ham / SDR"
-   ],
-   "rumor": false,
-   "why": "Announces SatNOGS 2.0 release with new features and roadmap for ground‑station network.",
-   "repeat": false,
-   "score": 4.1142,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.34285,
-   "appearances": 1,
-   "first_run": "2026-12-20-am"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
@@ -464,24 +484,6 @@
    "week_score": 1.1992083333333334,
    "appearances": 1,
    "first_run": "2026-12-19-midday"
-  },
-  {
-   "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
-   "title": "Anritsu 37269D - need a viable .bin file for BBRAM",
-   "source": "EEVblog Forum",
-   "published": "2026-12-17T19:04:41+00:00",
-   "topics": [
-    "Test & measurement"
-   ],
-   "rumor": false,
-   "why": "Requests a known‑good .bin firmware file for Anritsu 37269D VNA BBRAM, a rare need for precise test equipment maintenance.",
-   "repeat": false,
-   "score": 2.1674,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1806166666666666,
-   "appearances": 1,
-   "first_run": "2026-12-17-midday"
   }
  ]
 }

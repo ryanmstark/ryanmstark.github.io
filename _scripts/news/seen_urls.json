@@ -246,13 +246,15 @@
  "community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776": {
   "first": "2026-12-20",
   "runs": [
-   "2026-12-20-am"
+   "2026-12-20-am",
+   "2026-12-20-midday"
   ]
  },
  "community.libre.space/t/satnogs-station-kit-set-up-a-pi-station-from-a-blank-sd-card-plus-a-station-dashboard-community-unofficial/15779": {
   "first": "2026-12-20",
   "runs": [
-   "2026-12-20-am"
+   "2026-12-20-am",
+   "2026-12-20-midday"
   ]
  },
  "developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": {
@@ -1078,7 +1080,8 @@
  "youtube.com/watch?v=HP8cnsgYsn8": {
   "first": "2026-12-20",
   "runs": [
-   "2026-12-20-am"
+   "2026-12-20-am",
+   "2026-12-20-midday"
   ]
  },
  "youtube.com/watch?v=Kj3_epu2cHE": {
@@ -1116,6 +1119,12 @@
   "runs": [
    "2026-12-18-am",
    "2026-12-18-midday"
+  ]
+ },
+ "youtube.com/watch?v=VT7PcTrq33I": {
+  "first": "2026-12-20",
+  "runs": [
+   "2026-12-20-midday"
   ]
  },
  "youtube.com/watch?v=ZthkB8Y7GII": {
