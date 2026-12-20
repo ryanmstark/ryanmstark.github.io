@@ -45,7 +45,15 @@
     .chev { flex-shrink: 0; transition: transform .2s; }
     .recipe[open] .chev { transform: rotate(180deg); }
     .body { padding: 0 18px 20px; border-top: 1px solid var(--line); }
-    .history { margin-top: 22px; padding-top: 4px; border-top: 1px dashed var(--line); }
+    .history { margin-top: 22px; padding-top: 14px; border-top: 1px dashed var(--line); }
+    .see {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px;
+      background: #232A36; color: var(--muted); font-size: 13px; font-weight: 500;
+    }
+    .see::after { content: "▾"; font-size: 11px; transition: transform .2s; }
+    .history[open] .see::after { transform: rotate(180deg); }
+    .see:hover { color: var(--text); }
+    .history[open] .see { margin-bottom: 4px; }
     .version { border-left: 2px solid var(--line); padding: 2px 0 2px 14px; margin: 12px 0 0 2px; }
     .version.current { border-left-color: var(--accent); }
     .vhead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
@@ -125,8 +133,8 @@
       <li>Freeze individually before bagging to prevent sticking.</li>
     </ul>
 
-    <div class="history">
-      <h3>Version history</h3>
+    <details class="history">
+      <summary class="see">See history</summary>
       <div class="version current">
         <div class="vhead"><span class="vtag">v3 · current</span><span class="vdate">Dec 19, 2026</span></div>
         <p class="vnote">“I let them stay in the water 6 minutes. This was too long, 90% of them broke apart. I think 3–4 min would be better.”</p>
@@ -148,7 +156,7 @@
           <li>First version: avocado oil, salt, garlic powder, smoked paprika, MSG and black pepper</li>
         </ul>
       </div>
-    </div>
+    </details>
     </div>
   </details>
   <details class="recipe" id="roasted-potatoes">
@@ -199,8 +207,8 @@
       <li>Don’t go easy on the seasoning.</li>
     </ul>
 
-    <div class="history">
-      <h3>Version history</h3>
+    <details class="history">
+      <summary class="see">See history</summary>
       <div class="version current">
         <div class="vhead"><span class="vtag">v2 · current</span><span class="vdate">Dec 16, 2026</span></div>
         <p class="vnote">“Toss every 4 minutes or so to evenly cook.”</p>
@@ -215,7 +223,7 @@
           <li>First version: Yukon golds, baking-soda parboil, olive oil, salt, pepper, oregano, garlic powder, 450°F</li>
         </ul>
       </div>
-    </div>
+    </details>
     </div>
   </details>
 
@@ -248,15 +256,15 @@
       <li>Serve on burgers.</li>
     </ol>
 
-    <div class="history">
-      <h3>Version history</h3>
+    <details class="history">
+      <summary class="see">See history</summary>
       <div class="version current">
         <div class="vhead"><span class="vtag">v1 · current</span><span class="vdate">Dec 14, 2026</span></div>
         <ul>
           <li>First version</li>
         </ul>
       </div>
-    </div>
+    </details>
     </div>
   </details>
 
@@ -327,8 +335,8 @@
       <li>If the butter is too cold, cut it into small cubes and let it sit out for 15–20 minutes (or grate it straight into the bowl). Don’t microwave it, since melted spots make the cookies spread flat. It’s ready when a finger press leaves a dent without sinking through.</li>
     </ul>
 
-    <div class="history">
-      <h3>Version history</h3>
+    <details class="history">
+      <summary class="see">See history</summary>
       <div class="version current">
         <div class="vhead"><span class="vtag">v2 · current</span><span class="vdate">Dec 15, 2026</span></div>
         <ul>
@@ -343,7 +351,7 @@
           <li>First version on the site: 1 egg, ⅔ cup chocolate, light brown sugar, no cornstarch, 24-hour chill</li>
         </ul>
       </div>
-    </div>
+    </details>
     </div>
   </details>
 </div>
