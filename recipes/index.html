@@ -45,6 +45,16 @@
     .chev { flex-shrink: 0; transition: transform .2s; }
     .recipe[open] .chev { transform: rotate(180deg); }
     .body { padding: 0 18px 20px; border-top: 1px solid var(--line); }
+    .history { margin-top: 22px; padding-top: 4px; border-top: 1px dashed var(--line); }
+    .version { border-left: 2px solid var(--line); padding: 2px 0 2px 14px; margin: 12px 0 0 2px; }
+    .version.current { border-left-color: var(--accent); }
+    .vhead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .vtag { font-family: var(--display); font-weight: 700; font-size: 15px; }
+    .version.current .vtag { color: var(--accent); }
+    .vdate { font-size: 12px; color: var(--muted); }
+    .vnote { font-size: 14px; line-height: 1.5; margin: 4px 0 2px; font-style: italic; color: #C5CEDD; }
+    .recipe .version ul { margin-top: 4px; }
+    .recipe .version li { font-size: 13px; color: var(--muted); margin-bottom: 2px; }
     .recipe h3 {
       font-size: 12px; font-weight: 600; text-transform: uppercase;
       letter-spacing: 0.08em; color: var(--muted); margin: 20px 0 8px;
@@ -114,6 +124,24 @@
       <li>Roughing up the edges creates more surface area for crisping.</li>
       <li>Freeze individually before bagging to prevent sticking.</li>
     </ul>
+
+    <div class="history">
+      <h3>Version history</h3>
+      <div class="version current">
+        <div class="vhead"><span class="vtag">v2 · current</span><span class="vdate">Dec 15, 2026</span></div>
+        <p class="vnote">“I only use avocado oil and salt.”</p>
+        <ul>
+          <li>Removed garlic powder, smoked paprika, MSG and black pepper</li>
+          <li>Baking soda kept for the parboil water only</li>
+        </ul>
+      </div>
+      <div class="version">
+        <div class="vhead"><span class="vtag">v1</span><span class="vdate">Dec 14, 2026</span></div>
+        <ul>
+          <li>First version: avocado oil, salt, garlic powder, smoked paprika, MSG and black pepper</li>
+        </ul>
+      </div>
+    </div>
     </div>
   </details>
   <details class="recipe" id="roasted-potatoes">
@@ -163,6 +191,24 @@
     <ul>
       <li>Don’t go easy on the seasoning.</li>
     </ul>
+
+    <div class="history">
+      <h3>Version history</h3>
+      <div class="version current">
+        <div class="vhead"><span class="vtag">v2 · current</span><span class="vdate">Dec 16, 2026</span></div>
+        <p class="vnote">“Toss every 4 minutes or so to evenly cook.”</p>
+        <ul>
+          <li>Added step 8: toss every ~4 minutes while air-frying</li>
+        </ul>
+      </div>
+      <div class="version">
+        <div class="vhead"><span class="vtag">v1</span><span class="vdate">Dec 16, 2026</span></div>
+        <p class="vnote">“Don’t go easy on the seasoning.”</p>
+        <ul>
+          <li>First version: Yukon golds, baking-soda parboil, olive oil, salt, pepper, oregano, garlic powder, 450°F</li>
+        </ul>
+      </div>
+    </div>
     </div>
   </details>
 
@@ -194,6 +240,16 @@
       <li>Refrigerate for 20–30 minutes to let the flavors combine.</li>
       <li>Serve on burgers.</li>
     </ol>
+
+    <div class="history">
+      <h3>Version history</h3>
+      <div class="version current">
+        <div class="vhead"><span class="vtag">v1 · current</span><span class="vdate">Dec 14, 2026</span></div>
+        <ul>
+          <li>First version</li>
+        </ul>
+      </div>
+    </div>
     </div>
   </details>
 
@@ -263,6 +319,18 @@
       <li>Don’t overbake; the centers will continue setting as the cookies cool.</li>
       <li>If the butter is too cold, cut it into small cubes and let it sit out for 15–20 minutes (or grate it straight into the bowl). Don’t microwave it, since melted spots make the cookies spread flat. It’s ready when a finger press leaves a dent without sinking through.</li>
     </ul>
+
+    <div class="history">
+      <h3>Version history</h3>
+      <div class="version current">
+        <div class="vhead"><span class="vtag">v1 · current</span><span class="vdate">Dec 14, 2026</span></div>
+        <p class="vnote">“Fluffier and less dense than the previous batch, with moderate chocolate rather than chocolate-heavy.”</p>
+        <ul>
+          <li>First version on the site</li>
+          <li>⅔ cup chocolate, light brown sugar, no cornstarch, 24-hour chill</li>
+        </ul>
+      </div>
+    </div>
     </div>
   </details>
 </div>
