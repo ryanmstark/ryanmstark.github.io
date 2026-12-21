@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-20",
-  "search_at": "2026-12-21T01:57:57Z",
-  "checked_at": "2026-12-21T10:43:48Z",
+  "asof": "2026-12-21",
+  "search_at": "2026-12-21T13:57:57Z",
+  "checked_at": "2026-12-21T13:57:57Z",
   "unique": [
     {
       "id": "55-ora-way-b204",
@@ -140,18 +140,22 @@
       "posted": null,
       "updated": "2026-12-13",
       "rent": 4195,
-      "allin": "$4,195 + parking if any fee (Zumper tags assigned parking; fee not shown)",
+      "allin": "$4,195 + parking if any fee (one-car garage parking available; fee not shown); water and garbage included",
       "tags": [
         [
-          "Assigned parking (Zumper tag; fee and spot size not shown)",
+          "One-car garage parking available (Zumper tags it assigned; fee not shown)",
           "maybe"
+        ],
+        [
+          "Happy range ($4,000–$4,500) if parking is under ~$300",
+          "yes"
         ],
         [
           "Dishwasher not confirmed",
           "maybe"
         ],
         [
-          "Laundry not shown",
+          "Shared laundry, not in-unit",
           "maybe"
         ],
         [
@@ -165,13 +169,14 @@
       ],
       "notes": [
         "1BR at $4,195 that Zumper tags with assigned parking, which most listings in this part of town don't have. Douglass at 20th is a quiet, sunny residential block on the hill above the Castro, a few minutes from Duboce Triangle.",
-        "<span class='flag'>Only the Zumper search card could be read this run (it shows on Zumper's Glen Park 1BR feed, updated about Dec 13); the detail page wasn't reachable. Before touring, confirm: (1) the parking is a designated spot that fits a compact sedan, and its fee; (2) there's a dishwasher; (3) laundry; (4) the bedroom has an exterior window; (5) it's at least ~575 sq ft.</span>"
+        "<span class='flag'>Before touring, confirm: (1) the garage space is assigned to the unit, fits a compact sedan, and its fee; (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft.</span>",
+        "Dec 21: found on the agent's own site (RentalsinSF) as a current listing at $4,195: large living room, hardwood floors, city views, extra storage, shared laundry, one-car garage parking available, water and garbage included. Zumper's Glen Park page (copy from Dec 20) still shows it too."
       ],
       "scam": [
-        "Some caution",
-        "the lister isn't named on the search card; the price is at market for the area, which looks normal. Tour in person and confirm the landlord before paying anything."
+        "Low risk",
+        "The same unit is on the RentalsinSF agency site at the same $4,195, with a named agent and email."
       ],
-      "who": "Not shown on the Zumper card",
+      "who": "Jackie Tom, RentalsinSF (jackie@rentalsinsf.com)",
       "src": "Zumper"
     },
     {
@@ -396,7 +401,8 @@
       "notes": [
         "Brown &amp; Patki Inc. lists this as a furnished 1BR/1BA condo &ldquo;in the heart of the Mission&rdquo; with in-unit W/D and assigned parking, $4,500, available Dec 9 (posted ~2 days before Dec 10 on Zumper). Description mentions hardwood floors, wainscoting, crown molding, stone counters, stainless appliances and a tub with glass doors. At $4,500 it sits at the top of your &ldquo;happy&rdquo; range if parking has no extra fee.",
         "<span class='flag'>Furnished listings are often short-term: confirm lease length, whether it can be unfurnished, the dishwasher, square footage, bedroom window, and that the parking space is assigned to the unit and fits a compact sedan. Zumper's detail page couldn't be opened this run, so the link goes to Zumper's Mission 1BR list (search &ldquo;289 Lexington&rdquo;).</span>",
-        "Dec 12 evening check: still on Zumper at $4,500, tagged assigned parking and in-unit laundry."
+        "Dec 12 evening check: still on Zumper at $4,500, tagged assigned parking and in-unit laundry.",
+        "<span class='flag'>Dec 21 check: no longer on Zumper's Mission 1BR page (copy from Dec 20), so it may be rented. Not confirmed.</span>"
       ],
       "scam": [
         "Low risk",
@@ -1798,8 +1804,8 @@
       "lat": 37.7598,
       "lng": -122.4046,
       "approx": true,
-      "rent": 3695,
-      "allin": "$3,695 + fees (price dropped from $4,750; one assigned garage space included)",
+      "rent": 4750,
+      "allin": "$4,750 on Zumper (Dec 20), one assigned garage space included; it was briefly shown at $3,695 in November · upper-OK tier",
       "posted": null,
       "updated": "2026-11-24",
       "tags": [
@@ -1834,7 +1840,8 @@
         "<span class='flag'>Nov 16: price dropped to $3,695 base (plus fees), “available now.” Dishwasher still not mentioned in the ad; confirm.</span>",
         "<span class='flag'>Nov 24 check: Zumper still shows #205 at $4,750 (not the reduced $3,695), &ldquo;ready for occupancy&rdquo; with tours open. Confirm the current price with Progressive Property Group.</span>",
         "Dec 4 check: Zumper's Potrero Hill page now shows #205 at $4,750 (garage parking, on-site laundry), not the $3,695 seen earlier. Confirm the current asking price before touring.",
-        "Dec 17 check: Zumper's Potrero Hill page shows #205 back at $4,750 with garage parking; confirm the current price with the agent (it was $3,695 after the earlier drop)."
+        "Dec 17 check: Zumper's Potrero Hill page shows #205 back at $4,750 with garage parking; confirm the current price with the agent (it was $3,695 after the earlier drop).",
+        "Dec 21: the headline price now shows Zumper's current $4,750 (copy from Dec 20) instead of November's $3,695."
       ],
       "scam": [
         "Low risk",
@@ -2028,8 +2035,8 @@
       "lat": 37.7618,
       "lng": -122.4392,
       "approx": true,
-      "url": "https://rentler.com/places-for-rent/ca/san-francisco/45-ord-court/10293772",
-      "status": "removed",
+      "url": "https://www.zumper.com/address/45-ord-ct-san-francisco-ca-94114-usa",
+      "status": "active",
       "posted": null,
       "updated": "2026-12-18",
       "rent": 5500,
@@ -2068,15 +2075,15 @@
         "A small 1BR house on a quiet cul-de-sac between Corona Heights and Buena Vista Park, with its own basement garage, laundry, a separate dining room and a bonus room that opens onto a rear garden. That's the small-residential, street-level setup you prefer, and it's about a 15-minute walk to the Panhandle. Zumper shows it updated about 15 hours before this run at $5,500; Apartments.com and ApartmentFinder show the same house at $4,000 but mark it \"no availability,\" so the $4,000 figure may be an old listing.",
         "<span class='flag'>Stretch: at $5,500 it's only worth it if it really is exceptional. Must confirm: (1) the current rent; (2) there's a dishwasher (the listing only says \"newer appliances\"); (3) square footage and that the bedroom has an exterior window; (4) the garage fits a compact sedan (basement garages on steep blocks can be tight).</span>",
         "<span class='flag'>Update Nov 15: the listing was refreshed on Rentler and Apartments.com at <b>$4,000</b>, which moves it from stretch into your happy range. Confirm the price and ask about a dishwasher and the size before touring.</span>",
-        "<span class='flag'>Re-activated Dec 18: Zumper shows this house again (updated ~6 hrs before this run) at $5,500 with garage parking and in-unit laundry, and Rentler lists it \"Available Now\" at $4,000 through OMarshall, Inc. (San Bruno property manager, DRE# 02066937, 650-873-6844). Ask OMarshall which price is current: at $4,000 it's a strong fit, at $5,500 it's a stretch. Laundry is in the garage, not in the unit itself, and no dishwasher is mentioned, so confirm both. No pets allowed.</span>"
+        "<span class='flag'>Re-activated Dec 18: Zumper shows this house again (updated ~6 hrs before this run) at $5,500 with garage parking and in-unit laundry, and Rentler lists it \"Available Now\" at $4,000 through OMarshall, Inc. (San Bruno property manager, DRE# 02066937, 650-873-6844). Ask OMarshall which price is current: at $4,000 it's a strong fit, at $5,500 it's a stretch. Laundry is in the garage, not in the unit itself, and no dishwasher is mentioned, so confirm both. No pets allowed.</span>",
+        "<span class='flag'>Dec 21: back on the list. The automatic link check dropped it on Dec 18 because of its Rentler link, but Zumper's Haight-Ashbury page (copy from Dec 20) still shows it at $5,500 with garage parking, so the link now goes to Zumper. The Rentler page still reads $4,000, undated. Call OMarshall for the real price and ask about a dishwasher first; at $5,500 without one it isn't worth a tour.</span>"
       ],
       "scam": [
         "Low risk",
         "Listed by a named, licensed property manager (OMarshall, Inc.) with phone and address; the two different prices are worth asking about, but nothing asks for money up front."
       ],
       "who": "OMarshall, Inc. (property manager, San Bruno), 650-873-6844",
-      "src": "Rentler (also on Zumper)",
-      "removed_at": "2026-12-19T05:21:14Z"
+      "src": "Zumper"
     },
     {
       "id": "1015-ashbury-4",
@@ -4146,7 +4153,8 @@
         "Top-floor 1BR/1BA, about 600 sq ft, with in-unit laundry and garage parking tagged on Zumper. The price was just cut $300 to $4,200, so it stays in your “happy” range if parking is free or under $300. It has been available since Nov 16 on a 12-month lease.",
         "<span class='flag'>Ask about parking first: only the Zumper search card could be read, and an older Zillow page for #1 in this building says no parking. Also confirm the dishwasher and the bedroom window. Potrero Ave is a busy street, so ask which side the unit faces.</span>",
         "Dec 10 check: still on Zumper at $4,200, tagged garage parking and in-unit laundry.",
-        "Dec 12 evening check: still on Zumper at $4,200 (dropped $300), tagged garage parking and in-unit laundry."
+        "Dec 12 evening check: still on Zumper at $4,200 (dropped $300), tagged garage parking and in-unit laundry.",
+        "Dec 21 check: still on Zumper's Mission and Glen Park 1BR pages (copies from Dec 20) at $4,200, garage parking and in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -4201,7 +4209,8 @@
       "notes": [
         "A classic Edwardian condo with in-unit laundry and assigned parking tagged on Zumper, and Redfin's property records back up one parking space. At $4,550 it's just over your “happy” range, but it's the kind of small older building you prefer, a short walk from Dolores Park and the Valencia restaurants.",
         "<span class='flag'>Available since Oct 23 and not updated in 5+ days on Zumper, so first check it's still open (you may have room to negotiate). Only the search card could be read: confirm that the space is yours and fits a compact sedan, any parking fee, the dishwasher and the bedroom window.</span>",
-        "Dec 10 check: still on Zumper's Mission page (dated Dec 9) at $4,550, tagged assigned parking."
+        "Dec 10 check: still on Zumper's Mission page (dated Dec 9) at $4,550, tagged assigned parking.",
+        "<span class='flag'>Dec 21 check: no longer on Zumper's Mission 1BR page (copy from Dec 20), so it may be rented. Not confirmed.</span>"
       ],
       "scam": [
         "Some caution",
