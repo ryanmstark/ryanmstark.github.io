@@ -1,8 +1,75 @@
 {
   "asof": "2026-12-20",
-  "search_at": "2026-12-20T23:02:08Z",
-  "checked_at": "2026-12-21T00:27:32Z",
+  "search_at": "2026-12-21T01:57:57Z",
+  "checked_at": "2026-12-21T01:57:57Z",
   "unique": [
+    {
+      "id": "55-ora-way-b204",
+      "name": "55 Ora Way #B204 (individually owned view condo, Diamond Heights)",
+      "hood": "Diamond Heights, just uphill of Glen Park (a little outside your core areas)",
+      "lat": 37.7431,
+      "lng": -122.437,
+      "approx": true,
+      "rent": 4250,
+      "allin": "$4,250 (reserved garage space for one car listed, no separate fee shown); owner pays water and trash",
+      "posted": null,
+      "updated": "2026-12-15",
+      "tags": [
+        [
+          "Reserved garage parking for one vehicle (confirm it fits a compact sedan)",
+          "yes"
+        ],
+        [
+          "676 sq ft 1BR/1BA",
+          "yes"
+        ],
+        [
+          "Dishwasher; new stainless appliances, stone counters",
+          "yes"
+        ],
+        [
+          "Downtown views from the living room and bedroom",
+          "yes"
+        ],
+        [
+          "Working fireplace; new paint and carpet",
+          "yes"
+        ],
+        [
+          "Pool, hot tub and gym in the complex",
+          "yes"
+        ],
+        [
+          "Happy range ($4,000–$4,500)",
+          "yes"
+        ],
+        [
+          "Shared laundry room, not in-unit",
+          "maybe"
+        ],
+        [
+          "Diamond Heights: hilly, a drive or bus from the Alamo Square area",
+          "maybe"
+        ],
+        [
+          "Condo: probably no rent cap",
+          "no"
+        ]
+      ],
+      "notes": [
+        "Remodeled 1BR in the Gold Mine Hill condo complex, one owner's unit rather than a managed rental building. The listing describes unobstructed downtown views from both the living room and the bedroom, an eat-in dining area, two mirrored closets, and reserved garage parking for one vehicle. Available now; $4,250 deposit and $45 application fee.",
+        "Dec 20: also on the manager's own site (Azari Property Management) at $4,250 with garage parking, available now. The unit last sold in January 2026 for $553,000 with a deeded garage space.",
+        "<span class='flag'>Confirm that parking is included in the $4,250, that the space fits a compact sedan, the lease length, and whether the owner might move in or sell within 1–2 years. It's a 1975 complex with shared laundry, on a hill away from the restaurants you like, so check the neighborhood feel on a tour.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Licensed agent with a DRE number and phone, listed at the same price on the property manager's own site, and priced at market."
+      ],
+      "who": "Eugenia “Genie” Mantzoros, Epic Real Estate & Asso. Inc., (415) 710-4284",
+      "url": "https://www.zumper.com/address/55-ora-way-san-francisco-ca-94131-usa",
+      "src": "Zumper",
+      "status": "active"
+    },
     {
       "id": "55-page-727",
       "name": "55 Page St #727 (“The Hayes” condo, individually owned 1BR)",
@@ -390,7 +457,8 @@
         "Dec 10 midday check: Redfin still lists #7 for rent at $4,375 and shows the parking as outdoor (last updated Dec 3). Zumper's listing was refreshed within the last day.",
         "Dec 11 check: Zumper's Cole Valley page still shows the building at $4,250–$4,375 with assigned parking (refreshed ~8 hrs earlier).",
         "Dec 13 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
-        "Dec 14 afternoon check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking."
+        "Dec 14 afternoon check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
+        "Dec 20 check: no longer on Zumper's Cole Valley page (copy from Dec 19), so both units may be rented. Not confirmed."
       ],
       "scam": [
         "Low risk",
@@ -621,7 +689,8 @@
         "Dec 11 afternoon check: still on Zumper's NoPa and Alamo Square pages at $3,795, tagged assigned parking and in-unit laundry.",
         "Dec 12 evening check: still on Zumper's Alamo Square page at $3,795 (down $100), tagged assigned parking and in-unit laundry; parking is still the first question to ask.",
         "Dec 13 check: still on Zumper's Alamo Square page at $3,795, tagged assigned parking and in-unit laundry.",
-        "Dec 14 afternoon check: still on Zumper's Alamo Square page at $3,795 (price dropped $100), tagged assigned parking and in-unit laundry."
+        "Dec 14 afternoon check: still on Zumper's Alamo Square page at $3,795 (price dropped $100), tagged assigned parking and in-unit laundry.",
+        "Dec 20 check: #14 is no longer on Zumper's Alamo Square page (copy from Dec 18), so it may be rented. Not confirmed."
       ],
       "scam": [
         "Low risk",
@@ -4020,7 +4089,8 @@
         "<span class='flag'>Only the Zumper search card could be read this run (the detail page wasn't reachable). Before touring, confirm: (1) the parking is a designated spot that fits a compact sedan, and its fee (anything over ~$300 pushes this past $5,000 all-in); (2) there's a dishwasher; (3) the bedroom has an exterior window; (4) it's at least ~575 sq ft.</span>",
         "Dec 7 check: still on Zumper's Glen Park 1BR page at $4,695 with assigned parking and in-unit laundry.",
         "<span class='flag'>Dec 9 check: no longer on the Zumper Glen Park 1BR page where it showed on Dec 7, so it may be rented. Not confirmed, because the detail page couldn't be opened. Check that it's still available before spending time on it.</span>",
-        "Dec 10 check: still missing from Zumper's Glen Park 1BR page, so probably rented, but not confirmed."
+        "Dec 10 check: still missing from Zumper's Glen Park 1BR page, so probably rented, but not confirmed.",
+        "Dec 20 check: still missing from Zumper's Glen Park 1BR page, two weeks running. Probably rented; call before planning around it."
       ],
       "scam": [
         "Some caution",
@@ -4352,7 +4422,7 @@
       "updated": "2026-12-18",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
-      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space. Dec 15: Blueground (furnished, flexible-stay operator) lists #2145, a 611 sq ft 1BR with in-unit laundry and dishwasher, at $3,460&ndash;$3,500 base for a Dec 16 move-in; assigned parking is extra and subject to availability. Furnished-rental pricing changes with stay length, so ask about a 12-month rate. Dec 18: Zumper lists #2179 as a 1BR with assigned parking and in-unit laundry, at $4,090 on one page and $4,820 on another, so ask which is right and whether parking is included.",
+      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space. Dec 15: Blueground (furnished, flexible-stay operator) lists #2145, a 611 sq ft 1BR with in-unit laundry and dishwasher, at $3,460&ndash;$3,500 base for a Dec 16 move-in; assigned parking is extra and subject to availability. Furnished-rental pricing changes with stay length, so ask about a 12-month rate. Dec 18: Zumper lists #2179 as a 1BR with assigned parking and in-unit laundry, at $4,090 on one page and $4,820 on another, so ask which is right and whether parking is included. Dec 20: Zumper now shows #2179 at $4,090 on every page, marked as a $730 price drop, so the $4,820 figure was the old price. It is a furnished rental.",
       "seen": "Zumper + Apartments.com",
       "url": "https://www.zumper.com/apartment-buildings/p208890/150-van-ness-civic-center-san-francisco-ca",
       "status": "active"
