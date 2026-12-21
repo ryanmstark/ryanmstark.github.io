@@ -1,8 +1,71 @@
 {
   "asof": "2026-12-21",
-  "search_at": "2026-12-21T17:02:51Z",
-  "checked_at": "2026-12-21T17:02:51Z",
+  "search_at": "2026-12-21T19:53:25Z",
+  "checked_at": "2026-12-21T19:53:25Z",
   "unique": [
+    {
+      "id": "3400-fulton-1",
+      "name": "3400 Fulton St #1 (1BR in a 6-unit 1923 building across from Golden Gate Park)",
+      "hood": "Inner Richmond · Fulton St at 10th Ave, directly across from Golden Gate Park (outside your named areas, about as far west as the Inner Sunset)",
+      "lat": 37.7728,
+      "lng": -122.4686,
+      "approx": true,
+      "rent": 4095,
+      "allin": "$4,495 all-in ($4,095 + $400 parking), plus utilities billed separately",
+      "posted": null,
+      "updated": "2026-12-20",
+      "tags": [
+        [
+          "Parking for $400/mo extra; building has a basement garage (confirm the space is assigned and fits a compact sedan)",
+          "maybe"
+        ],
+        [
+          "1BR/1BA, described as bright with good natural light",
+          "yes"
+        ],
+        [
+          "Dishwasher",
+          "yes"
+        ],
+        [
+          "Across the street from Golden Gate Park",
+          "yes"
+        ],
+        [
+          "1923, 6-unit building: likely rent controlled",
+          "yes"
+        ],
+        [
+          "Top of your happy range ($4,000–$4,500)",
+          "yes"
+        ],
+        [
+          "Shared on-site laundry, not in-unit",
+          "maybe"
+        ],
+        [
+          "Square footage not listed; may be under 575",
+          "maybe"
+        ],
+        [
+          "Inner Richmond, not one of your named areas",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "A 1BR in a small 1923 building, listed by local manager Gaetani Real Estate and available now. The ad describes good natural light and a kitchen with a dishwasher. One-year lease, one month's deposit, 650+ credit and 3x income. Pets are allowed for a monthly fee.",
+        "Found Dec 21 on Gaetani's own site and on Zumper at the same $4,095, with parking for an extra $400. Redfin's county records show 6 units, built in 1923, with 6 parking spaces in a basement garage. That suggests about one space per unit, and the building's age normally means rent control.",
+        "<span class='flag'>Ask first: (1) is the $400 space an assigned garage spot that fits a compact sedan; (2) what is the square footage? County records show about 3,400 sq ft across 6 units, roughly 565 each on average, so it could miss your 575 minimum; (3) does the bedroom have an exterior window? #1 is probably on the lowest residential floor and Fulton is a busy street with the 5 bus, so check noise and light. Utilities are split among tenants (RUBS), so ask for a typical monthly figure.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Listed on the manager's own site with a named agent, office address and phone, and the same price on Zumper. A Zillow copy names a different manager, and a $930 ad for this address on another site is a likely scam, so contact Gaetani directly."
+      ],
+      "who": "Nicholas O'Leary, (919) 413-3456 (text preferred) · Gaetani Real Estate, office (415) 668-1202",
+      "url": "https://www.zumper.com/apartment-buildings/p1651236/3400-fulton-street-inner-richmond-san-francisco-ca",
+      "src": "Zumper",
+      "status": "active"
+    },
     {
       "id": "140-dolores-105",
       "name": "140 Dolores St #105 (1BR with large patio, 24-unit 1963 building)",
@@ -180,7 +243,8 @@
       ],
       "notes": [
         "A 1BR/1BA in The Hayes, the 2008 doorman condo building where PH818 was listed in November. Zumper's Lower Haight and condo pages list #727 at $3,995 with garage parking and in-unit laundry (about a day old). ApartmentList's listing (updated Dec 19, 12:25 AM, via Propertyware/BanCal Property Management, (209) 659-9296) describes a 746 sq ft 1BR with one secure deeded parking space included, in-unit laundry, dishwasher, new appliances, gym, doorman and roof deck, and advertises the first four weeks free.",
-        "<span class='flag'>Confirm the unit number and price match (Zumper $3,995 vs ApartmentList $3,420 with a move-in special), that the bedroom has an exterior window, and that #727 faces Page St rather than the Oak St side of the block. Zumper had no detail link, so the link goes to the ApartmentList listing.</span>"
+        "<span class='flag'>Confirm the unit number and price match (Zumper $3,995 vs ApartmentList $3,420 with a move-in special), that the bedroom has an exterior window, and that #727 faces Page St rather than the Oak St side of the block. Zumper had no detail link, so the link goes to the ApartmentList listing.</span>",
+        "Dec 21 check: still on Zumper's Lower Haight page (updated today) at $3,995, garage parking with one space, in-unit laundry."
       ],
       "scam": [
         "Low risk",
@@ -410,7 +474,8 @@
       ],
       "notes": [
         "1BR/1BA, 750 sq ft, with in-unit W/D, a dishwasher and a reserved space in the building's ground-floor garage. ApartmentList shows it at $3,800 managed by PURE Property Management (showings via Tenant Turner); Zumper's address page lists unit #6 with the same features (updated Dec 14) but no price. At $3,800 with parking it lands in your &ldquo;excellent&rdquo; range.",
-        "<span class='flag'>Price came from ApartmentList (date not shown) and Zumper shows no rent, so confirm the current price and that #6 is still available. Also confirm the bedroom has an exterior window, the garage spot fits a compact sedan, and the building's age (pre-1979 would mean rent control).</span>"
+        "<span class='flag'>Price came from ApartmentList (date not shown) and Zumper shows no rent, so confirm the current price and that #6 is still available. Also confirm the bedroom has an exterior window, the garage spot fits a compact sedan, and the building's age (pre-1979 would mean rent control).</span>",
+        "<span class='flag'>Dec 21 check: Zillow's page for this building shows no units for rent, so #6 may be taken. Not confirmed; call before planning around it.</span>"
       ],
       "scam": [
         "Low risk",
@@ -427,7 +492,7 @@
       "lng": -122.4199,
       "approx": true,
       "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/mission/1-beds",
-      "status": "active",
+      "status": "excluded",
       "posted": null,
       "updated": "2026-12-10",
       "rent": 4500,
@@ -473,7 +538,8 @@
         "Listed by Brown & Patki Inc., an established SF leasing brokerage; set showing times, no upfront payment requests."
       ],
       "who": "Brown & Patki Inc. (leasing agent for the condo owner)",
-      "src": "Zumper"
+      "src": "Zumper",
+      "excluded_reason": "Redfin's rental listing (updated Dec 18) says street parking only; a garage space may be available nearby for $295/mo under a separate contract, so no designated spot comes with the unit (2026-12-21 check)"
     },
     {
       "id": "1230-clayton",
@@ -2142,7 +2208,8 @@
         "<span class='flag'>Stretch: at $5,500 it's only worth it if it really is exceptional. Must confirm: (1) the current rent; (2) there's a dishwasher (the listing only says \"newer appliances\"); (3) square footage and that the bedroom has an exterior window; (4) the garage fits a compact sedan (basement garages on steep blocks can be tight).</span>",
         "<span class='flag'>Update Nov 15: the listing was refreshed on Rentler and Apartments.com at <b>$4,000</b>, which moves it from stretch into your happy range. Confirm the price and ask about a dishwasher and the size before touring.</span>",
         "<span class='flag'>Re-activated Dec 18: Zumper shows this house again (updated ~6 hrs before this run) at $5,500 with garage parking and in-unit laundry, and Rentler lists it \"Available Now\" at $4,000 through OMarshall, Inc. (San Bruno property manager, DRE# 02066937, 650-873-6844). Ask OMarshall which price is current: at $4,000 it's a strong fit, at $5,500 it's a stretch. Laundry is in the garage, not in the unit itself, and no dishwasher is mentioned, so confirm both. No pets allowed.</span>",
-        "<span class='flag'>Dec 21: back on the list. The automatic link check dropped it on Dec 18 because of its Rentler link, but Zumper's Haight-Ashbury page (copy from Dec 20) still shows it at $5,500 with garage parking, so the link now goes to Zumper. The Rentler page still reads $4,000, undated. Call OMarshall for the real price and ask about a dishwasher first; at $5,500 without one it isn't worth a tour.</span>"
+        "<span class='flag'>Dec 21: back on the list. The automatic link check dropped it on Dec 18 because of its Rentler link, but Zumper's Haight-Ashbury page (copy from Dec 20) still shows it at $5,500 with garage parking, so the link now goes to Zumper. The Rentler page still reads $4,000, undated. Call OMarshall for the real price and ask about a dishwasher first; at $5,500 without one it isn't worth a tour.</span>",
+        "Dec 21 midday check: still on Zumper's Cole Valley page (updated today) at $5,500 with garage parking."
       ],
       "scam": [
         "Low risk",
@@ -4298,7 +4365,7 @@
       "updated": "2026-12-17",
       "price": "$4,057–$4,147 base · 644 sq ft (Zumper, Dec 17 evening; $4,079–$4,147 earlier Dec 17)",
       "parking": "Assigned parking (cost not listed)",
-      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special. Dec 12 evening: Redfin's Inner Sunset page marks it new (~6 hrs) with a 644 sq ft 1BR from $3,469+ base; Redfin base prices run below Zumper's, so ask for the all-in number. Dec 13: Zumper's Inner Sunset and Cole Valley pages show $4,059–$4,099, in-unit laundry. Dec 14: Zumper's Cole Valley page shows $4,037–$4,099.",
+      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special. Dec 12 evening: Redfin's Inner Sunset page marks it new (~6 hrs) with a 644 sq ft 1BR from $3,469+ base; Redfin base prices run below Zumper's, so ask for the all-in number. Dec 13: Zumper's Inner Sunset and Cole Valley pages show $4,059–$4,099, in-unit laundry. Dec 14: Zumper's Cole Valley page shows $4,037–$4,099. Dec 21: Zumper still shows 1BRs at $4,057–$4,147.",
       "seen": "Zumper",
       "url": "https://www.rentable.co/san-francisco-ca/park-west",
       "status": "active"
@@ -4412,7 +4479,7 @@
       "posted": "2026-11-02T17:23:00-08:00",
       "price": "$4,203–$5,033 for 1BRs (Zumper Glen Park/West of Twin Peaks feed, Dec 11, price dropped; earlier $3,940–$4,445 · 650–767 sq ft; parking $250/mo)",
       "parking": "Garage (cost not listed)",
-      "notes": "Balconies, dishwasher. Nov 2 Craigslist post: 1BR, ~665 sq ft, $4,669, garage parking, but it lists an on-site laundry room rather than in-unit W/D — confirm per unit. On the far western edge of your range. Dec 12 evening: Zumper shows 1BRs at $4,203–$5,033 (refreshed ~4 hrs earlier), garage parking in the description.",
+      "notes": "Balconies, dishwasher. Nov 2 Craigslist post: 1BR, ~665 sq ft, $4,669, garage parking, but it lists an on-site laundry room rather than in-unit W/D — confirm per unit. On the far western edge of your range. Dec 12 evening: Zumper shows 1BRs at $4,203–$5,033 (refreshed ~4 hrs earlier), garage parking in the description. Dec 21: Zumper still shows 1BRs at $4,203–$5,033 (copy from Dec 20).",
       "seen": "Zumper + PadMapper + Redfin + Craigslist",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/avalon-sunset-towers/5XjLKv/",
       "status": "active",
