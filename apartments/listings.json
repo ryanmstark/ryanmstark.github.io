@@ -1,8 +1,71 @@
 {
   "asof": "2026-12-21",
-  "search_at": "2026-12-21T13:57:57Z",
-  "checked_at": "2026-12-21T13:57:57Z",
+  "search_at": "2026-12-21T17:02:51Z",
+  "checked_at": "2026-12-21T17:02:51Z",
   "unique": [
+    {
+      "id": "140-dolores-105",
+      "name": "140 Dolores St #105 (1BR with large patio, 24-unit 1963 building)",
+      "hood": "Mission Dolores · Dolores St between 14th & 15th, a short walk to Duboce Triangle, the Lower Haight and Dolores Park",
+      "lat": 37.7667,
+      "lng": -122.4265,
+      "approx": true,
+      "rent": 4195,
+      "allin": "$4,595 all-in ($4,195 + $400 assigned parking); water and garbage included · OK tier",
+      "posted": null,
+      "updated": "2026-12-16",
+      "tags": [
+        [
+          "Assigned parking for $400/mo extra (confirm a space is free and fits a compact sedan)",
+          "yes"
+        ],
+        [
+          "1BR/1BA; bedroom opens onto the patio",
+          "yes"
+        ],
+        [
+          "Dishwasher; renovated kitchen with granite, stainless and a breakfast bar",
+          "yes"
+        ],
+        [
+          "Large patio off the living room and bedroom",
+          "yes"
+        ],
+        [
+          "Nook that works for a desk",
+          "yes"
+        ],
+        [
+          "1963 building: likely rent controlled",
+          "yes"
+        ],
+        [
+          "Shared on-site laundry, not in-unit",
+          "maybe"
+        ],
+        [
+          "Square footage not listed",
+          "maybe"
+        ],
+        [
+          "All-in is just above your $4,500 happy range",
+          "maybe"
+        ]
+      ],
+      "notes": [
+        "Renovated 1BR in a three-story, 24-unit building, listed by a local property manager. The kitchen has a dishwasher, granite counters, stainless appliances and a breakfast bar, and there's a nook for a desk. The large patio opens from both the living room and the bedroom, so the bedroom should have outside light. One-year lease, $4,195 deposit, no pets, no smoking. Available since Dec 10.",
+        "Found Dec 21 on Zumper (copy from Dec 20) and Zillow, both at $4,195 with parking for an extra $400. County records on Redfin show the building dates from 1963, which normally means rent control; confirm with the manager.",
+        "<span class='flag'>Before touring, ask for the square footage (575 minimum), whether an assigned space is available now and fits a compact sedan, and which way the unit faces. #105 is probably on the ground floor, so check light, privacy and street noise.</span>"
+      ],
+      "scam": [
+        "Low risk",
+        "Licensed local manager with a DRE number, office line and named contact; same price on Zumper and Zillow, and priced at market."
+      ],
+      "who": "Molly, (415) 306-4666 · Anchor Realty, Inc., office (415) 621-2700",
+      "url": "https://www.zumper.com/apartment-buildings/p456166/dolores-mission-dolores-san-francisco-ca",
+      "src": "Zumper",
+      "status": "active"
+    },
     {
       "id": "55-ora-way-b204",
       "name": "55 Ora Way #B204 (individually owned view condo, Diamond Heights)",
@@ -233,7 +296,8 @@
         "<span class='flag'>It's a first-floor, rear-facing unit, so ask about light and confirm the bedroom has an exterior window. Also confirm square footage, that the included space is assigned and fits a compact sedan. In-person viewing required before applying; $45 application fee per applicant.</span>",
         "Dec 18 morning check: Zillow's Eddy Heritage page still lists #104 at $3,995 with one parking space included, available now; Zumper's Alamo Square page still shows it.",
         "Dec 18 midday: Zumper's Alamo Square page still lists #104 at $3,995 with one assigned space included, in-unit laundry and dishwasher.",
-        "Dec 19 morning: Zumper's Alamo Square page still lists #104 at $3,995 with one assigned space included."
+        "Dec 19 morning: Zumper's Alamo Square page still lists #104 at $3,995 with one assigned space included.",
+        "Dec 21 check: still on Zillow (copy from Dec 17) at $3,995, available now, one parking space included."
       ],
       "scam": [
         "Low risk",
@@ -464,7 +528,8 @@
         "Dec 11 check: Zumper's Cole Valley page still shows the building at $4,250–$4,375 with assigned parking (refreshed ~8 hrs earlier).",
         "Dec 13 check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
         "Dec 14 afternoon check: still on Zumper's Cole Valley page at $4,250–$4,375, tagged assigned parking.",
-        "Dec 20 check: no longer on Zumper's Cole Valley page (copy from Dec 19), so both units may be rented. Not confirmed."
+        "Dec 20 check: no longer on Zumper's Cole Valley page (copy from Dec 19), so both units may be rented. Not confirmed.",
+        "Dec 21 check: Rentable (undated page) shows every unit in the building as rented. With both units also gone from Zumper, they're probably taken; call before planning around them."
       ],
       "scam": [
         "Low risk",
@@ -759,7 +824,8 @@
         "Dec 10 check: still on Zumper's Glen Park 1BR page at $4,295 with assigned parking.",
         "Dec 12 evening check: still on Zumper's Glen Park 1BR page at $4,295 (posted ~4 days earlier), tagged assigned parking with a dishwasher in the description; Zillow still shows #17 available with parking +$200/mo.",
         "Dec 13 check: PadMapper still shows #17 available at $4,295 with parking +$200/mo (water and garbage included).",
-        "Dec 17 check: Zumper's Glen Park 1BR page shows a price drop to $3,995 (refreshed ~14 hours earlier), with assigned parking now listed as an extra $300, so about $4,295 all-in."
+        "Dec 17 check: Zumper's Glen Park 1BR page shows a price drop to $3,995 (refreshed ~14 hours earlier), with assigned parking now listed as an extra $300, so about $4,295 all-in.",
+        "Dec 21 check: still on Zumper's Glen Park page (copy from Dec 20) at $3,995 plus $300 for assigned parking."
       ],
       "scam": [
         "Low risk",
