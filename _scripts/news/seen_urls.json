@@ -230,6 +230,18 @@
    "2026-12-20-am"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n57iwuyhhs2b": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
  "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
   "first": "2026-12-15",
   "runs": [
@@ -273,6 +285,12 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "eetimes.com/smarter-chip-for-a-clearer-view-ahead": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
   ]
  },
  "eetimes.com/spain-creates-one-semiconductor-company-every-month": {
@@ -394,6 +412,12 @@
    "2026-12-15-midday"
   ]
  },
+ "layle.me/posts/contentbomb": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
  "lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward": {
   "first": "2026-12-18",
   "runs": [
@@ -406,6 +430,12 @@
   "runs": [
    "2026-12-15-am",
    "2026-12-15-midday"
+  ]
+ },
+ "lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
   ]
  },
  "lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches": {
@@ -570,6 +600,18 @@
    "2026-12-19-midday"
   ]
  },
+ "microwavejournal.com/articles/46570-aaronia-wows-the-crowd-at-aoc-with-a-100-thz-s-world-record": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
+ "microwavejournal.com/articles/46572-lumotive-introduces-evaluation-kit-for-long-range-high-resolution-3d-sensing-in-autonomous-robots": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
  "nasaspaceflight.com/2026/12/ariane-6-metop-sgb1": {
   "first": "2026-12-18",
   "runs": [
@@ -630,6 +672,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "payloadspace.com/2026-wrapped-orbital-data-centers": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
   ]
  },
  "payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals": {
@@ -710,6 +758,12 @@
    "2026-12-16-midday"
   ]
  },
+ "satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
  "satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval": {
   "first": "2026-12-16",
   "runs": [
@@ -753,6 +807,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
   ]
  },
  "satnews.com/2026/12/09/autonomy-in-orbit-has-to-earn-trust-before-speed-space-force-testers-and-industry-say": {
@@ -894,6 +954,24 @@
    "2026-12-19-midday"
   ]
  },
+ "satnews.com/2026/12/21/capital-intensity-reusability-thresholds-and-pad-scarcity-slow-new-u-s-launch-entrants": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
+ "satnews.com/2026/12/21/office-of-space-commerce-signs-crada-to-feed-leolabs-data-into-tracss-after-leo-debris-events": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
+ "satnews.com/2026/12/21/spacex-falcon-9-launches-24-amazon-leo-satellites-to-close-2026-manifest": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
   "first": "2026-12-11",
   "runs": [
@@ -923,6 +1001,12 @@
   "first": "2026-12-17",
   "runs": [
    "2026-12-17-am"
+  ]
+ },
+ "spectrum.ieee.org/chinese-memory-industry": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
   ]
  },
  "subjective.work/blog/piskuit/en.html": {
@@ -1013,6 +1097,12 @@
    "2026-12-12-midday"
   ]
  },
+ "tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
   "first": "2026-12-19",
   "runs": [
@@ -1094,6 +1184,12 @@
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "youtube.com/watch?v=Mx-Z-yyhORk": {
+  "first": "2026-12-21",
+  "runs": [
+   "2026-12-21-midday"
   ]
  },
  "youtube.com/watch?v=N6XxeM5maYs": {

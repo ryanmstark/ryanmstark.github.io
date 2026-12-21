@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T21:49:27.643147+00:00",
- "since": "2026-12-14",
+ "generated_at": "2026-12-21T21:47:29.255701+00:00",
+ "since": "2026-12-15",
  "items": [
   {
    "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
@@ -137,6 +137,26 @@
    "first_run": "2026-12-15-midday"
   },
   {
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
+   "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
+   "source": "Via Satellite",
+   "published": "2026-12-21T20:48:39+00:00",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators",
+    "Carriers"
+   ],
+   "rumor": false,
+   "why": "AT&T, T‑Mobile and Verizon JV announced AST SpaceMobile as its first direct‑to‑device partner.",
+   "repeat": false,
+   "score": 4.9557,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.412975,
+   "appearances": 1,
+   "first_run": "2026-12-21-midday"
+  },
+  {
    "url": "https://www.microwavejournal.com/articles/46547-cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer",
    "title": "CEA-Leti Presents First CMOS-Compatible Hybrid Bonding of Active GaN RF Transistors onto a 300 mm Silicon Wafer",
    "source": "Microwave Journal",
@@ -232,6 +252,26 @@
    "first_run": "2026-12-17-am"
   },
   {
+   "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
+   "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+   "source": "NASASpaceflight",
+   "published": "2026-12-20T22:06:19+00:00",
+   "eng_label": "534,837 views · 13,743 likes",
+   "topics": [
+    "Satcom operators",
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Starship launched 24 new Starlink v3 satellites, marking the latest batch for the LEO constellation.",
+   "repeat": false,
+   "score": 4.4978,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.3748166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-21-midday"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
    "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
    "source": "NASASpaceflight",
@@ -305,26 +345,6 @@
    "rank_norm": 1.0,
    "category": "social",
    "week_score": 1.3266916666666666,
-   "appearances": 2,
-   "first_run": "2026-12-17-am"
-  },
-  {
-   "url": "https://satnews.com/2026/12/17/fcc-watchdog-urges-congressional-oversight-and-revocation-of-spacexs-starmind-approval/",
-   "title": "FCC Watchdog Urges Congressional Oversight and Revocation of SpaceX’s Starmind Approval",
-   "source": "SatNews",
-   "published": "2026-12-17T14:33:44+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Filings",
-    "AI hardware"
-   ],
-   "rumor": false,
-   "why": "FCC watchdog publicly called for congressional oversight and revocation of SpaceX’s orbital data center approval.",
-   "repeat": false,
-   "score": 3.3965,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.3265492083333332,
    "appearances": 2,
    "first_run": "2026-12-17-am"
   },
@@ -407,6 +427,25 @@
    "first_run": "2026-12-15-am"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223",
+   "title": "OK, let's try again, after manually editing my TLE archives: Amazon LEO LE04 in blue, LF04 in red, no unexpected behaviour. Apologies for the earlier mistake.",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-20T18:30:34.159000+00:00",
+   "eng_label": "36 likes · 1 reposts · 1 replies",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Updated TLE data confirms Amazon LE04 and LF04 are operating nominally after earlier tracking error.",
+   "repeat": false,
+   "score": 2.8842,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.24035,
+   "appearances": 1,
+   "first_run": "2026-12-21-midday"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54kqxuoos2c",
    "title": "As pointed out by Todd Master, the cataloged drop in orbit for the Amazon LEO LE04 sats is likely a cataloging error; There are no data points at the intermediate height.",
    "source": "Jonathan McDowell (Bluesky)",
@@ -444,46 +483,6 @@
    "week_score": 1.2078166666666665,
    "appearances": 1,
    "first_run": "2026-12-19-am"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4lelojxhs23",
-   "title": "AMZLFG is Amazon Leo For Government; the satellite, formerly called KGS-1 , will support NASA studies on replacing TDRS",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-13T21:30:44.675000+00:00",
-   "eng_label": "39 likes · 5 reposts · 4 replies",
-   "topics": [
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Amazon's Leo Gov satellite (formerly KGS‑1) will be used in NASA studies to replace TDRS.",
-   "repeat": false,
-   "score": 2.4557,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.2046416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://subjective.work/blog/piskuit/en.html",
-   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-   "source": "Hacker News",
-   "published": "2026-12-18T20:51:03+00:00",
-   "eng_label": "58 points · 9 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50957129",
-   "topics": [
-    "Apple / Qualcomm modems",
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Details new WPA2/WPA3 bypass techniques on GL.iNet hardware using Mediatek driver modifications.",
-   "repeat": false,
-   "score": 2.3905,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1992083333333334,
-   "appearances": 1,
-   "first_run": "2026-12-19-midday"
   }
  ]
 }
