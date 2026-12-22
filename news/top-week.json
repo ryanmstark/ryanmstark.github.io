@@ -1,26 +1,7 @@
 {
- "generated_at": "2026-12-21T21:47:29.255701+00:00",
- "since": "2026-12-15",
+ "generated_at": "2026-12-22T19:59:06.044457+00:00",
+ "since": "2026-12-16",
  "items": [
-  {
-   "url": "https://www.youtube.com/watch?v=mxsK54HBU48",
-   "title": "Starship's Next Era Has Arrived | This Week in Spaceflight",
-   "source": "NASASpaceflight",
-   "published": "2026-12-15T02:04:09+00:00",
-   "eng_label": "76,676 views · 2,866 likes",
-   "topics": [
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 4.7934,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.54945,
-   "appearances": 2,
-   "first_run": "2026-12-15-am"
-  },
   {
    "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
    "title": "SatNOGS 2.0: where we are and what comes next",
@@ -59,6 +40,24 @@
    "week_score": 1.4687416666666666,
    "appearances": 1,
    "first_run": "2026-12-16-midday"
+  },
+  {
+   "url": "https://telegeography.podbean.com/e/2026-in-telecom/",
+   "title": "2026 in Telecom",
+   "source": "TeleGeography Explains the Internet (podcast)",
+   "published": "2026-12-22T13:00:00+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Subsea cables"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 5.5807,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.4650583333333334,
+   "appearances": 1,
+   "first_run": "2026-12-22-midday"
   },
   {
    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
@@ -118,23 +117,24 @@
    "first_run": "2026-12-19-am"
   },
   {
-   "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality",
-   "title": "24 Launches and Counting: How Starlink Turned Direct-to-Cell into a Commercial Reality",
-   "source": "TeleGeography Blog",
-   "published": "2026-12-15T17:29:53+00:00",
+   "url": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
+   "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
+   "source": "Payload",
+   "published": "2026-12-22T13:55:00+00:00",
    "topics": [
-    "Direct-to-device",
+    "GNSS / jamming",
+    "Constellation health",
     "Satcom operators"
    ],
-   "rumor": false,
-   "why": "Details Starlink’s live direct‑to‑cell service launch and commercial rollout in 2026.",
+   "rumor": true,
+   "why": "Xona reported loss of its test satellite but says service remains on track.",
    "repeat": false,
-   "score": 5.0771,
+   "score": 5.0059,
    "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.4230916666666666,
+   "category": "news",
+   "week_score": 1.4171583333333333,
    "appearances": 1,
-   "first_run": "2026-12-15-midday"
+   "first_run": "2026-12-22-midday"
   },
   {
    "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
@@ -155,26 +155,6 @@
    "week_score": 1.412975,
    "appearances": 1,
    "first_run": "2026-12-21-midday"
-  },
-  {
-   "url": "https://www.microwavejournal.com/articles/46547-cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer",
-   "title": "CEA-Leti Presents First CMOS-Compatible Hybrid Bonding of Active GaN RF Transistors onto a 300 mm Silicon Wafer",
-   "source": "Microwave Journal",
-   "published": "2026-12-15T16:34:38+00:00",
-   "topics": [
-    "Semiconductors",
-    "RF / mmWave ICs",
-    "Chiplets / packaging"
-   ],
-   "rumor": false,
-   "why": "First CMOS‑compatible hybrid bonding of active GaN RF transistors onto 300 mm silicon demonstrated.",
-   "repeat": false,
-   "score": 4.786,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3988333333333334,
-   "appearances": 1,
-   "first_run": "2026-12-15-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a",
@@ -272,6 +252,27 @@
    "first_run": "2026-12-21-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/22/att-t-mobile-and-verizon-joint-venture-names-ast-spacemobile-first-strategic-d2d-satellite-partner/",
+   "title": "AT&T, T-Mobile, and Verizon Joint Venture Names AST SpaceMobile First Strategic D2D Satellite Partner",
+   "source": "SatNews",
+   "published": "2026-12-22T16:41:42+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators",
+    "Carriers"
+   ],
+   "rumor": false,
+   "why": "AT&T, T‑Mobile and Verizon selected AST SpaceMobile as their first D2D satellite partner.",
+   "repeat": false,
+   "score": 5.9707,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.3732609916666667,
+   "appearances": 1,
+   "first_run": "2026-12-22-midday"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
    "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
    "source": "NASASpaceflight",
@@ -309,25 +310,6 @@
    "week_score": 1.355225,
    "appearances": 1,
    "first_run": "2026-12-17-am"
-  },
-  {
-   "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
-   "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
-   "source": "SatNews",
-   "published": "2026-12-18T20:12:01+00:00",
-   "topics": [
-    "Satcom operators",
-    "Filings"
-   ],
-   "rumor": false,
-   "why": "Rocket Lab completed its $8 billion acquisition of Iridium, finalizing the deal in under six months.",
-   "repeat": false,
-   "score": 2.4576,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3548,
-   "appearances": 2,
-   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
@@ -368,63 +350,23 @@
    "first_run": "2026-12-16-midday"
   },
   {
-   "url": "https://community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758",
-   "title": "Do geomagnetic storms make CubeSats reset more? 8 satellites in SatNOGS data, corrections welcome",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-13T08:09:48.802000+00:00",
-   "eng_label": "0 replies · 2 likes · 44 views",
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bpzisccs2f",
+   "title": "Starship Ship 43 (Flight 16) reached a 264 x 275 km x 30.5 deg orbit; it carried out its deorbit burn at 1848 UTC and is now heading back to Earth for reentry and an attempted land",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-22T18:53:53.823000+00:00",
+   "eng_label": "16 likes · 2 reposts · 2 replies",
    "topics": [
-    "Ham / SDR"
-   ],
-   "rumor": false,
-   "why": "Presents preliminary analysis of CubeSat resets correlated with geomagnetic storm events using SatNOGS data.",
-   "repeat": false,
-   "score": 1.7408,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.2950666666666666,
-   "appearances": 2,
-   "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
-   "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
-   "source": "Hackaday",
-   "published": "2026-12-15T00:00:32+00:00",
-   "topics": [
-    "Teardowns",
-    "Satcom operators",
+    "Constellation health",
     "Launch"
    ],
    "rumor": false,
-   "why": "Provides detailed setup for gigapixel die‑shot microscopy, enabling higher‑resolution IC reverse‑engineering.",
    "repeat": false,
-   "score": 3.3564,
+   "score": 3.4741,
    "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.2797,
-   "appearances": 1,
-   "first_run": "2026-12-15-am"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4miiwors22f",
-   "title": "Launch at 0210 UTC Feb 14 of a Falcon 9 with the USSF-321 mission for the US Space Force, thought to be the SDNB TH-4 group of airborne-target radar sats.",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-14T08:13:27.264000+00:00",
-   "eng_label": "18 likes · 1 reposts · 0 replies",
-   "topics": [
-    "Launch",
-    "Defense space"
-   ],
-   "rumor": false,
-   "why": "Falcon 9 launch of USSF‑321 likely includes the SDNB TH‑4 airborne‑target radar satellite group.",
-   "repeat": false,
-   "score": 1.7733,
-   "rank_norm": 0.333,
    "category": "social",
-   "week_score": 1.2796416666666666,
-   "appearances": 2,
-   "first_run": "2026-12-15-am"
+   "week_score": 1.2895083333333333,
+   "appearances": 1,
+   "first_run": "2026-12-22-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223",
@@ -483,6 +425,65 @@
    "week_score": 1.2078166666666665,
    "appearances": 1,
    "first_run": "2026-12-19-am"
+  },
+  {
+   "url": "https://subjective.work/blog/piskuit/en.html",
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+   "source": "Hacker News",
+   "published": "2026-12-18T20:51:03+00:00",
+   "eng_label": "58 points · 9 comments",
+   "discussion": "https://news.ycombinator.com/item?id=50957129",
+   "topics": [
+    "Apple / Qualcomm modems",
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Details new WPA2/WPA3 bypass techniques on GL.iNet hardware using Mediatek driver modifications.",
+   "repeat": false,
+   "score": 2.3905,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1992083333333334,
+   "appearances": 1,
+   "first_run": "2026-12-19-midday"
+  },
+  {
+   "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
+   "title": "Anritsu 37269D - need a viable .bin file for BBRAM",
+   "source": "EEVblog Forum",
+   "published": "2026-12-17T19:04:41+00:00",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "why": "Requests a known‑good .bin firmware file for Anritsu 37269D VNA BBRAM, a rare need for precise test equipment maintenance.",
+   "repeat": false,
+   "score": 2.1674,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1806166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-17-midday"
+  },
+  {
+   "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+   "title": "Post-quantum JWT and HTTP headers",
+   "source": "Lobsters",
+   "published": "2026-12-16T09:54:06.809000-06:00",
+   "eng_label": "12 points · 2 comments",
+   "discussion": "https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers",
+   "topics": [
+    "Quantum"
+   ],
+   "rumor": false,
+   "why": "Introduces post‑quantum JWT and HTTP header schemes for future‑proof authentication.",
+   "repeat": false,
+   "score": 2.1373,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1781083333333333,
+   "appearances": 1,
+   "first_run": "2026-12-16-midday"
   }
  ]
 }

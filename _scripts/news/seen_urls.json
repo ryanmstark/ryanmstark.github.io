@@ -31,6 +31,12 @@
    "2026-12-19-am"
   ]
  },
+ "arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle": {
   "first": "2026-12-11",
   "runs": [
@@ -242,11 +248,23 @@
    "2026-12-21-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n5bpzisccs2f": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-am",
    "2026-12-15-midday"
+  ]
+ },
+ "community.libre.space/t/guide-satnogs-station-kit-setup-wizard-dashboard-grader/15783": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
   ]
  },
  "community.libre.space/t/not-possible-to-open-an-observation-link-without-a-satnogs-user-and-password/15736": {
@@ -336,6 +354,12 @@
    "2026-12-11-midday"
   ]
  },
+ "eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip": {
   "first": "2026-12-11",
   "runs": [
@@ -410,6 +434,18 @@
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-midday"
+  ]
+ },
+ "home/newsroom/2026/december/organic_materials_maintain_their_glow": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
+ "investor.asml.com/news-releases/news-release-details/asml-statement-match-act": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
   ]
  },
  "layle.me/posts/contentbomb": {
@@ -612,6 +648,12 @@
    "2026-12-21-midday"
   ]
  },
+ "microwavejournal.com/articles/46573-bae-systems-to-support-business-growth-through-new-broomfield-colorado-facility": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "nasaspaceflight.com/2026/12/ariane-6-metop-sgb1": {
   "first": "2026-12-18",
   "runs": [
@@ -674,10 +716,22 @@
    "2026-12-12-midday"
   ]
  },
+ "payloadspace.com/2026-wrapped-launch-crunch": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "payloadspace.com/2026-wrapped-orbital-data-centers": {
   "first": "2026-12-21",
   "runs": [
    "2026-12-21-midday"
+  ]
+ },
+ "payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
   ]
  },
  "payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals": {
@@ -972,6 +1026,24 @@
    "2026-12-21-midday"
   ]
  },
+ "satnews.com/2026/12/22/att-t-mobile-and-verizon-joint-venture-names-ast-spacemobile-first-strategic-d2d-satellite-partner": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
+ "satnews.com/2026/12/22/infoxgnss-releases-gnss-jamming-report-and-expands-11-model-crpa-anti-jamming-lineup": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
+ "satnews.com/2026/12/22/spacex-catches-version-3-super-heavy-booster-on-starship-flight-16-deploys-24-starlink-satellites": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "spacenews.com/a-new-test-for-space-force-acquisition": {
   "first": "2026-12-11",
   "runs": [
@@ -982,6 +1054,12 @@
   "first": "2026-12-10",
   "runs": [
    "2026-12-10-midday"
+  ]
+ },
+ "spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
   ]
  },
  "spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem": {
@@ -1033,6 +1111,12 @@
    "2026-12-11-midday"
   ]
  },
+ "telegeography.podbean.com/e/2026-in-telecom": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "telegeography.podbean.com/e/telecom-troubleshooting-ai-the-network-with-indigo": {
   "first": "2026-12-19",
   "runs": [
@@ -1071,6 +1155,12 @@
    "2026-12-13-midday"
   ]
  },
+ "tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2": {
   "first": "2026-12-15",
   "runs": [
@@ -1101,6 +1191,12 @@
   "first": "2026-12-21",
   "runs": [
    "2026-12-21-midday"
+  ]
+ },
+ "tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk": {
+  "first": "2026-12-22",
+  "runs": [
+   "2026-12-22-midday"
   ]
  },
  "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
