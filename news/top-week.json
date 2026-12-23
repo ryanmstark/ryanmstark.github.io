@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T19:59:06.044457+00:00",
- "since": "2026-12-16",
+ "generated_at": "2026-12-23T19:40:33.002524+00:00",
+ "since": "2026-12-17",
  "items": [
   {
    "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
@@ -20,26 +20,6 @@
    "week_score": 1.49285,
    "appearances": 2,
    "first_run": "2026-12-20-am"
-  },
-  {
-   "url": "https://www.microwavejournal.com/articles/46549-imecs-rf-gan-on-silicon-hemts-demonstrate-record-power-density-for-6g-infrastructure-applications",
-   "title": "Imec's RF GaN-on-Silicon HEMTs Demonstrate Record Power Density for 6G Infrastructure Applications",
-   "source": "Microwave Journal",
-   "published": "2026-12-16T15:30:15+00:00",
-   "topics": [
-    "Semiconductors",
-    "RF / mmWave ICs",
-    "6G"
-   ],
-   "rumor": false,
-   "why": "Imec demonstrated record power density GaN‑on‑Si HEMTs targeting 6G base stations.",
-   "repeat": false,
-   "score": 5.6249,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.4687416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-16-midday"
   },
   {
    "url": "https://telegeography.podbean.com/e/2026-in-telecom/",
@@ -312,6 +292,25 @@
    "first_run": "2026-12-17-am"
   },
   {
+   "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
+   "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
+   "source": "SatNews",
+   "published": "2026-12-18T20:12:01+00:00",
+   "topics": [
+    "Satcom operators",
+    "Filings"
+   ],
+   "rumor": false,
+   "why": "Rocket Lab completed its $8 billion acquisition of Iridium, finalizing the deal in under six months.",
+   "repeat": false,
+   "score": 2.4576,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.3548,
+   "appearances": 2,
+   "first_run": "2026-12-19-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
    "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
    "source": "Jonathan McDowell (Bluesky)",
@@ -331,23 +330,41 @@
    "first_run": "2026-12-17-am"
   },
   {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4rvh72w6c2o",
-   "title": "Suborbital launch at about 1900 UTC Dec 11 of NASA flight 36.406US (Black Brant 9) from White Sands to an apogee of 287 km with a solar EUV payload, SDO EVE Cal flight 10.",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-16T11:48:26.278000+00:00",
-   "eng_label": "20 likes · 0 reposts · 2 replies",
+   "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
+   "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+   "source": "Branch Education",
+   "published": "2026-12-22T20:23:41+00:00",
+   "eng_label": "145,127 views · 3,636 likes",
    "topics": [
-    "Semiconductors"
+    "Chiplets / packaging"
    ],
    "rumor": false,
-   "why": "NASA Black Brant 9 suborbital flight carried a solar EUV calibration payload for SDO EVE.",
    "repeat": false,
-   "score": 3.8478,
+   "score": 3.8286,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.31905,
+   "appearances": 1,
+   "first_run": "2026-12-23-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bt2abd2k2f",
+   "title": "Ship 43 landed at the Starbase OLP2 tower after a 22h 31min flight. Congrats to SpaceX on a fully successful Starship orbital flight. Next challenge: refly a flown Ship!",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-22T19:47:59.658000+00:00",
+   "eng_label": "117 likes · 17 reposts · 5 replies",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Starship Ship 43 completed a 22 h 31 min orbital flight and landed at Starbase OLP2, confirming full re‑entry capability.",
+   "repeat": false,
+   "score": 3.5256,
    "rank_norm": 1.0,
    "category": "social",
-   "week_score": 1.32065,
+   "week_score": 1.2938,
    "appearances": 1,
-   "first_run": "2026-12-16-midday"
+   "first_run": "2026-12-23-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bpzisccs2f",
@@ -386,6 +403,26 @@
    "week_score": 1.24035,
    "appearances": 1,
    "first_run": "2026-12-21-midday"
+  },
+  {
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "title": "Starship Caught",
+   "source": "Hacker News",
+   "published": "2026-12-22T19:46:26+00:00",
+   "eng_label": "1655 points · 942 comments",
+   "discussion": "https://news.ycombinator.com/item?id=51012156",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Live coverage of SpaceX Starship Flight 16 provides new telemetry and performance data.",
+   "repeat": false,
+   "score": 2.5733,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.2144416666666666,
+   "appearances": 1,
+   "first_run": "2026-12-23-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54kqxuoos2c",
@@ -446,44 +483,6 @@
    "week_score": 1.1992083333333334,
    "appearances": 1,
    "first_run": "2026-12-19-midday"
-  },
-  {
-   "url": "https://www.eevblog.com/forum/testgear/anritsu-37269d-need-a-viable-bin-file-for-bbram/msg6428503/#msg6428503",
-   "title": "Anritsu 37269D - need a viable .bin file for BBRAM",
-   "source": "EEVblog Forum",
-   "published": "2026-12-17T19:04:41+00:00",
-   "topics": [
-    "Test & measurement"
-   ],
-   "rumor": false,
-   "why": "Requests a known‑good .bin firmware file for Anritsu 37269D VNA BBRAM, a rare need for precise test equipment maintenance.",
-   "repeat": false,
-   "score": 2.1674,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1806166666666666,
-   "appearances": 1,
-   "first_run": "2026-12-17-midday"
-  },
-  {
-   "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
-   "title": "Post-quantum JWT and HTTP headers",
-   "source": "Lobsters",
-   "published": "2026-12-16T09:54:06.809000-06:00",
-   "eng_label": "12 points · 2 comments",
-   "discussion": "https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers",
-   "topics": [
-    "Quantum"
-   ],
-   "rumor": false,
-   "why": "Introduces post‑quantum JWT and HTTP header schemes for future‑proof authentication.",
-   "repeat": false,
-   "score": 2.1373,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1781083333333333,
-   "appearances": 1,
-   "first_run": "2026-12-16-midday"
   }
  ]
 }
