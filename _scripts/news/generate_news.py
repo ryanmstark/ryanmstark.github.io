@@ -26,7 +26,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, quote
+from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, quote, urljoin
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -195,8 +195,8 @@ def rss_items(category: str, cfg: dict, max_age_h: float) -> list[dict]:
         pub = parse_time(e)
         if pub and (NOW - pub).total_seconds() / 3600 > max_age_h:
             continue
-        link = e.get("link") or ""
-        if not link or (category == "forums" and re.match(r"(Re:|\[\w+\]\s*(FS|WTB|FT)\b|FS:|WTB:)", e.get("title", ""))):
+        link = urljoin(cfg["url"], e.get("link") or "")   # some feeds use relative links
+        if not link.startswith(("http://", "https://")) or (category == "forums" and re.match(r"(Re:|\[\w+\]\s*(FS|WTB|FT)\b|FS:|WTB:)", e.get("title", ""))):
             continue
         snippet = e.get("summary") or ""
         out.append(item(category, cfg["name"], link, e.get("title", ""), pub, snippet, cfg.get("prior", 0)))

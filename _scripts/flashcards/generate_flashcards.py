@@ -12,6 +12,7 @@ from the browser UI), its titles are passed to Groq as style/depth examples.
 import json
 import os
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
@@ -342,6 +343,11 @@ let currentDate = AVAILABLE_DATES[0] || null;
 let currentDeck = null;
 let currentCard = 0;
 
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) { return '&#' + c.charCodeAt(0) + ';'; });
+}
+function safeUrl(u) { return /^https?:\\/\\//i.test(u || '') ? esc(u) : '#'; }
+
 function formatDateLabel(dateStr) {
   const todayStr = new Date().toISOString().split('T')[0];
   const yesterdayStr = new Date(Date.now() - 864e5).toISOString().split('T')[0];
@@ -405,21 +411,21 @@ function renderDeck() {
 }
 
 function makeCardEl(card, idx) {
-  const meta = TOPICS_CONFIG[card.id] || { label: card.id, color: '#888' };
+  const meta = TOPICS_CONFIG[card.id] || { label: esc(card.id), color: '#888' };
   const saved = isSaved(currentDate, card.id);
 
   const div = document.createElement('div');
   div.className = 'card' + (idx === currentCard ? ' visible' : '');
   div.style.setProperty('--cc', meta.color);
 
-  const paras = (card.body || []).map(function(p) { return '<p>' + p + '</p>'; }).join('');
+  const paras = (card.body || []).map(function(p) { return '<p>' + esc(p) + '</p>'; }).join('');
 
   const whyHtml = card.why
-    ? '<div class="why-section"><div class="why-label">Why it matters</div><p>' + card.why + '</p></div>'
+    ? '<div class="why-section"><div class="why-label">Why it matters</div><p>' + esc(card.why) + '</p></div>'
     : '';
 
   const srcLinks = (card.sources || [])
-    .map(function(s) { return '<a href="' + s.url + '" target="_blank" rel="noopener">' + s.name + '</a>'; })
+    .map(function(s) { return '<a href="' + safeUrl(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>'; })
     .join(', ');
   const sourcesHtml = srcLinks
     ? '<div class="card-sources"><strong>Sources:</strong> ' + srcLinks + '</div>'
@@ -432,7 +438,7 @@ function makeCardEl(card, idx) {
         (saved ? '★' : '☆') +
       '</button>' +
     '</div>' +
-    '<h2>' + (card.title || '') + '</h2>' +
+    '<h2>' + esc(card.title) + '</h2>' +
     '<div class="card-body">' + paras + '</div>' +
     whyHtml +
     sourcesHtml;
@@ -504,11 +510,11 @@ function updateSavedPanel() {
     return;
   }
   list.innerHTML = favs.slice().reverse().map(function(f) {
-    var meta = TOPICS_CONFIG[f.topic] || { label: f.topic, color: '#888' };
+    var meta = TOPICS_CONFIG[f.topic] || { label: esc(f.topic), color: '#888' };
     return '<div class="saved-item" style="--cc:' + meta.color + '">' +
       '<span class="saved-topic">' + meta.label + '</span>' +
-      '<span class="saved-title">' + f.title + '</span>' +
-      '<span class="saved-date">' + f.date + '</span>' +
+      '<span class="saved-title">' + esc(f.title) + '</span>' +
+      '<span class="saved-date">' + esc(f.date) + '</span>' +
       '</div>';
   }).join('');
 }
@@ -655,6 +661,68 @@ def _favorites_context(favorites: list[dict], topic_id: str) -> str:
     return "\n".join(lines)
 
 
+# LaTeX commands whose first letter collides with a JSON escape (\n, \r, \t).
+_LATEX_NRT = re.compile(
+    r"(nabla|neq?|nu|ni|not|rho|rightarrow|right|rangle|rceil|rfloor|rm|"
+    r"tau|theta|times|text\w*|tan|to|tfrac|triangle)(?![a-z])"
+)
+
+
+def _repair_backslashes(raw: str) -> str:
+    """
+    Doubles stray backslashes (LaTeX such as \\omega) so the text is valid JSON.
+
+    Walks each backslash together with the character after it, so an already
+    escaped pair is left alone. \\f and \\b followed by a letter are always
+    LaTeX (\\frac, \\beta), never form feeds or backspaces.
+    """
+    def fix(m: re.Match) -> str:
+        nxt, rest = m.group(1), raw[m.start() + 1:m.start() + 40]
+        if nxt in '"\\/':
+            return m.group(0)
+        if nxt == "u" and re.match(r"u[0-9a-fA-F]{4}", rest):
+            return m.group(0)
+        if nxt in "bf" and not re.match(r"[bf][a-zA-Z]", rest):
+            return m.group(0)
+        if nxt in "nrt" and not _LATEX_NRT.match(rest):
+            return m.group(0)
+        return "\\" + m.group(0)
+
+    return re.sub(r"\\(.)", fix, raw, flags=re.S)
+
+
+def parse_card(raw: str, topic_id: str) -> dict:
+    """Parses and checks one card from the model's reply; raises ValueError if unusable."""
+    card = json.loads(_repair_backslashes(raw), strict=False)
+    if not isinstance(card, dict) or not card.get("title"):
+        raise ValueError("reply is not a flashcard")
+    body = card.get("body") or []
+    sources = card.get("sources")
+    return {
+        "id": topic_id,
+        "title": str(card["title"]),
+        "body": [str(p) for p in ([body] if isinstance(body, str) else body)],
+        "why": str(card.get("why") or ""),
+        "sources": [
+            {"name": str(s.get("name") or s["url"]), "url": s["url"]}
+            for s in (sources if isinstance(sources, list) else [])
+            if isinstance(s, dict) and re.match(r"https?://", str(s.get("url") or ""))
+        ],
+    }
+
+
+def generate_card_with_retry(*args, attempts: int = 3) -> dict | None:
+    """Tries a card a few times; returns None so one bad card can't stop the deck."""
+    for n in range(1, attempts + 1):
+        try:
+            return generate_card(*args)
+        except Exception as exc:
+            print(f"  Attempt {n}/{attempts} failed: {type(exc).__name__}: {exc}")
+            if n < attempts:
+                time.sleep(15 * n)
+    return None
+
+
 def generate_card(
     client: Groq,
     topic: dict,
@@ -726,9 +794,7 @@ def generate_card(
     raw = response.choices[0].message.content.strip()
     raw = re.sub(r"^```[a-z]*\n?", "", raw)
     raw = re.sub(r"\n?```$", "", raw)
-    # Escape lone backslashes that aren't valid JSON escapes (e.g. LaTeX: \frac, \omega)
-    raw = re.sub(r'\\(?!["\\/bfnrtu])', r'\\\\', raw)
-    return json.loads(raw)
+    return parse_card(raw, topic["id"])
 
 
 def cleanup_old_json() -> None:
@@ -831,9 +897,15 @@ def main() -> None:
     cards = []
     for topic in TOPICS:
         headlines = fetch_headlines(topic["rss"]) if topic["rss"] else []
-        card = generate_card(client, topic, headlines, today, favorites)
+        card = generate_card_with_retry(client, topic, headlines, today, favorites)
+        if card is None:
+            print(f"  [{topic['id']}] skipped")
+            continue
         cards.append(card)
         print(f"  [{topic['id']}] {card.get('title', '(no title)')}")
+
+    if not cards:
+        raise SystemExit("No cards could be generated")
 
     today_data = {
         "date": today,

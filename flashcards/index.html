@@ -282,6 +282,11 @@ let currentDate = AVAILABLE_DATES[0] || null;
 let currentDeck = null;
 let currentCard = 0;
 
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) { return '&#' + c.charCodeAt(0) + ';'; });
+}
+function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? esc(u) : '#'; }
+
 function formatDateLabel(dateStr) {
   const todayStr = new Date().toISOString().split('T')[0];
   const yesterdayStr = new Date(Date.now() - 864e5).toISOString().split('T')[0];
@@ -345,21 +350,21 @@ function renderDeck() {
 }
 
 function makeCardEl(card, idx) {
-  const meta = TOPICS_CONFIG[card.id] || { label: card.id, color: '#888' };
+  const meta = TOPICS_CONFIG[card.id] || { label: esc(card.id), color: '#888' };
   const saved = isSaved(currentDate, card.id);
 
   const div = document.createElement('div');
   div.className = 'card' + (idx === currentCard ? ' visible' : '');
   div.style.setProperty('--cc', meta.color);
 
-  const paras = (card.body || []).map(function(p) { return '<p>' + p + '</p>'; }).join('');
+  const paras = (card.body || []).map(function(p) { return '<p>' + esc(p) + '</p>'; }).join('');
 
   const whyHtml = card.why
-    ? '<div class="why-section"><div class="why-label">Why it matters</div><p>' + card.why + '</p></div>'
+    ? '<div class="why-section"><div class="why-label">Why it matters</div><p>' + esc(card.why) + '</p></div>'
     : '';
 
   const srcLinks = (card.sources || [])
-    .map(function(s) { return '<a href="' + s.url + '" target="_blank" rel="noopener">' + s.name + '</a>'; })
+    .map(function(s) { return '<a href="' + safeUrl(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>'; })
     .join(', ');
   const sourcesHtml = srcLinks
     ? '<div class="card-sources"><strong>Sources:</strong> ' + srcLinks + '</div>'
@@ -372,7 +377,7 @@ function makeCardEl(card, idx) {
         (saved ? '★' : '☆') +
       '</button>' +
     '</div>' +
-    '<h2>' + (card.title || '') + '</h2>' +
+    '<h2>' + esc(card.title) + '</h2>' +
     '<div class="card-body">' + paras + '</div>' +
     whyHtml +
     sourcesHtml;
@@ -444,11 +449,11 @@ function updateSavedPanel() {
     return;
   }
   list.innerHTML = favs.slice().reverse().map(function(f) {
-    var meta = TOPICS_CONFIG[f.topic] || { label: f.topic, color: '#888' };
+    var meta = TOPICS_CONFIG[f.topic] || { label: esc(f.topic), color: '#888' };
     return '<div class="saved-item" style="--cc:' + meta.color + '">' +
       '<span class="saved-topic">' + meta.label + '</span>' +
-      '<span class="saved-title">' + f.title + '</span>' +
-      '<span class="saved-date">' + f.date + '</span>' +
+      '<span class="saved-title">' + esc(f.title) + '</span>' +
+      '<span class="saved-date">' + esc(f.date) + '</span>' +
       '</div>';
   }).join('');
 }

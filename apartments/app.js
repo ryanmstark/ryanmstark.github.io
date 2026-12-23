@@ -4,8 +4,25 @@
 
 const DAY = 24 * 60 * 60 * 1000;
 
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const fmt = n => '$' + n.toLocaleString('en-US');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = n => '$' + esc(Number(n).toLocaleString('en-US'));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
+
+// Notes may contain a little formatting. Keep only <b>, <i>, <span class="flag">
+// and http(s) links; everything else becomes plain text.
+function cleanHtml(html) {
+  const doc = new DOMParser().parseFromString(String(html ?? ''), 'text/html');
+  const walk = node => [...node.childNodes].map(n => {
+    if (n.nodeType === Node.TEXT_NODE) return esc(n.textContent);
+    if (n.nodeType !== Node.ELEMENT_NODE || /^(SCRIPT|STYLE)$/.test(n.tagName)) return '';
+    const inner = walk(n);
+    if (n.tagName === 'B' || n.tagName === 'I') return `<${n.tagName.toLowerCase()}>${inner}</${n.tagName.toLowerCase()}>`;
+    if (n.tagName === 'SPAN' && n.className === 'flag') return `<span class="flag">${inner}</span>`;
+    if (n.tagName === 'A') return `<a href="${safeUrl(n.getAttribute('href'))}" target="_blank" rel="noopener">${inner}</a>`;
+    return inner;
+  }).join('');
+  return walk(doc.body);
+}
 
 // Date-only strings ("2026-10-31") are treated as noon Pacific that day.
 function parseDate(d) {
@@ -44,9 +61,9 @@ function dateLine(l) {
 }
 
 function card(l, i) {
-  const tags = l.tags.map(([t, k]) => `<span class="tag ${k}">${esc(t)}</span>`).join('');
-  const notes = l.notes.map(n => `<p>${n}</p>`).join('');
-  const url = esc(l.url);
+  const tags = l.tags.map(([t, k]) => `<span class="tag ${esc(k)}">${esc(t)}</span>`).join('');
+  const notes = l.notes.map(n => `<p>${cleanHtml(n)}</p>`).join('');
+  const url = safeUrl(l.url);
   const fresh = isNew(l);
   return `
     <div class="card${fresh ? ' is-new' : ''}">
@@ -107,7 +124,7 @@ function render(data) {
     return `
       <tr class="${fresh ? 'is-new' : ''}">
         <td class="num">${c.num ?? '–'}</td>
-        <td><a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc(c.name)}</b> ↗</a>${fresh ? '<span class="new-chip">NEW</span>' : ''}</td>
+        <td><a href="${safeUrl(c.url)}" target="_blank" rel="noopener"><b>${esc(c.name)}</b> ↗</a>${fresh ? '<span class="new-chip">NEW</span>' : ''}</td>
         <td class="addr">${esc(c.addr)}</td>
         <td>${esc(c.area)}</td>
         <td>${p ? `${short(p)}<br><span class="addr">${ago(p)}</span>` : '<span class="addr">not shown</span>'}</td>
@@ -146,7 +163,7 @@ function drawMaps(unique, complexes) {
   tiles().addTo(big);
   pts.forEach(c => {
     L.marker([c.lat, c.lng], { icon: pin(c.num) })
-      .bindPopup(`<b>${esc(c.name)}</b><br>${esc(c.addr)}<br>${esc(c.price)}<br><a href="${esc(c.url)}" target="_blank" rel="noopener">Open posting ↗</a>`)
+      .bindPopup(`<b>${esc(c.name)}</b><br>${esc(c.addr)}<br>${esc(c.price)}<br><a href="${safeUrl(c.url)}" target="_blank" rel="noopener">Open posting ↗</a>`)
       .addTo(big);
   });
   big.fitBounds(L.latLngBounds(pts.map(c => [c.lat, c.lng])), { padding: [24, 24] });

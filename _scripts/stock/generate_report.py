@@ -401,7 +401,7 @@ def _parse_news(raw_news: list) -> list[dict]:
                 else ""
             )
 
-        if not title or not link:
+        if not title or not re.match(r"https?://", link or ""):
             continue
         if any(term in title.lower() for term in _NEWS_TITLE_BLOCKLIST):
             continue
@@ -697,7 +697,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stock Digest &mdash; {date_str}</title>
   <style>{_CSS}</style>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+  <script src="/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body>
 <header id="top">
