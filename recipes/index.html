@@ -24,8 +24,17 @@
     h1 { margin: 10px 0 18px 4px; font-family: var(--display); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
 
 
-    .label {
-      margin: 22px 4px 8px; font-size: 12px; font-weight: 600;
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .toggle-all {
+      padding: 9px 14px; border: 0; border-radius: 999px; background: #232A36; color: var(--muted);
+      font: 500 13px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
+    }
+    .toggle-all:hover { color: var(--text); }
+    .toggle-all:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .cat[open] > summary .chev { transform: rotate(180deg); }
+    .cat > summary:hover { color: var(--text); }
+    summary.label {
+      justify-content: space-between; padding: 10px 4px; margin: 12px 0 2px; font-size: 12px; font-weight: 600;
       letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
     }
     .recipe {
@@ -77,13 +86,17 @@
 <body>
 <div class="wrap">
   <a class="back" href="/">← Sandbox Apps</a>
-  <h1>Recipes</h1>
+  <div class="top">
+    <h1>Recipes</h1>
+    <button class="toggle-all" id="toggle-all" type="button">Hide all</button>
+  </div>
 
-  <p class="label">Entrees</p>
+  <details class="cat" open>
+  <summary class="label">Entrees<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <details class="recipe" id="chicken-broccoli-casserole">
     <summary>
       <div class="grow">
-        <h2>Marge’s Chicken Broccoli Casserole</h2>
+        <h2>Chicken Broccoli Casserole</h2>
         <p class="sub">30 min at 350°F · serve with rice</p>
       </div>
       <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
@@ -92,8 +105,8 @@
 
     <h3>Ingredients</h3>
     <ul>
-      <li>Frozen broccoli</li>
-      <li>2 cups sliced cooked chicken</li>
+      <li>About 1 head fresh broccoli, pre-steamed</li>
+      <li>3–4 cups sliced cooked chicken</li>
       <li>2 cans cream of mushroom soup</li>
       <li>1 cup mayonnaise</li>
       <li>1 tsp lemon juice</li>
@@ -108,7 +121,7 @@
     <h3>Instructions</h3>
     <h4>1. Layer</h4>
     <ol start="1">
-      <li>Cook the broccoli and drain. Cut it up and arrange in a casserole dish.</li>
+      <li>Steam the broccoli and drain. Cut it up and arrange in a casserole dish.</li>
       <li>Top with the chicken.</li>
       <li>Combine the soup, mayonnaise, lemon juice, and curry. Pour over the chicken.</li>
     </ol>
@@ -127,16 +140,25 @@
     <details class="history">
       <summary class="see">See history</summary>
       <div class="version current">
-        <div class="vhead"><span class="vtag">v1 · current</span><span class="vdate">Dec 22, 2026</span></div>
+        <div class="vhead"><span class="vtag">v2 · current</span><span class="vdate">Dec 22, 2026</span></div>
         <ul>
-          <li>First version</li>
+          <li>Chicken increased from 2 cups to 3–4 cups</li>
+          <li>Broccoli changed from frozen to about 1 head fresh, pre-steamed</li>
+        </ul>
+      </div>
+      <div class="version">
+        <div class="vhead"><span class="vtag">v1</span><span class="vdate">Dec 22, 2026</span></div>
+        <ul>
+          <li>First version: frozen broccoli, 2 cups chicken</li>
         </ul>
       </div>
     </details>
     </div>
   </details>
+  </details>
 
-  <p class="label">Sides</p>
+  <details class="cat" open>
+  <summary class="label">Sides<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <details class="recipe" id="crispy-fries">
     <summary>
       <div class="grow">
@@ -290,8 +312,10 @@
     </details>
     </div>
   </details>
+  </details>
 
-  <p class="label">Sauces</p>
+  <details class="cat" open>
+  <summary class="label">Sauces<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <details class="recipe" id="burger-sauce">
     <summary>
       <div class="grow">
@@ -331,8 +355,10 @@
     </details>
     </div>
   </details>
+  </details>
 
-  <p class="label">Desserts</p>
+  <details class="cat" open>
+  <summary class="label">Desserts<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <details class="recipe" id="cookies">
     <summary>
       <div class="grow">
@@ -469,8 +495,22 @@
     </details>
     </div>
   </details>
+  </details>
 </div>
 <script>
+  // Hide or show every category at once
+  const cats = [...document.querySelectorAll('.cat')];
+  const toggleAll = document.getElementById('toggle-all');
+  const updateToggle = () => {
+    toggleAll.textContent = cats.some(c => c.open) ? 'Hide all' : 'Show all';
+  };
+  toggleAll.addEventListener('click', () => {
+    const show = !cats.some(c => c.open);
+    cats.forEach(c => { c.open = show; });
+    updateToggle();
+  });
+  cats.forEach(c => c.addEventListener('toggle', updateToggle));
+
   // Open a recipe when linked directly, e.g. /recipes/#cookies
   const target = location.hash && document.getElementById(location.hash.slice(1));
   if (target && target.tagName === 'DETAILS') target.open = true;
