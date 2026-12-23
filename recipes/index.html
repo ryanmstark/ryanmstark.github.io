@@ -81,6 +81,23 @@
     .recipe li { font-size: 15px; line-height: 1.55; margin-bottom: 4px; }
     .recipe li::marker { color: var(--muted); }
     .opt { color: var(--muted); }
+    .scaler { margin-top: 18px; padding: 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); }
+    .srow { display: flex; align-items: center; gap: 10px; }
+    .srow label { flex: 1; font-size: 15px; font-weight: 600; }
+    .scaler .sub { margin-top: 10px; }
+    .stepper { display: flex; align-items: center; gap: 4px; }
+    .scaler button { border: 0; border-radius: 999px; background: #232A36; color: var(--text); cursor: pointer; font: 500 20px Inter, -apple-system, Arial, sans-serif; }
+    .stepper button { width: 44px; height: 44px; }
+    .scaler .reset { padding: 9px 12px; font-size: 13px; color: var(--muted); }
+    .scaler button:hover { background: #2D3646; }
+    .stepper input {
+      width: 56px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: var(--text);
+      font: 700 18px var(--display); text-align: center; appearance: textfield; -moz-appearance: textfield;
+    }
+    .stepper input::-webkit-inner-spin-button, .stepper input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    .scaler button:focus-visible, .stepper input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .scaled { color: var(--accent); }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
@@ -454,17 +471,29 @@
     </summary>
     <div class="body">
 
+    <div class="scaler" data-base="7" hidden>
+      <div class="srow">
+        <label for="n-cookies">Cookies (about)</label>
+        <button type="button" class="reset" hidden>Reset</button>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Make one fewer">−</button>
+          <input id="n-cookies" type="number" inputmode="numeric" min="1" max="200" value="7">
+          <button type="button" data-step="1" aria-label="Make one more">+</button>
+        </div>
+      </div>
+      <p class="sub">Recipe makes about 7 at 75–85g each. Same size cookies, so the bake time stays the same.</p>
+    </div>
     <h3>Ingredients</h3>
     <ul>
-      <li>½ cup (1 stick / 113g) salted butter, softened</li>
-      <li>1 cup + 2 tbsp all-purpose flour</li>
-      <li>6 tbsp granulated sugar</li>
-      <li>6 tbsp packed light brown sugar</li>
-      <li>1 large egg + 1 egg yolk</li>
-      <li>½ tsp vanilla extract</li>
-      <li>½ tsp baking soda</li>
-      <li>¼ tsp salt</li>
-      <li>½ cup semi-sweet chocolate chips or chunks</li>
+      <li><span data-tsp="24">½ cup</span> (<span data-stick="1">1 stick</span> / <span data-g="113">113g</span>) salted butter, softened</li>
+      <li><span data-tsp="54">1 cup + 2 tbsp</span> all-purpose flour</li>
+      <li><span data-tsp="18">6 tbsp</span> granulated sugar</li>
+      <li><span data-tsp="18">6 tbsp</span> packed light brown sugar</li>
+      <li><span data-egg="1">1 large egg</span> + <span data-yolk="1">1 egg yolk</span></li>
+      <li><span data-tsp="0.5">½ tsp</span> vanilla extract</li>
+      <li><span data-tsp="0.5">½ tsp</span> baking soda</li>
+      <li><span data-tsp="0.25">¼ tsp</span> salt</li>
+      <li><span data-tsp="24">½ cup</span> semi-sweet chocolate chips or chunks</li>
       <li>Maldon flaky sea salt, for topping</li>
     </ul>
 
@@ -505,7 +534,7 @@
       <li>Use light brown sugar, not dark brown sugar.</li>
       <li>No cornstarch.</li>
       <li>The extra egg yolk keeps the cookies chewy rather than crumbly.</li>
-      <li>Keep the chocolate amount at ½ cup to avoid the overly chocolate-heavy earlier batches.</li>
+      <li>Keep the chocolate amount at <span data-tsp="24">½ cup</span> to avoid the overly chocolate-heavy earlier batches.</li>
       <li>Don’t overbake; the centers will continue setting as the cookies cool.</li>
       <li>If the butter is too cold, cut it into small cubes and let it sit out for 15–20 minutes (or grate it straight into the bowl). Don’t microwave it, since melted spots make the cookies spread flat. It’s ready when a finger press leaves a dent without sinking through.</li>
     </ul>
@@ -533,22 +562,34 @@
     <summary>
       <div class="grow">
         <h2>Chocolate Mint Cookies</h2>
-        <p class="sub">Makes 3 dozen · 1-hour chill · 8–10 min at 350°F</p>
+        <p class="sub">Makes 18 · 1-hour chill · 8–10 min at 350°F</p>
       </div>
       <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
     </summary>
     <div class="body">
+    <div class="scaler" data-base="18" hidden>
+      <div class="srow">
+        <label for="n-chocolate-mint-cookies">Cookies</label>
+        <button type="button" class="reset" hidden>Reset</button>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Make one fewer">−</button>
+          <input id="n-chocolate-mint-cookies" type="number" inputmode="numeric" min="1" max="200" value="18">
+          <button type="button" data-step="1" aria-label="Make one more">+</button>
+        </div>
+      </div>
+      <p class="sub">Recipe makes 18. Same size cookies, so the bake time stays the same.</p>
+    </div>
     <h3>Ingredients</h3>
     <ul>
-      <li>¾ cup butter</li>
-      <li>1½ cups packed brown sugar</li>
-      <li>2 tbsp water</li>
-      <li>2 cups semisweet chocolate chips</li>
-      <li>2 eggs</li>
-      <li>2½ cups all-purpose flour</li>
-      <li>1¼ tsp baking soda</li>
-      <li>½ tsp salt</li>
-      <li>36 chocolate mint wafer candies</li>
+      <li><span data-tsp="36">¾ cup</span> butter</li>
+      <li><span data-tsp="72">1½ cups</span> packed brown sugar</li>
+      <li><span data-tsp="6">2 tbsp</span> water</li>
+      <li><span data-tsp="96">2 cups</span> semisweet chocolate chips</li>
+      <li><span data-egg="2">2 eggs</span></li>
+      <li><span data-tsp="120">2½ cups</span> all-purpose flour</li>
+      <li><span data-tsp="1.25">1¼ tsp</span> baking soda</li>
+      <li><span data-tsp="0.5">½ tsp</span> salt</li>
+      <li><span data-n="36">36</span> chocolate mint wafer candies</li>
     </ul>
 
     <h3>Instructions</h3>
@@ -579,7 +620,13 @@
     <details class="history">
       <summary class="see">See history</summary>
       <div class="version current">
-        <div class="vhead"><span class="vtag">v1 · current</span><span class="vdate">Dec 23, 2026</span></div>
+        <div class="vhead"><span class="vtag">v2 · current</span><span class="vdate">Dec 23, 2026</span></div>
+        <ul>
+          <li>Yield set to 18 cookies (the printed recipe says 3 dozen)</li>
+        </ul>
+      </div>
+      <div class="version">
+        <div class="vhead"><span class="vtag">v1</span><span class="vdate">Dec 23, 2026</span></div>
         <ul>
           <li>First version, from “Chocolate Mint Cookies I” on Allrecipes</li>
         </ul>
@@ -596,14 +643,26 @@
       <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
     </summary>
     <div class="body">
+    <div class="scaler" data-base="4" hidden>
+      <div class="srow">
+        <label for="n-lava-cake">Cakes</label>
+        <button type="button" class="reset" hidden>Reset</button>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Make one fewer">−</button>
+          <input id="n-lava-cake" type="number" inputmode="numeric" min="1" max="200" value="4">
+          <button type="button" data-step="1" aria-label="Make one more">+</button>
+        </div>
+      </div>
+      <p class="sub">Recipe makes 4. Same size ramekins, so the bake time stays the same.</p>
+    </div>
     <h3>Ingredients</h3>
     <ul>
-      <li>½ stick (¼ cup) butter</li>
-      <li>4 oz bittersweet chocolate, chopped</li>
-      <li>2 eggs</li>
-      <li>2 egg yolks</li>
-      <li>¼ cup sugar</li>
-      <li>2 tsp flour, plus more for dusting</li>
+      <li><span data-stick="0.5">½ stick</span> (<span data-tsp="12">¼ cup</span>) butter</li>
+      <li><span data-oz="4">4 oz</span> bittersweet chocolate, chopped</li>
+      <li><span data-egg="2">2 eggs</span></li>
+      <li><span data-yolk="2">2 egg yolks</span></li>
+      <li><span data-tsp="12">¼ cup</span> sugar</li>
+      <li><span data-tsp="2">2 tsp</span> flour, plus more for dusting</li>
     </ul>
 
     <h3>Instructions</h3>
@@ -612,11 +671,11 @@
       <li>Melt the butter and chocolate together in a double boiler over simmering water until the chocolate is nearly melted, about 2 minutes.</li>
       <li>In a medium bowl, beat the eggs, yolks and sugar with a mixer on medium-high until pale and thick, about 3 minutes.</li>
       <li>Stir a tablespoon of the chocolate into the egg mixture, then a second tablespoon. Pour the egg mixture into the rest of the chocolate and stir to combine.</li>
-      <li>Whisk in the 2 tsp flour, just until combined.</li>
+      <li>Whisk in the <span data-tsp="2">2 tsp</span> flour, just until combined.</li>
     </ol>
     <h4>2. Fill the molds</h4>
     <ol start="5">
-      <li>Dust four 4-oz ramekins or custard cups with flour and divide the batter among them.</li>
+      <li>Dust <span data-word="4">four</span> 4-oz ramekins or custard cups with flour and divide the batter among them.</li>
       <li><span class="opt">Optional:</span> refrigerate the filled ramekins for up to 2 hours. Let them come back to room temperature before baking.</li>
     </ol>
     <h4>3. Bake</h4>
@@ -653,6 +712,97 @@
     updateToggle();
   });
   cats.forEach(c => c.addEventListener('toggle', updateToggle));
+
+  // Scale ingredient amounts. Volumes are stored in teaspoons (data-tsp).
+  const FR = [[0, ''], [1/8, '⅛'], [1/4, '¼'], [1/3, '⅓'], [1/2, '½'], [2/3, '⅔'], [3/4, '¾']];
+  const num = x => {
+    const w = Math.floor(x + 1e-6);
+    const f = FR.reduce((a, b) => Math.abs(b[0] - (x - w)) < Math.abs(a[0] - (x - w)) ? b : a);
+    return (w || '') + f[1] || '0';
+  };
+  const near = (x, step) => Math.round(x / step + 1e-9) * step;
+  const cups = c => num(c) + (c > 1.001 ? ' cups' : ' cup');
+  const small = v => { // under ¼ cup
+    if (v < 0.1) return 'pinch of';
+    if (v < 0.2) return '⅛ tsp';
+    if (v < 0.95) {
+      const e = near(v, 0.125);
+      return e * 4 % 1 ? num(e - 0.125) + ' tsp + ⅛ tsp' : num(e) + ' tsp';
+    }
+    const t = near(v, 0.25);
+    if (t < 3) return num(t) + ' tsp';
+    const r = t % 3;
+    if (r === 1.5) return num(t / 3) + ' tbsp';
+    return Math.floor(t / 3) + ' tbsp' + (r ? ' + ' + num(r) + ' tsp' : '');
+  };
+  const volume = v => {
+    if (near(v, 0.25) < 12) return small(v);
+    const options = [];
+    for (let w = Math.floor(v / 48) - 1; w <= Math.floor(v / 48) + 1; w++) {
+      for (const f of [0, 1/4, 1/3, 1/2, 2/3, 3/4]) {
+        const c = w + f;
+        if (c < 0.25) continue;
+        for (const extra of [0, 3, 6, 9, 1, 2, 4, 5]) {
+          if (extra % 3 && v > 48) continue;
+          options.push({
+            cost: extra ? (extra % 3 ? 2 : 1) : 0,
+            err: Math.abs(c * 48 + extra - v) / v,
+            text: cups(c) + (extra ? ' + ' + small(extra) : '')
+          });
+        }
+      }
+    }
+    const good = options.filter(o => o.err <= 0.02);
+    return good.length
+      ? good.sort((a, b) => a.cost - b.cost || a.err - b.err)[0].text
+      : options.sort((a, b) => a.err - b.err)[0].text;
+  };
+  // Part of an egg is given as beaten egg: a large egg is about 3¼ tbsp, a yolk about 3½ tsp
+  const eggs = (x, one, many, per, step, unit, beaten) => {
+    let w = Math.floor(x + 1e-6), part = near((x - w) * per, step);
+    if (part >= per - step / 2) { w++; part = 0; }
+    if (!w && !part) part = step;
+    return [w && w + ' ' + (w > 1 ? many : one), part && num(part) + ' ' + unit + ' ' + beaten].filter(Boolean).join(' + ');
+  };
+  const WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+  const FORMAT = {
+    tsp: volume,
+    g: x => Math.round(x) + 'g',
+    oz: x => num(near(x, 0.25)) + ' oz',
+    stick: x => { const n = near(x, 0.125); const w = Math.floor(n), e = Math.round((n - w) * 8);
+      const f = ['', '⅛', '¼', '⅜', '½', '⅝', '¾', '⅞'][e];
+      return ((w || '') + f || '⅛') + (n > 1 ? ' sticks' : ' stick'); },
+    egg: x => eggs(x, 'large egg', 'large eggs', 3.25, 0.5, 'tbsp', 'beaten egg'),
+    yolk: x => eggs(x, 'egg yolk', 'egg yolks', 3.5, 0.5, 'tsp', 'beaten yolk'),
+    n: x => String(Math.ceil(x - 1e-6)),
+    word: x => WORDS[x] || String(x)
+  };
+  document.querySelectorAll('.scaler').forEach(box => {
+    const base = Number(box.dataset.base), input = box.querySelector('input'), reset = box.querySelector('.reset');
+    const parts = [];
+    for (const kind of Object.keys(FORMAT)) {
+      box.parentElement.querySelectorAll('[data-' + kind + ']').forEach(el =>
+        parts.push({ el, kind, amount: Number(el.dataset[kind]), text: el.textContent }));
+    }
+    const clamp = n => Math.min(200, Math.max(1, Math.round(n) || base));
+    const show = n => {
+      const same = n === base;
+      parts.forEach(p => {
+        p.el.textContent = same ? p.text : FORMAT[p.kind](p.amount * n / base);
+        p.el.classList.toggle('scaled', !same);
+      });
+      reset.hidden = same;
+    };
+    const set = n => { input.value = clamp(n); show(clamp(n)); };
+    input.addEventListener('input', () => { if (input.value) show(clamp(Number(input.value))); });
+    input.addEventListener('change', () => set(Number(input.value)));
+    input.addEventListener('focus', () => input.select());
+    box.querySelectorAll('[data-step]').forEach(b =>
+      b.addEventListener('click', () => set(clamp(Number(input.value)) + Number(b.dataset.step))));
+    reset.addEventListener('click', () => { set(base); input.focus({ preventScroll: true }); });
+    set(base); // the browser may have kept an old number after a reload
+    box.hidden = false;
+  });
 
   // Open a recipe when linked directly, e.g. /recipes/#cookies
   const target = location.hash && document.getElementById(location.hash.slice(1));
