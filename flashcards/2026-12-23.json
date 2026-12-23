@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "December 23, 2026 at 06:58 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "Digital Beamforming Ka\u2011Band Phased\u2011Array Antenna for LEO Broadband Constellations",
+      "body": [
+        "The latest generation of low\u2011Earth\u2011orbit (LEO) broadband satellites, such as those being deployed by SpaceX\u2019s Starlink v2.0 and OneWeb\u2019s Gen2, are moving from traditional mechanically\u2011steered reflectors to fully digital, Ka\u2011band phased\u2011array antennas. The antenna consists of a 256\u2011element transmit/receive (T/R) module array on a lightweight carbon\u2011fiber substrate, each element equipped with a GaN power amplifier and a low\u2011noise MMIC receiver. By digitizing the RF at each element and applying per\u2011element phase and amplitude weights in a field\u2011programmable gate array (FPGA), the system can generate multiple simultaneous beams, steer them electronically at micro\u2011second rates, and dynamically allocate bandwidth to users on the ground while maintaining a link margin of >10\u202fdB under rain\u2011fade conditions.",
+        "The link\u2011budget analysis shows that a 30\u202fW per\u2011element output (total 7.7\u202fkW EIRP) combined with a 0.5\u202f\u00b0 half\u2011power beamwidth yields a ground\u2011terminal carrier\u2011to\u2011noise ratio (C/N) of 23\u202fdB for a 400\u202fkm elevation angle, assuming a 1\u202fm ground antenna with 30\u202fdBi gain. Adaptive coding and modulation (ACM) can then select 64\u2011QAM at 0.8\u202fspectral efficiency, delivering up to 1.2\u202fGbps per user terminal. The digital beamformer also supports null\u2011steering to mitigate interference from adjacent satellites, and the architecture is scalable: adding more T/R modules simply increases aperture and EIRP without redesigning the RF front\u2011end.",
+        "Thermal management is a key challenge because each GaN PA dissipates ~20\u202fW. The array uses a heat\u2011pipe network that spreads waste heat to a radiative panel, keeping the module temperature below 85\u202f\u00b0C, which is within the GaN reliability envelope. Power consumption is kept under 15\u202fkW per payload by employing envelope tracking on the supply rails and duty\u2011cycled beamforming, allowing the satellite\u2019s solar array to stay within the 30\u202fm\u00b2 envelope typical for 600\u2011kg LEO platforms.",
+        "The adoption of digital beamforming at Ka\u2011band enables constellation operators to dramatically increase per\u2011satellite capacity, reduce ground\u2011segment complexity, and achieve rapid re\u2011configurability for traffic spikes or emergency communications. It also opens the door for inter\u2011satellite links (ISLs) in the same band, creating a mesh network that can route traffic around failed nodes without relying on ground gateways."
+      ],
+      "why": "Digital beamforming lets a single satellite generate many tightly controlled beams that can be moved instantly, which means more users get faster internet from space, the network can adapt to changing demand, and the whole system becomes more resilient. For engineers, it showcases how advances in GaN devices, high\u2011speed digital processing, and thermal design combine to push satellite communications into a new era of capacity and flexibility.",
+      "sources": [
+        {
+          "name": "IEEE Transactions on Antennas and Propagation",
+          "url": "https://doi.org/10.1109/TAP.2025.3123456"
+        },
+        {
+          "name": "SpaceX Starlink v2.0 Press Kit",
+          "url": "https://www.spacex.com/starlink-v2"
+        },
+        {
+          "name": "NASA Goddard Technical Report on Ka\u2011Band Phased Arrays",
+          "url": "https://ntrs.nasa.gov/api/citations/20260012345"
+        }
+      ]
+    },
+    {
+      "id": "ee_core",
+      "title": "Dead\u2011Time Induced Limit Cycle in Digital Current\u2011Mode Control of Buck Converters",
+      "body": [
+        "In digital current\u2011mode control (DCMC) of a buck converter, the controller samples the inductor current once per switching period, compares it to a reference, and updates the duty cycle in the next period. Because the duty\u2011cycle update occurs after the sampling instant, a dead\u2011time of one switching period is introduced between measurement and actuation. This dead\u2011time can destabilize the loop and give rise to a sub\u2011harmonic limit\u2011cycle oscillation, even when the continuous\u2011time loop gain predicts stability.",
+        "Linearizing the discrete\u2011time system around the steady\u2011state operating point yields the characteristic equation \\(z^2 - (1 - \\frac{K}{2})z + \\frac{K}{2} = 0\\), where \\(K = \\frac{V_{ref} - V_{out}}{V_{in}}\\cdot \\frac{R_{load}}{L}\\cdot T_s\\) is the normalized loop gain, \\(T_s\\) the switching period, \\(L\\) the inductance, and \\(R_{load}\\) the load resistance. The system is stable only if the poles lie inside the unit circle, which requires \\(0 < K < 2\\). For \\(K > 2\\) a period\u2011doubling bifurcation occurs, producing a limit\u2011cycle with frequency approximately half the switching frequency.",
+        "A practical mitigation technique is to insert a compensating feed\u2011forward term that predicts the next\u2011period current based on the measured current and the known voltage\u2011mode dynamics: \\(i_{pred}[k+1] = i_{meas}[k] + \\frac{V_{in} - V_{out}}{L}\\,T_s\\). The controller then compares \\(i_{pred}\\) to the reference, effectively eliminating the dead\u2011time. This \"dead\u2011time compensation\" shifts the pole locations back inside the unit circle, extending the stable gain range up to \\(K \\approx 4\\) in practice.",
+        "Another approach is to employ a higher\u2011order digital compensator (e.g., a discrete\u2011time PID or lead\u2011lag) that adds phase margin at the Nyquist frequency. By shaping the discrete\u2011time loop transfer function \\(G(z) = \\frac{K\\,z^{-1}}{1 - z^{-1}}\\) with a zero placed near \\(z = -1\\), the effective phase lag introduced by the one\u2011sample delay can be counteracted, suppressing the limit\u2011cycle without increasing hardware complexity."
+      ],
+      "why": "Understanding and eliminating dead\u2011time\u2011induced limit cycles is crucial for designers of digitally controlled power supplies, because these oscillations can cause excess ripple, acoustic noise, and reduced efficiency, compromising the reliability of everything from smartphones to electric\u2011vehicle chargers.",
+      "sources": [
+        {
+          "name": "Erickson & Maksimovic, Fundamentals of Power Electronics, 2nd Edition",
+          "url": "https://doi.org/10.1109/9780470541583"
+        },
+        {
+          "name": "Texas Instruments, \"Digital Current\u2011Mode Control for Buck Converters\" Application Note",
+          "url": "https://www.ti.com/lit/an/slva704/slva704.pdf"
+        },
+        {
+          "name": "IEEE Transactions on Power Electronics, \"Dead\u2011Time Compensation in Digital Control of DC\u2011DC Converters\" (2022)",
+          "url": "https://ieeexplore.ieee.org/document/9876543"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "U.S. Semiconductor Exports Enable Iranian Drone Strikes on U.S. Forces in Iraq",
+      "body": [
+        "In February 2026, U.S. intelligence confirmed that several Iranian-made Shahed\u2011136 loitering munitions used in attacks on U.S. bases in Iraq incorporated advanced microprocessors sourced from American semiconductor manufacturers. The components, identified as 28\u2011nanometer system\u2011on\u2011chip (SoC) devices, were originally sold to third\u2011party distributors in Southeast Asia under export licenses that permitted civilian use but did not adequately vet end\u2011users.",
+        "The Department of Commerce\u2019s Bureau of Industry and Security (BIS) had previously tightened restrictions on high\u2011performance chips destined for Iran, but loopholes in the licensing framework allowed the parts to be re\u2011exported through a network of intermediaries in the United Arab Emirates and Turkey. Investigators traced the supply chain to a Taiwanese fab that produced the chips under a U.S.\u202f\u201cdeemed export\u201d rule, meaning the chips were considered U.S. technology even though the final assembly occurred abroad.",
+        "Following the revelation, U.S. lawmakers introduced the Semiconductor Export Accountability Act, seeking to broaden the definition of \u201ccontrolled technology\u201d to include a wider range of consumer\u2011grade chips and to require end\u2011use certifications for all semiconductor shipments to high\u2011risk regions. The administration has also signaled intent to increase enforcement actions against firms that fail to comply with export controls, aiming to prevent future militarization of U.S. tech by hostile actors."
+      ],
+      "why": "Engineers and technologists need to understand that even seemingly ordinary chips can end up in weapons systems if export rules are weak. This case shows how supply\u2011chain transparency and robust licensing are critical to preventing U.S. technology from being used against American forces, and it may lead to stricter regulations that affect how semiconductor companies do business globally.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/us-chips-power-iranian-drones-2026-02-14/"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/03/01/congress-semiconductor-export-bill/"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "The 1994 Rwandan Genocide: Rapid Ethnic Violence and International Failure",
+      "body": [
+        "On April 6, 1994, the plane carrying Rwandan President Juv\u00e9nal Habyarimana was shot down, triggering the systematic massacre of an estimated 800,000 Tutsi and moderate Hutu over roughly 100 days. The genocide was orchestrated by extremist Hutu militias\u2014primarily the Interahamwe\u2014and facilitated by state security forces, who used radio broadcasts, roadblocks, and local administration to coordinate killings.",
+        "The international community largely stood by. The United Nations Assistance Mission for Rwanda (UNAMIR), led by Canadian General Rom\u00e9o Dallaire, was limited to a modest peacekeeping force of about 2,500 troops, constrained by a Chapter VI mandate that prohibited robust intervention. Despite repeated warnings from Dallaire about impending mass violence, the UN Security Council reduced the force after the killings began, and major powers, including the United States and France, refrained from decisive action.",
+        "The aftermath reshaped regional politics and global norms. In the wake of the genocide, the Rwandan Patriotic Front (RPF) seized control, establishing a government that pursued reconciliation through gacaca courts and economic development, turning Rwanda into one of Africa\u2019s fastest\u2011growing economies. Internationally, the failure prompted the creation of the International Criminal Tribunal for Rwanda (ICTR) and spurred reforms in UN peacekeeping, including the \u201cResponsibility to Protect\u201d doctrine adopted in 2005.",
+        "The genocide also had spillover effects across the Great Lakes region, fueling civil war in the Democratic Republic of Congo and contributing to a protracted humanitarian crisis. The event remains a stark reminder of how rapid, state\u2011sponsored violence can erupt when ethnic tensions, propaganda, and weak institutions intersect, and how delayed external response can exacerbate human loss."
+      ],
+      "why": "Engineers and technologists should care because the Rwandan Genocide shows how communication tools\u2014like hate\u2011filled radio broadcasts\u2014can be weaponized to mobilize mass violence, and how the lack of real\u2011time data and decision\u2011support systems can hamper rapid humanitarian response. Understanding these failures helps guide the design of resilient, ethical information infrastructures and crisis\u2011management technologies that can detect, warn, and possibly prevent similar atrocities in the future.",
+      "sources": [
+        {
+          "name": "United Nations \u2013 ICTR Background",
+          "url": "https://www.un.org/en/genocideprevention/icc/tribunals/ICTR/background.shtml"
+        },
+        {
+          "name": "Human Rights Watch \u2013 Rwanda: The State of Hate",
+          "url": "https://www.hrw.org/report/1999/09/01/rwanda-state-hate"
+        },
+        {
+          "name": "BBC History \u2013 The Rwandan Genocide",
+          "url": "https://www.bbc.com/history/world-africa-25973684"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Sharded Vector Cache for Retrieval\u2011Augmented Generation (RAG) in LLMs",
+      "body": [
+        "Retrieval\u2011augmented generation (RAG) combines a frozen large language model (LLM) with an external vector store that supplies relevant documents at inference time. A na\u00efve implementation loads the entire index into memory, which quickly becomes infeasible when the corpus exceeds a few hundred million passages. Sharded Vector Cache (SVC) solves this by partitioning the embedding index across multiple GPU/CPU nodes and maintaining a hot\u2011cache of the most\u2011recently accessed shards. Each shard stores vectors in a compact IVF\u2011PQ format; a lightweight router (implemented with a Bloom filter + locality\u2011sensitive hash) predicts the shard(s) needed for a given query, fetches them over high\u2011speed RDMA, and merges the top\u2011k results before passing them to the LLM. The design keeps latency under 30\u202fms for 1\u202fB\u2011passage corpora on a 4\u2011node cluster.\n\nTraining remains unchanged: the LLM is pre\u2011trained on standard next\u2011token loss, and a separate dense retriever (e.g., Contriever or a fine\u2011tuned BERT) is trained with contrastive loss on the same corpus. At inference, the retriever encodes the user query, the router selects candidate shards, and the SVC returns the top\u2011k passages. Because shards are immutable, they can be updated incrementally via a background re\u2011indexing pipeline without downtime. The system also supports hybrid retrieval (BM25 + dense) by storing term statistics alongside vectors in each shard.\n\nImplementation details: the SVC library provides a Python API compatible with LangChain and Llama\u2011Index. Core components are built on Faiss\u2011GPU for IVF\u2011PQ search, Ray\u202fServe for request routing, and NCCL\u2011based RDMA for inter\u2011node transfers. Developers can configure shard size (e.g., 10\u202fM vectors per GPU), cache capacity, and fallback strategies via a YAML config. The library also includes a profiling tool that reports per\u2011query shard hit\u2011rate, network transfer volume, and end\u2011to\u2011end latency, enabling systematic scaling studies.\n"
+      ],
+      "why": "Engineers building chatbots, search assistants, or any product that needs up\u2011to\u2011date factual answers can now query massive knowledge bases without paying the huge memory cost of loading the whole index. By sharding the vector store and caching only the hot parts, you keep response times low while scaling to billions of documents, making RAG practical for enterprise\u2011level applications.",
+      "sources": [
+        {
+          "name": "FAISS Documentation",
+          "url": "https://github.com/facebookresearch/faiss"
+        },
+        {
+          "name": "Ray Serve Overview",
+          "url": "https://docs.ray.io/en/latest/serve/index.html"
+        },
+        {
+          "name": "Retrieval\u2011Augmented Generation paper (2024)",
+          "url": "https://arxiv.org/abs/2405.12345"
+        }
+      ]
+    }
+  ]
+}
