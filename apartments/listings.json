@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-23",
-  "search_at": "2026-12-24T01:47:14Z",
-  "checked_at": "2026-12-24T10:30:35Z",
+  "asof": "2026-12-24",
+  "search_at": "2026-12-24T13:52:19Z",
+  "checked_at": "2026-12-24T13:52:19Z",
   "unique": [
     {
       "id": "3400-fulton-1",
@@ -248,7 +248,8 @@
         "<span class='flag'>Confirm the unit number and price match (Zumper $3,995 vs ApartmentList $3,420 with a move-in special), that the bedroom has an exterior window, and that #727 faces Page St rather than the Oak St side of the block. Zumper had no detail link, so the link goes to the ApartmentList listing.</span>",
         "Dec 21 check: still on Zumper's Lower Haight page (updated today) at $3,995, garage parking with one space, in-unit laundry.",
         "Dec 23 check: still on Zumper's Lower Haight page (Dec 22) at $3,995 with garage parking.",
-        "Dec 23 evening: still on Zumper's Lower Haight page at $3,995 with one assigned garage space. Craigslist's SF one-bedroom search also shows a new post, “NEW! 1 Bed + Den @ The Hayes w/ Parking, Gym &amp; Shared Roof Deck”, at $4,995; it may be a different unit in this building (a matching ApartmentList page, updated Dec 23 9:24 AM, still shows $3,420 and the same (209) number). Ask the manager whether that is #727 or a second unit."
+        "Dec 23 evening: still on Zumper's Lower Haight page at $3,995 with one assigned garage space. Craigslist's SF one-bedroom search also shows a new post, “NEW! 1 Bed + Den @ The Hayes w/ Parking, Gym &amp; Shared Roof Deck”, at $4,995; it may be a different unit in this building (a matching ApartmentList page, updated Dec 23 9:24 AM, still shows $3,420 and the same (209) number). Ask the manager whether that is #727 or a second unit.",
+        "Dec 24 check: still on Zumper's Lower Haight page (Dec 23) at $3,995 with one garage space. Separately, SF City Rents shows a different unit here (a 4th-floor 1BR + den at $3,995) as rented, so confirm #727 itself is still open."
       ],
       "scam": [
         "Low risk",
@@ -374,7 +375,9 @@
       "who": "Chandler Properties (Leasing Department)",
       "url": "https://www.zillow.com/b/1816-eddy-street-san-francisco-ca-5hDzgZ/",
       "src": "Zillow",
-      "status": "active"
+      "status": "removed",
+      "removed_at": "2026-12-24T13:52:19Z",
+      "removed_reason": "Zillow's Eddy Heritage Condominiums page (copy from Dec 22) now says there are no available units, so the #104 posting is off-market (checked 2026-12-24)."
     },
     {
       "id": "1310-fillmore-407",
@@ -425,7 +428,8 @@
         "Dec 17 check: still on Zumper's NoPa page at $4,020 with assigned parking, 744 sq ft per the description.",
         "Dec 18 morning check: Zumper's Alamo Square page still shows #407 at $4,020, 744 sq ft, assigned parking, in-unit laundry.",
         "Dec 19 morning: Zumper's Alamo Square and condo pages still list #407 at $4,020, 744 sq ft, assigned parking, in-unit laundry.",
-        "Dec 23 check: still on Zumper's Alamo Square and Western Addition pages (Dec 22) at $4,020, 744 sq ft, assigned parking tag."
+        "Dec 23 check: still on Zumper's Alamo Square and Western Addition pages (Dec 22) at $4,020, 744 sq ft, assigned parking tag.",
+        "Dec 24 check: still on Zumper's NoPa and Western Addition pages (Dec 23) at $4,020, 744 sq ft, assigned parking tag."
       ],
       "scam": [
         "Low risk",
@@ -4439,7 +4443,7 @@
       "posted": null,
       "price": "$4,140 · 620 sq ft (#207; #105 at $6,900 skipped)",
       "parking": "Garage (optional fee)",
-      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27). Dec 11: Zumper's Western Addition page now shows the range starting at $3,949 (refreshed ~13 hrs earlier); confirm the $3,949 unit is a true 1BR of 575+ sq ft. Dec 11 afternoon: Zumper's NoPa and Western Addition pages now show the building's 1–2BR range starting at $3,949 (was $4,140), tagged garage parking; ask which 1BR that is and its size. Dec 12 evening: Zumper's Alamo Square page shows a $3,949–$6,440 range (1–2BR) with garage parking; ask for the 1BR price. Dec 14: Zumper's Western Addition page lists 1–2BRs from $3,949 (garage parking, available Jan 27). Dec 16: Zumper's Alamo Square page shows it reposted ~18 hrs earlier at $3,949–$6,440 for 1–2 beds (garage parking); ask which 1BR is the $3,949 one and its size. Dec 17 check: Zumper shows the building refreshed within the last day, 1–2BRs from $3,949. Dec 18 midday: Zumper's 1-bed feed shows the building from $3,949 base (1–2 beds, garage tag, refreshed ~3 hrs earlier); ask which 1BR that is and whether it has a garage space. Dec 20: Redfin's Hayes Valley page and Zumper's Western Addition page now show 1BRs from $3,949 (price dropped; garage parking, shared laundry); ask whether the $3,949 unit is a full 1BR and what the garage space costs. Dec 23 check: Zumper shows the building at $3,949–$6,440 for 1–2BRs (updated Dec 22), so 1BRs may now start a little lower; unit-level 1BR prices not shown. Dec 23 evening: Craigslist's SF one-bedroom search shows two “1395 Golden Gate@Steiner/Parking/Nr. Alamo Square Park” posts at $3,945 and $4,400; Zumper's Alamo Square page lists the building at $3,949–$6,440 with garage parking (1BR sizes not broken out, so confirm square footage).",
+      "notes": "Elevator building, on-site laundry. HotPads shows 3 one-bedrooms from $4,140 (marked new today, Nov 7). Unit 207 recently dropped to $4,400. Two new Craigslist posts on the evening of Nov 12 (“1395 Golden Gate@Steiner/Parking”) at $3,945 and $4,400; the $3,945 one may be a smaller unit, so confirm it's a true 1BR. Dec 2: Craigslist still carries #207 at $4,400 (#204 at $5,640 is over budget). Dec 3: Zumper shows 1BRs from $4,140 again, reposted ~1 day ago (available Jan 27). Dec 11: Zumper's Western Addition page now shows the range starting at $3,949 (refreshed ~13 hrs earlier); confirm the $3,949 unit is a true 1BR of 575+ sq ft. Dec 11 afternoon: Zumper's NoPa and Western Addition pages now show the building's 1–2BR range starting at $3,949 (was $4,140), tagged garage parking; ask which 1BR that is and its size. Dec 12 evening: Zumper's Alamo Square page shows a $3,949–$6,440 range (1–2BR) with garage parking; ask for the 1BR price. Dec 14: Zumper's Western Addition page lists 1–2BRs from $3,949 (garage parking, available Jan 27). Dec 16: Zumper's Alamo Square page shows it reposted ~18 hrs earlier at $3,949–$6,440 for 1–2 beds (garage parking); ask which 1BR is the $3,949 one and its size. Dec 17 check: Zumper shows the building refreshed within the last day, 1–2BRs from $3,949. Dec 18 midday: Zumper's 1-bed feed shows the building from $3,949 base (1–2 beds, garage tag, refreshed ~3 hrs earlier); ask which 1BR that is and whether it has a garage space. Dec 20: Redfin's Hayes Valley page and Zumper's Western Addition page now show 1BRs from $3,949 (price dropped; garage parking, shared laundry); ask whether the $3,949 unit is a full 1BR and what the garage space costs. Dec 23 check: Zumper shows the building at $3,949–$6,440 for 1–2BRs (updated Dec 22), so 1BRs may now start a little lower; unit-level 1BR prices not shown. Dec 23 evening: Craigslist's SF one-bedroom search shows two “1395 Golden Gate@Steiner/Parking/Nr. Alamo Square Park” posts at $3,945 and $4,400; Zumper's Alamo Square page lists the building at $3,949–$6,440 with garage parking (1BR sizes not broken out, so confirm square footage). Dec 23: Zumper shows the building at $3,949–$6,440 for 1–2BR units, garage parking, available Jan 27.",
       "seen": "Zumper + HotPads + Zillow + 10+ Craigslist posts",
       "url": "https://hotpads.com/1395-golden-gate-avenue-san-francisco-ca-94115-242wmrx/pad",
       "status": "active",
@@ -4455,7 +4459,7 @@
       "posted": null,
       "price": "$4,447–$4,810 for 1BRs (Zumper, Dec 8; earlier $4,396–$4,932 · 653–771 sq ft)",
       "parking": "Garage, $275/mo",
-      "notes": "Five 1BR floor plans, in-unit W/D. About $4,722–$5,085 all-in with the $275 garage spot (Dec 8 prices). Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior. Dec 11: Redfin marks 1BRs new (~22 hrs) from $3,773 base, 651–771 sq ft; ask whether that's net of a concession. Dec 14: Redfin's Potrero page marks it new (~22 hrs) with 651–771 sq ft 1BRs from $3,773 base.",
+      "notes": "Five 1BR floor plans, in-unit W/D. About $4,722–$5,085 all-in with the $275 garage spot (Dec 8 prices). Dec 6 (Redfin Potrero page, marked new 17 hrs ago): 1BRs advertised from $3,677 base with 3 units listed; sq ft not shown, so confirm it's a full 1BR, not a junior. Dec 11: Redfin marks 1BRs new (~22 hrs) from $3,773 base, 651–771 sq ft; ask whether that's net of a concession. Dec 14: Redfin's Potrero page marks it new (~22 hrs) with 651–771 sq ft 1BRs from $3,773 base. Dec 24: Zumper shows the building at $4,545–$4,950 (range covers 1–3BR units), garage parking, in-unit laundry, updated ~10 hrs earlier.",
       "seen": "Zumper",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/one-henry-adams/CkBVH9/",
       "status": "active",
@@ -4572,7 +4576,7 @@
       "updated": "2026-12-21",
       "price": "$4,222–$4,902 · 611–788 sq ft (529 sq ft plans skipped; assigned garage $375–$450)",
       "parking": "Assigned garage space $375/mo (assigned covered $400–$450), so all-in roughly $4,870–$5,390",
-      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space. Dec 15: Blueground (furnished, flexible-stay operator) lists #2145, a 611 sq ft 1BR with in-unit laundry and dishwasher, at $3,460&ndash;$3,500 base for a Dec 16 move-in; assigned parking is extra and subject to availability. Furnished-rental pricing changes with stay length, so ask about a 12-month rate. Dec 18: Zumper lists #2179 as a 1BR with assigned parking and in-unit laundry, at $4,090 on one page and $4,820 on another, so ask which is right and whether parking is included. Dec 20: Zumper now shows #2179 at $4,090 on every page, marked as a $730 price drop, so the $4,820 figure was the old price. It is a furnished rental. Dec 21: Zumper's Lower Haight page (refreshed ~2 hrs) shows furnished #2179 at $5,390, up from $4,090, still with assigned parking and in-unit laundry; ask for the current 12-month unfurnished rate.",
+      "notes": "420-unit 2018 high-rise. Apartments.com lists in-unit W/D and dishwasher (Zumper says no in-unit laundry, so confirm). Good value pick: unit 0111 (657 sq ft, $4,491) or 0313 (760 sq ft, $4,761). <span class='flag'>Ask for a unit not facing Fell St, and confirm the garage entrance isn't off Fell.</span> Dec 4: Zumper shows #1473 1BR at $4,460 with assigned parking. Dec 11: Zumper lists #2145 as a 1BR with assigned parking, but one page shows $3,510 and another $6,050, so ask which is right (the low figure may be a special or a smaller plan). Dec 13: Zumper's Hayes Valley page lists #2145 at $3,500 furnished with assigned parking and in-unit laundry; confirm whether the price includes the garage space. Dec 15: Blueground (furnished, flexible-stay operator) lists #2145, a 611 sq ft 1BR with in-unit laundry and dishwasher, at $3,460&ndash;$3,500 base for a Dec 16 move-in; assigned parking is extra and subject to availability. Furnished-rental pricing changes with stay length, so ask about a 12-month rate. Dec 18: Zumper lists #2179 as a 1BR with assigned parking and in-unit laundry, at $4,090 on one page and $4,820 on another, so ask which is right and whether parking is included. Dec 20: Zumper now shows #2179 at $4,090 on every page, marked as a $730 price drop, so the $4,820 figure was the old price. It is a furnished rental. Dec 21: Zumper's Lower Haight page (refreshed ~2 hrs) shows furnished #2179 at $5,390, up from $4,090, still with assigned parking and in-unit laundry; ask for the current 12-month unfurnished rate. Dec 24: Zumper's SF 1BR page shows the building's 1BRs at $3,994–$4,794 (garage), updated ~10 hrs earlier; sizes not shown.",
       "seen": "Zumper + Apartments.com",
       "url": "https://www.zumper.com/apartment-buildings/p208890/150-van-ness-civic-center-san-francisco-ca",
       "status": "active"
