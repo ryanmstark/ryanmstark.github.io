@@ -33,6 +33,7 @@
     .toggle-all:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .cat[open] > summary .chev { transform: rotate(180deg); }
     .cat > summary:hover { color: var(--text); }
+    .cat + .cat { margin-top: 12px; border-top: 1px dashed #3A4252; }
     summary.label {
       justify-content: space-between; padding: 14px 4px 8px; margin: 0; font-size: 12px; line-height: 16px; font-weight: 600;
       letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
