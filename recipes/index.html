@@ -16,7 +16,7 @@
     body {
       background: var(--bg); color: var(--text);
       font-family: Inter, -apple-system, Arial, sans-serif;
-      min-height: 100vh; padding: 12px 12px 56px;
+      min-height: 100vh; padding: 10px 12px 56px;
     }
     .wrap { max-width: 720px; margin: 0 auto; }
     .back { margin-right: auto; padding: 6px 0; font-size: 13px; line-height: 16px; color: var(--muted); text-decoration: none; }
@@ -34,7 +34,7 @@
     .cat[open] > summary .chev { transform: rotate(180deg); }
     .cat > summary:hover { color: var(--text); }
     summary.label {
-      justify-content: space-between; padding: 4px; margin: 3px 0 0; font-size: 12px; line-height: 14px; font-weight: 600;
+      justify-content: space-between; padding: 4px; margin: 0; font-size: 12px; line-height: 14px; font-weight: 600;
       letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
     }
     /* Each category is one tile, with one slim row per recipe. An open recipe expands in place. */
@@ -52,7 +52,7 @@
     .recipe > summary:hover { background: var(--hover); }
     .recipe > summary:focus-visible { outline-offset: -2px; }
     .recipe[open] > summary { padding: 16px 18px; }
-    .recipe h2 { font-family: var(--display); font-size: 14px; line-height: 18px; font-weight: 700; }
+    .recipe h2 { font-family: var(--display); font-size: 16px; line-height: 20px; font-weight: 700; }
     .recipe[open] h2 { font-size: 18px; line-height: 1.3; margin-bottom: 4px; }
     .recipe:not([open]) > summary .sub { display: none; }
     .recipe:not([open]) > summary .chev { width: 14px; height: 14px; }
