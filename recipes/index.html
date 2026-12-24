@@ -97,6 +97,11 @@
     .stepper input::-webkit-inner-spin-button, .stepper input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
     .scaler button:focus-visible, .stepper input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .scaled { color: var(--accent); }
+    .rnote { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .rtitle { font-size: 13px; font-weight: 600; }
+    .recipe .rnote ul { margin-top: 6px; padding-left: 18px; }
+    .recipe .rnote li { font-size: 13px; color: var(--muted); margin-bottom: 2px; }
+    .recipe .rnote li.far { color: var(--accent); }
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -482,6 +487,7 @@
         </div>
       </div>
       <p class="sub">Recipe makes about 7 at 75–85g each. Same size cookies, so the bake time stays the same.</p>
+      <div class="rnote" hidden></div>
     </div>
     <h3>Ingredients</h3>
     <ul>
@@ -578,6 +584,7 @@
         </div>
       </div>
       <p class="sub">Recipe makes 18. Same size cookies, so the bake time stays the same.</p>
+      <div class="rnote" hidden></div>
     </div>
     <h3>Ingredients</h3>
     <ul>
@@ -654,6 +661,7 @@
         </div>
       </div>
       <p class="sub">Recipe makes 4. Same size ramekins, so the bake time stays the same.</p>
+      <div class="rnote" hidden></div>
     </div>
     <h3>Ingredients</h3>
     <ul>
@@ -722,18 +730,18 @@
   };
   const near = (x, step) => Math.round(x / step + 1e-9) * step;
   const cups = c => num(c) + (c > 1.001 ? ' cups' : ' cup');
+  // Each formatter returns [text, the amount that text really is], so rounding can be reported.
+  // A pinch has no measured amount, so it returns null.
   const small = v => { // under ¼ cup
-    if (v < 0.1) return 'pinch of';
-    if (v < 0.2) return '⅛ tsp';
+    if (v < 0.1) return ['pinch of', null];
     if (v < 0.95) {
-      const e = near(v, 0.125);
-      return e * 4 % 1 ? num(e - 0.125) + ' tsp + ⅛ tsp' : num(e) + ' tsp';
+      const e = Math.max(near(v, 0.125), 0.125);
+      return [e > 0.125 && e * 4 % 1 ? num(e - 0.125) + ' tsp + ⅛ tsp' : num(e) + ' tsp', e];
     }
-    const t = near(v, 0.25);
-    if (t < 3) return num(t) + ' tsp';
-    const r = t % 3;
-    if (r === 1.5) return num(t / 3) + ' tbsp';
-    return Math.floor(t / 3) + ' tbsp' + (r ? ' + ' + num(r) + ' tsp' : '');
+    const t = near(v, 0.25), r = t % 3;
+    if (t < 3) return [num(t) + ' tsp', t];
+    if (r === 1.5) return [num(t / 3) + ' tbsp', t];
+    return [Math.floor(t / 3) + ' tbsp' + (r ? ' + ' + num(r) + ' tsp' : ''), t];
   };
   const volume = v => {
     if (near(v, 0.25) < 12) return small(v);
@@ -747,50 +755,88 @@
           options.push({
             cost: extra ? (extra % 3 ? 2 : 1) : 0,
             err: Math.abs(c * 48 + extra - v) / v,
-            text: cups(c) + (extra ? ' + ' + small(extra) : '')
+            out: [cups(c) + (extra ? ' + ' + small(extra)[0] : ''), c * 48 + extra]
           });
         }
       }
     }
     const good = options.filter(o => o.err <= 0.02);
     return good.length
-      ? good.sort((a, b) => a.cost - b.cost || a.err - b.err)[0].text
-      : options.sort((a, b) => a.err - b.err)[0].text;
+      ? good.sort((a, b) => a.cost - b.cost || a.err - b.err)[0].out
+      : options.sort((a, b) => a.err - b.err)[0].out;
   };
   // Part of an egg is given as beaten egg: a large egg is about 3¼ tbsp, a yolk about 3½ tsp
   const eggs = (x, one, many, per, step, unit, beaten) => {
     let w = Math.floor(x + 1e-6), part = near((x - w) * per, step);
     if (part >= per - step / 2) { w++; part = 0; }
     if (!w && !part) part = step;
-    return [w && w + ' ' + (w > 1 ? many : one), part && num(part) + ' ' + unit + ' ' + beaten].filter(Boolean).join(' + ');
+    return [
+      [w && w + ' ' + (w > 1 ? many : one), part && num(part) + ' ' + unit + ' ' + beaten].filter(Boolean).join(' + '),
+      w + part / per
+    ];
   };
   const WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
   const FORMAT = {
     tsp: volume,
-    g: x => Math.round(x) + 'g',
-    oz: x => num(near(x, 0.25)) + ' oz',
-    stick: x => { const n = near(x, 0.125); const w = Math.floor(n), e = Math.round((n - w) * 8);
-      const f = ['', '⅛', '¼', '⅜', '½', '⅝', '¾', '⅞'][e];
-      return ((w || '') + f || '⅛') + (n > 1 ? ' sticks' : ' stick'); },
+    g: x => [Math.round(x) + 'g', Math.round(x)],
+    oz: x => { const n = near(x, 0.25); return [num(n) + ' oz', n]; },
+    stick: x => {
+      const n = Math.max(near(x, 0.125), 0.125), w = Math.floor(n);
+      return [(w || '') + ['', '⅛', '¼', '⅜', '½', '⅝', '¾', '⅞'][Math.round((n - w) * 8)] + (n > 1 ? ' sticks' : ' stick'), n];
+    },
     egg: x => eggs(x, 'large egg', 'large eggs', 3.25, 0.5, 'tbsp', 'beaten egg'),
     yolk: x => eggs(x, 'egg yolk', 'egg yolks', 3.5, 0.5, 'tsp', 'beaten yolk'),
-    n: x => String(Math.ceil(x - 1e-6)),
-    word: x => WORDS[x] || String(x)
+    n: x => { const n = Math.ceil(x - 1e-6); return [String(n), n]; },
+    word: x => [WORDS[x] || String(x), x]
+  };
+  const dec = x => String(Number(x.toFixed(2)));
+  const EXACT = { // the unrounded amount, in decimals
+    tsp: v => v < 3 ? dec(v) + ' tsp' : v < 12 ? dec(v / 3) + ' tbsp' : dec(v / 48) + ' cups',
+    g: x => dec(x) + 'g', oz: x => dec(x) + ' oz', stick: x => dec(x) + ' sticks',
+    egg: x => dec(x) + ' eggs', yolk: x => dec(x) + ' yolks', n: dec, word: dec
   };
   document.querySelectorAll('.scaler').forEach(box => {
     const base = Number(box.dataset.base), input = box.querySelector('input'), reset = box.querySelector('.reset');
+    const note = box.querySelector('.rnote'), list = box.parentElement.querySelector('ul');
     const parts = [];
     for (const kind of Object.keys(FORMAT)) {
       box.parentElement.querySelectorAll('[data-' + kind + ']').forEach(el =>
-        parts.push({ el, kind, amount: Number(el.dataset[kind]), text: el.textContent }));
+        {
+        const li = el.closest('li');
+        const name = kind === 'egg' ? 'Egg' : kind === 'yolk' ? 'Egg yolk'
+          : li.textContent.slice(li.textContent.lastIndexOf([...li.querySelectorAll('span')].pop().textContent)
+              + [...li.querySelectorAll('span')].pop().textContent.length).replace(/^\W+/, '').split(',')[0];
+        parts.push({ el, kind, name, listed: list.contains(el), key: /egg|yolk/.test(kind) ? el : li,
+          amount: Number(el.dataset[kind]), text: el.textContent });
+      });
     }
     const clamp = n => Math.min(200, Math.max(1, Math.round(n) || base));
     const show = n => {
       const same = n === base;
+      const rounded = new Map();
       parts.forEach(p => {
-        p.el.textContent = same ? p.text : FORMAT[p.kind](p.amount * n / base);
+        const exact = p.amount * n / base;
+        const [text, shown] = same ? [p.text, exact] : FORMAT[p.kind](exact);
+        const off = shown === null ? Infinity : (shown - exact) / exact;
+        const isRounded = Math.abs(off) > 0.001;
+        p.el.textContent = (isRounded ? '≈ ' : '') + text;
         p.el.classList.toggle('scaled', !same);
+        if (isRounded && p.listed && !rounded.has(p.key)) rounded.set(p.key, { p, exact, off });
       });
+      note.hidden = same;
+      const title = document.createElement('p');
+      title.className = 'rtitle';
+      title.textContent = rounded.size ? '≈ Some amounts are rounded' : 'All amounts are exact at this size';
+      const ul = document.createElement('ul');
+      [...rounded.values()].sort((a, b) => Math.abs(b.off) - Math.abs(a.off)).forEach(({ p, exact, off }) => {
+        const item = document.createElement('li');
+        const pct = Math.round(Math.abs(off) * 100);
+        item.textContent = p.name[0].toUpperCase() + p.name.slice(1) + ': exact is ' + EXACT[p.kind](exact) + ', '
+          + (off === Infinity ? 'too small to measure' : (pct < 1 ? 'under 1%' : pct + '%') + (off > 0 ? ' too much' : ' too little'));
+        item.classList.toggle('far', Math.abs(off) >= 0.1);
+        ul.append(item);
+      });
+      note.replaceChildren(title, ...(rounded.size ? [ul] : []));
       reset.hidden = same;
     };
     const set = n => { input.value = clamp(n); show(clamp(n)); };
