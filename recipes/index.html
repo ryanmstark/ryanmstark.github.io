@@ -9,9 +9,9 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --bg: #0E1116; --line: #242A35; --hover: #1A1F27;
+      --bg: #0E1116; --line: #242A35;
       --text: #E8EAEE; --muted: #9AA3B2; --accent: #F2B27F;
-      --surface: #171B22; --display: 'Space Grotesk', Arial, sans-serif;
+      --display: 'Space Grotesk', Arial, sans-serif;
     }
     body {
       background: var(--bg); color: var(--text);
@@ -32,14 +32,24 @@
     .toggle-all:hover { color: var(--text); }
     .toggle-all:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .cat[open] > summary .chev { transform: rotate(180deg); }
-    .cat > summary:hover { color: var(--text); }
+    .cat > summary:hover { color: color-mix(in srgb, var(--cat) 60%, #fff); }
     .cat + .cat { margin-top: 12px; border-top: 1px dashed #3A4252; }
+    /* Each food type has one color. A new type needs its own --cat line. */
+    .cat { --cat: #9AA3B2; --accent: var(--cat); }
+    .entrees { --cat: #FF8B73; }
+    .sides { --cat: #FFCB52; }
+    .sauces { --cat: #7ED99A; }
+    .desserts { --cat: #C9A2FF; }
+    .cat .chev { stroke: var(--cat); }
     summary.label {
-      justify-content: space-between; padding: 14px 4px 8px; margin: 0; font-size: 12px; line-height: 16px; font-weight: 600;
-      letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+      justify-content: space-between; padding: 12px 4px 8px; margin: 0;
+      font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700; color: var(--cat);
     }
     /* One slim card per recipe. An open recipe expands in place. */
-    .recipe { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 12px; }
+    .recipe {
+      background: color-mix(in srgb, var(--cat) 19%, #12161C); border: 1px solid color-mix(in srgb, var(--cat) 45%, #12161C);
+      border-radius: 12px; scroll-margin-top: 12px;
+    }
     .recipe + .recipe { margin-top: 6px; }
     summary {
       list-style: none; cursor: pointer; display: flex; align-items: center; gap: 16px;
@@ -49,7 +59,7 @@
     summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .grow { flex: 1; min-width: 0; }
     .recipe > summary { min-height: 34px; padding: 6px 12px; border-radius: 11px; }
-    .recipe > summary:hover { background: var(--hover); }
+    .recipe > summary:hover { background: color-mix(in srgb, var(--cat) 10%, transparent); }
     .recipe > summary:focus-visible { outline-offset: -2px; }
     .recipe[open] > summary { padding: 16px 18px; }
     .recipe h2 { font-family: var(--display); font-size: 16px; line-height: 20px; font-weight: 700; }
@@ -59,7 +69,7 @@
     .sub { font-size: 13px; line-height: 1.4; color: var(--muted); }
     .chev { flex-shrink: 0; transition: transform .2s; }
     .recipe[open] .chev { transform: rotate(180deg); }
-    .body { padding: 0 18px 20px; border-top: 1px solid var(--line); }
+    .body { --line: color-mix(in srgb, var(--cat) 32%, #12161C); --muted: #B4BBC8; padding: 0 18px 20px; border-top: 1px solid var(--line); }
     .history { margin-top: 22px; padding-top: 14px; border-top: 1px dashed var(--line); }
     .see {
       display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px;
@@ -125,7 +135,7 @@
     <button class="toggle-all" id="toggle-all" type="button">Hide all</button>
   </div>
 
-  <details class="cat" open>
+  <details class="cat entrees" open>
   <summary class="label">Entrees<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <div class="cards">
   <details class="recipe" id="chicken-broccoli-casserole">
@@ -268,7 +278,7 @@
   </div>
   </details>
 
-  <details class="cat" open>
+  <details class="cat sides" open>
   <summary class="label">Sides<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <div class="cards">
   <details class="recipe" id="crispy-fries">
@@ -437,7 +447,7 @@
   </div>
   </details>
 
-  <details class="cat" open>
+  <details class="cat sauces" open>
   <summary class="label">Sauces<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <div class="cards">
   <details class="recipe" id="burger-sauce">
@@ -542,7 +552,7 @@
   </div>
   </details>
 
-  <details class="cat" open>
+  <details class="cat desserts" open>
   <summary class="label">Desserts<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
   <div class="cards">
   <details class="recipe" id="cookies">
