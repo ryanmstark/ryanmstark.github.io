@@ -88,7 +88,11 @@
     .stepper { display: flex; align-items: center; gap: 4px; }
     .scaler button { border: 0; border-radius: 999px; background: #232A36; color: var(--text); cursor: pointer; font: 500 20px Inter, -apple-system, Arial, sans-serif; }
     .stepper button { width: 44px; height: 44px; }
-    .scaler .reset { padding: 9px 12px; font-size: 13px; color: var(--muted); }
+    .slabel { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+    .sizes { display: flex; gap: 6px; }
+    .scaler .sizes button { flex: 1; height: 44px; font-size: 16px; }
+    .scaler .sizes button[aria-pressed="true"] { background: var(--accent); color: #0E1116; font-weight: 600; }
+    .sizes + .srow { margin-top: 14px; }
     .scaler button:hover { background: #2D3646; }
     .stepper input {
       width: 56px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: var(--text);
@@ -476,17 +480,24 @@
     </summary>
     <div class="body">
 
-    <div class="scaler" data-base="7" hidden>
+    <div class="scaler" data-base="7" data-each="81" hidden>
+      <p class="slabel" id="size-cookies">Recipe size</p>
+      <div class="sizes" role="group" aria-labelledby="size-cookies">
+        <button type="button" data-times="0.5" aria-pressed="false">½</button>
+        <button type="button" data-times="1" aria-pressed="true">1</button>
+        <button type="button" data-times="1.5" aria-pressed="false">1½</button>
+        <button type="button" data-times="2" aria-pressed="false">2</button>
+        <button type="button" data-times="3" aria-pressed="false">3</button>
+      </div>
       <div class="srow">
-        <label for="n-cookies">Cookies (about)</label>
-        <button type="button" class="reset" hidden>Reset</button>
+        <label for="n-cookies">Cookies to make</label>
         <div class="stepper">
           <button type="button" data-step="-1" aria-label="Make one fewer">−</button>
           <input id="n-cookies" type="number" inputmode="numeric" min="1" max="200" value="7">
           <button type="button" data-step="1" aria-label="Make one more">+</button>
         </div>
       </div>
-      <p class="sub">Recipe makes about 7 at 75–85g each. Same size cookies, so the bake time stays the same.</p>
+      <p class="sub each"></p>
       <div class="rnote" hidden></div>
     </div>
     <h3>Ingredients</h3>
@@ -574,16 +585,23 @@
     </summary>
     <div class="body">
     <div class="scaler" data-base="18" hidden>
+      <p class="slabel" id="size-chocolate-mint-cookies">Recipe size</p>
+      <div class="sizes" role="group" aria-labelledby="size-chocolate-mint-cookies">
+        <button type="button" data-times="0.5" aria-pressed="false">½</button>
+        <button type="button" data-times="1" aria-pressed="true">1</button>
+        <button type="button" data-times="1.5" aria-pressed="false">1½</button>
+        <button type="button" data-times="2" aria-pressed="false">2</button>
+        <button type="button" data-times="3" aria-pressed="false">3</button>
+      </div>
       <div class="srow">
-        <label for="n-chocolate-mint-cookies">Cookies</label>
-        <button type="button" class="reset" hidden>Reset</button>
+        <label for="n-chocolate-mint-cookies">Cookies to make</label>
         <div class="stepper">
           <button type="button" data-step="-1" aria-label="Make one fewer">−</button>
           <input id="n-chocolate-mint-cookies" type="number" inputmode="numeric" min="1" max="200" value="18">
           <button type="button" data-step="1" aria-label="Make one more">+</button>
         </div>
       </div>
-      <p class="sub">Recipe makes 18. Same size cookies, so the bake time stays the same.</p>
+      <p class="sub each"></p>
       <div class="rnote" hidden></div>
     </div>
     <h3>Ingredients</h3>
@@ -651,16 +669,15 @@
     </summary>
     <div class="body">
     <div class="scaler" data-base="4" hidden>
-      <div class="srow">
-        <label for="n-lava-cake">Cakes</label>
-        <button type="button" class="reset" hidden>Reset</button>
-        <div class="stepper">
-          <button type="button" data-step="-1" aria-label="Make one fewer">−</button>
-          <input id="n-lava-cake" type="number" inputmode="numeric" min="1" max="200" value="4">
-          <button type="button" data-step="1" aria-label="Make one more">+</button>
-        </div>
+      <p class="slabel" id="size-lava-cake">Recipe size</p>
+      <div class="sizes" role="group" aria-labelledby="size-lava-cake">
+        <button type="button" data-times="0.5" aria-pressed="false">½</button>
+        <button type="button" data-times="1" aria-pressed="true">1</button>
+        <button type="button" data-times="1.5" aria-pressed="false">1½</button>
+        <button type="button" data-times="2" aria-pressed="false">2</button>
+        <button type="button" data-times="3" aria-pressed="false">3</button>
       </div>
-      <p class="sub">Recipe makes 4. Same size ramekins, so the bake time stays the same.</p>
+      <p class="sub makes"></p>
       <div class="rnote" hidden></div>
     </div>
     <h3>Ingredients</h3>
@@ -796,7 +813,7 @@
     egg: x => dec(x) + ' eggs', yolk: x => dec(x) + ' yolks', n: dec, word: dec
   };
   document.querySelectorAll('.scaler').forEach(box => {
-    const base = Number(box.dataset.base), input = box.querySelector('input'), reset = box.querySelector('.reset');
+    const base = Number(box.dataset.base), input = box.querySelector('input');
     const note = box.querySelector('.rnote'), list = box.parentElement.querySelector('ul');
     const parts = [];
     for (const kind of Object.keys(FORMAT)) {
@@ -810,12 +827,11 @@
           amount: Number(el.dataset[kind]), text: el.textContent });
       });
     }
-    const clamp = n => Math.min(200, Math.max(1, Math.round(n) || base));
-    const show = n => {
-      const same = n === base;
+    const scale = times => {
+      const same = times === 1;
       const rounded = new Map();
       parts.forEach(p => {
-        const exact = p.amount * n / base;
+        const exact = p.amount * times;
         const [text, shown] = same ? [p.text, exact] : FORMAT[p.kind](exact);
         const off = shown === null ? Infinity : (shown - exact) / exact;
         const isRounded = Math.abs(off) > 0.001;
@@ -837,16 +853,38 @@
         ul.append(item);
       });
       note.replaceChildren(title, ...(rounded.size ? [ul] : []));
-      reset.hidden = same;
     };
-    const set = n => { input.value = clamp(n); show(clamp(n)); };
-    input.addEventListener('input', () => { if (input.value) show(clamp(Number(input.value))); });
-    input.addEventListener('change', () => set(Number(input.value)));
-    input.addEventListener('focus', () => input.select());
-    box.querySelectorAll('[data-step]').forEach(b =>
-      b.addEventListener('click', () => set(clamp(Number(input.value)) + Number(b.dataset.step))));
-    reset.addEventListener('click', () => { set(base); input.focus({ preventScroll: true }); });
-    set(base); // the browser may have kept an old number after a reload
+    const sizes = [...box.querySelectorAll('[data-times]')];
+    const each = box.querySelector('.each'), makes = box.querySelector('.makes'), grams = Number(box.dataset.each);
+    let times = 1;
+    const clamp = n => Math.min(200, Math.max(1, Math.round(n) || 1));
+    // Same dough, different number of cookies: say how the size of each one changes
+    const showEach = n => {
+      const ratio = base * times / n, pct = Math.round(Math.abs(ratio - 1) * 100);
+      const weight = grams ? 'about ' + Math.round(grams * ratio) + 'g each' : '';
+      each.textContent = pct
+        ? 'Each is ' + pct + '% ' + (ratio > 1 ? 'bigger' : 'smaller') + ' than the original' + (weight && ', ' + weight)
+          + '. ' + (ratio > 1 ? 'They may need longer to bake.' : 'Check them early.')
+        : 'Same size as the original' + (weight && ', ' + weight) + '. Same bake time.';
+    };
+    const pick = t => {
+      times = t;
+      sizes.forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.times) === t)));
+      scale(t);
+      // A leftover part of a cookie is shared out, so round the count down
+      if (input) { input.value = clamp(Math.floor(base * t)); showEach(Number(input.value)); }
+      if (makes) makes.textContent = 'Makes ' + base * t + ' cakes in the same size ramekins. Same bake time.';
+    };
+    sizes.forEach(b => b.addEventListener('click', () => pick(Number(b.dataset.times))));
+    if (input) {
+      const setCount = n => { input.value = clamp(n); showEach(clamp(n)); };
+      input.addEventListener('input', () => { if (input.value) showEach(clamp(Number(input.value))); });
+      input.addEventListener('change', () => setCount(input.value ? Number(input.value) : Math.floor(base * times)));
+      input.addEventListener('focus', () => input.select());
+      box.querySelectorAll('[data-step]').forEach(b =>
+        b.addEventListener('click', () => setCount(Number(input.value) + Number(b.dataset.step))));
+    }
+    pick(1); // the browser may have kept an old number after a reload
     box.hidden = false;
   });
 
