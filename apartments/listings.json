@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-24",
-  "search_at": "2026-12-24T16:51:12Z",
-  "checked_at": "2026-12-24T18:50:06Z",
+  "search_at": "2026-12-24T19:51:29Z",
+  "checked_at": "2026-12-24T19:51:29Z",
   "unique": [
     {
       "id": "3400-fulton-1",
@@ -4368,6 +4368,23 @@
     }
   ],
   "complexes": [
+    {
+      "id": "1240-hayes",
+      "name": "1240 Hayes (RentSFNow)",
+      "addr": "1240 Hayes St (between Scott & Divisadero)",
+      "area": "Alamo Square / NoPa",
+      "lat": 37.7747,
+      "lng": -122.437,
+      "approx": true,
+      "posted": null,
+      "updated": "2026-12-24",
+      "price": "$4,795 base · #10 1BR/1BA, available now (sq ft not listed; building's smallest units ~566 sq ft)",
+      "parking": "Garage / covered parking listed (whether assigned and any fee not shown; confirm)",
+      "notes": "9-unit 1928 building (likely rent controlled) managed by RentSFNow, leasing office (628) 304-5292. Zumper's Alamo Square page and RentCafe list #10 at $4,795 with washer/dryer and dishwasher; HotPads and Zillow describe on-site laundry and covered/garage parking. <span class='flag'>Ask: is there an assigned garage space that fits a compact sedan, and its fee; square footage; confirm the bedroom has an exterior window.</span> Upper-OK tier before any parking fee.",
+      "seen": "Zumper, RentCafe, HotPads",
+      "url": "https://hotpads.com/1240-hayes-san-francisco-ca-94117-1m7e0fk/pad",
+      "status": "active"
+    },
     {
       "id": "park-west",
       "name": "Park West (Essex)",
