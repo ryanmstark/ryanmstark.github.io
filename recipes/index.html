@@ -34,7 +34,7 @@
     .cat[open] > summary .chev { transform: rotate(180deg); }
     .cat > summary:hover { color: var(--text); }
     summary.label {
-      justify-content: space-between; padding: 4px; margin: 0; font-size: 12px; line-height: 14px; font-weight: 600;
+      justify-content: space-between; padding: 14px 4px 8px; margin: 0; font-size: 12px; line-height: 16px; font-weight: 600;
       letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
     }
     /* Each category is one tile, with one slim row per recipe. An open recipe expands in place. */
@@ -48,7 +48,7 @@
     summary::-webkit-details-marker { display: none; }
     summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .grow { flex: 1; min-width: 0; }
-    .recipe > summary { min-height: 24px; padding: 2px 10px; border-radius: 11px; }
+    .recipe > summary { min-height: 34px; padding: 6px 12px; border-radius: 11px; }
     .recipe > summary:hover { background: var(--hover); }
     .recipe > summary:focus-visible { outline-offset: -2px; }
     .recipe[open] > summary { padding: 16px 18px; }
@@ -112,6 +112,8 @@
     .recipe .rnote ul { margin-top: 6px; padding-left: 18px; }
     .recipe .rnote li { font-size: 13px; color: var(--muted); margin-bottom: 2px; }
     .recipe .rnote li.far { color: var(--accent); }
+    /* Quick repeat taps should not zoom the page. Pinch zoom still works. */
+    summary, button, .scaler, .scaler * { touch-action: manipulation; }
     [hidden] { display: none !important; }
   </style>
 </head>
