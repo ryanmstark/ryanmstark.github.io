@@ -38,10 +38,9 @@
       justify-content: space-between; padding: 14px 4px 8px; margin: 0; font-size: 12px; line-height: 16px; font-weight: 600;
       letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
     }
-    /* Each category is one tile, with one slim row per recipe. An open recipe expands in place. */
-    .cards { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
-    .recipe { scroll-margin-top: 12px; }
-    .recipe + .recipe { border-top: 1px solid var(--line); }
+    /* One slim card per recipe. An open recipe expands in place. */
+    .recipe { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 12px; }
+    .recipe + .recipe { margin-top: 6px; }
     summary {
       list-style: none; cursor: pointer; display: flex; align-items: center; gap: 16px;
       padding: 18px; border-radius: 24px;
