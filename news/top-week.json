@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T19:40:33.002524+00:00",
- "since": "2026-12-17",
+ "generated_at": "2026-12-24T19:38:18.152812+00:00",
+ "since": "2026-12-18",
  "items": [
   {
    "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
@@ -157,25 +157,6 @@
    "first_run": "2026-12-19-am"
   },
   {
-   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-   "title": "USB Lidar",
-   "source": "Hacker News",
-   "published": "2026-12-17T15:17:25+00:00",
-   "eng_label": "101 points · 23 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50937027",
-   "topics": [
-    "Automotive radar / lidar"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.8075,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.3839583333333332,
-   "appearances": 2,
-   "first_run": "2026-12-17-am"
-  },
-  {
    "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
    "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
    "source": "Hackaday",
@@ -191,25 +172,6 @@
    "week_score": 1.3805833333333333,
    "appearances": 2,
    "first_run": "2026-12-18-am"
-  },
-  {
-   "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
-   "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
-   "source": "Breaking Defense",
-   "published": "2026-12-17T18:29:00+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Rocket Lab completed acquisition of Iridium, gaining control of a 66‑satellite L‑band constellation.",
-   "repeat": false,
-   "score": 2.7092,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3757666666666666,
-   "appearances": 2,
-   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
@@ -273,25 +235,6 @@
    "first_run": "2026-12-20-am"
   },
   {
-   "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
-   "title": "SpaceX rolls First Starship Booster to Launch Complex-39A",
-   "source": "NASASpaceflight",
-   "published": "2026-12-17T15:41:14+00:00",
-   "eng_label": "180,166 views · 2,601 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "First time a Starship Super Heavy booster was rolled to Launch Complex‑39A for pre‑flight tanking tests.",
-   "repeat": false,
-   "score": 4.2627,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.355225,
-   "appearances": 1,
-   "first_run": "2026-12-17-am"
-  },
-  {
    "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
    "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
    "source": "SatNews",
@@ -309,25 +252,6 @@
    "week_score": 1.3548,
    "appearances": 2,
    "first_run": "2026-12-19-am"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4twgioew22o",
-   "title": "Launch of Falcon9 from Vandenberg at 0619 UTC Dec 17 with the US Space Force SBST R-8 payload of comms satellites",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-17T07:11:16.017000+00:00",
-   "eng_label": "12 likes · 1 reposts · 0 replies",
-   "topics": [
-    "Defense space"
-   ],
-   "rumor": false,
-   "why": "Falcon 9 launched from Vandenberg carrying USSF SBST R‑8 communications satellites.",
-   "repeat": false,
-   "score": 2.1203,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.3266916666666666,
-   "appearances": 2,
-   "first_run": "2026-12-17-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
@@ -384,6 +308,46 @@
    "week_score": 1.2895083333333333,
    "appearances": 1,
    "first_run": "2026-12-22-midday"
+  },
+  {
+   "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
+   "title": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
+   "source": "Light Reading",
+   "published": "2026-12-21T20:29:27+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Direct-to-device",
+    "Satcom operators",
+    "Carriers"
+   ],
+   "rumor": false,
+   "why": "AT&T, T‑Mobile, Verizon JV selects AST SpaceMobile as first direct‑to‑device partner.",
+   "repeat": false,
+   "score": 3.3298,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.2774833333333333,
+   "appearances": 1,
+   "first_run": "2026-12-23-midday"
+  },
+  {
+   "url": "https://lithowar.com/stand-with-asml/",
+   "title": "I Stand with ASML",
+   "source": "Hacker News",
+   "published": "2026-12-23T23:10:10+00:00",
+   "eng_label": "243 points · 249 comments",
+   "discussion": "https://news.ycombinator.com/item?id=51030446",
+   "topics": [
+    "Semiconductors"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 3.2722,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.2726833333333334,
+   "appearances": 1,
+   "first_run": "2026-12-24-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223",
@@ -483,6 +447,40 @@
    "week_score": 1.1992083333333334,
    "appearances": 1,
    "first_run": "2026-12-19-midday"
+  },
+  {
+   "url": "https://resources.telegeography.com/2026-in-telecom",
+   "title": "2026 in Telecom",
+   "source": "TeleGeography Blog",
+   "published": "2026-12-22T13:15:01+00:00",
+   "eng_label": "covered by 2 outlets",
+   "rumor": false,
+   "why": "Provides a forward-looking analysis of telecom trends through 2026, including 6G, satellite broadband, and spectrum policy.",
+   "repeat": false,
+   "score": 1.843,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.1535833333333334,
+   "appearances": 1,
+   "first_run": "2026-12-23-midday"
+  },
+  {
+   "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+   "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+   "source": "Hackaday",
+   "published": "2026-12-24T12:00:43+00:00",
+   "topics": [
+    "Carriers"
+   ],
+   "rumor": false,
+   "why": "Voyager 1 resumed transmitting scientific measurements after a months‑long data blackout.",
+   "repeat": false,
+   "score": 1.7759,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.1479916666666667,
+   "appearances": 1,
+   "first_run": "2026-12-24-midday"
   }
  ]
 }

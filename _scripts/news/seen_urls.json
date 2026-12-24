@@ -25,6 +25,12 @@
    "2026-12-18-midday"
   ]
  },
+ "arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
  "arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast": {
   "first": "2026-12-19",
   "runs": [
@@ -47,6 +53,12 @@
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-am"
+  ]
+ },
+ "arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m": {
@@ -266,6 +278,18 @@
    "2026-12-23-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n5ghdzbiok27": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n5ghegbpzc27": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
  "community.libre.space/t/do-geomagnetic-storms-make-cubesats-reset-more-8-satellites-in-satnogs-data-corrections-welcome/15758": {
   "first": "2026-12-15",
   "runs": [
@@ -441,6 +465,12 @@
    "2026-12-18-midday"
   ]
  },
+ "hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
  "home/newsroom/2026/december/a_variable-focus_lens_with_no_moving_parts": {
   "first": "2026-12-17",
   "runs": [
@@ -532,6 +562,12 @@
   "first": "2026-12-23",
   "runs": [
    "2026-12-23-midday"
+  ]
+ },
+ "lithowar.com/stand-with-asml": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "macrumors.com/2026/12/16/apple-strikes-us-memory-deal": {
@@ -690,6 +726,18 @@
    "2026-12-23-midday"
   ]
  },
+ "microwavejournal.com/articles/46577-bandpass-filter-8cl6d9g-200-cd-sff": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
+ "microwavejournal.com/articles/46578-8-bit-digital-attenuator-dta-30m7d2g-60-cd-1": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
  "microwavejournal.com/articles/46579-broadband-low-noise-amplifier-pe2-32-218-3r5-8-15-sff": {
   "first": "2026-12-23",
   "runs": [
@@ -702,6 +750,12 @@
    "2026-12-23-midday"
   ]
  },
+ "microwavejournal.com/articles/46581-antenom-aims-to-democratize-antenna-measurements-with-nanofarfield": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
  "nasaspaceflight.com/2026/12/ariane-6-metop-sgb1": {
   "first": "2026-12-18",
   "runs": [
@@ -712,6 +766,12 @@
   "first": "2026-12-15",
   "runs": [
    "2026-12-15-midday"
+  ]
+ },
+ "nasaspaceflight.com/2026/12/launch-preview-122226": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo": {
@@ -750,6 +810,12 @@
   "first": "2026-12-18",
   "runs": [
    "2026-12-18-am"
+  ]
+ },
+ "newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "newsletter.semianalysis.com/p/vlsi2026": {
@@ -810,6 +876,12 @@
   "first": "2026-12-12",
   "runs": [
    "2026-12-12-midday"
+  ]
+ },
+ "payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "payloadspace.com/true-anomaly-unveils-flight-autonomy-software": {
@@ -902,6 +974,18 @@
   "runs": [
    "2026-12-18-am",
    "2026-12-18-midday"
+  ]
+ },
+ "satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
+ "satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat": {
@@ -1171,6 +1255,12 @@
    "2026-12-21-midday"
   ]
  },
+ "spectrum.ieee.org/guarding-from-solar-storms": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
+  ]
+ },
  "subjective.work/blog/piskuit/en.html": {
   "first": "2026-12-19",
   "runs": [
@@ -1211,6 +1301,12 @@
   "first": "2026-12-18",
   "runs": [
    "2026-12-18-am"
+  ]
+ },
+ "theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101": {
@@ -1293,6 +1389,12 @@
   "first": "2026-12-22",
   "runs": [
    "2026-12-22-midday"
+  ]
+ },
+ "tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys": {
+  "first": "2026-12-24",
+  "runs": [
+   "2026-12-24-midday"
   ]
  },
  "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
