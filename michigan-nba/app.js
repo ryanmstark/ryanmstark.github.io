@@ -19,8 +19,8 @@ const IDLE_REFRESH = 5 * 60 * 1000;
 // college matches are found automatically; "extra" names the ones who also
 // played there but finished somewhere else.
 const SCHOOLS = {
-  michigan: { name: 'Michigan', color: '#FFCB05', extra: ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'] },
-  illinois: { name: 'Illinois', color: '#FF5F05', extra: ['Brandin Podziemski', 'Morez Johnson Jr.'] },
+  michigan: { name: 'Michigan', color: '#00274C', extra: ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'] },
+  illinois: { name: 'Illinois', color: '#13294B', extra: ['Brandin Podziemski', 'Morez Johnson Jr.'] },
 };
 
 // Logos come from ESPN's image server, shrunk to the size the page needs.

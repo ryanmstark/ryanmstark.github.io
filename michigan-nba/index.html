@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FFCB05">
+  <meta name="theme-color" content="#00274C">
   <meta name="robots" content="noindex, nofollow">
   <title>Michigan in the NBA</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,25 +14,31 @@
       --text: #E8EAEE;
       --display: 'Space Grotesk', Arial, sans-serif;
     }
-    /* School theme: a bright header over a navy page covered in the school's logo. */
-    body[data-school="michigan"] { --school: #FFCB05; --navy: #00274C; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&w=160&h=160"); }
-    body[data-school="illinois"] { --school: #FF5F05; --navy: #13294B; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/356.png&w=160&h=160"); }
+    /* School theme: a navy header with a large faint logo, over a hardwood court. */
+    body[data-school="michigan"] { --school: #FFCB05; --navy: #00274C; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&w=500&h=500"); }
+    body[data-school="illinois"] { --school: #FF5F05; --navy: #13294B; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/356.png&w=500&h=500"); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: var(--navy); color: var(--text);
       font-family: Inter, -apple-system, Arial, sans-serif;
-      min-height: 100vh; padding: 0 12px 56px; overflow-x: clip;
+      position: relative; min-height: 100vh; padding: 0 12px 56px; overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
+    /* The floor. */
     body::before {
-      content: ""; position: fixed; z-index: -1; inset: 0; opacity: .2;
-      background: var(--mark) space; background-size: 12.6vw; /* seven across, with small gaps */
+      content: ""; position: absolute; z-index: -2; inset: 0;
+      background: linear-gradient(#0000004D, #0000004D), url("wood.svg?v=1");
     }
-    @media (min-width: 700px) { body::before { background-size: 9.1vw; } }
-    header { position: relative; isolation: isolate; padding: 10px 0 12px; margin-bottom: 4px; color: var(--navy); }
-    header::before {
-      content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw);
-      background: var(--school); border-bottom: 5px solid #fff; box-shadow: 0 3px 14px #0007;
+    header { position: relative; isolation: isolate; padding: 10px 0 14px; color: var(--text); }
+    header::before, header::after { content: ""; position: absolute; inset: 0 calc(50% - 50vw); }
+    header::before { z-index: -2; background: var(--navy); border-bottom: 4px solid #fff; box-shadow: 0 3px 12px #0008; }
+    header::after { z-index: -1; opacity: .2; background: var(--mark) right -40px center / 230px no-repeat; }
+    /* Court lines: the center circle, half hidden by the header. */
+    #players { position: relative; isolation: isolate; padding-top: 6px; }
+    #players::before {
+      content: ""; position: absolute; z-index: -1; left: 50%; top: -150px; width: 300px; height: 300px;
+      transform: translateX(-50%); border: 4px solid #ffffffd9; border-radius: 50%;
+      background: color-mix(in srgb, var(--school) 38%, transparent); clip-path: inset(150px 0 0);
     }
     main { max-width: 720px; margin: 0 auto; }
     .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; }
@@ -41,9 +47,9 @@
     .back:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     .status { font-size: 12px; line-height: 16px; font-weight: 500; text-align: right; }
     .status button { font: inherit; font-weight: 700; text-decoration: underline; color: inherit; background: none; border: 0; padding: 8px 4px; cursor: pointer; }
-    h1 { margin: 2px 0 2px 4px; font-family: var(--display); font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.02em; }
+    h1 { margin: 2px 0 2px 4px; font-family: var(--display); font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.02em; color: var(--school); }
 
-    .schools { display: flex; gap: 4px; margin: 8px 0 2px; padding: 4px; border-radius: 14px; background: var(--navy); }
+    .schools { display: flex; gap: 4px; margin: 8px 0 2px; padding: 4px; border-radius: 14px; background: #0000004D; }
     .schools button {
       flex: 1; display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 54px; border: 0; border-radius: 10px; background: none; color: #fff;
       font: 700 15px var(--display); cursor: pointer; touch-action: manipulation;
@@ -52,26 +58,22 @@
     .schools [data-school="michigan"][aria-pressed="true"] { background: #FFFFFF24; color: #FFCB05; box-shadow: inset 0 0 0 2px #FFCB05; }
     .schools [data-school="illinois"][aria-pressed="true"] { background: #FFFFFF24; box-shadow: inset 0 0 0 2px #FF5F05; }
 
-    .past { margin-top: 14px; border-top: 2px dashed var(--school); }
-    h2 { padding: 10px 4px 8px; font-family: var(--display); font-size: 19px; line-height: 22px; font-weight: 700; color: var(--school); text-shadow: 0 1px 4px var(--navy), 0 0 8px var(--navy); }
-    .none { padding: 0 4px 4px; font-size: 14px; font-weight: 500; text-shadow: 0 1px 4px var(--navy), 0 0 8px var(--navy); }
-    ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
-    /* Team color with a huge logo running off the right edge. */
-    .player {
-      position: relative; overflow: hidden; isolation: isolate;
-      padding: 8px 12px 9px; border-radius: 14px; color: #fff;
-      /* A dark halo that hugs the text, so it stays readable over the logo. */
-      text-shadow: 0 0 2px #000, 0 0 4px #000, 0 0 7px #000, 0 0 12px #000000CC;
-      box-shadow: 0 0 0 1px #FFFFFF3D, 0 3px 10px #0006;
-      background: linear-gradient(100deg, color-mix(in srgb, var(--team, #3A4252) 72%, #0B0D12) 30%, color-mix(in srgb, var(--team, #3A4252) 92%, #fff));
+    .past { margin-top: 14px; padding-top: 10px; border-top: 4px solid #ffffffd9; }
+    h2 {
+      width: max-content; margin: 4px 0 8px; padding: 4px 12px 5px; border-radius: 8px; background: var(--navy); color: var(--school);
+      font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700;
     }
-    .player::after {
-      content: ""; position: absolute; z-index: -1; inset: 0;
-      background: linear-gradient(90deg, transparent 45%, color-mix(in srgb, var(--team, #3A4252) 40%, #0B0D1299));
+    .none { width: max-content; padding: 4px 12px; border-radius: 8px; background: color-mix(in srgb, var(--navy) 85%, transparent); font-size: 14px; font-weight: 500; }
+    ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    /* Darkened team color with a huge, faint logo running off the right edge. */
+    .player {
+      position: relative; overflow: hidden; isolation: isolate; color: #fff;
+      padding: 8px 12px 9px; border-radius: 14px; box-shadow: 0 0 0 1px #FFFFFF3D, 0 3px 10px #0008;
+      background: linear-gradient(100deg, color-mix(in srgb, var(--team, #3A4252) 58%, #0B0D12), color-mix(in srgb, var(--team, #3A4252) 72%, #0B0D12));
     }
     .logo {
       position: absolute; z-index: -1; right: -22px; top: 50%; width: 172px; height: 172px;
-      object-fit: contain; transform: translateY(-50%) rotate(-10deg); opacity: .5;
+      object-fit: contain; transform: translateY(-50%) rotate(-10deg); opacity: .16;
     }
     /* NBA team colors by ESPN team id: tile color, then a light one for text. */
     .t1 { --team: #C8102E; --team2: #FDB927; } /* ATL */
@@ -114,7 +116,7 @@
     .now th { font-weight: 600; }
     .now td { font: 700 18px/21px var(--display); }
     .small { font-size: 12px; line-height: 16px; color: #fff; }
-    .live { padding: 0 6px; border-radius: 999px; background: #E8EAEE; color: #B3122E; font-weight: 600; text-shadow: none; }
+    .live { padding: 0 6px; border-radius: 999px; background: #E8EAEE; color: #B3122E; font-weight: 600; }
     .soon { color: var(--team2, var(--text)); font-weight: 600; }
   </style>
 </head>
@@ -134,6 +136,6 @@
     <div id="players"></div>
     <noscript><p class="status">This page needs JavaScript to load the stats.</p></noscript>
   </main>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
