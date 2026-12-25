@@ -90,9 +90,11 @@
       font-family: var(--display); font-weight: 700; font-size: 20px;
     }
     /* NBA: Michigan on the left half, Illinois on the right, text on top */
-    .tile.nba { min-height: 96px; padding: 13px 18px; background: linear-gradient(90deg, #00274C 50%, #C84113 50%); }
+    .tile.nba { min-height: 96px; padding: 13px 18px; border-color: #FFFFFF24;
+      background: radial-gradient(90% 160% at 0% 0%, #0C4378 0%, transparent 60%), radial-gradient(90% 160% at 100% 0%, #E8602A 0%, transparent 60%), linear-gradient(90deg, #00274C 34%, #C84113 68%);
+      background-origin: border-box; }
     .nba .half { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-    .nba .half svg { height: 66px; }
+    .nba .half svg { height: 66px; overflow: visible; }
     .nba .left { left: 0; fill: #8F6B00; }
     .nba .left svg { transform: translateX(12px); } /* clear of the basketball */
     @media (max-width: 374px) { .nba > svg:first-of-type { display: none; } }
@@ -175,8 +177,8 @@
 
     <!-- Michigan and Illinois in the NBA -->
     <a class="tile row nba" href="/michigan-nba/">
-      <div class="half left" aria-hidden="true"><svg viewBox="69 70 222 159"><polygon points="69,70 135,70 180,133 225,70 291,70 291,115 273,115 273,184 291,184 291,229 207,229 207,184 225,184 225,139 180,201 135,139 135,184 153,184 153,229 69,229 69,184 87,184 87,115 69,115"/></svg></div>
-      <div class="half right" aria-hidden="true"><svg viewBox="470 48 136 204"><polygon points="470,48 606,48 606,90 572,90 572,209 606,209 606,252 470,252 470,209 504,209 504,90 470,90"/></svg></div>
+      <div class="half left" aria-hidden="true"><svg viewBox="-47.0 -33 94 66" width="94"><polygon points="-42.4,-39.4 -17.2,-35.6 0.0,-6.8 17.2,-30.4 42.4,-26.6 42.4,-11.5 35.5,-12.0 35.5,12.0 42.4,11.5 42.4,26.6 10.3,31.4 10.3,13.6 17.2,13.2 17.2,-4.0 0.0,21.4 -17.2,-4.7 -17.2,15.4 -10.3,15.0 -10.3,34.6 -42.4,39.4 -42.4,17.1 -35.5,16.6 -35.5,-16.6 -42.4,-17.1"/></svg></div>
+      <div class="half right" aria-hidden="true"><svg viewBox="-23.0 -33 46 66" width="46"><polygon points="-20.2,-28.1 20.2,-37.9 20.2,-22.3 10.1,-20.8 10.1,20.5 20.2,21.9 20.2,37.9 -20.2,28.1 -20.2,16.3 -10.1,17.7 -10.1,-18.0 -20.2,-16.5"/></svg></div>
       <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FFCB05"/><path d="M32 1v62M1 32h62M10.1 10.1a31 31 0 0 1 0 43.8M53.9 10.1a31 31 0 0 0 0 43.8" fill="none" stroke="#00274C" stroke-width="3.5"/></svg>
       <div class="grow">
         <h2>NBA Alumni Stats</h2>
