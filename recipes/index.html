@@ -1093,11 +1093,28 @@
     button.textContent = same ? '✓ On shopping list' : saved ? 'Update shopping list'
       : shopping.length ? 'Add to shopping list' : 'Make shopping list';
   });
+  // Checked items move to one group at the bottom. A short wait keeps rows still during quick taps.
+  let moveTimer;
+  const moveChecked = () => {
+    clearTimeout(moveTimer);
+    moveTimer = setTimeout(() => {
+      const groups = shop.querySelector('.groups');
+      const at = [...groups.querySelectorAll('input')].indexOf(document.activeElement);
+      showList();
+      const boxes = groups.querySelectorAll('input');
+      if (at >= 0) boxes[Math.min(at, boxes.length - 1)].focus({ preventScroll: true });
+    }, 500);
+  };
   const showList = () => {
-    shop.querySelector('.groups').replaceChildren(...shopping.map(r => {
+    clearTimeout(moveTimer);
+    const checked = make('div', 'group'), checkedList = make('ul');
+    checked.append(make('div', 'ghead'), checkedList);
+    checked.firstChild.append(make('b', '', 'Checked off'));
+    const groups = shopping.map(r => {
       const group = make('div', 'group'), head = make('div', 'ghead'), ul = make('ul');
       const recipe = document.getElementById(r.id);
-      if (recipe) group.style.setProperty('--cat', getComputedStyle(recipe).getPropertyValue('--cat'));
+      const color = recipe && getComputedStyle(recipe).getPropertyValue('--cat');
+      if (color) group.style.setProperty('--cat', color);
       const link = make(recipe ? 'a' : 'b', '', r.name + (r.size ? ' (' + r.size + ')' : ''));
       if (recipe) link.href = '#' + r.id;
       link.addEventListener('click', e => {
@@ -1116,7 +1133,7 @@
         const li = make('li'), label = make('label'), box = make('input');
         box.type = 'checkbox';
         box.checked = Boolean(item.done);
-        box.addEventListener('change', () => { item.done = box.checked; saveList(); showCounts(); });
+        box.addEventListener('change', () => { item.done = box.checked; saveList(); showCounts(); moveChecked(); });
         label.append(box, make('span', '', item.text));
         li.append(label);
         if (r.id === OWN_ID) {
@@ -1129,11 +1146,13 @@
           });
           li.append(cut);
         }
-        ul.append(li);
+        if (color) li.style.setProperty('--cat', color);
+        (item.done ? checkedList : ul).append(li);
       });
       group.append(head, ul);
       return group;
-    }));
+    });
+    shop.querySelector('.groups').replaceChildren(...[...groups, checked].filter(g => g.querySelector('li')));
     shop.hidden = false;
     document.body.classList.toggle('has-list', shopping.length > 0);
     showCounts();
