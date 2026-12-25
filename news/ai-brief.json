@@ -1,0 +1,35 @@
+{
+  "editions": [
+    {
+      "published": "2026-12-24",
+      "label": "December 18 to 24, 2026",
+      "items": [
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6 are out",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Claude changelog",
+          "published": "2026-12-21",
+          "why": "Token prices match the 5.5 models. Anthropic says Opus 5.6 is better at long jobs and at reading charts, diagrams and 3D designs. Sonnet 5.6 is now on the free plan.",
+          "try": "Give Opus 5.6 a dense datasheet plot and check the values it reads.",
+          "discussion": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "title": "Claude can design 3D-printable parts",
+          "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+          "source": "Claude changelog",
+          "published": "2026-12-21",
+          "why": "3D Builds starts from a description, photo, sketch or CAD file, then exports STL, 3MF or STEP. Its stress tests are rough estimates. Beta on Pro, Max and Ultra.",
+          "try": "Ask for a simple bracket, and give the real load it has to hold."
+        },
+        {
+          "title": "Claude projects can message each other",
+          "url": "https://claude.com/changelog/projects-can-message-each-other",
+          "source": "Claude changelog",
+          "published": "2026-12-22",
+          "why": "One project can hand work or a question to another, and asks permission the first time. Beta on Pro, Max and Ultra.",
+          "try": "Have a research project send its finished notes to the project that uses them."
+        }
+      ]
+    }
+  ]
+}

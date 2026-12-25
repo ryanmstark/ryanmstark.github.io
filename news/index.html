@@ -81,7 +81,7 @@ const CATS = [
   ["forums",  "Forums & HN", "Hacker News (keyword-filtered, weighted by points), Lobsters, SatNOGS/Libre Space, NASASpaceflight and EEVblog forums."],
   ["youtube", "YouTube", "New videos from technical channels, ranked by views and likes per hour since upload."],
 ];
-let INDEX = null, RUN = null, WEEK = null, runIdx = 0, tab = "news";
+let INDEX = null, RUN = null, WEEK = null, BRIEF = null, runIdx = 0, tab = "news";
 
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? esc(u) : "#";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -103,6 +103,7 @@ function card(it, i, showCat) {
     <div>
       <div class="title"><a href="${safeUrl(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
       ${it.why ? `<div class="why">${esc(it.why)}</div>` : ""}
+      ${it.try ? `<div class="why"><b>Try:</b> ${esc(it.try)}</div>` : ""}
       <div class="meta">
         <span class="src">${esc(it.source)}</span>
         ${it.published ? `<span>${ago(it.published)}</span>` : ""}
@@ -129,11 +130,22 @@ function renderTabs() {
   const counts = RUN ? RUN.categories : {};
   document.getElementById("tabs").innerHTML =
     CATS.map(([id, name]) => `<button class="tab ${tab === id ? "active" : ""}" onclick="setTab('${id}')">${name}<span class="n">${(counts[id] || []).length}</span></button>`).join("") +
-    `<button class="tab week ${tab === "week" ? "active" : ""}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>`;
+    `<button class="tab week ${tab === "week" ? "active" : ""}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>` +
+    `<button class="tab ${tab === "ai" ? "active" : ""}" onclick="setTab('ai')">AI Brief<span class="n">${BRIEF ? BRIEF.editions[0].items.length : ""}</span></button>`;
 }
+
+const briefCards = ed => ed.items.map((it, i) => card(it, i, false)).join("") || `<div class="empty">Nothing worth your time this week.</div>`;
 
 function renderMain() {
   const m = document.getElementById("main");
+  if (tab === "ai") {
+    if (!BRIEF) { m.innerHTML = `<div class="empty">No AI brief yet.</div>`; return; }
+    const [now, ...older] = BRIEF.editions;
+    m.innerHTML = `<div class="blurb">Up to three AI changes worth knowing about, each with something to try. Updated on Fridays. This one covers ${esc(now.label)}.</div>` +
+      briefCards(now) +
+      older.map(ed => `<details class="log"><summary>${esc(ed.label)}</summary><br>${briefCards(ed)}</details>`).join("");
+    return;
+  }
   if (tab === "week") {
     if (!WEEK) { m.innerHTML = `<div class="empty">No weekly roundup yet.</div>`; return; }
     m.innerHTML = `<div class="blurb">The best links from every update since ${esc(WEEK.since)}, across all sources, in case you missed something. Links that made several updates rank higher.</div>` +
@@ -161,7 +173,7 @@ async function pick(i) {
 
 (async () => {
   const h = location.hash.slice(1);
-  if (h === "week" || CATS.some(c => c[0] === h)) tab = h;
+  if (h === "week" || h === "ai" || CATS.some(c => c[0] === h)) tab = h;
   try {
     INDEX = await (await fetch("index.json", {cache: "no-cache"})).json();
   } catch {
@@ -169,6 +181,7 @@ async function pick(i) {
     return;
   }
   try { WEEK = await (await fetch("top-week.json", {cache: "no-cache"})).json(); } catch {}
+  try { BRIEF = await (await fetch("ai-brief.json", {cache: "no-cache"})).json(); } catch {}
   if (!INDEX.runs.length) { renderTabs(); renderMain(); return; }
   pick(0);
 })();
