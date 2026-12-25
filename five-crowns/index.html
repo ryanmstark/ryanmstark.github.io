@@ -19,6 +19,31 @@
     .row-actions { text-align: right; white-space: nowrap; }
     .row-actions button { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
     .reorder-btn { margin-right: auto; }
+
+    /* Number pad, used in place of the phone keyboard */
+    .score-cell {
+      width: 76px; height: 44px; padding: 0 6px; vertical-align: middle;
+      font-size: 16px; font-weight: 400; border-radius: 10px; background: var(--bg);
+    }
+    .score-cell.empty { color: #6E7685; }
+    [data-pad] { scroll-margin: 16px 0 calc(var(--pad-height, 0px) + 16px); }
+    [data-pad].pad-active { outline: 2px solid var(--tint); outline-offset: -2px; }
+    [data-pad].pad-fresh span { background: var(--primary); box-shadow: 0 0 0 3px var(--primary); }
+    #pad {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+      padding: 10px 12px calc(12px + env(safe-area-inset-bottom));
+      background: var(--surface); border-top: 1px solid var(--border);
+      touch-action: manipulation; user-select: none; -webkit-user-select: none;
+    }
+    #pad[hidden] { display: none; }
+    .pad-head, .pad-keys { max-width: 420px; margin: 0 auto; }
+    .pad-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+    .pad-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--display); font-weight: 700; color: var(--tint); }
+    .pad-close { min-height: 36px; flex: none; }
+    .pad-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .pad-keys button { height: 52px; padding: 0; font-size: 22px; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+    .pad-keys button:active:not(.primary) { background: #3A4351; }
+    .pad-keys button.primary { font-size: 17px; }
   </style>
 </head>
 <body>
@@ -34,6 +59,14 @@
     </div>
     <div id="app"></div>
   </main>
+
+  <div id="pad" role="group" aria-label="Number pad" hidden>
+    <div class="pad-head">
+      <span class="pad-label" aria-live="polite"></span>
+      <button type="button" class="pad-close">Close</button>
+    </div>
+    <div class="pad-keys"></div>
+  </div>
 
   <script>
     const ROUNDS = [
@@ -155,8 +188,120 @@
     }
     function makeTh(text) { const t = el('th'); t.textContent = text; return t; }
     function makeTd(text) { const t = el('td'); t.textContent = text; return t; }
+
+    // ── Number pad ────────────────────────────────────────────────────────────
+    // Phone number keyboards have no Enter key, so touch screens get this pad.
+    // Score cells are buttons or table cells there, so the phone keyboard never opens.
+    // A pad target is { key, label, value, onInput, onEnter, onClose }, and its cell has data-pad="key".
+
+    const TOUCH = matchMedia('(pointer: coarse)').matches;
+    const padEl = document.getElementById('pad');
+    let pad = null;
+
+    function paintPad() {
+      document.querySelectorAll('.pad-active').forEach(c => c.classList.remove('pad-active', 'pad-fresh'));
+      if (!pad) return;
+      const cell = document.querySelector(`[data-pad="${pad.key}"]`);
+      paintCell(cell, pad.value);
+      cell.classList.add('pad-active');
+      cell.classList.toggle('pad-fresh', pad.fresh && pad.value !== '');
+      padEl.querySelector('.pad-label').textContent = pad.value === '' ? pad.label : `${pad.label}: ${pad.value}`;
+    }
+    function paintCell(cell, value) {
+      cell.replaceChildren(el('span', { textContent: value === '' ? '0' : value }));
+      cell.classList.toggle('empty', value === '');
+      cell.value = value;
+    }
+    function openPad(target) {
+      if (pad?.key === target.key) return;
+      const prev = pad;
+      pad = null;
+      prev?.onClose?.(prev.value);
+      // fresh: the first digit replaces the old score, like typing over selected text
+      pad = { ...target, value: String(target.value), fresh: true };
+      padEl.hidden = false;
+      document.body.style.setProperty('--pad-height', `${padEl.offsetHeight}px`);
+      document.body.style.paddingBottom = `${padEl.offsetHeight}px`;
+      paintPad();
+      document.querySelector(`[data-pad="${pad.key}"]`).scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+    function closePad() {
+      const prev = pad;
+      pad = null;
+      padEl.hidden = true;
+      document.body.style.paddingBottom = '';
+      paintPad();
+      prev?.onClose?.(prev.value);
+    }
+    function pressPad(key) {
+      if (!pad) return;
+      if (key === 'Enter') { pad.onEnter(); return; }
+      const old = pad.fresh ? '' : pad.value;
+      const next = key === 'Backspace' ? old.slice(0, -1) : (old + key).replace(/^0+(?=\d)/, '');
+      if (next.length > 4) return;
+      pad.value = next;
+      pad.fresh = false;
+      pad.onInput?.(next);
+      paintPad();
+    }
+
+    function entryTarget(i) {
+      return {
+        key: `entry-${i}`, label: state.players[i], value: state.draft?.[i] ?? '',
+        onInput: v => { state.draft = state.players.map((_, k) => k === i ? v : state.draft?.[k] ?? ''); saveToStorage(); },
+        onEnter: () => {
+          if (i + 1 < state.players.length) { openPad(entryTarget(i + 1)); return; }
+          closePad();
+          const btn = document.querySelector('.submit-row .primary');
+          btn.focus({ preventScroll: true });
+          btn.scrollIntoView({ block: 'nearest' });
+        },
+      };
+    }
+    function pastScoreTarget(roundIdx, playerIdx) {
+      const old = state.rounds[roundIdx].scores[playerIdx];
+      return {
+        key: `past-${roundIdx}-${playerIdx}`, label: `${state.players[playerIdx]}, round ${roundIdx + 1}`, value: old,
+        onEnter: closePad,
+        onClose: v => { const n = parseInt(v, 10) || 0; if (n !== old) editScore(roundIdx, playerIdx, n); else render(); },
+      };
+    }
+
+    ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'Backspace', '0', 'Enter'].forEach(key => {
+      const btn = el('button', { type: 'button', textContent: key === 'Backspace' ? '⌫' : key });
+      if (key === 'Backspace') btn.setAttribute('aria-label', 'Delete');
+      if (key === 'Enter') {
+        // On click, not press: Enter can close the pad, and the tap must not land on what is under it.
+        btn.className = 'primary';
+        btn.onclick = () => pressPad(key);
+      } else {
+        btn.onpointerdown = () => pressPad(key);
+        btn.onclick = e => { if (e.detail === 0) pressPad(key); };
+      }
+      padEl.querySelector('.pad-keys').appendChild(btn);
+    });
+    padEl.querySelector('.pad-close').onclick = closePad;
+    // Capture phase, so an edited score is saved before the tapped button acts.
+    document.addEventListener('click', e => {
+      if (pad && !e.target.closest('#pad, [data-pad]')) closePad();
+    }, true);
+    document.addEventListener('keydown', e => {
+      if (!pad || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'Escape') closePad();
+      else if (/^\d$/.test(e.key) || e.key === 'Backspace') pressPad(e.key);
+      else if (e.key === 'Enter' && !padEl.contains(document.activeElement)) pressPad('Enter');
+      else return;
+      e.preventDefault();
+    });
+
     function makeScoreTd(value, roundIdx, playerIdx) {
       const td = el('td', { className: 'editable-score' });
+      if (TOUCH) {
+        td.dataset.pad = `past-${roundIdx}-${playerIdx}`;
+        td.textContent = value;
+        td.onclick = () => openPad(pastScoreTarget(roundIdx, playerIdx));
+        return td;
+      }
       td.textContent = value;
       td.onclick = () => {
         if (td.querySelector('input')) return;
@@ -274,11 +419,19 @@
       const inputs = state.players.map((name, i) => {
         const tr = el('tr');
         tr.appendChild(el('td', { className: 'entry-name', textContent: name }));
-        const inp = el('input');
-        inp.type = 'text'; inp.placeholder = '0';
-        inp.setAttribute('inputmode', 'numeric');
-        inp.value = state.draft?.[i] ?? '';
-        inp.oninput = () => { state.draft = inputs.map(x => x.value); saveToStorage(); };
+        const inp = el(TOUCH ? 'button' : 'input');
+        if (TOUCH) {
+          inp.type = 'button'; inp.className = 'score-cell';
+          inp.dataset.pad = `entry-${i}`;
+          inp.setAttribute('aria-description', `Score for ${name}`);
+          paintCell(inp, state.draft?.[i] ?? '');
+          inp.onclick = () => openPad(entryTarget(i));
+        } else {
+          inp.type = 'text'; inp.placeholder = '0';
+          inp.setAttribute('inputmode', 'numeric');
+          inp.value = state.draft?.[i] ?? '';
+          inp.oninput = () => { state.draft = inputs.map(x => x.value); saveToStorage(); };
+        }
         const td = el('td', { className: reordering ? 'row-actions' : '' });
         td.appendChild(inp);
         tr.appendChild(td);
@@ -292,6 +445,10 @@
       const submitRow = el('div', { className: 'submit-row' });
       const btn = el('button', { className: 'primary', textContent: 'Submit Round' });
       inputs.forEach((inp, i) => {
+        if (TOUCH) {
+          if (reordering) inp.parentElement.append(...makeMoveButtons(i));
+          return;
+        }
         inp.setAttribute('enterkeyhint', 'next');
         const advance = () => {
           if (i + 1 < inputs.length) { inputs[i + 1].focus(); inputs[i + 1].select(); }
