@@ -19,6 +19,9 @@
     .round-info { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
     .round-dealer { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
     .round-dealer select { min-width: 0; background: var(--surface-2); }
+    .row-actions { text-align: right; white-space: nowrap; }
+    .row-actions button { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
+    .reorder-btn { margin-right: auto; }
     /* Past dealers: an invisible select over the name, so one tap opens the picker */
     .editable-dealer { position: relative; }
     .editable-dealer span { text-decoration: underline dotted; text-underline-offset: 3px; }
@@ -65,9 +68,10 @@
 
     let state = loadFromStorage() || blankState();
     let history = [];
+    let reordering = false;
 
     function blankState() {
-      return { phase: 'setup', players: [], firstDealerIndex: 0, rounds: [] };
+      return { phase: 'setup', players: [], firstDealerIndex: 0, rounds: [], draft: [] };
     }
 
     function snapshot() { history.push(JSON.stringify(state)); }
@@ -92,6 +96,27 @@
       });
     }
 
+    // Moves a player one place. Their scores, typed or submitted, and any dealer turns move with them.
+    function movePlayer(from, to) {
+      const swap = i => i === from ? to : i === to ? from : i;
+      const reorder = list => state.players.map((_, i) => list[swap(i)]);
+      const n = state.players.length;
+      const played = state.rounds.length;
+      mutate(() => {
+        const dealer = swap(dealerFor(played));
+        state.rounds.forEach(r => {
+          r.scores = reorder(r.scores);
+          r.dealerIndex = swap(r.dealerIndex);
+        });
+        state.draft = reorder(state.draft || []);
+        state.players = reorder(state.players);
+        state.firstDealerIndex = (((dealer - played) % n) + n) % n;
+      });
+      const [up, down] = document.querySelectorAll(`[data-move="${to}"]`);
+      const btn = to < from ? up : down;
+      (btn.disabled ? (btn === up ? down : up) : btn).focus({ preventScroll: true });
+    }
+
     function setDealer(idx)   { mutate(() => { state.firstDealerIndex = idx; }); }
 
     // These save without a re-render, so scores being typed for the current round are kept.
@@ -108,7 +133,7 @@
       mutateInPlace(() => { state.rounds[roundIdx].dealerIndex = idx; });
     }
     function startGame()      { if (state.players.length >= 2) mutate(() => { state.phase = 'playing'; }); }
-    function resetGame()      { snapshot(); state = blankState(); render(); }
+    function resetGame()      { snapshot(); state = blankState(); reordering = false; render(); }
     function undo()           { if (history.length) { state = JSON.parse(history.pop()); render(); } }
     function editScore(roundIdx, playerIdx, value) {
       mutate(() => { state.rounds[roundIdx].scores[playerIdx] = value; });
@@ -118,6 +143,7 @@
       const roundIndex = state.rounds.length;
       mutate(() => {
         state.rounds = [...state.rounds, { roundIndex, dealerIndex: dealerFor(roundIndex), scores }];
+        state.draft = [];
         if (state.rounds.length === ROUNDS.length) state.phase = 'complete';
       });
     }
@@ -170,6 +196,17 @@
       return sel;
     }
 
+    function makeMoveButtons(idx) {
+      return [[-1, '↑', 'up'], [1, '↓', 'down']].map(([step, arrow, word]) => {
+        const btn = el('button', { type: 'button', textContent: arrow });
+        btn.setAttribute('aria-label', `Move ${state.players[idx]} ${word}`);
+        btn.dataset.move = idx;
+        btn.disabled = !(idx + step in state.players);
+        btn.onclick = () => movePlayer(idx, idx + step);
+        return btn;
+      });
+    }
+
     // ── Setup ─────────────────────────────────────────────────────────────────
 
     function renderSetup() {
@@ -183,16 +220,23 @@
       addRow.append(nameInput, addBtn);
       wrap.appendChild(addRow);
 
-      const tags = el('div', { className: 'player-tags' });
-      state.players.forEach((name, i) => {
-        const tag = el('div', { className: 'player-tag' });
-        tag.appendChild(document.createTextNode(name));
-        const rm = el('button', { className: 'rm-btn', textContent: '×', title: 'Remove' });
-        rm.onclick = () => removePlayer(i);
-        tag.appendChild(rm);
-        tags.appendChild(tag);
-      });
-      wrap.appendChild(tags);
+      if (state.players.length) {
+        const list = el('table', { className: 'entry-table' });
+        const tbody = el('tbody');
+        state.players.forEach((name, i) => {
+          const tr = el('tr');
+          tr.appendChild(el('td', { className: 'entry-name', textContent: name }));
+          const rm = el('button', { type: 'button', textContent: '×' });
+          rm.setAttribute('aria-label', `Remove ${name}`);
+          rm.onclick = () => removePlayer(i);
+          const td = el('td', { className: 'row-actions' });
+          td.append(...makeMoveButtons(i), rm);
+          tr.appendChild(td);
+          tbody.appendChild(tr);
+        });
+        list.appendChild(tbody);
+        wrap.appendChild(list);
+      }
 
       if (state.players.length >= 2) {
         const dealerRow = el('div', { className: 'dealer-row' });
@@ -235,13 +279,15 @@
       const table = el('table', { className: 'entry-table' });
       const tbody = el('tbody');
 
-      const inputs = state.players.map(name => {
+      const inputs = state.players.map((name, i) => {
         const tr = el('tr');
         tr.appendChild(el('td', { className: 'entry-name', textContent: name }));
         const inp = el('input');
         inp.type = 'text'; inp.placeholder = '0';
         inp.setAttribute('inputmode', 'numeric');
-        const td = el('td');
+        inp.value = state.draft?.[i] ?? '';
+        inp.oninput = () => { state.draft = inputs.map(x => x.value); saveToStorage(); };
+        const td = el('td', { className: reordering ? 'row-actions' : '' });
         td.appendChild(inp);
         tr.appendChild(td);
         tbody.appendChild(tr);
@@ -259,17 +305,20 @@
           if (i + 1 < inputs.length) { inputs[i + 1].focus(); inputs[i + 1].select(); }
           else btn.focus();
         };
+        inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); advance(); } };
+        if (reordering) { inp.parentElement.append(...makeMoveButtons(i)); return; }
         const nextBtn = el('button', { className: 'next-player-btn', textContent: '→' });
         nextBtn.type = 'button';
         nextBtn.onclick = advance;
         inp.parentElement.appendChild(nextBtn);
-        inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); advance(); } };
       });
       btn.onclick = () => submitRound(inputs.map(inp => {
         const v = parseInt(inp.value, 10);
         return isNaN(v) ? 0 : Math.max(0, v);
       }));
-      submitRow.appendChild(btn);
+      const reorderBtn = el('button', { className: 'reorder-btn', textContent: reordering ? 'Done' : 'Reorder Players' });
+      reorderBtn.onclick = () => { reordering = !reordering; render(); };
+      submitRow.append(reorderBtn, btn);
       wrap.appendChild(submitRow);
 
       return wrap;
