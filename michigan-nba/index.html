@@ -15,8 +15,8 @@
       --display: 'Space Grotesk', Arial, sans-serif;
     }
     /* School theme: a navy header with a large faint logo, over a hardwood court. */
-    body[data-school="michigan"] { --school: #FFCB05; --navy: #00274C; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&w=500&h=500"); }
-    body[data-school="illinois"] { --school: #FF5F05; --navy: #13294B; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/356.png&w=500&h=500"); }
+    body[data-school="michigan"] { --school: #FFCB05; --navy: #00274C; --mark-size: 176px; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&w=500&h=500"); }
+    body[data-school="illinois"] { --school: #FF5F05; --navy: #13294B; --mark-size: 128px; --mark: url("https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/356.png&w=500&h=500"); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: var(--navy); color: var(--text);
@@ -32,7 +32,7 @@
     header { position: relative; isolation: isolate; padding: 10px 0 14px; color: var(--text); }
     header::before, header::after { content: ""; position: absolute; inset: 0 calc(50% - 50vw); }
     header::before { z-index: -2; background: var(--navy); border-bottom: 4px solid #fff; box-shadow: 0 3px 12px #0008; }
-    header::after { z-index: -1; opacity: .2; background: var(--mark) right -40px center / 230px no-repeat; }
+    header::after { z-index: -1; opacity: .2; inset-block: 0 4px; background: var(--mark) right 10px center / var(--mark-size) no-repeat; }
     #players { padding-top: 6px; }
     main { max-width: 720px; margin: 0 auto; }
     .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; }
