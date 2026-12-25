@@ -82,8 +82,13 @@
     .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
     .chip {
       height: 64px; border-radius: 14px; color: #fff;
-      border: 1px solid color-mix(in srgb, var(--c) 55%, var(--surface));
-      background: radial-gradient(farthest-corner, color-mix(in srgb, var(--c) 88%, #fff), var(--c) 35%, color-mix(in srgb, var(--c) 38%, var(--surface)));
+      /* Glass: nearly even color, a soft sheen from the top left and a bright rim */
+      border: 1px solid color-mix(in srgb, var(--c) 80%, #fff);
+      background:
+        linear-gradient(150deg, #FFFFFF3D, #FFFFFF0A 42%, transparent 70%, #FFFFFF1A),
+        color-mix(in srgb, var(--c) 82%, var(--surface));
+      background-origin: border-box;
+      box-shadow: inset 1px 1px 0 #FFFFFF4D, inset -1px -1px 0 #FFFFFF1A;
       display: flex; align-items: center; justify-content: center;
       font-family: var(--display); font-weight: 700; font-size: 20px;
     }
