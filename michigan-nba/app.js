@@ -1,5 +1,8 @@
 'use strict';
 
+// After changing this file, raise the ?v= number in index.html so phones don't
+// pair a new page with an old copy of this script.
+
 // Use site.web.api, not site.api: browsers are refused by the second one.
 const ESPN = 'https://site.web.api.espn.com/apis';
 const API = `${ESPN}/site/v2/sports/basketball/nba`;
@@ -222,7 +225,7 @@ function tile(player) {
   if (game) result = resultText(game, shown?.teamId ?? player.teamId);
 
   return `
-    <li class="player">
+    <li class="player t${esc(player.teamId)}">
       <div class="row"><h3>${esc(player.name)} <span class="team">${esc(player.team)}</span></h3><p class="avg">${averagesText(player)}</p></div>
       ${absent ? `<p class="small">${absent}</p>` : ''}
       ${shown?.stats ? `<dl class="stats">${STATS.map(([key, label]) => (

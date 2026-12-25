@@ -30,7 +30,7 @@
     .status button { font: inherit; color: var(--accent); background: none; border: 0; padding: 8px 4px; cursor: pointer; }
     h1 { margin: 2px 0 2px 4px; font-family: var(--display); font-size: 24px; line-height: 30px; font-weight: 700; letter-spacing: -0.02em; }
 
-    /* Each section has one color, like the food types on the recipes page. */
+    /* Section headings. Tiles use their team's colors. */
     .today { --cat: #FFCB52; }
     .past { --cat: #7CC0FF; margin-top: 12px; border-top: 1px dashed #3A4252; }
     h2 { padding: 10px 4px 8px; font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700; color: var(--cat); }
@@ -38,20 +38,52 @@
     ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
     .player {
       padding: 7px 12px 8px; border-radius: 12px;
-      background: color-mix(in srgb, var(--cat) 15%, #12161C);
-      border: 1px solid color-mix(in srgb, var(--cat) 38%, #12161C);
+      background: color-mix(in srgb, var(--team, #3A4252) 62%, #12161C);
+      border: 1px solid color-mix(in srgb, var(--team2, #9AA3B2) 45%, var(--team, #3A4252));
+      border-left: 5px solid var(--edge, var(--team2, #9AA3B2));
     }
+    /* NBA team colors by ESPN team id: tile color, then a light one for text and the border. */
+    .t1 { --team: #C8102E; --team2: #FDB927; } /* ATL */
+    .t2 { --team: #008348; --team2: #FFFFFF; } /* BOS */
+    .t3 { --team: #0A2240; --team2: #D9BC7E; } /* NO */
+    .t4 { --team: #CE1141; --team2: #FFFFFF; } /* CHI */
+    .t5 { --team: #860038; --team2: #FDBB30; } /* CLE */
+    .t6 { --team: #0064B1; --team2: #C9D1D8; } /* DAL */
+    .t7 { --team: #0E2240; --team2: #FEC524; } /* DEN */
+    .t8 { --team: #1D428A; --team2: #FFB3BC; --edge: #E0203F; } /* DET */
+    .t9 { --team: #1D428A; --team2: #FFC72C; } /* GS */
+    .t10 { --team: #CE1141; --team2: #C4CED4; } /* HOU */
+    .t11 { --team: #0C2340; --team2: #FFD520; } /* IND */
+    .t12 { --team: #12173F; --team2: #FF9DA9; --edge: #C8102E; } /* LAC */
+    .t13 { --team: #552583; --team2: #FDB927; } /* LAL */
+    .t14 { --team: #98002E; --team2: #F9B04B; } /* MIA */
+    .t15 { --team: #00471B; --team2: #EEE1C6; } /* MIL */
+    .t16 { --team: #266092; --team2: #A5DE74; } /* MIN */
+    .t17 { --team: #000000; --team2: #FFFFFF; } /* BKN */
+    .t18 { --team: #1D428A; --team2: #FFA05C; } /* NY */
+    .t19 { --team: #0077C0; --team2: #D5DBE0; } /* ORL */
+    .t20 { --team: #1D428A; --team2: #FFFFFF; } /* PHI */
+    .t21 { --team: #29127A; --team2: #FF9A5C; } /* PHX */
+    .t22 { --team: #E03A3E; --team2: #FFFFFF; } /* POR */
+    .t23 { --team: #5A2D81; --team2: #C4CED4; } /* SAC */
+    .t24 { --team: #5B6167; --team2: #E3E9ED; } /* SA */
+    .t25 { --team: #007AC1; --team2: #FFC05C; } /* OKC */
+    .t26 { --team: #4E008E; --team2: #A9C8F0; } /* UTAH */
+    .t27 { --team: #002B5C; --team2: #FFA3B1; --edge: #E31837; } /* WSH */
+    .t28 { --team: #CE1141; --team2: #E3E3E3; } /* TOR */
+    .t29 { --team: #5D76A9; --team2: #F5D27A; } /* MEM */
+    .t30 { --team: #008CA8; --team2: #C9F3FA; } /* CHA */
     .row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 10px; }
     h3 { font-family: var(--display); font-size: 16px; line-height: 20px; font-weight: 700; }
-    .team { margin-left: 2px; font: 500 12px Inter, -apple-system, Arial, sans-serif; color: var(--cat); }
-    .avg { font-size: 12px; line-height: 16px; color: #C5CEDD; }
+    .team { margin-left: 2px; font: 500 12px Inter, -apple-system, Arial, sans-serif; color: var(--team2, var(--text)); }
+    .avg { font-size: 12px; line-height: 16px; color: #DDE2E9; }
     .stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 3px 0 2px; }
     .stats div { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: baseline; gap: 3px; }
-    .stats dt { font-size: 12px; color: #B4BBC8; }
+    .stats dt { font-size: 12px; color: #DDE2E9; }
     .stats dd { font-family: var(--display); font-size: 18px; line-height: 22px; font-weight: 700; }
-    .small { font-size: 12px; line-height: 16px; color: #B4BBC8; }
-    .live { color: #FF8B73; font-weight: 600; }
-    .soon { color: var(--cat); font-weight: 600; }
+    .small { font-size: 12px; line-height: 16px; color: #DDE2E9; }
+    .live { padding: 0 6px; border-radius: 999px; background: #E8EAEE; color: #B3122E; font-weight: 600; }
+    .soon { color: var(--team2, var(--text)); font-weight: 600; }
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   </style>
 </head>
@@ -65,6 +97,6 @@
     <div id="players"></div>
     <noscript><p class="status">This page needs JavaScript to load the stats.</p></noscript>
   </main>
-  <script src="app.js"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
