@@ -16,8 +16,6 @@
       --tint:         #C9A8F0;
       --winner-text: #F4C430;
     }
-    .entry-table input { appearance: textfield; -moz-appearance: textfield; }
-    .entry-table input::-webkit-inner-spin-button, .entry-table input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
     .row-actions { text-align: right; white-space: nowrap; }
     .row-actions button { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
     .reorder-btn { margin-right: auto; }
@@ -277,9 +275,8 @@
         const tr = el('tr');
         tr.appendChild(el('td', { className: 'entry-name', textContent: name }));
         const inp = el('input');
-        // No inputmode here: on iPhone, inputmode="numeric" opens a keypad with no return key,
-        // while a plain number field opens the number keyboard that has one.
-        inp.type = 'number'; inp.placeholder = '0';
+        inp.type = 'text'; inp.placeholder = '0';
+        inp.setAttribute('inputmode', 'numeric');
         inp.value = state.draft?.[i] ?? '';
         inp.oninput = () => { state.draft = inputs.map(x => x.value); saveToStorage(); };
         const td = el('td', { className: reordering ? 'row-actions' : '' });
