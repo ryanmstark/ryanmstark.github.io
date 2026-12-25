@@ -141,17 +141,29 @@
     .group + .group { margin-top: 6px; }
     .ghead { display: flex; align-items: center; gap: 8px; }
     .ghead a { flex: 1; padding: 11px 0; font: 700 16px/20px var(--display); color: var(--cat); text-decoration: none; }
-    .ghead .drop { width: 44px; height: 42px; border: 0; background: none; color: var(--muted); font-size: 20px; cursor: pointer; }
+    .ghead b { flex: 1; padding: 11px 0; font: 700 16px/20px var(--display); color: var(--cat); }
+    .drop { flex-shrink: 0; width: 44px; height: 42px; border: 0; background: none; color: var(--muted); font-size: 20px; cursor: pointer; }
     .group ul { list-style: none; }
     .group label { display: flex; align-items: flex-start; gap: 12px; padding: 9px 6px 9px 0; font-size: 15px; line-height: 22px; cursor: pointer; }
     .group input { flex-shrink: 0; width: 22px; height: 22px; accent-color: var(--cat); cursor: pointer; }
     .group input:checked + span { color: var(--muted); text-decoration: line-through; }
-    .shop .clear, .undo button {
+    .group li { display: flex; align-items: flex-start; }
+    .group label { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+    .group li .drop { height: 40px; }
+    .own { display: flex; gap: 8px; margin-bottom: 8px; }
+    .own input { /* 16px text keeps iPhones from zooming in */
+      flex: 1; min-width: 0; height: 44px; padding: 0 14px; border: 1px solid #3A4252; border-radius: 12px;
+      background: #171B22; color: var(--text); font: 400 16px Inter, -apple-system, Arial, sans-serif;
+    }
+    .own input::placeholder { color: var(--muted); opacity: 1; }
+    .own button { min-width: 64px; }
+    .shop .clear, .own button, .undo button {
       min-height: 44px; padding: 10px 18px; border: 0; border-radius: 999px; background: #232A36; color: var(--text);
       font: 600 14px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
     }
     .shop .clear { display: block; width: 100%; margin-top: 8px; }
     .shop .clear.done { background: var(--text); color: #0E1116; }
+    .undo span { min-width: 0; overflow-wrap: anywhere; }
     .undo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 8px 0 12px; padding: 6px 6px 6px 14px; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; color: var(--muted); }
     .jump {
       position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); min-height: 46px; padding: 12px 20px;
@@ -159,7 +171,7 @@
       font: 600 15px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
     }
     .has-list { padding-bottom: 84px; }
-    .add:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+    .add:focus-visible, .own input:focus-visible, .own button:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
     .shop, .shop * { touch-action: manipulation; }
     /* Quick repeat taps should not zoom the page. Pinch zoom still works. */
     summary, button, .scaler, .scaler * { touch-action: manipulation; }
@@ -177,6 +189,10 @@
   <div class="undo" id="undo" role="status" hidden><span></span><button type="button">Undo</button></div>
   <details class="shop" id="shopping-list" hidden>
     <summary class="label">Shopping list<span class="left"></span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <form class="own">
+      <input type="text" maxlength="200" placeholder="Add an item" aria-label="Item to add" autocomplete="off" enterkeyhint="done">
+      <button type="submit">Add</button>
+    </form>
     <div class="groups"></div>
     <button class="clear" type="button">Clear list</button>
   </details>
@@ -1024,6 +1040,7 @@
   // Shopping list, kept in this browser only: [{ id, name, size, items: [{ text, done }] }]
   const LIST_KEY = 'recipes-shopping-list', OPEN_KEY = 'recipes-shopping-list-open';
   const shop = document.getElementById('shopping-list'), undo = document.getElementById('undo');
+  const own = shop.querySelector('.own'), OWN_ID = '#own'; // typed items are one more entry, listed first
   const jump = document.getElementById('jump'), clear = shop.querySelector('.clear');
   const readList = () => {
     try {
@@ -1034,7 +1051,10 @@
   let shopping = readList(), shopInView = false, before = null;
   const saveList = () => {
     try {
-      if (shopping.length) localStorage.setItem(LIST_KEY, JSON.stringify(shopping));
+      if (shopping.length) {
+        localStorage.setItem(LIST_KEY, JSON.stringify(shopping));
+        localStorage.setItem(OPEN_KEY, shop.open ? 'yes' : 'no');
+      }
       else { localStorage.removeItem(LIST_KEY); localStorage.removeItem(OPEN_KEY); }
     } catch { /* storage is blocked or full: the list still works until the page closes */ }
   };
@@ -1052,9 +1072,10 @@
   const adders = [];
   const showCounts = () => {
     const items = shopping.flatMap(r => r.items), left = items.filter(i => !i.done).length;
-    const count = left ? left + ' of ' + items.length + ' left' : 'All done';
+    const count = !items.length ? '' : left ? left + ' of ' + items.length + ' left' : 'All done';
     shop.querySelector('.left').textContent = count;
     clear.classList.toggle('done', !left);
+    clear.hidden = !items.length;
     jump.textContent = 'Shopping list · ' + count;
     jump.hidden = !shopping.length || shopInView;
   };
@@ -1071,8 +1092,8 @@
       const group = make('div', 'group'), head = make('div', 'ghead'), ul = make('ul');
       const recipe = document.getElementById(r.id);
       if (recipe) group.style.setProperty('--cat', getComputedStyle(recipe).getPropertyValue('--cat'));
-      const link = make('a', '', r.name + (r.size ? ' (' + r.size + ')' : ''));
-      link.href = '#' + r.id;
+      const link = make(recipe ? 'a' : 'b', '', r.name + (r.size ? ' (' + r.size + ')' : ''));
+      if (recipe) link.href = '#' + r.id;
       link.addEventListener('click', e => {
         if (!recipe) return;
         e.preventDefault();
@@ -1092,12 +1113,22 @@
         box.addEventListener('change', () => { item.done = box.checked; saveList(); showCounts(); });
         label.append(box, make('span', '', item.text));
         li.append(label);
+        if (r.id === OWN_ID) {
+          const cut = make('button', 'drop', '×');
+          cut.type = 'button';
+          cut.setAttribute('aria-label', 'Remove ' + item.text);
+          cut.addEventListener('click', () => {
+            const items = r.items.filter(i => i !== item);
+            replaceList(shopping.flatMap(x => x !== r ? [x] : items.length ? [{ ...r, items }] : []), item.text + ' removed');
+          });
+          li.append(cut);
+        }
         ul.append(li);
       });
       group.append(head, ul);
       return group;
     }));
-    shop.hidden = !shopping.length;
+    shop.hidden = false;
     document.body.classList.toggle('has-list', shopping.length > 0);
     showCounts();
     showButtons();
@@ -1112,6 +1143,18 @@
     showList();
     if (message && undo.getBoundingClientRect().top < 0) undo.scrollIntoView();
   };
+  own.addEventListener('submit', e => {
+    e.preventDefault(); // nothing is sent anywhere
+    const input = own.querySelector('input'), text = input.value.replace(/\s+/g, ' ').trim();
+    if (!text) return;
+    const old = shopping.find(r => r.id === OWN_ID);
+    replaceList([
+      { id: OWN_ID, name: 'My items', size: '', items: [...(old ? old.items : []), { text, done: false }] },
+      ...shopping.filter(r => r !== old)
+    ]);
+    input.value = '';
+    input.focus(); // ready for the next item
+  });
   clear.addEventListener('click', () => replaceList([], 'Shopping list cleared'));
   undo.querySelector('button').addEventListener('click', () => { shop.open = true; replaceList(before); });
   // Remember whether the list was open, so a reload in the store does not close it
