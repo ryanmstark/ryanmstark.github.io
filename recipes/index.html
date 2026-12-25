@@ -175,6 +175,44 @@
     .has-list { padding-bottom: 84px; }
     .add:focus-visible, .own input:focus-visible, .own button:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .copy:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
     .shop, .shop * { touch-action: manipulation; }
+    /* Cooking view. The script adds the button to every recipe with Instructions. */
+    .cook-open {
+      display: block; width: 100%; min-height: 48px; margin-top: 18px; padding: 10px 18px; border: 1px solid var(--cat); border-radius: 999px;
+      background: transparent; color: var(--text); font: 600 16px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
+    }
+    .cook-open:hover { background: color-mix(in srgb, var(--cat) 14%, transparent); }
+    html:has(.cook[open]) { overflow: hidden; }
+    .cook {
+      width: 100%; height: 100%; max-width: none; max-height: none; border: 0; background: var(--bg); color: var(--text);
+      overflow-y: auto; overscroll-behavior: contain; scroll-padding: 128px 0 24px;
+    }
+    .cook-in { max-width: 720px; margin: 0 auto; padding: 0 14px 48px; }
+    .cook-top { position: sticky; top: 0; z-index: 1; margin: 0 -14px; padding: 10px 14px; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .cook-row { display: flex; align-items: center; gap: 8px; }
+    .cook-row + .cook-row { margin-top: 8px; }
+    .cook-top h2 {
+      flex: 1; min-width: 0; font: 700 18px/22px var(--display); color: var(--cat);
+      display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+    }
+    .cook button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; background: #232A36; color: var(--text); font: 600 15px Inter, -apple-system, Arial, sans-serif; cursor: pointer; }
+    .cook-awake { margin-left: auto; font-size: 13px; line-height: 16px; color: var(--muted); text-align: right; }
+    .cook h3 { margin: 24px 0 8px; font: 700 22px/28px var(--display); }
+    .cook h4 { margin: 20px 0 6px; font: 600 17px/24px var(--display); color: var(--cat); }
+    .cook ul, .cook ol { list-style: none; }
+    .cook label { display: flex; align-items: flex-start; gap: 14px; padding: 10px; border: 1px solid transparent; border-radius: 14px; font-size: 19px; line-height: 28px; cursor: pointer; }
+    .cook label > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+    .cook label input { flex-shrink: 0; width: 26px; height: 26px; margin-top: 1px; accent-color: var(--cat); cursor: pointer; }
+    .cook ol label { font-size: 23px; line-height: 33px; padding: 14px 10px; }
+    .cook ol label input { margin-top: 4px; }
+    .cook label b { color: var(--cat); }
+    .cook label:has(:checked) { color: var(--muted); }
+    .cook ul label:has(:checked) > span { text-decoration: line-through; }
+    .cook .now { background: color-mix(in srgb, var(--cat) 19%, #12161C); border-color: color-mix(in srgb, var(--cat) 45%, #12161C); }
+    .cook .tips { padding-left: 22px; list-style: disc; }
+    .cook .tips li { margin-bottom: 8px; font-size: 17px; line-height: 26px; }
+    .cook-again { display: block; width: 100%; margin-top: 28px; }
+    .cook-open:focus-visible, .cook button:focus-visible, .cook input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+    .cook, .cook * { touch-action: manipulation; }
     /* Quick repeat taps should not zoom the page. Pinch zoom still works. */
     summary, button, .scaler, .scaler * { touch-action: manipulation; }
     [hidden] { display: none !important; }
@@ -1283,6 +1321,186 @@
   // Open a recipe when linked directly, e.g. /recipes/#cookies
   const target = location.hash && document.getElementById(location.hash.slice(1));
   if (target && target.tagName === 'DETAILS') target.open = true;
+</script>
+<dialog class="cook" id="cook" aria-labelledby="cook-title">
+  <div class="cook-in">
+    <div class="cook-top">
+      <div class="cook-row"><h2 id="cook-title"></h2><button class="cook-close" type="button">Close</button></div>
+      <div class="cook-row">
+        <button class="cook-to-items" type="button">Ingredients</button>
+        <button class="cook-to-steps" type="button">Steps</button>
+        <span class="cook-awake"></span>
+      </div>
+    </div>
+    <div class="cook-body"></div>
+    <button class="cook-again" type="button">Uncheck everything</button>
+  </div>
+</dialog>
+<script>
+{
+  // Cooking view: a full-screen copy of one recipe with large steps, checkboxes and the screen kept on.
+  // Being open is stored in the browser history, so the back swipe closes it and a reload returns to it.
+  const cook = document.getElementById('cook'), body = cook.querySelector('.cook-body');
+  const awake = cook.querySelector('.cook-awake'), again = cook.querySelector('.cook-again');
+  const COOK_KEY = 'recipes-cooking', KEEP = 12 * 60 * 60 * 1000; // checks last 12 hours, in this tab only
+  const add = (parent, tag, className, text) => {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text) el.textContent = text;
+    parent.append(el);
+    return el;
+  };
+  const tidy = el => el.textContent.replace(/\s+/g, ' ').trim();
+  const scrollTo = (el, block) => el.scrollIntoView({
+    block, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+  });
+
+  let recipe = null, done = new Set();
+  const readAll = () => {
+    try { return JSON.parse(sessionStorage.getItem(COOK_KEY)) || {}; } catch { return {}; }
+  };
+  const saveDone = () => {
+    try { sessionStorage.setItem(COOK_KEY, JSON.stringify({ ...readAll(), [recipe.id]: { at: Date.now(), done: [...done] } })); }
+    catch { /* storage is blocked: checks last until the view closes */ }
+  };
+
+  // Keep the screen on. The browser lets go whenever the page is hidden, so ask again on return.
+  let lock = null, asking = false;
+  const showAwake = () => { awake.textContent = lock ? 'Screen stays on' : 'Screen may turn off'; };
+  const keepAwake = async () => {
+    if (lock || asking || !cook.open || document.hidden) return;
+    asking = true;
+    try {
+      const got = await navigator.wakeLock.request('screen');
+      if (cook.open) {
+        lock = got;
+        got.addEventListener('release', () => { if (lock === got) lock = null; showAwake(); });
+      } else got.release();
+    } catch { /* not supported, or refused: the label says so */ }
+    asking = false;
+    showAwake();
+  };
+  document.addEventListener('visibilitychange', keepAwake);
+  cook.addEventListener('click', keepAwake); // some browsers only allow it after a tap
+
+  // The step after the last checked one is highlighted
+  const showNow = () => {
+    const steps = [...body.querySelectorAll('ol input')];
+    const last = steps.map(s => s.checked).lastIndexOf(true);
+    const now = steps[last + 1] || steps.find(s => !s.checked);
+    steps.forEach(s => {
+      s.closest('label').classList.toggle('now', s === now);
+      if (s === now) s.setAttribute('aria-current', 'step'); else s.removeAttribute('aria-current');
+    });
+    again.hidden = !done.size;
+    return now && now.closest('label');
+  };
+  const addCheck = (list, li, number) => {
+    const label = add(add(list, 'li'), 'label'), box = add(label, 'input'), text = add(label, 'span');
+    const key = (number || 'item') + ': ' + tidy(li);
+    box.type = 'checkbox';
+    box.checked = done.has(key);
+    if (number) { add(text, 'b', '', number + '.'); text.append(' '); }
+    text.append(...li.cloneNode(true).childNodes);
+    box.addEventListener('change', () => {
+      if (box.checked) done.add(key); else done.delete(key);
+      saveDone();
+      const now = showNow();
+      // Bring the next step up only when it is near or past the bottom of the screen
+      if (number && box.checked && now && now.getBoundingClientRect().bottom > innerHeight * 0.85) scrollTo(now, 'center');
+    });
+  };
+
+  // Each h3 in a recipe and what follows it is one section. The history is left out.
+  const sections = r => {
+    const out = [];
+    for (const el of r.querySelector('.body').children) {
+      const h3 = el.matches('h3') ? el : el.querySelector(':scope > h3');
+      if (h3) out.push({ name: tidy(h3), parts: [] });
+      else if (el.matches('h4, ol, ul') && out.length) out[out.length - 1].parts.push(el);
+    }
+    return out;
+  };
+  const fill = () => {
+    body.replaceChildren();
+    sections(recipe).forEach(({ name, parts }) => {
+      const kind = name === 'Ingredients' ? 'items' : name === 'Instructions' ? 'steps' : 'tips';
+      const title = add(body, 'h3', 'cook-' + kind, kind === 'steps' ? 'Steps' : name);
+      title.tabIndex = -1;
+      let count = 0;
+      parts.forEach(el => {
+        if (el.matches('h4')) { add(body, 'h4', '', tidy(el)); return; }
+        if (kind === 'tips') { const ul = el.cloneNode(true); ul.className = 'tips'; body.append(ul); return; }
+        const list = add(body, kind === 'steps' ? 'ol' : 'ul');
+        if (el.hasAttribute('start')) count = el.start - 1;
+        [...el.children].forEach(li => addCheck(list, li, kind === 'steps' ? ++count : 0));
+      });
+    });
+    showNow();
+  };
+  const sizeOf = r => {
+    const b = r.querySelector('[data-times][aria-pressed="true"]');
+    return b ? b.dataset.times : '';
+  };
+  const open = (id, size) => {
+    recipe = document.getElementById(id);
+    if (!recipe || !recipe.matches('.recipe')) return;
+    // Sizes reset on reload, so go back to the one being cooked
+    const button = [...recipe.querySelectorAll('[data-times]')].find(b => b.dataset.times === size);
+    if (button && sizeOf(recipe) !== size) button.click();
+    recipe.closest('.cat').open = true;
+    recipe.open = true;
+    const saved = readAll()[id];
+    done = new Set(saved && Date.now() - saved.at < KEEP ? saved.done : []);
+    const color = getComputedStyle(recipe).getPropertyValue('--cat');
+    cook.style.setProperty('--cat', color);
+    cook.style.setProperty('--accent', color);
+    const chosen = recipe.querySelector('[data-times][aria-pressed="true"]');
+    cook.querySelector('h2').textContent = (chosen && chosen.dataset.times !== '1' ? chosen.textContent + '× · ' : '')
+      + tidy(recipe.querySelector('h2'));
+    fill();
+    if (!cook.open) cook.showModal();
+    cook.scrollTop = 0;
+    showAwake();
+    keepAwake();
+  };
+  const close = () => {
+    if (!cook.open) return;
+    cook.close();
+    if (lock) lock.release();
+    recipe.querySelector('.cook-open').focus({ preventScroll: true });
+  };
+  const follow = () => {
+    const s = history.state;
+    if (s && s.cooking) open(s.cooking, s.size); else close();
+  };
+  window.addEventListener('popstate', follow);
+  cook.querySelector('.cook-close').addEventListener('click', () => history.back());
+  cook.addEventListener('cancel', e => { e.preventDefault(); history.back(); });
+  cook.querySelector('.cook-to-items').addEventListener('click', () => scrollTo(body.querySelector('.cook-items'), 'start'));
+  cook.querySelector('.cook-to-steps').addEventListener('click', () => {
+    const started = body.querySelector('ol input:checked'), now = body.querySelector('.now');
+    if (started && now) scrollTo(now, 'center'); else scrollTo(body.querySelector('.cook-steps'), 'start');
+  });
+  again.addEventListener('click', () => { done.clear(); saveDone(); fill(); cook.scrollTop = 0; });
+
+  document.querySelectorAll('.recipe').forEach(r => {
+    const names = sections(r).map(s => s.name);
+    if (!names.includes('Ingredients') || !names.includes('Instructions')) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'cook-open';
+    button.textContent = 'Start cooking';
+    const title = [...r.querySelectorAll('.body h3')].find(h => tidy(h) === 'Ingredients');
+    (title.closest('.ihead') || title).before(button);
+    button.addEventListener('click', () => {
+      const size = sizeOf(r);
+      history.pushState({ cooking: r.id, size }, '');
+      open(r.id, size);
+    });
+  });
+  follow();
+}
 </script>
 </body>
 </html>
