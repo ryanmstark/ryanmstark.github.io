@@ -81,7 +81,9 @@
     .games { display: flex; flex-direction: column; gap: 16px; }
     .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
     .chip {
-      height: 64px; border-radius: 14px; border: 1px solid #FFFFFF1F; color: #fff;
+      height: 64px; border-radius: 14px; color: #fff;
+      border: 1px solid color-mix(in srgb, var(--c) 55%, var(--surface));
+      background: radial-gradient(farthest-corner, color-mix(in srgb, var(--c) 88%, #fff), var(--c) 35%, color-mix(in srgb, var(--c) 38%, var(--surface)));
       display: flex; align-items: center; justify-content: center;
       font-family: var(--display); font-weight: 700; font-size: 20px;
     }
@@ -156,10 +158,10 @@
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
       </div>
       <div class="chips" aria-hidden="true">
-        <div class="chip" style="background:#4A1878; color:#F4C430; font-family:Georgia,serif; font-size:26px; font-weight:400">♛</div>
-        <div class="chip" style="background:#1565C0">10</div>
-        <div class="chip" style="background:#0277BD">-2</div>
-        <div class="chip" style="background:#D84315">7</div>
+        <div class="chip" style="--c:#4A1878; color:#F4C430; font-family:Georgia,serif; font-size:26px; font-weight:400">♛</div>
+        <div class="chip" style="--c:#1565C0">10</div>
+        <div class="chip" style="--c:#0277BD">-2</div>
+        <div class="chip" style="--c:#D84315">7</div>
       </div>
       <div class="chip-names">
         <span>Five Crowns</span><span>Phase 10</span><span>Skyjo</span><span>Flip 7</span>
