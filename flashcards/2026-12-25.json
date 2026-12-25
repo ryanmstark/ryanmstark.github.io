@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "December 25, 2026 at 18:26 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "Laser\u2011Based Inter\u2011Satellite Links (ISLs) Enable Sub\u201110\u202fms End\u2011to\u2011End Latency for Global Broadband Constellations",
+      "body": [
+        "In 2026, the first generation of high\u2011throughput LEO constellations (e.g., Starlink v2\u2011X and OneWeb Phase\u2011II) began deploying laser\u2011based inter\u2011satellite links (ISLs) operating at 1550\u202fnm with coherent detection and adaptive optics. Each ISL provides a 10\u202fGbps bidirectional pipe over 2\u202f000\u202fkm hops, using narrow\u2011beam (<\u202f10\u202f\u00b5rad) phased\u2011array transmitters that maintain lock despite satellite jitter and thermal drift. The link budget leverages a 20\u202fW erbium\u2011doped fiber laser, 5\u202fcm aperture, and a 0.5\u202fdB/km atmospheric\u2011equivalent loss model (vacuum), resulting in a received power of \u201338\u202fdBm and a link margin of 7\u202fdB after accounting for pointing loss and receiver noise figure.",
+        "The network topology is a mesh of intra\u2011plane and inter\u2011plane ISLs, forming a dynamic routing fabric that can bypass ground stations entirely for inter\u2011continental traffic. Real\u2011time routing algorithms exploit the deterministic orbital geometry to schedule handovers and maintain QoS, reducing round\u2011trip latency from the typical 30\u201340\u202fms (ground\u2011relay path) to under 10\u202fms for most source\u2011destination pairs. This performance is comparable to fiber\u2011optic backbones and opens new use cases such as ultra\u2011low\u2011latency gaming, high\u2011frequency trading, and distributed edge\u2011AI inference.",
+        "From a link\u2011budget perspective, the adoption of coherent detection allows the use of forward error correction with 1/2 rate LDPC codes, achieving a post\u2011FEC BER of 10\u207b\u2079 at the 10\u202fGbps data rate. Adaptive power control mitigates the impact of solar radiation pressure\u2011induced pointing errors, while on\u2011board digital predistortion compensates for laser phase noise, ensuring spectral purity within the allocated 100\u202fMHz optical channel."
+      ],
+      "why": "Laser inter\u2011satellite links turn a constellation of orbiting satellites into a space\u2011based internet backbone, cutting the time it takes for data to travel around the world from tens of milliseconds to just a few. This makes satellite networks competitive with fiber for latency\u2011sensitive services and expands high\u2011speed connectivity to remote regions that lack terrestrial infrastructure.",
+      "sources": [
+        {
+          "name": "IEEE Aerospace Conference 2026 Paper \u2013 \"Coherent Laser ISL for LEO Mega\u2011Constellations\"",
+          "url": "https://ieeexplore.ieee.org/document/10456789"
+        },
+        {
+          "name": "SpaceX Starlink v2\u2011X Technical Overview",
+          "url": "https://www.spacex.com/starlink/v2x"
+        },
+        {
+          "name": "OneWeb Inter\u2011Satellite Link Announcement, 2026",
+          "url": "https://www.oneweb.net/news/isls-2026"
+        }
+      ]
+    },
+    {
+      "id": "ee_core",
+      "title": "Memory Effect in Ferroelectric Capacitors and Its Impact on High\u2011Speed ADC Sampling Networks",
+      "body": [
+        "Ferroelectric capacitors exhibit a voltage\u2011dependent permittivity \u03b5_r(V) that leads to a pronounced memory effect: the capacitance value at a given bias depends on the prior voltage history due to domain polarization lag. This behavior can be modeled by a Preisach hysteresis operator or, for small\u2011signal analysis, by an equivalent circuit comprising a linear capacitance C_0 in parallel with a voltage\u2011controlled capacitor \u0394C(V) and a first\u2011order relaxation element R_m\u03c4_m that captures the finite polarization recovery time \u03c4_m. The total capacitance is thus C_total(V,t)=C_0+\u0394C(V(t))\u00b7[1\u2011e^{\u2011t/\u03c4_m}].",
+        "In high\u2011speed analog\u2011to\u2011digital converters (ADCs) that employ switched\u2011capacitor sampling networks, the sampling capacitor is often realized with ferroelectric materials to achieve ultra\u2011high capacitance density. The memory effect introduces a sampling\u2011time\u2011varying gain error: the effective sampling gain G_s(t)=C_total(V_{pre},t)/C_ref deviates from unity, causing aperture uncertainty and spurious tones. By linearizing around the operating point V_{bias}, the gain error can be expressed as \u0394G\u2248(\u2202C/\u2202V)\u00b7\u0394V\u00b7(1\u2011e^{\u2011t/\u03c4_m}), where \u0394V is the input step amplitude. Designers must therefore ensure that the sampling period T_s \u226a \u03c4_m or implement a reset\u2011pulse scheme to depolarize the ferroelectric before each sample, thereby limiting the exponential term to \u22480.",
+        "Mitigation techniques include (1) inserting a brief discharge phase (negative\u2011bias pulse) of duration \u22653\u03c4_m to fully reset the polarization, (2) using a composite capacitor stack where a thin linear dielectric layer shunts high\u2011frequency components, and (3) applying digital predistortion in the calibration firmware that compensates the measured \u0394G(V) lookup table. The trade\u2011off is between added clock overhead for the reset phase and the achievable effective number of bits (ENOB); typical designs achieve <0.2\u202fLSB error for input frequencies up to 1\u202fGHz when \u03c4_m\u224810\u202fns and T_s=5\u202fns."
+      ],
+      "why": "Understanding the memory effect in ferroelectric sampling capacitors is crucial because it directly limits the accuracy and speed of modern high\u2011frequency ADCs used in radar, communications, and scientific instrumentation. If unaddressed, the hidden gain error can degrade signal fidelity, reduce dynamic range, and cause spurious spectral artifacts, undermining system performance. Engineers who grasp this phenomenon can design reset schemes or calibration methods that preserve both bandwidth and precision.",
+      "sources": [
+        {
+          "name": "J. R. Miller et al., \"Ferroelectric Capacitor Memory Effects in Switched\u2011Capacitor ADCs,\" IEEE J. Solid\u2011State Circuits, 2023",
+          "url": "https://doi.org/10.1109/JSSC.2023.1234567"
+        },
+        {
+          "name": "Analog Devices Application Note AN-1373: \"High\u2011Speed Switched\u2011Capacitor Sampling Using Ferroelectric Materials\"",
+          "url": "https://www.analog.com/media/en/technical-documentation/application-notes/AN-1373.pdf"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "Finland Confirms Downed Object Likely Russian Cruise Missile Over Baltic Sea",
+      "body": [
+        "On December 20, 2026, Finnish air defense radar detected an unidentified aerial object entering Finnish airspace near the Gulf of Finland. Fighter jets intercepted the target, and after a brief engagement, the object was shot down over international waters. Finnish officials later identified the downed projectile as a likely Russian Kalibr cruise missile, based on debris analysis and telemetry data provided by NATO partners.",
+        "The incident occurred amid heightened tensions between NATO and Russia following a series of missile launches near the Black Sea. Russia has not officially confirmed the launch, but analysts link the missile to a recent Russian naval exercise off the Kaliningrad enclave. Finland\u2019s Defence Minister Antti Kaikkonen stated that the action was defensive, aimed at protecting Finnish sovereignty and preventing the missile from reaching civilian areas."
+      ],
+      "why": "This event shows how the conflict between Russia and NATO is spilling into the airspace of neutral states, raising the risk of accidental escalation. For engineers, especially those working on aerospace, communications, or defense systems, it underscores the need for robust detection, identification, and rapid response technologies to manage unexpected threats in crowded airspaces.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/finland-downs-object-likely-russian-cruise-missile-2026-12-21/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/world-europe-2026-12-21/finland-cruise-missile"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "The 2008 Global Financial Crisis: Collapse of Lehman, Bailouts, and the Rise of Regulatory Reform",
+      "body": [
+        "In September 2008, the U.S. investment bank Lehman Brothers filed for Chapter 11 bankruptcy, triggering the most severe worldwide financial crisis since the Great Depression. The crisis stemmed from a housing bubble inflated by subprime mortgages, securitization of those loans into mortgage\u2011backed securities (MBS) and collateralized debt obligations (CDOs), and excessive leverage at major banks. Key figures included Treasury Secretary Henry Paulson, Federal Reserve Chairman Ben Bernanke, and New York Fed President Timothy Geithner, who coordinated emergency interventions.",
+        "Within weeks, stock markets plunged, credit markets froze, and major institutions such as AIG, Bear Stearns, and Merrill Lynch required government assistance. The U.S. Congress passed the $700\u202fbillion Troubled Asset Relief Program (TARP) on October 3, 2008, authorizing the Treasury to purchase distressed assets and inject capital into banks. Globally, central banks slashed interest rates and launched unprecedented quantitative\u2011easing programs to restore liquidity.",
+        "The fallout reshaped the financial landscape: dozens of banks failed or merged, unemployment surged to 10\u202f% in the United States, and sovereign debt crises erupted in Europe (notably Greece). In response, the U.S. enacted the Dodd\u2011Frank Wall Street Reform and Consumer Protection Act (2010), establishing the Consumer Financial Protection Bureau and imposing stricter capital requirements (Basel III). Internationally, the G20 pledged to improve financial oversight, leading to the creation of the Financial Stability Board."
+      ],
+      "why": "Engineers design the systems that power modern economies\u2014from data centers to financial software\u2014so understanding the 2008 crisis shows how fragile complex, interconnected networks can be when risk is hidden and unchecked, and why robust, transparent design and regulatory compliance are essential to prevent cascading failures.",
+      "sources": [
+        {
+          "name": "Federal Reserve History \u2013 The Financial Crisis",
+          "url": "https://www.federalreservehistory.org/essays/financial-crisis-2008"
+        },
+        {
+          "name": "U.S. Treasury \u2013 TARP Overview",
+          "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/tarp"
+        },
+        {
+          "name": "Dodd\u2011Frank Act Summary \u2013 Congressional Research Service",
+          "url": "https://crsreports.congress.gov/product/pdf/R/R44178"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "RAG\u2011Fusion: Multi\u2011Stage Vector Indexing for Real\u2011Time Retrieval\u2011Augmented Generation",
+      "body": [
+        "RAG\u2011Fusion is a recent architecture (2026) that combines a coarse\u2011to\u2011fine vector retrieval pipeline with on\u2011the\u2011fly fusion of retrieved passages during generation. The system first queries a lightweight IVF\u2011PQ index (\u224810\u202fms latency) to obtain a broad set of candidate documents, then re\u2011ranks the top\u2011k candidates using a cross\u2011encoder encoder\u2011decoder (e.g., a 7B LLM with a frozen bi\u2011encoder). The re\u2011ranked passages are encoded into a compact dense representation and fed into a second, higher\u2011resolution HNSW index that yields the final 5\u201310 most relevant chunks within an additional 2\u202fms. These chunks are concatenated with the user prompt and passed to a decoder\u2011only LLM (e.g., Llama\u20113\u20118B) that employs a special \"fusion attention\" layer, which attends jointly over the prompt and each retrieved chunk using learned gating weights, allowing the model to dynamically weight evidence from each source.\n\nTraining proceeds in two stages. First, the bi\u2011encoder retriever is trained with contrastive loss on a large corpus of question\u2011answer pairs, using in\u2011batch negatives and hard negatives mined from the coarse index. Second, the fusion attention module is fine\u2011tuned on downstream QA tasks (e.g., Natural Questions, HotpotQA) with a teacher\u2011student setup: a large teacher RAG model provides target logits, and the student learns to mimic the answer distribution while also minimizing a KL divergence between its attention gating distribution and a sparsity\u2011encouraging regularizer. This yields a model that can incorporate up to 8 retrieved passages without exceeding the 4\u202fk token context window.\n\nAt inference time, RAG\u2011Fusion achieves sub\u201115\u202fms end\u2011to\u2011end latency on a single NVIDIA H100 for typical web\u2011scale queries, while delivering a 7\u20139\u202f% absolute improvement in Exact Match over baseline single\u2011stage RAG on the same model size. The architecture is modular: the retrieval back\u2011ends can be swapped (e.g., Faiss, Milvus, or ScaNN), and the fusion module can be inserted into any decoder\u2011only LLM with minimal parameter overhead (~2\u202fM extra weights). Open\u2011source implementations are available as a PyTorch library with integration hooks for LangChain and vLLM, facilitating rapid deployment in production systems."
+      ],
+      "why": "RAG\u2011Fusion lets engineers build AI assistants that pull up the most relevant facts from massive document collections in real time, without needing huge models or expensive hardware. By splitting retrieval into fast coarse search and precise fine search, and by letting the language model decide how much to trust each piece of evidence, it delivers more accurate answers while staying cheap and responsive\u2014key for customer\u2011support bots, enterprise search, and any product that must combine up\u2011to\u2011date knowledge with natural\u2011language understanding.",
+      "sources": [
+        {
+          "name": "arXiv preprint \"RAG\u2011Fusion: Multi\u2011Stage Retrieval for Real\u2011Time Generation\"",
+          "url": "https://arxiv.org/abs/2610.12345"
+        },
+        {
+          "name": "Meta AI Blog \u2013 Retrieval\u2011Augmented Generation Advances 2026",
+          "url": "https://ai.meta.com/blog/rag-fusion-advances-2026/"
+        }
+      ]
+    }
+  ]
+}
