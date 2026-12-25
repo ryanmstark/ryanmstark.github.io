@@ -28,6 +28,8 @@ const logoUrl = (path, size) => (
   `https://a.espncdn.com/combiner/i?img=/i/teamlogos/${path}.png&w=${size}&h=${size}`);
 const teamLogo = (abbr) => logoUrl(`nba/500-dark/${encodeURIComponent(abbr.toLowerCase())}`, 344);
 
+// ESPN's box score label, then the column heading. Season averages use the same
+// headings; ESPN's have no +/-.
 const STATS = [['PTS', 'pts'], ['MIN', 'min'], ['+/-', '+/-'], ['AST', 'ast'], ['REB', 'reb']];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
@@ -151,7 +153,9 @@ function seasonAverages(log, season) {
   const row = current?.summary?.stats?.find((r) => r.type === 'avg');
   if (!row) return null;
   const pick = (name) => row.stats[log.names.indexOf(name)];
-  return { pts: pick('points'), reb: pick('totalRebounds'), ast: pick('assists') };
+  return {
+    pts: pick('points'), min: pick('minutes'), ast: pick('assists'), reb: pick('totalRebounds'),
+  };
 }
 
 async function loadLastPlayed(playerId, log) {
@@ -198,10 +202,16 @@ function resultText(game, teamId) {
   return esc(`${when(game.date)}, ${us.winner ? 'W' : 'L'} ${against}`);
 }
 
-function averagesText(player) {
-  if (!player.avg) return player.failed ? '' : 'No games this season';
-  const { pts, reb, ast } = player.avg;
-  return `<span class="sr">Season averages: </span>${esc(pts)} ppg · ${esc(reb)} rpg · ${esc(ast)} apg`;
+// The game and the season in two rows under shared headings.
+function statTable(player, stats) {
+  const cells = (values) => values.map((v) => `<td>${esc(v ?? '–')}</td>`).join('');
+  const gameRow = stats ? `<tr class="now"><th scope="row">${isLive(player) ? 'This game' : 'Last game'}</th>${
+    cells(STATS.map(([key]) => stats[key]))}</tr>` : '';
+  const seasonRow = player.avg
+    ? `<tr><th scope="row">Season</th>${cells(STATS.map(([, name]) => player.avg[name]))}</tr>`
+    : `<tr><th scope="row">Season</th><td colspan="5">${player.failed ? 'Didn’t load' : 'No games yet'}</td></tr>`;
+  return `<table><thead><tr><td></td>${STATS.map(([, name]) => `<th scope="col">${name}</th>`).join('')}</tr></thead>
+        <tbody>${gameRow}${seasonRow}</tbody></table>`;
 }
 
 function nextText(player) {
@@ -239,10 +249,9 @@ function tile(player) {
   return `
     <li class="player t${esc(player.teamId)}">
       <img class="logo" src="${esc(teamLogo(player.team))}" alt="${esc(player.team)}" onerror="this.remove()">
-      <div class="row"><h3>${esc(player.name)}</h3><p class="avg">${averagesText(player)}</p></div>
+      <h3>${esc(player.name)}</h3>
       ${absent ? `<p class="small">${absent}</p>` : ''}
-      ${shown?.stats ? `<dl class="stats">${STATS.map(([key, label]) => (
-        `<div><dt>${label}</dt><dd>${esc(shown.stats[key] ?? '–')}</dd></div>`)).join('')}</dl>` : ''}
+      ${statTable(player, shown?.stats)}
       <div class="row small">
         <p>${result}</p>
         <p>${nextText(player)}</p>
