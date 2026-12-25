@@ -89,12 +89,14 @@
       display: flex; align-items: center; justify-content: center;
       font-family: var(--display); font-weight: 700; font-size: 20px;
     }
-    /* NBA: one school per half, text on a dark strip along the bottom */
-    .nba { padding: 0; display: grid; grid-template-columns: 1fr 1fr; }
-    .half { height: 148px; display: flex; align-items: center; justify-content: center; }
-    .half + .half { border-left: 1px solid #FFFFFF1F; }
-    .nba .row { grid-column: 1 / -1; gap: 12px; padding: 12px 18px 14px; background: var(--surface); border-top: 1px solid #FFFFFF1F; }
-    .nba h2 { margin-bottom: 2px; }
+    /* NBA: Michigan on the left half, Illinois on the right, text on top */
+    .tile.nba { min-height: 96px; padding: 13px 18px; background: linear-gradient(90deg, #00274C 50%, #C84113 50%); }
+    .nba .half { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .nba .half img { flex-shrink: 0; filter: brightness(0) invert(1); opacity: .11; }
+    .nba .left { left: 0; }
+    .nba .right { right: 0; }
+    .nba > :not(.half) { position: relative; }
+    .tile.nba h2, .tile.nba p { color: #fff; }
     .chip-names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: -8px; font-size: 11px; color: var(--muted); text-align: center; }
   </style>
 </head>
@@ -170,17 +172,15 @@
     <p class="label">Basketball</p>
 
     <!-- Michigan and Illinois in the NBA -->
-    <a class="tile nba" href="/michigan-nba/">
-      <div class="half" style="background:#00274C" aria-hidden="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&amp;w=300&amp;h=300" alt="" width="120" height="120" onerror="this.remove()"></div>
-      <div class="half" style="background:#13294B" aria-hidden="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/356.png&amp;w=300&amp;h=300" alt="" width="120" height="120" onerror="this.remove()"></div>
-      <div class="row">
-        <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#C9743C"/><path d="M32 1v62M1 32h62M10.1 10.1a31 31 0 0 1 0 43.8M53.9 10.1a31 31 0 0 0 0 43.8" fill="none" stroke="#101A2C" stroke-width="3.5"/></svg>
-        <div class="grow">
-          <h2>NBA Alumni Stats</h2>
-          <p>Former Michigan and Illinois players</p>
-        </div>
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#C5CEDD" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+    <a class="tile row nba" href="/michigan-nba/">
+      <div class="half left" aria-hidden="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&amp;w=300&amp;h=300" alt="" width="130" height="130" onerror="this.remove()"></div>
+      <div class="half right" aria-hidden="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/356.png&amp;w=300&amp;h=300" alt="" width="130" height="130" onerror="this.remove()"></div>
+      <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FFCB05"/><path d="M32 1v62M1 32h62M10.1 10.1a31 31 0 0 1 0 43.8M53.9 10.1a31 31 0 0 0 0 43.8" fill="none" stroke="#00274C" stroke-width="3.5"/></svg>
+      <div class="grow">
+        <h2>NBA Alumni Stats</h2>
+        <p>Former Michigan and Illinois players</p>
       </div>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
 
     <p class="label">Apartments</p>
