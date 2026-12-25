@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-24",
-  "search_at": "2026-12-24T22:50:54Z",
-  "checked_at": "2026-12-25T10:41:40Z",
+  "asof": "2026-12-25",
+  "search_at": "2026-12-25T14:53:34Z",
+  "checked_at": "2026-12-25T14:53:34Z",
   "unique": [
     {
       "id": "3400-fulton-1",
@@ -249,7 +249,8 @@
         "Dec 21 check: still on Zumper's Lower Haight page (updated today) at $3,995, garage parking with one space, in-unit laundry.",
         "Dec 23 check: still on Zumper's Lower Haight page (Dec 22) at $3,995 with garage parking.",
         "Dec 23 evening: still on Zumper's Lower Haight page at $3,995 with one assigned garage space. Craigslist's SF one-bedroom search also shows a new post, “NEW! 1 Bed + Den @ The Hayes w/ Parking, Gym &amp; Shared Roof Deck”, at $4,995; it may be a different unit in this building (a matching ApartmentList page, updated Dec 23 9:24 AM, still shows $3,420 and the same (209) number). Ask the manager whether that is #727 or a second unit.",
-        "Dec 24 check: still on Zumper's Lower Haight page (Dec 23) at $3,995 with one garage space. Separately, SF City Rents shows a different unit here (a 4th-floor 1BR + den at $3,995) as rented, so confirm #727 itself is still open."
+        "Dec 24 check: still on Zumper's Lower Haight page (Dec 23) at $3,995 with one garage space. Separately, SF City Rents shows a different unit here (a 4th-floor 1BR + den at $3,995) as rented, so confirm #727 itself is still open.",
+        "Dec 25 check: ApartmentList still shows the 746 sq ft 1BR as available (page updated Dec 24) at $3,420 with one deeded parking space; it still lists a \"first four weeks free\" special, but its FAQ says no specials, so confirm."
       ],
       "scam": [
         "Low risk",
@@ -389,7 +390,7 @@
       "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/western-addition",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "rent": 4020,
       "allin": "$4,020 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
@@ -430,7 +431,8 @@
         "Dec 19 morning: Zumper's Alamo Square and condo pages still list #407 at $4,020, 744 sq ft, assigned parking, in-unit laundry.",
         "Dec 23 check: still on Zumper's Alamo Square and Western Addition pages (Dec 22) at $4,020, 744 sq ft, assigned parking tag.",
         "Dec 24 check: still on Zumper's NoPa and Western Addition pages (Dec 23) at $4,020, 744 sq ft, assigned parking tag.",
-        "Dec 24 check: still on Zumper's Alamo Square page at $4,020, 744 sq ft, assigned parking, in-unit laundry, available Jan 7, 2027."
+        "Dec 24 check: still on Zumper's Alamo Square page at $4,020, 744 sq ft, assigned parking, in-unit laundry, available Jan 7, 2027.",
+        "Dec 25 check: still on Zumper's Western Addition and Alamo Square pages at $4,020, 744 sq ft, assigned parking."
       ],
       "scam": [
         "Low risk",
@@ -4377,7 +4379,7 @@
       "lng": -122.437,
       "approx": true,
       "posted": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "price": "$4,795 base · #10 1BR/1BA, available now (sq ft not listed; building's smallest units ~566 sq ft)",
       "parking": "Garage / covered parking listed (whether assigned and any fee not shown; confirm)",
       "notes": "9-unit 1928 building (likely rent controlled) managed by RentSFNow, leasing office (628) 304-5292. Zumper's Alamo Square page and RentCafe list #10 at $4,795 with washer/dryer and dishwasher; HotPads and Zillow describe on-site laundry and covered/garage parking. <span class='flag'>Ask: is there an assigned garage space that fits a compact sedan, and its fee; square footage; confirm the bedroom has an exterior window.</span> Upper-OK tier before any parking fee.",
