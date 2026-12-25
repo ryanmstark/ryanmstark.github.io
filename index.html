@@ -92,7 +92,8 @@
     /* NBA: Michigan on the left half, Illinois on the right, text on top */
     .tile.nba { min-height: 96px; padding: 13px 18px; background: linear-gradient(90deg, #00274C 50%, #C84113 50%); }
     .nba .half { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-    .nba .half img { flex-shrink: 0; filter: brightness(0) invert(1); opacity: .11; }
+    .nba .half img { flex-shrink: 0; filter: brightness(0); opacity: .5; }
+    .nba .right img { opacity: .26; }
     .nba .left { left: 0; }
     .nba .right { right: 0; }
     .nba > :not(.half) { position: relative; }
