@@ -4,7 +4,7 @@
 const ESPN = 'https://site.web.api.espn.com/apis';
 const API = `${ESPN}/site/v2/sports/basketball/nba`;
 const GAMELOG = `${ESPN}/common/v3/sports/basketball/nba/athletes`;
-const ROSTER_KEY = 'michigan-nba-rosters-v1';
+const ROSTER_KEY = 'michigan-nba-rosters-v2';
 const ROSTER_MAX_AGE = 6 * 60 * 60 * 1000;
 const LOG_MAX_AGE = 10 * 60 * 1000;
 const LIVE_REFRESH = 30 * 1000;
@@ -16,7 +16,7 @@ const IDLE_REFRESH = 5 * 60 * 1000;
 // but finished somewhere else.
 const TRANSFERRED_OUT = ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'];
 
-const STATS = [['PTS', 'Pts'], ['MIN', 'Min'], ['+/-', '+/-'], ['AST', 'Ast'], ['REB', 'Reb']];
+const STATS = [['PTS', 'pts'], ['MIN', 'min'], ['+/-', '+/-'], ['AST', 'ast'], ['REB', 'reb']];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
   { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -50,7 +50,7 @@ async function fetchRosters() {
     const { team, athletes } = await getJson(`${API}/teams/${id}/roster`);
     return athletes
       .filter((a) => norm(a.college?.name) === 'michigan' || extra.has(norm(a.displayName)))
-      .map((a) => ({ id: a.id, name: a.displayName, teamId: team.id, team: team.displayName }));
+      .map((a) => ({ id: a.id, name: a.displayName, teamId: team.id, team: team.abbreviation }));
   }));
   const players = rosters.flat();
   try {
@@ -73,7 +73,7 @@ async function loadGame(id) {
     state: comp.status.type.state, // pre, in or post
     detail: comp.status.type.shortDetail,
     sides: comp.competitors.map((c) => ({
-      id: c.team.id, abbr: c.team.abbreviation, score: c.score, winner: c.winner,
+      id: c.team.id, abbr: c.team.abbreviation, home: c.homeAway === 'home', score: c.score, winner: c.winner,
     })),
     lines: new Map(),
   };
@@ -129,13 +129,14 @@ async function loadLog(playerId) {
   }
 }
 
-// Regular-season points per game. Players without a game this season get -1,
-// because ESPN then sends last season's log instead.
-function pointsPerGame(log, season) {
+// Regular-season averages, or null without a game this season: ESPN then sends
+// last season's log instead.
+function seasonAverages(log, season) {
   const current = (log.seasonTypes ?? []).find((t) => t.displayName === `${season} Regular Season`);
-  const averages = current?.summary?.stats?.find((row) => row.type === 'avg');
-  const ppg = Number.parseFloat(averages?.stats[log.names.indexOf('points')]);
-  return Number.isNaN(ppg) ? -1 : ppg;
+  const row = current?.summary?.stats?.find((r) => r.type === 'avg');
+  if (!row) return null;
+  const pick = (name) => row.stats[log.names.indexOf(name)];
+  return { pts: pick('points'), reb: pick('totalRebounds'), ast: pick('assists') };
 }
 
 async function loadLastPlayed(playerId, log) {
@@ -151,74 +152,98 @@ async function loadLastPlayed(playerId, log) {
 
 /* ---------- Drawing ---------- */
 
-const dayFmt = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+const weekdayFmt = new Intl.DateTimeFormat('en-US', { weekday: 'short' });
+const dayFmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric' });
 const oldDayFmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 const timeFmt = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit' });
 
+// Calendar days from today in the visitor's time zone: -1 is yesterday.
+const daysAway = (iso) => Math.round(
+  (new Date(iso).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
+
 function when(iso) {
   const d = new Date(iso);
-  const days = Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
+  const days = daysAway(iso);
   if (days < -90) return oldDayFmt.format(d);
-  return { '-1': 'Yesterday', 0: 'Today', 1: 'Tomorrow' }[days] ?? dayFmt.format(d);
+  if (days < -1 || days > 6) return dayFmt.format(d);
+  return { '-1': 'Yesterday', 0: 'Today' }[days] ?? weekdayFmt.format(d);
 }
 
-function scoreLine(game, teamId) {
+const isLive = (p) => p.latest?.state === 'in';
+const playsLaterToday = (p) => Boolean(p.next) && daysAway(p.next.date) === 0;
+const isToday = (p) => isLive(p) || playsLaterToday(p)
+  || (Boolean(p.latest) && daysAway(p.latest.date) === 0);
+
+function resultText(game, teamId) {
   const us = game.sides.find((s) => s.id === teamId);
   const them = game.sides.find((s) => s.id !== teamId);
   if (!us || !them) return '';
-  const score = `${us.abbr} ${us.score}, ${them.abbr} ${them.score}`;
-  if (game.state === 'in') return `<span class="live">Live, ${esc(game.detail)}</span> · ${esc(score)}`;
-  return `${esc(when(game.date))} · ${us.winner ? 'Won' : 'Lost'} · ${esc(score)}`;
+  const against = `${us.score}–${them.score} ${us.home ? 'vs' : '@'} ${them.abbr}`;
+  if (game.state === 'in') return `<b class="live">Live ${esc(game.detail)}</b> ${esc(against)}`;
+  return esc(`${when(game.date)}, ${us.winner ? 'W' : 'L'} ${against}`);
 }
 
-function statGrid(stats) {
-  return `<dl class="stats">${STATS.map(([key, label]) => (
-    `<div><dt>${label}</dt><dd>${esc(stats[key] ?? '–')}</dd></div>`)).join('')}</dl>`;
+function averagesText(player) {
+  if (!player.avg) return player.failed ? '' : 'No games this season';
+  const { pts, reb, ast } = player.avg;
+  return `<span class="sr">Season averages: </span>${esc(pts)} ppg · ${esc(reb)} rpg · ${esc(ast)} apg`;
 }
 
-function gameBlock(player) {
-  const { latest, lastPlayed } = player;
-  const line = latest?.lines.get(player.id);
-  let html = '';
-  if (latest) {
-    html += `<p class="game">${scoreLine(latest, player.teamId)}</p>`;
-    if (line?.stats) return html + statGrid(line.stats);
-    // ESPN fills in "coach's decision" for everyone until they check in.
-    const reason = String(line?.reason ?? '').toLowerCase().replace('g league', 'G League');
-    const waiting = latest.state === 'in' && (!reason || reason.startsWith('coach'));
-    html += `<p class="game">${waiting
-      ? 'Hasn’t played yet in this game'
-      : `Didn’t play${reason ? ` (${esc(reason)})` : ''}`}</p>`;
-  }
-  if (lastPlayed) {
-    const teamId = lastPlayed.lines.get(player.id).teamId;
-    return `${html}<p class="game">Last played: ${scoreLine(lastPlayed, teamId)}</p>${
-      statGrid(lastPlayed.lines.get(player.id).stats)}`;
-  }
-  return `${html}<p class="game">${player.failed ? 'Stats didn’t load' : 'No NBA minutes yet this season'}</p>`;
-}
-
-function nextBlock(player) {
+function nextText(player) {
   const event = player.next;
-  if (!event) return `<p class="next"><span>${player.failed ? 'Schedule didn’t load' : 'No upcoming game scheduled'}</span></p>`;
+  if (!event) return player.failed ? 'Schedule didn’t load' : 'No next game set';
   const comp = event.competitions[0];
   const us = comp.competitors.find((c) => c.team.id === player.teamId);
   const them = comp.competitors.find((c) => c.team.id !== player.teamId);
-  const time = event.timeValid === false || comp.timeValid === false ? 'time TBD' : timeFmt.format(new Date(event.date));
-  return `<p class="next"><span>Next:</span> ${comp.neutralSite || us?.homeAway === 'home' ? 'vs' : 'at'} ${
-    esc(them?.team.displayName ?? 'TBD')} <span>· ${esc(when(event.date))}, ${esc(time)}</span></p>`;
+  const tbd = event.timeValid === false || comp.timeValid === false;
+  const text = `${when(event.date)} ${tbd ? 'time TBD' : timeFmt.format(new Date(event.date))} ${
+    us?.homeAway === 'home' ? 'vs' : '@'} ${them?.team.abbreviation ?? 'TBD'}`;
+  return playsLaterToday(player) ? `<b class="soon">${esc(text)}</b>` : `Next: ${esc(text)}`;
+}
+
+function tile(player) {
+  const { latest, lastPlayed } = player;
+  const line = latest?.lines.get(player.id);
+  // ESPN fills in "coach's decision" for everyone until they check in.
+  const reason = String(line?.reason ?? '').toLowerCase().replace('g league', 'G League');
+  const waiting = isLive(player) && !line?.stats && (!reason || reason.startsWith('coach'));
+  // Old numbers next to a live score would look live, so leave them out.
+  const game = line?.stats || waiting ? latest : lastPlayed;
+  const shown = game?.lines.get(player.id);
+
+  let absent = '';
+  if (waiting) absent = 'Hasn’t played yet';
+  else if (latest && !line?.stats) {
+    const day = when(latest.date).replace('Today', 'today').replace('Yesterday', 'yesterday');
+    absent = `Didn’t play ${esc(day)}${reason ? ` (${esc(reason)})` : ''}${game ? ' · last played:' : ''}`;
+  }
+
+  let result = player.failed ? 'Stats didn’t load' : 'No NBA minutes yet';
+  if (game) result = resultText(game, shown?.teamId ?? player.teamId);
+
+  return `
+    <li class="player">
+      <div class="row"><h3>${esc(player.name)} <span class="team">${esc(player.team)}</span></h3><p class="avg">${averagesText(player)}</p></div>
+      ${absent ? `<p class="small">${absent}</p>` : ''}
+      ${shown?.stats ? `<dl class="stats">${STATS.map(([key, label]) => (
+        `<div><dt>${label}</dt><dd>${esc(shown.stats[key] ?? '–')}</dd></div>`)).join('')}</dl>` : ''}
+      <div class="row small">
+        <p>${result}</p>
+        <p>${nextText(player)}</p>
+      </div>
+    </li>`;
 }
 
 function draw(players) {
   // Live games first, then by points per game this season.
-  const live = (p) => (p.latest?.state === 'in' ? 1 : 0);
-  players.sort((a, b) => live(b) - live(a) || b.ppg - a.ppg || a.name.localeCompare(b.name));
-  document.getElementById('players').innerHTML = players.map((p) => `
-    <li class="player">
-      <div class="top"><h2>${esc(p.name)}</h2><p class="team">${esc(p.team)}</p></div>
-      ${gameBlock(p)}
-      ${nextBlock(p)}
-    </li>`).join('');
+  const ppg = (p) => Number.parseFloat(p.avg?.pts ?? -1);
+  players.sort((a, b) => isLive(b) - isLive(a) || ppg(b) - ppg(a) || a.name.localeCompare(b.name));
+  const today = players.filter(isToday);
+  const past = players.filter((p) => !isToday(p));
+  const list = (group) => `<ul>${group.map(tile).join('')}</ul>`;
+  document.getElementById('players').innerHTML = `
+    <section class="today"><h2>Today</h2>${today.length ? list(today) : '<p class="none">No games today</p>'}</section>
+    ${past.length ? `<section class="past"><h2>Past games</h2>${list(past)}</section>` : ''}`;
 }
 
 /* ---------- Refreshing ---------- */
@@ -238,11 +263,11 @@ async function refresh() {
       async (id) => [id, await loadTeam(id).catch(() => null)])));
     const players = await Promise.all(roster.map(async (p) => {
       const team = teams.get(p.teamId);
-      const player = { ...p, ...team, failed: !team, ppg: -1 };
+      const player = { ...p, ...team, failed: !team, avg: null };
       const needsLastPlayed = !player.latest?.lines.get(p.id)?.stats;
       try {
         const log = await loadLog(p.id);
-        player.ppg = pointsPerGame(log, player.season);
+        player.avg = seasonAverages(log, player.season);
         if (needsLastPlayed) player.lastPlayed = await loadLastPlayed(p.id, log);
       } catch {
         if (needsLastPlayed) player.failed = true;
@@ -250,9 +275,8 @@ async function refresh() {
       return player;
     }));
     draw(players);
-    live = players.some((p) => p.latest?.state === 'in');
-    statusEl.textContent = `Updated ${timeFmt.format(new Date())}. ${
-      live ? 'Refreshes every 30 seconds during games.' : 'Stats from ESPN.'}`;
+    live = players.some(isLive);
+    statusEl.textContent = `Updated ${timeFmt.format(new Date())} · ESPN`;
   } catch (err) {
     console.error(err);
     statusEl.innerHTML = 'Couldn’t load the stats from ESPN. <button type="button">Try again</button>';
