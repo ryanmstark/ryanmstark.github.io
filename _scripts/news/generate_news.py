@@ -32,6 +32,8 @@ from zoneinfo import ZoneInfo
 
 import feedparser
 
+import filings
+
 ROOT = Path(__file__).resolve().parents[2]
 BASE = Path(__file__).parent
 OUT = ROOT / "news"
@@ -691,6 +693,10 @@ def main() -> None:
             log(f"{local:%H:%M} PT is before 6 AM — skipping (DST duplicate cron).")
             return
         slot = "am" if local.hour < 11 else "midday"
+    try:                             # separate from the digest, so neither can stop the other
+        filings.update(log)
+    except Exception as exc:
+        log(f"  ✗ FCC filings: {exc}")
     run_id = f"{today}-{slot}"
     if (RUNS / f"{run_id}.json").exists() and not forced:
         log(f"{run_id} already generated — skipping (DST duplicate cron).")

@@ -61,6 +61,19 @@ main { max-width: 1000px; margin: 0 auto; padding: 16px 16px 48px; }
 .meta a { color: #1f5fad; text-decoration: none; }
 .meta a:hover { text-decoration: underline; }
 .empty, .loading { text-align: center; color: #999; padding: 60px 0; font-size: 0.9rem; }
+.seg { display: flex; gap: 6px; margin: 0 0 14px; }
+details.day { margin-bottom: 18px; }
+details.day > summary { font-size: 0.9rem; font-weight: 700; color: #14213d; padding: 6px 2px 10px; cursor: pointer; }
+.filing { display: block; }
+.facts { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 4px 12px; margin-top: 8px; font-size: 0.86rem; line-height: 1.45; overflow-wrap: anywhere; }
+.facts dt { color: #666; }
+.facts dd { color: #26303f; }
+.derived { margin-top: 10px; padding: 8px 12px; background: #f4f5f7; border-radius: 8px; font-size: 0.84rem; line-height: 1.45; color: #3a4252; overflow-wrap: anywhere; }
+.derived ul { padding-left: 18px; }
+.more { margin: 0 0 10px; font-size: 0.84rem; color: #555; }
+.more > summary { cursor: pointer; padding: 6px 2px; }
+.more li { margin: 4px 0 4px 20px; }
+@media (max-width: 520px) { .facts { grid-template-columns: minmax(0, 1fr); gap: 0; } .facts dd { margin-bottom: 6px; } }
 details.log { margin-top: 28px; font-size: 0.75rem; color: #777; }
 details.log pre { white-space: pre-wrap; background: #fff; border: 1px solid #e4e5ef; padding: 10px; border-radius: 8px; margin-top: 6px; max-height: 320px; overflow: auto; }
   </style>
@@ -81,7 +94,7 @@ const CATS = [
   ["forums",  "Forums & HN", "Hacker News (keyword-filtered, weighted by points), Lobsters, SatNOGS/Libre Space, NASASpaceflight and EEVblog forums."],
   ["youtube", "YouTube", "New videos from technical channels, ranked by views and likes per hour since upload."],
 ];
-let INDEX = null, RUN = null, WEEK = null, BRIEF = null, runIdx = 0, tab = "news";
+let INDEX = null, FILINGS = null, filingView = "application", RUN = null, WEEK = null, BRIEF = null, runIdx = 0, tab = "news";
 
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? esc(u) : "#";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -131,13 +144,56 @@ function renderTabs() {
   document.getElementById("tabs").innerHTML =
     CATS.map(([id, name]) => `<button class="tab ${tab === id ? "active" : ""}" onclick="setTab('${id}')">${name}<span class="n">${(counts[id] || []).length}</span></button>`).join("") +
     `<button class="tab week ${tab === "week" ? "active" : ""}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>` +
-    `<button class="tab ${tab === "ai" ? "active" : ""}" onclick="setTab('ai')">AI Brief<span class="n">${BRIEF ? BRIEF.editions[0].items.length : ""}</span></button>`;
+    `<button class="tab ${tab === "ai" ? "active" : ""}" onclick="setTab('ai')">AI Brief<span class="n">${BRIEF ? BRIEF.editions[0].items.length : ""}</span></button>` +
+    `<button class="tab ${tab === "filings" ? "active" : ""}" onclick="setTab('filings')">FCC Filings<span class="n">${FILINGS ? FILINGS.filings.filter(f => f.status === "application" && !f.admin).length : ""}</span></button>`;
+}
+
+const shortDate = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"});
+
+function filingCard(f) {
+  return `<div class="card filing">
+    <div class="title"><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.company)}</a></div>
+    <div class="meta">
+      <span class="src">${esc(f.type)}</span>
+      ${f.decision ? `<span class="eng">${esc(f.decision)}${f.decided ? `, ${shortDate(f.decided)}` : ""}</span>` : ""}
+      ${f.filed ? `<span>Filed ${shortDate(f.filed)}</span>` : ""}
+    </div>
+    <dl class="facts">${f.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+    ${f.inferred.length ? `<div class="derived"><b>Inferred</b><ul>${f.inferred.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+    <div class="meta"><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">Read the FCC notice &rarr;</a><span>${esc(f.id)}${f.call_sign ? ` · ${esc(f.call_sign)}` : ""}</span></div>
+  </div>`;
+}
+
+// One company can have dozens of near-identical filings in a notice, so show two and fold the rest.
+function filingDay(list) {
+  const main = list.filter(f => !f.admin), routine = list.filter(f => f.admin);
+  const byCompany = {};
+  main.forEach(f => (byCompany[f.company.toLowerCase().replace(/[.,]/g, "")] ||= []).push(f));
+  const groups = Object.values(byCompany).map(g => {
+    const n = g.length > 3 ? 2 : g.length;
+    return g.slice(0, n).map(filingCard).join("") +
+      (n < g.length ? `<details class="more"><summary>${g.length - n} more from ${esc(g[0].company)}</summary>${g.slice(n).map(filingCard).join("")}</details>` : "");
+  });
+  return groups.join("") + (routine.length ? `<details class="more"><summary>${routine.length} routine: renewals, ownership changes and standard grants</summary><ul>${routine.map(f =>
+    `<li><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.company)}</a>: ${esc(f.type.toLowerCase())}${f.decision ? ` (${esc(f.decision.toLowerCase())})` : ""}</li>`).join("")}</ul></details>` : "");
+}
+
+function renderFilings(m) {
+  if (!FILINGS) { m.innerHTML = `<div class="empty">No filings yet.</div>`; return; }
+  const list = FILINGS.filings.filter(f => f.status === filingView), days = {};
+  list.forEach(f => (days[f.date] ||= []).push(f));
+  const seg = [["application", "New applications"], ["decision", "Decisions"]];
+  m.innerHTML = `<div class="blurb">Satellite and earth station filings from the FCC's public notices for the last 60 days. "Inferred" lines are calculated from the listed values or added background, not stated by the FCC. Checked ${ago(FILINGS.updated)}.</div>
+    <div class="seg">${seg.map(([id, name]) => `<button class="tab ${filingView === id ? "active" : ""}" aria-pressed="${filingView === id}" onclick="filingView='${id}';renderMain()">${name}</button>`).join("")}</div>` +
+    (Object.entries(days).map(([d, fs], i) => `<details class="day" ${i < 2 ? "open" : ""}><summary>${shortDate(d)} · ${fs.length} filing${fs.length === 1 ? "" : "s"}</summary>${filingDay(fs)}</details>`).join("") ||
+      `<div class="empty">Nothing in the last 60 days.</div>`);
 }
 
 const briefCards = ed => ed.items.map((it, i) => card(it, i, false)).join("") || `<div class="empty">Nothing worth your time this week.</div>`;
 
 function renderMain() {
   const m = document.getElementById("main");
+  if (tab === "filings") { renderFilings(m); return; }
   if (tab === "ai") {
     if (!BRIEF) { m.innerHTML = `<div class="empty">No AI brief yet.</div>`; return; }
     const [now, ...older] = BRIEF.editions;
@@ -173,7 +229,7 @@ async function pick(i) {
 
 (async () => {
   const h = location.hash.slice(1);
-  if (h === "week" || h === "ai" || CATS.some(c => c[0] === h)) tab = h;
+  if (h === "week" || h === "ai" || h === "filings" || CATS.some(c => c[0] === h)) tab = h;
   try {
     INDEX = await (await fetch("index.json", {cache: "no-cache"})).json();
   } catch {
@@ -182,6 +238,7 @@ async function pick(i) {
   }
   try { WEEK = await (await fetch("top-week.json", {cache: "no-cache"})).json(); } catch {}
   try { BRIEF = await (await fetch("ai-brief.json", {cache: "no-cache"})).json(); } catch {}
+  try { FILINGS = await (await fetch("filings.json", {cache: "no-cache"})).json(); } catch {}
   if (!INDEX.runs.length) { renderTabs(); renderMain(); return; }
   pick(0);
 })();

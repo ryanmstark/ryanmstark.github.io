@@ -1,0 +1,6127 @@
+{
+ "updated": "2026-12-25T00:45:00+00:00",
+ "filings": [
+  {
+   "id": "SES-LIC-20260501-01232",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260358",
+   "report": "SES-02924",
+   "date": "2026-12-23",
+   "filed": "2026-05-11",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428608A1.pdf#page=5",
+   "facts": [
+    [
+     "Site",
+     "The \"Jayhawk\" Gateway · Lawrence, KS"
+    ],
+    [
+     "Transmits",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz, up to 72 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.3–20.2 GHz, 37.5–42 GHz, 71–76 GHz"
+    ],
+    [
+     "Antenna",
+     "1.999 m"
+    ],
+    [
+     "Widest channel",
+     "1.44 GHz, up to 256QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen2 (S2992/3069) (NGSO), SpaceX Gen1 (S2983/3018) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band",
+    "At 92–94 GHz: about 64 dBi of gain, a 0.11° beam and 7.0 W into the antenna for 72 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 12 Gb/s per 1.44 GHz channel at 256QAM, before coding and overhead"
+   ],
+   "score": 5.5
+  },
+  {
+   "id": "SES-LIC-20260428-01201",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260346",
+   "report": "SES-02924",
+   "date": "2026-12-23",
+   "filed": "2026-05-11",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428608A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "The \"Two Whoops and a Holler\" Gateway · Fort Worth, TX"
+    ],
+    [
+     "Transmits",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz, up to 72 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.3–20.2 GHz, 37.5–42 GHz, 71–76 GHz"
+    ],
+    [
+     "Antenna",
+     "1.999 m"
+    ],
+    [
+     "Widest channel",
+     "1.44 GHz, up to 256QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen1 (S2983/3018) (NGSO), SpaceX Gen2 (S2992/3069) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band",
+    "At 92–94 GHz: about 64 dBi of gain, a 0.11° beam and 7.0 W into the antenna for 72 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 12 Gb/s per 1.44 GHz channel at 256QAM, before coding and overhead"
+   ],
+   "score": 5.5
+  },
+  {
+   "id": "SES-LIC-20261125-03117",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "Telesat LEO U.S. Inc.",
+   "call_sign": "E260697",
+   "report": "SES-02924",
+   "date": "2026-12-23",
+   "filed": "2026-12-09",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428608A1.pdf#page=8",
+   "facts": [
+    [
+     "Site",
+     "Blanket Farcast P2 User Terminals"
+    ],
+    [
+     "Transmits",
+     "28.35–29.1 GHz, 29.5–30 GHz, up to 44 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "18.3–18.6 GHz, 18.8–19.3 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "0.275 m"
+    ],
+    [
+     "Widest channel",
+     "500 MHz, up to 64APSK"
+    ],
+    [
+     "Talks to",
+     "TELESAT (S2976) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "User terminals, licensed as a group rather than by site",
+    "Bands: Ka-band",
+    "At 28.35–29.1 GHz: about 36 dBi of gain, a 2.7° beam and 6.1 W into the antenna for 44 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 3 Gb/s per 500 MHz channel at 64APSK, before coding and overhead"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-STA-20261118-03064",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250219",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-18",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=11",
+   "facts": [
+    [
+     "Details",
+     "On December 18, 2026, AST & Science LLC, was granted a 60-day special temporary authority (STA) beginning December 21, 2026 through February 18, 2026, to operate its V-band satellite earth station in Homestead, FL, to provide telemetry, tracking, and command (TT&C) and feeder link communications to the FM1 (WL2XRE) satellite and the Block 1 Bluebird (BB1), Satellites 1-5 (S3065); and to provide TT&C services to the Block 2 Bluebird (BB2), Satellites 6-25 (S3065), in the listed bands."
+    ],
+    [
+     "Uplink",
+     "47.2–50.2 GHz, 50.4–51.4 GHz"
+    ],
+    [
+     "Downlink",
+     "37.5–42 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261216-03297",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Satellite Services Corporation",
+   "call_sign": "E980005",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-12-17",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-21",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On December 21, 2026, DISH Satellite Services Corporation was granted an emergency 30-day special temporary authority (STA) beginning December 16, 2026 through January 14, 2027, to operate its satellite earth station in Cheyenne, WY, to help restore communications with the EchoStar 14 (S2790) satellite, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "17.3–17.8 GHz"
+    ],
+    [
+     "Downlink",
+     "12.7 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band, Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261216-03296",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Satellite Services Corporation",
+   "call_sign": "E070014",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-12-17",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-21",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On December 21, 2026, DISH Satellite Services Corporation was granted an emergency 30-day special temporary authority (STA) beginning December 16, 2026 through January 14, 2027, to operate its satellite earth station in Gilbert, AZ, to help restore communications with the EchoStar 14 (S2790) satellite, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "17.3–17.8 GHz"
+    ],
+    [
+     "Downlink",
+     "12.7 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band, Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261215-03286",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02924",
+   "date": "2026-12-23",
+   "filed": "2026-12-15",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428608A1.pdf#page=10",
+   "facts": [
+    [
+     "Request",
+     "Universal Space Network, Inc. requests a 180-day special temporary authority (STA) to operate its satellite earth stations in North Pole, AK to provide telemetry, tracking, and control (TT&C) and Data Downlink operations to the Pixel Firefly satellite constellation at the 2100 MHz with an emission bandwidth of 600 kHz (Earth-to-space) and 2238 MHz with an emission bandwidth of 600 kHz and 8200 MHz with an emission bandwidth of listed bands."
+    ],
+    [
+     "Downlink",
+     "200 MHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02874",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260464",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=11",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02873",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260443",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=11",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02872",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260441",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=11",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02871",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260503",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=11",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02870",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260517",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=10",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02869",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260513",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=10",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02868",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260515",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=10",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02867",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260509",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=10",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02866",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260511",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=10",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02865",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260507",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=10",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261016-02864",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260505",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261014-02842",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260432",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261014-02841",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260424",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261014-02840",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260422",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261014-02839",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260420",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261014-02838",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260352",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261014-02837",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260350",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260914-02553",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E230151",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=8",
+   "facts": [
+    [
+     "Details",
+     "On December 16, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning December 21, 2026 through February 18, 2026, to operate its fixed satellite earth station in Deadhorse, AK, to conduct telemetry, tracking, and command (TT&C) functions for the Impulse-3 (S3228) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2055 MHz, 2093 MHz"
+    ],
+    [
+     "Downlink",
+     "8.493 GHz, 8.497 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260902-02489",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250215",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-09-02",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-17",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260902-02487",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250219",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-09-02",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-18",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260822-02364",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E230151",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-08-22",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=8",
+   "facts": [
+    [
+     "Details",
+     "On December 16, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning December 18, 2026 through February 15, 2026, to operate its satellite earth stations in Deadhorse, AK, to provide telemetry, tracking, and command (TT&C) support to the non-geostationary satellite orbit (NGSO) Vigoride-7 (S00696) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2075 MHz"
+    ],
+    [
+     "Downlink",
+     "8.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band",
+    "Vigoride is Momentus's orbital transfer vehicle"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261118-03066",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250215",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-17",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On December 17, 2026, AST & Science LLC was granted an additional 60-day special temporary authority (STA) beginning on December 21, 2026, through February 18, 2027, to operate its V-band satellite earth station in Santa Paula, CA to provide telemetry, tracking, and command (TT&C) and feeder link communications to the FM1 (WL2XRE), Block-1 Bluebird (BB1), Satellites 1-5, Block-2 Bluebird (BB2), and Satellites 6-25 (S3065) in the listed bands."
+    ],
+    [
+     "Uplink",
+     "47.2–50.2 GHz, 50.4–51.4 GHz"
+    ],
+    [
+     "Downlink",
+     "37.5–42 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Q/V-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1.75
+  },
+  {
+   "id": "SES-STA-20261218-03306",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02924",
+   "date": "2026-12-23",
+   "filed": "2026-12-18",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428608A1.pdf#page=10",
+   "facts": [
+    [
+     "Request",
+     "Universal Space Network, Inc. requests an additional 180-day special temporary authority (STA) to operate its satellite earth station in Naalehu, HI to provide telemetry, tracking, and control (TT&C) and ranging support to the Blue Moon MK1 Pathfinder (S3206) spacecraft at the 2097.099940 MHz with an emission bandwidth of listed bands with an emission bandwidth of 3 MHz and 8482.11 MHz with an emission bandwidth of listed bands."
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20260721-02058",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-07-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-17",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=7",
+   "facts": [
+    [
+     "Details",
+     "On December 17, 2026, Universal Space Network, Inc., was granted an additional 180-day special temporary authority (STA) beginning on December 28, 2026, through June 25, 2027, to operate its USHI01 and USHI02 satellite earth stations in Naalehu, HI to provide telemetry, tracking, and command (TT&C) services for the non-geostationary (NGSO) Astrolab FLIP (S00733) satellite at the 2069.1354 MHz with an emission bandwidth of listed bands with an emission bandwidth of 3.7 MHz and 8455.0 MHz with an emission bandwidth of listed bands."
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-RWL-20260305-00661",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2219",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-22",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=7",
+   "facts": [
+    [
+     "Site",
+     "Ruby, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00658",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2216",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-22",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=6",
+   "facts": [
+    [
+     "Site",
+     "Hughes, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 65 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00657",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2215",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-22",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=5",
+   "facts": [
+    [
+     "Site",
+     "Huslia, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 57 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00656",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2214",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-22",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=4",
+   "facts": [
+    [
+     "Site",
+     "Eagle City, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 57 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00655",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2213",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-22",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=3",
+   "facts": [
+    [
+     "Site",
+     "Venetie, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 57 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20261209-03174",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "Hoffman Media Group LLC",
+   "call_sign": "E130237",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-12-14",
+   "decision": "Consummated",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=2",
+   "facts": [
+    [
+     "Change",
+     "Audacy License, LLC to Hoffman Media Group LLC"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20261123-03100",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "R&J Broadcasting, Inc.",
+   "call_sign": "E191017",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-12-02",
+   "decision": "Consummated",
+   "decided": "2026-12-18",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=2",
+   "facts": [
+    [
+     "Change",
+     "Border Broadcasting to R&J Broadcasting, Inc."
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20261120-03079",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "Davis Media, LLC",
+   "call_sign": "E202183",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-11-20",
+   "decision": "Consummated",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=2",
+   "facts": [
+    [
+     "Change",
+     "Connoisseur Media Licenses, LLC to Davis Media, LLC"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20261027-02912",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "WJAR Licensee, LLC",
+   "call_sign": "E180332",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-11-03",
+   "decision": "Consummated",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=1",
+   "facts": [
+    [
+     "Change",
+     "WLNE Providence License LLC to WJAR Licensee, LLC"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20260812-02221",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "ACS Long Distance, LLC",
+   "call_sign": "E2216",
+   "report": "SES-02925",
+   "date": "2026-12-23",
+   "filed": "2026-09-03",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-16",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428610A1.pdf#page=1",
+   "facts": [
+    [
+     "Change",
+     "Alascom, Inc. to ACS Long Distance, LLC"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-MOD-20250721-00480",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E240119",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2025-07-22",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=8",
+   "facts": [
+    [
+     "Site",
+     "The Bonanza Express · Bluffdale, UT"
+    ],
+    [
+     "Transmits",
+     "27.5–29.1 GHz, 29.5–30 GHz, 81–86 GHz, up to 71 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.8–18.6 GHz, 18.8–19.3 GHz, 71–76 GHz"
+    ],
+    [
+     "Antenna",
+     "1.85 m"
+    ],
+    [
+     "Widest channel",
+     "1.2 GHz, up to 64QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen2 (S2992/3069) (NGSO), SpaceX Gen1 (S2983/3018) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band, E-band",
+    "At 81–86 GHz: about 62 dBi of gain, a 0.14° beam and 8.0 W into the antenna for 71 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 7.2 Gb/s per 1.2 GHz channel at 64QAM, before coding and overhead"
+   ],
+   "score": 4.5
+  },
+  {
+   "id": "SES-LIC-20260820-02357",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "DCI II, Inc.",
+   "call_sign": "E260633",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-09-10",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=7",
+   "facts": [
+    [
+     "Site",
+     "SNG Truck"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 14–14.5 GHz, up to 75 dBW EIRP"
+    ],
+    [
+     "Antenna",
+     "2.4 m"
+    ],
+    [
+     "Widest channel",
+     "36 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band, Ku-band",
+    "At 14–14.5 GHz: about 49 dBi of gain, a 0.61° beam and 410 W into the antenna for 75 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-LIC-20260227-00748",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "Viasat, Inc.",
+   "call_sign": "E260087",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-03-01",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=6",
+   "facts": [
+    [
+     "Site",
+     "Salem, OR"
+    ],
+    [
+     "Transmits",
+     "27.5–28.35 GHz, up to 68 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.7–18.3 GHz"
+    ],
+    [
+     "Antenna",
+     "2.4 m"
+    ],
+    [
+     "Widest channel",
+     "464 MHz"
+    ],
+    [
+     "Talks to",
+     "VIASAT-3 (S2917) (88.9° W.L.)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band",
+    "At 27.5–28.35 GHz: about 55 dBi of gain, a 0.31° beam and 21 W into the antenna for 68 dBW (assumes a 60% efficient dish)",
+    "Elevation from the site: VIASAT-3 (S2917) 28°"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-LIC-20260227-00747",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "Viasat, Inc.",
+   "call_sign": "E260089",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-03-01",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=5",
+   "facts": [
+    [
+     "Site",
+     "Las Vegas, NV"
+    ],
+    [
+     "Transmits",
+     "27.5–28.35 GHz, up to 68 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.7–18.3 GHz"
+    ],
+    [
+     "Antenna",
+     "2.4 m"
+    ],
+    [
+     "Widest channel",
+     "464 MHz"
+    ],
+    [
+     "Talks to",
+     "VIASAT-3 (S2917) (88.9° W.L.)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band",
+    "At 27.5–28.35 GHz: about 55 dBi of gain, a 0.31° beam and 21 W into the antenna for 68 dBW (assumes a 60% efficient dish)",
+    "Elevation from the site: VIASAT-3 (S2917) 40°"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-LIC-20260227-00746",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "Viasat, Inc.",
+   "call_sign": "E260091",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-03-01",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=4",
+   "facts": [
+    [
+     "Site",
+     "North Little Rock, AR"
+    ],
+    [
+     "Transmits",
+     "27.5–28.35 GHz, up to 68 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.7–18.3 GHz"
+    ],
+    [
+     "Antenna",
+     "2.4 m"
+    ],
+    [
+     "Widest channel",
+     "464 MHz"
+    ],
+    [
+     "Talks to",
+     "VIASAT-3 (S2917) (88.9° W.L.)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band",
+    "At 27.5–28.35 GHz: about 55 dBi of gain, a 0.31° beam and 21 W into the antenna for 68 dBW (assumes a 60% efficient dish)",
+    "Elevation from the site: VIASAT-3 (S2917) 49°"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-LIC-20230626-01280",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E230119",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2023-05-31",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=3",
+   "facts": [
+    [
+     "Site",
+     "Redmond, WA"
+    ],
+    [
+     "Transmits",
+     "27.5–29.1 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.8–18.6 GHz, 18.8–19.3 GHz"
+    ],
+    [
+     "Antenna",
+     "1.85 m"
+    ],
+    [
+     "Widest channel",
+     "480 MHz, up to 64QAM"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO), SpaceX Gen2 (S2992/3069) (NGSO), SpaceX Gen1 (S2983/3018) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band",
+    "At 27.5–29.1 GHz: about 53 dBi of gain, a 0.4° beam and 11 W into the antenna for 63 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 2.9 Gb/s per 480 MHz channel at 64QAM, before coding and overhead"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-STA-20261102-02979",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260243",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-11-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-10",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=9",
+   "facts": [
+    [
+     "Details",
+     "On December 10, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning December 11, 2026 through February 8, 2027, to operate its gateway earth station with 40 technically identical 1.85 meter antennas in San Bautista, CA, to communicate with the non- geostationary satellite orbit (NGSO) Starlink satellite system (S3069 and S2983/S3018), in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–29.1 GHz, 29.5–30 GHz, 81–86 GHz"
+    ],
+    [
+     "Downlink",
+     "17.8–18.6 GHz, 18.8–19.3 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, E-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-STA-20261118-03063",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250217",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-14",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=10",
+   "facts": [
+    [
+     "Details",
+     "On December 14, 2026, AST & Science LLC, requests a 60-day special temporary authority (STA) beginning December 14, 2026 through February 11, 2027, to operate its V-band satellite earth station in Eagle Mountain, UT, to provide telemetry, tracking, and command (TT&C) and feeder link communications to the FM1 (WL2XRE) satellite and the Block 1 Bluebird (BB1), Satellites 1-5 (S3065); and to provide TT&C services to the Block 2 Bluebird (BB2), satellites 6-25 (S3065), in the listed bands."
+    ],
+    [
+     "Uplink",
+     "47.2–50.2 GHz, 50.4–51.4 GHz"
+    ],
+    [
+     "Downlink",
+     "37.5–42 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-AMD-20260126-00621",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Kongsberg Satellite Services AS",
+   "call_sign": "E240138",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-02-09",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Fairbanks (FB5) · Fairbanks, AK"
+    ],
+    [
+     "Transmits",
+     "2065.29–2065.411 MHz, 2069.05–2069.651 MHz, 2071.05–2071.651 MHz, up to 45 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "8.039–8.327 GHz"
+    ],
+    [
+     "Antenna",
+     "5 m"
+    ],
+    [
+     "Widest channel",
+     "288 MHz"
+    ],
+    [
+     "Talks to",
+     "YAC-1 Constellation (S3181) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band",
+    "At 2065.29–2065.411 MHz: about 38 dBi of gain, a 2° beam and 4.5 W into the antenna for 45 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-STA-20261013-02772",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Haras Development",
+   "call_sign": "E181423",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-13",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-10",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=9",
+   "facts": [
+    [
+     "Details",
+     "On December 10, 2026, Haras Development, was granted a 60-day special temporary authority (STA) beginning December 10, 2026 through February 7, 2027, to operate its satellite earth station in Dublin, OH, to communicate with the ICEYE Tranche 3.1 (X74) satellite (S00757), at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2086.9 MHz"
+    ],
+    [
+     "Downlink",
+     "8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02754",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E230115",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=9",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02747",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E230127",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02745",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220074",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02742",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220071",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02741",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220088",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=8",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02740",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220078",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=7",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02739",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220073",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=7",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02738",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220020",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=7",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02737",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E202113",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=7",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02736",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E230108",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=6",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261010-02735",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220072",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=6",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260909-02524",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Globalstar Licensee LLC",
+   "call_sign": "E260045",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-09-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-10",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=6",
+   "facts": [
+    [
+     "Details",
+     "On December 10, 2026, Globalstar License LLC, was granted a 60-day special temporary authority (STA) beginning December 14, 2026 through February 11, 2027, to operate its new third-generation feeder link satellite earth station antenna in Clifton, TX, to communicate with the Globalstar Big LEO MSS HIBLEO-4 system (S2115), and the non-geostationary satellite orbit (NGSO) HIBLEO-X GLOBALSTAR 2.0 system, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "5.091–5.092 GHz, 5.096–5.25 GHz"
+    ],
+    [
+     "Downlink",
+     "6.8759–6.8791 GHz, 6.9–7.055 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260903-02507",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260243",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-10",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=5",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260902-02486",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250217",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-09-02",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-14",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=5",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261020-02887",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250207",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-10-20",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=9",
+   "facts": [
+    [
+     "Request",
+     "AST & Science, LLC requests special temporary authority (STA) for an additional 180 days, to operate its fixed gateway earth station in Midland, TX to communicate with the Block-1 Bluebird satellites (S3065) in the listed bands."
+    ],
+    [
+     "Uplink",
+     "48.2–50.2 GHz"
+    ],
+    [
+     "Downlink",
+     "40–42 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1.75
+  },
+  {
+   "id": "SES-STA-20261020-02885",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "AST & Science, LLC",
+   "call_sign": "E250205",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-10-20",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=9",
+   "facts": [
+    [
+     "Request",
+     "AST & Science, LLC requests special temporary authority (STA) for an additional 180 days, to operate its fixed gateway earth station in Brewster, WA to communicate with the Block-1 Bluebird satellites (S3065) in the listed bands."
+    ],
+    [
+     "Uplink",
+     "48.2–50.2 GHz"
+    ],
+    [
+     "Downlink",
+     "40–42 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1.75
+  },
+  {
+   "id": "SES-STA-20261118-03073",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Intelsat License LLC",
+   "call_sign": "",
+   "report": "SES-02922",
+   "date": "2026-12-16",
+   "filed": "2026-11-18",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428402A1.pdf#page=9",
+   "facts": [
+    [
+     "Request",
+     "Intelsat License LLC, requests a special temporary authority (STA) for an additional 180 days to operate 500 each Paradigm Hornet Ku-band 0.6 meter, 0.8 meter, and 1.0 meter antennas while stationary within the United States and its territories to provide customer service, to communicate with the Permitted List satellites in the listed bands."
+    ],
+    [
+     "Uplink",
+     "14–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "11.7–12.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20261013-02784",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Heighliner Corp",
+   "call_sign": "",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-13",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=9",
+   "facts": [
+    [
+     "Details",
+     "On December 11, 2026, Heighliner Corp. was granted an additional 30-day special temporary authority (STA) beginning on December 11, 2026, through January 09, 2027, to operate 10 Kymeta U8 Gohawk antennas at each of three different locations, Francisco, CA; Clarksville, MD; and Summit Point, WV to perform customer demonstrations with the UtilitySat satellite, licensed by the United Kingdom in the listed bands."
+    ],
+    [
+     "Uplink",
+     "14–14.2 GHz"
+    ],
+    [
+     "Downlink",
+     "10.95–11.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20261005-02701",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E230151",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-10-05",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=6",
+   "facts": [
+    [
+     "Details",
+     "On December 11, 2026, RBC Signals, LLC was granted an additional 60-day special temporary authority (STA) beginning on December 11, 2026, through February 08, 2027, to operate its fixed satellite earth station in Deadhorse, AK to conduct telemetry, tracking, and command (TT&C) functions for the Impulse-2 (S3194) satellite at the 2044 MHz with an emission bandwidth of 135 kHz and 675 kHz (Earth-to-space) and 8495 MHz with an emission bandwidth of listed bands."
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-RWL-20250806-00933",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "GCI Communication Corp.",
+   "call_sign": "E900478",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-11-10",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=4",
+   "facts": [
+    [
+     "Site",
+     "Prudhoe Bay, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 80 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "9.1 m"
+    ],
+    [
+     "Widest channel",
+     "36 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 1
+  },
+  {
+   "id": "SES-RWL-20250806-00930",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "GCI Communication Corp.",
+   "call_sign": "E900261",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-11-10",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Dutch Harbor, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 80 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "9 m"
+    ],
+    [
+     "Widest channel",
+     "108 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 1
+  },
+  {
+   "id": "SES-T/C-20260722-02075",
+   "kind": "T/C",
+   "type": "Transfer of control",
+   "company": "Comtech Satellite Network",
+   "call_sign": "E210035",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-09-28                           Technologies, Inc.",
+   "decision": "",
+   "decided": "",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=10",
+   "facts": [
+    [
+     "Change",
+     "Comtech Telecommunications Corp. to Gilat Defense US, LLC                                          Date of  2026-12-10"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20250806-00934",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "GCI Communication Corp.",
+   "call_sign": "E900442",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-11-10",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-11",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=5",
+   "facts": [
+    [
+     "Site",
+     "Cordova, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 74 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "7.3 m"
+    ],
+    [
+     "Widest channel",
+     "36 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20261211-03246",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "Intelsat License LLC",
+   "call_sign": "E150104",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-12-11",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-15",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=1",
+   "facts": [
+    [
+     "Change",
+     "Intelsat Inflight Licenses LLC to Intelsat License LLC"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-ASG-20260721-02069",
+   "kind": "ASG",
+   "type": "License assignment",
+   "company": "TeleCommunication Systems, Inc.",
+   "call_sign": "E090026",
+   "report": "SES-02923",
+   "date": "2026-12-16",
+   "filed": "2026-09-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-10",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428403A1.pdf#page=1",
+   "facts": [
+    [
+     "Change",
+     "TeleCommunication Systems, Inc. to Gilat Space LLC"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SAT-LOA-20261117-00452",
+   "kind": "LOA",
+   "type": "New satellite system",
+   "company": "Momentus Space LLC",
+   "call_sign": "S03246",
+   "report": "SAT-02062",
+   "date": "2026-12-11",
+   "filed": "2026-11-23",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428286A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "Momentus Space LLC (Momentus) requests authority to deploy and operate the Vigoride-8 (VR-8) NGSO) spacecraft in LEO for a period of 1.5 years, to conduct space research service (SRS) on-orbit and then deliver a NASA funded re-entry vehicle to a lower altitude so that it may initiate its re-entry protocol."
+    ],
+    [
+     "Uplink",
+     "2025–2110 MHz"
+    ],
+    [
+     "Downlink",
+     "8.025–8.4 GHz"
+    ],
+    [
+     "Satellite links",
+     "1618.725–1626.5 MHz"
+    ],
+    [
+     "Waivers",
+     "§ 2.106 (use of a band outside its US frequency allocation), § 25.156 (how the application is processed), § 25.157 (the processing round for non-geostationary systems)"
+    ]
+   ],
+   "inferred": [
+    "Bands: L-band, S-band, X-band",
+    "Vigoride is Momentus's orbital transfer vehicle"
+   ],
+   "score": 7
+  },
+  {
+   "id": "SAT-MOD-20261127-00466",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Astranis Projects USA LLC",
+   "call_sign": "S00833",
+   "report": "SAT-02062",
+   "date": "2026-12-11",
+   "filed": "2026-11-30",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428286A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "Astranis Projects USA LLC requests modification of the operating authority for the ASTRANIS 157E Ku GSO System to add the in-orbit AGILA satellite to the ASTRANIS 157E Ku GSO System. AGILA will be located at the nominal 157° E.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "13.75–14.5 GHz, 27.5–30 GHz"
+    ],
+    [
+     "Downlink",
+     "10.95–11.7 GHz, 17.7–20.2 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 2.106 (use of a band outside its US frequency allocation), § 25.103, § 25.165 (the surety bond), § 25.264, § 25.283(c) (venting stored energy at end of life)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band, Ka-band"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SES-LIC-20260911-02545",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "Heighliner Corp",
+   "call_sign": "E260696",
+   "report": "SES-02920",
+   "date": "2026-12-09",
+   "filed": "2026-11-09",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428069A1.pdf#page=16",
+   "facts": [
+    [
+     "Site",
+     "Las Cruces, NM"
+    ],
+    [
+     "Transmits",
+     "27.5–30 GHz, up to 85 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.8 m"
+    ],
+    [
+     "Widest channel",
+     "500 MHz, up to 16QAM"
+    ],
+    [
+     "Talks to",
+     "Arcturus (163 W.L.), NuView Alpha (83.1° W.L.), NuView Bravo (83.1° W.L.)"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Ka-band",
+    "At 27.5–30 GHz: about 61 dBi of gain, a 0.15° beam and 252 W into the antenna for 85 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 2 Gb/s per 500 MHz channel at 16QAM, before coding and overhead",
+    "Elevation from the site: Arcturus 20°, NuView Alpha 44°, NuView Bravo 44°"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-LIC-20230509-00958",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E230072",
+   "report": "SES-02920",
+   "date": "2026-12-09",
+   "filed": "2023-05-09",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428069A1.pdf#page=15",
+   "facts": [
+    [
+     "Site",
+     "Surrency GA Gateway · Appling, GA"
+    ],
+    [
+     "Transmits",
+     "27.5–29.1 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.8–18.6 GHz, 18.8–19.3 GHz"
+    ],
+    [
+     "Antenna",
+     "1.85 m"
+    ],
+    [
+     "Widest channel",
+     "480 MHz, up to 64QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen1 (S2983/3018) (NGSO), SpaceX Gen2 (S2992/3069) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band",
+    "At 27.5–29.1 GHz: about 53 dBi of gain, a 0.4° beam and 11 W into the antenna for 63 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 2.9 Gb/s per 480 MHz channel at 64QAM, before coding and overhead"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-STA-20261101-02972",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E250257",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-11-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=19",
+   "facts": [
+    [
+     "Details",
+     "On December 7, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning December 8, 2026 through February 5, 2027, to operate its gateway earth station with 40 technically identical 1.85 meter antennas in Lockport, NY, to communicate with the non-geostationary satellite orbit (NGSO) Starlink GEN2 satellite system (S3069 and S2983/S3018), in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–29.1 GHz, 29.5–30 GHz, 81–86 GHz"
+    ],
+    [
+     "Downlink",
+     "17.8–18.6 GHz, 18.8–19.3 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, E-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-STA-20261101-02971",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E250299",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-11-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=18",
+   "facts": [
+    [
+     "Details",
+     "On December 7, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning December 8, 2026 through February 5, 2027, to operate its gateway earth station with 40 technically identical 1.85 meter antennas in Memphis, TN, to communicate with the non-geostationary satellite orbit (NGSO) Starlink GEN2 satellite system (S3069 and S2983/S3018), in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–29.1 GHz, 29.5–30 GHz, 81–86 GHz"
+    ],
+    [
+     "Downlink",
+     "17.8–18.6 GHz, 18.8–19.3 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, E-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-MOD-20261015-02850",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Globalstar Licensee LLC",
+   "call_sign": "E030266",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-04",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=4",
+   "facts": [
+    [
+     "Site",
+     "CLFN-IOT · Clifton, TX"
+    ],
+    [
+     "Transmits",
+     "1610–1618.725 MHz, up to 23 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "2483.5–2500 MHz"
+    ],
+    [
+     "Antenna",
+     "1.5 m"
+    ],
+    [
+     "Widest channel",
+     "4 kHz"
+    ],
+    [
+     "Talks to",
+     "C-3 System (S3223) (NGSO), HIBLEO-X (S2115) (NGSO), HIBLEO-4 (S2115) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Bands: L-band, S-band",
+    "At 1610–1618.725 MHz: about 26 dBi of gain, a 8.7° beam and 0.5 W into the antenna for 23 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SES-MFS-20240726-01610",
+   "kind": "MFS",
+   "type": "Modification",
+   "company": "SES Americom, Inc.",
+   "call_sign": "E990216",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2024-07-26",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Hawley, PA"
+    ],
+    [
+     "Transmits",
+     "13.75–14.5 GHz, up to 82 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "11.45–12.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.8 m"
+    ],
+    [
+     "Widest channel",
+     "72 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Ku-band",
+    "At 14–14.5 GHz: about 55 dBi of gain, a 0.31° beam and 514 W into the antenna for 82 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-AMD-20261006-02705",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E230151",
+   "report": "SES-02920",
+   "date": "2026-12-09",
+   "filed": "2026-10-07",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428069A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Deadhorse 3.7 · Deadhorse, AK"
+    ],
+    [
+     "Transmits",
+     "2043.662–2044.338 MHz, 2045–2050.63 MHz, 2052.01–2052.19 MHz, 2052.91–2053.09 MHz, 2053.61–2053.79 MHz, 2054–2056 MHz, 2061.37–2064.055 MHz, 2064.875–2065.055 MHz and 4 more, up to 56 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "8.035–8.299 GHz, 8.301–8.305 GHz, 8.4833–8.499 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 3.7 to 3.9 m"
+    ],
+    [
+     "Widest channel",
+     "105 MHz"
+    ],
+    [
+     "Talks to",
+     "Anduril-216 (S00800) (NGSO), Vigoride-7 (S00696) (NGSO), OTTER PUP 2 (WO2XST) (NGSO), Impulse-2 (S3194) (NGSO), Impulse-3 (S3228) (NGSO) and 5 more"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band",
+    "At 2043.932–2044.068 MHz: about 36 dBi of gain, a 2.6° beam and 95 W into the antenna for 56 dBW (assumes a 60% efficient dish)",
+    "Elevation from the site: 70 ° 11 ' 28.7 \" N LAT. -25°",
+    "Vigoride is Momentus's orbital transfer vehicle"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-STA-20261013-02773",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Maris Developments",
+   "call_sign": "E181611",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-13",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=18",
+   "facts": [
+    [
+     "Details",
+     "On December 7, 2026, Maris Developments, was granted a 60-day special temporary authority (STA) beginning December 8, 2026 through February 5, 2027, to operate its satellite earth station in Boardman, OR, to communicate with the ICEYE Tranche 3.1 (X74) satellite (S00757), at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2086.9 MHz"
+    ],
+    [
+     "Downlink",
+     "8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261008-02721",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260519",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-09",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=18",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260930-02679",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220066",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-09",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=18",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260925-02658",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260499",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-09",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=17",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260925-02657",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260501",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-09",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=17",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260918-02625",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E230114",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-10-09",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=17",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260902-02493",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E250257",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=17",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260902-02492",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E250299",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-07",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=16",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260813-02230",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "ATLAS Space Operations, Inc",
+   "call_sign": "",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-08-13",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-02",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=16",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, ATLAS Space Operations, Inc, was granted a 180-day special temporary authority (STA) beginning December 4, 2026 through June 1, 2027, to operate its satellite earth station in Haleiwa, HI, to communicate with the Starfish OTTER 24A (S3221) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2048.5 MHz, 2103 MHz"
+    ],
+    [
+     "Downlink",
+     "8.49 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-T/C-20261130-03135",
+   "kind": "T/C",
+   "type": "Transfer of control",
+   "company": "Comcast Cable",
+   "call_sign": "E020326",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-12-01                         Communications Management,",
+   "decision": "Surrender of Authorization",
+   "decided": "2026-12-04",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=19",
+   "facts": [
+    [
+     "Change",
+     "Comcast Corporation to Comcast Corporation                                             Date of 2026-12-03"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00650",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Florida State University (The Public Radio",
+   "call_sign": "E110019",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-06                  Center)",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=16",
+   "facts": [
+    [
+     "Site",
+     "Tallahassee, FL"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 59 dBW EIRP"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "10.3 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00640",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2212",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=15",
+   "facts": [
+    [
+     "Site",
+     "Stevens Village, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00639",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2209",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=14",
+   "facts": [
+    [
+     "Site",
+     "New Stuyahok, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 57 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "4.5 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00638",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2207",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=13",
+   "facts": [
+    [
+     "Site",
+     "Pedro Bay, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00636",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2204",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=12",
+   "facts": [
+    [
+     "Site",
+     "Anvik, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00635",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2203",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-12",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=11",
+   "facts": [
+    [
+     "Site",
+     "Anvik, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00634",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2202",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-12",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=10",
+   "facts": [
+    [
+     "Site",
+     "Grayling, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00632",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2198",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-12",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=9",
+   "facts": [
+    [
+     "Site",
+     "Red Devil, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "13.9 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260304-00631",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2197",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2026-03-12",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=8",
+   "facts": [
+    [
+     "Site",
+     "Crooked Creek, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20250919-00154",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Globalstar Licensee LLC",
+   "call_sign": "E030266",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2025-11-17",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-04",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=7",
+   "facts": [
+    [
+     "Site",
+     "CLFN-IOT · Clifton, TX"
+    ],
+    [
+     "Antenna",
+     "1.5 m"
+    ],
+    [
+     "Talks to",
+     "HIBLEO-X (S2115) (NGSO), HIBLEO-4 (S2115) (NGSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20250429-00600",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "SES Americom, Inc.",
+   "call_sign": "E990216",
+   "report": "SES-02921",
+   "date": "2026-12-09",
+   "filed": "2025-04-29",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-08",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428070A1.pdf#page=5",
+   "facts": [
+    [
+     "Site",
+     "Hawley, PA"
+    ],
+    [
+     "Transmits",
+     "13.75–14.5 GHz, up to 82 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "11.45–12.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.8 m"
+    ],
+    [
+     "Widest channel",
+     "72 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SAT-PDR-20260314-00125",
+   "kind": "PDR",
+   "type": "US market access request",
+   "company": "Viasat, Inc.",
+   "call_sign": "S03241",
+   "report": "SAT-02060",
+   "date": "2026-12-04",
+   "filed": "2026-10-20",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427706A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "Viasat, Inc. requests authority for the ViaSat-3F3 space station to access the United States market to provide Fixed-Satellite Service. ViaSat-3F3 will operate at the 158.55° E.L. orbital location and use the."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz"
+    ],
+    [
+     "Downlink",
+     "17.7–20.2 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 25.202, § 25.264, § 2.106(e)(58), § 2.106(e)(166)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band"
+   ],
+   "score": 6
+  },
+  {
+   "id": "SAT-AMD-20261001-00380",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Capella Space Corp.",
+   "call_sign": "S3178",
+   "report": "SAT-02060",
+   "date": "2026-12-04",
+   "filed": "2026-10-15",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427706A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "Capella Space Corp. amends its modification application to request authority to deploy and operate two additional satellites in its authorization. The two additional satellites will operate in the same frequencies as the authorized Capella satellites: listed bands."
+    ],
+    [
+     "Uplink",
+     "2025–2110 MHz"
+    ],
+    [
+     "Downlink",
+     "8.025–8.4 GHz"
+    ],
+    [
+     "Satellite links",
+     "1525–1559 MHz, 1626.5–1660 MHz"
+    ],
+    [
+     "Also lists",
+     "9.3–9.9 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 2.106 (use of a band outside its US frequency allocation), § 25.114(c), § 25.156 (how the application is processed), § 25.157 (the processing round for non-geostationary systems), § 25.202(g)(1), § 25.217(b)"
+    ]
+   ],
+   "inferred": [
+    "Bands: L-band, S-band, X-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SAT-MOD-20261113-00447",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "DISH Operating L.L.C., Debtor-in-",
+   "call_sign": "S2738",
+   "report": "SAT-02060",
+   "date": "2026-12-04",
+   "filed": "2026-11-14                     Possession",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427706A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "DISH Operating L.L.C. requests modification of its operating authority to extend the license term for the EchoStar 11 space station from December 16, 2026, to December 31, 2027. EchoStar 11 is located at the 109.8° W.L. orbital location where it operates as an in-orbit spare using the following telemetry, tracking, and command frequencies: listed bands."
+    ],
+    [
+     "Uplink",
+     "17.794 GHz, 17.797 GHz"
+    ],
+    [
+     "Downlink",
+     "12.208 GHz, 12.692 GHz, 12.693 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band, Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SAT-MOD-20261014-00390",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Viasat, Inc.",
+   "call_sign": "S2747",
+   "report": "SAT-02060",
+   "date": "2026-12-04",
+   "filed": "2026-11-02",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427706A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "Viasat, Inc. requests modification of the operating authority for the ViaSat-1 space station to extend the license term from December 15, 2026, until December 13, 2029. ViaSat-1 operates at the 115.1° W.L orbital location."
+    ],
+    [
+     "Uplink",
+     "28.1–29.1 GHz, 29.5–30 GHz"
+    ],
+    [
+     "Downlink",
+     "18.3–19.3 GHz, 19.7–20.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-LIC-20260429-01219",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260362",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2026-05-11",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=15",
+   "facts": [
+    [
+     "Site",
+     "The \"Let's Boogie\" Gateway · Eloy, AZ"
+    ],
+    [
+     "Transmits",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz, up to 72 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.3–20.2 GHz, 37.5–42 GHz, 71–76 GHz"
+    ],
+    [
+     "Antenna",
+     "1.999 m"
+    ],
+    [
+     "Widest channel",
+     "1.44 GHz, up to 256QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen1 (S2983/3018) (NGSO), SpaceX Gen2 (S2992/3069) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band",
+    "At 92–94 GHz: about 64 dBi of gain, a 0.11° beam and 7.0 W into the antenna for 72 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 12 Gb/s per 1.44 GHz channel at 256QAM, before coding and overhead"
+   ],
+   "score": 5.5
+  },
+  {
+   "id": "SES-AMD-20261014-02786",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260362",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2026-10-14",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=12",
+   "facts": [
+    [
+     "Site",
+     "The \"Let's Boogie\" Gateway · Eloy, AZ"
+    ],
+    [
+     "Transmits",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz, up to 72 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.3–20.2 GHz, 37.5–42.5 GHz, 71–76 GHz"
+    ],
+    [
+     "Antenna",
+     "1.999 m"
+    ],
+    [
+     "Widest channel",
+     "1.44 GHz, up to 256QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen2 (S2992/3069) (NGSO), SpaceX Gen1 (S2983/3018) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band",
+    "At 92–94 GHz: about 64 dBi of gain, a 0.11° beam and 7.0 W into the antenna for 72 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 12 Gb/s per 1.44 GHz channel at 256QAM, before coding and overhead"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "SES-STA-20261101-02970",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260025",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-11-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=7",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning December 4, 2026 through February 1, 2027, to operate its gateway earth station with 40 technically identical 1.85 meter antennas in Austin, TX, to communicate with the non-geostationary satellite orbit (NGSO) Starlink GEN2 satellite system (S3069 and S2983/S3018), in the listed bands. SURRENDER: SES-LIC-20110425-00503 E110068 Windy City Cellular Date filed: 2011-04-25 License 2011-06-07 - 2026-06-07 Authorization surrendered on 2026-12-01. SES-LIC-20191120-01534 E191245 Windy City Cellular Date filed: 2019-11-20 License 2020-01-06 - 2035-01-06 Authorization surrendered on 2026-12-01."
+    ],
+    [
+     "Uplink",
+     "27.5–29.1 GHz, 29.5–30 GHz, 81–86 GHz"
+    ],
+    [
+     "Downlink",
+     "17.8–18.6 GHz, 18.8–19.3 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, E-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-MOD-20261009-02730",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Viasat, Inc.",
+   "call_sign": "E190201",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2026-10-23",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=18",
+   "facts": [
+    [
+     "Site",
+     ""
+    ],
+    [
+     "Transmits",
+     "17.7–19.3 GHz, 19.7–20.2 GHz, 27.5–29.1 GHz, 29.5–30 GHz, up to 49 dBW EIRP"
+    ],
+    [
+     "Antenna",
+     "0.3 m"
+    ],
+    [
+     "Widest channel",
+     "500 MHz"
+    ],
+    [
+     "Talks to",
+     "VIASAT-1 (S2747) (115.1W.L.), VIASAT-2 (S2902) (69.9 W.L.), ANIK F2 (S2472/S2646) (111.1° W.L.), ASBM (S2978) (NGSO), PERMITTED LIST (GSO) and 4 more"
+    ]
+   ],
+   "inferred": [
+    "In-flight terminals",
+    "Bands: Ka-band",
+    "At 27.5–28.35 GHz: about 37 dBi of gain, a 2.5° beam and 17 W into the antenna for 49 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SES-MOD-20241203-02561",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E220056",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2024-12-03",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Deadhorse Site #1 · Deadhorse, AK"
+    ],
+    [
+     "Transmits",
+     "401.462–401.538 MHz, up to 19 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "400.462–400.538 MHz"
+    ],
+    [
+     "Antenna",
+     "3.57 m"
+    ],
+    [
+     "Widest channel",
+     "76.8 kHz"
+    ],
+    [
+     "Talks to",
+     "GHOSt 01-06 (S3139) (NGSO), OTP-2 (WP2XAT) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Bands: UHF"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SES-AMD-20261002-02693",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Maris Developments",
+   "call_sign": "E181611",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2026-10-08",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=8",
+   "facts": [
+    [
+     "Site",
+     "Boardman · Boardman, OR"
+    ],
+    [
+     "Transmits",
+     "2035.3–2058.85 MHz, 2058.99–2059.01 MHz, 2071.775–2071.975 MHz, 2085.028–2087.5 MHz, 2098.662–2099.338 MHz, up to 58 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "8.025–8.4 GHz, 8.4903–8.4977 GHz"
+    ],
+    [
+     "Antenna",
+     "5.4 m"
+    ],
+    [
+     "Widest channel",
+     "375 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "OTTER PUP 2 (WO2XST) (NGSO), ICEYE Second Tranche (S3165) (NGSO), DROID.002 (S3198) (NGSO), Acadia-3 through Acadia-11 (S3178) (NGSO), CAPELLA 9 and 10 (S3137) (NGSO) and 9 more"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: S-band, X-band",
+    "At 2036.15–2058.85 MHz: about 39 dBi of gain, a 1.9° beam and 78 W into the antenna for 58 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 0.75 Gb/s per 375 MHz channel at QPSK, before coding and overhead",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-AMD-20261002-02691",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Haras Development",
+   "call_sign": "E181423",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2026-10-08",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=4",
+   "facts": [
+    [
+     "Site",
+     "Dublin, OH"
+    ],
+    [
+     "Transmits",
+     "2035.3–2058.85 MHz, 2058.99–2059.01 MHz, 2085.028–2087.5 MHz, 2098.662–2099.338 MHz, up to 58 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "8.025–8.4 GHz, 8.4903–8.4977 GHz"
+    ],
+    [
+     "Antenna",
+     "5.4 m"
+    ],
+    [
+     "Widest channel",
+     "375 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "Acadia-1 and Acadia-2 (S3162) (NGSO), CAPELLA 9 and 10 (S3137) (NGSO), Acadia-3 through Acadia-11 (S3178) (NGSO), DROID.002 (S3198) (NGSO), OTTER PUP 2 (WO2XST) (NGSO) and 8 more"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: S-band, X-band",
+    "At 2036.15–2058.85 MHz: about 39 dBi of gain, a 1.9° beam and 78 W into the antenna for 58 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 0.75 Gb/s per 375 MHz channel at QPSK, before coding and overhead",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-AMD-20230622-01261",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220071",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2023-05-30",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=3",
+   "facts": [
+    [
+     "Site",
+     "Port Matilda, PA"
+    ],
+    [
+     "Transmits",
+     "27.5–29.1 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.8–18.6 GHz, 18.8–19.3 GHz"
+    ],
+    [
+     "Antenna",
+     "1.85 m"
+    ],
+    [
+     "Widest channel",
+     "480 MHz, up to 64QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen1 (S2983/3018) (NGSO), SpaceX Gen2 (S2992/3069) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band",
+    "At 27.5–29.1 GHz: about 53 dBi of gain, a 0.4° beam and 11 W into the antenna for 63 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 2.9 Gb/s per 480 MHz channel at 64QAM, before coding and overhead"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-AMD-20230502-00928",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E220078",
+   "report": "SES-02918",
+   "date": "2026-12-02",
+   "filed": "2023-05-02",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427654A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Hillsboro, TX"
+    ],
+    [
+     "Transmits",
+     "27.5–29.1 GHz, 29.5–30 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.8–18.6 GHz, 18.8–19.3 GHz"
+    ],
+    [
+     "Antenna",
+     "1.85 m"
+    ],
+    [
+     "Widest channel",
+     "480 MHz, up to 64QAM"
+    ],
+    [
+     "Talks to",
+     "SpaceX Gen1 (S2983/3018) (NGSO), SpaceX Gen2 (S2992/3069) (NGSO), PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band",
+    "At 27.5–29.1 GHz: about 53 dBi of gain, a 0.4° beam and 11 W into the antenna for 63 dBW (assumes a 60% efficient dish)",
+    "Ceiling of about 2.9 Gb/s per 480 MHz channel at 64QAM, before coding and overhead"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-STA-20261022-02902",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "COMSAT LLC",
+   "call_sign": "E890649",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-27",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-30",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=6",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261020-02891",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Maris Developments",
+   "call_sign": "E181611",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=6",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, Maris Developments, was granted a 60-day special temporary authority (STA) beginning December 2, 2026 through January 30, 2027, to operate its fixed satellite earth station in Boardman, OR, to communicate with the non-geostationary satellite orbit (NGSO) Acadia-12 (S3178) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2036 MHz"
+    ],
+    [
+     "Downlink",
+     "8.027 GHz, 8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261020-02890",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Moynk Properties, LLC",
+   "call_sign": "E202006",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=6",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, Moynk Properties, LLC, was granted a 60-day special temporary authority (STA) beginning December 2, 2026 through January 30, 2027, to operate its fixed satellite earth station in Kapolei, HI, to communicate with the non-geostationary satellite orbit (NGSO) Acadia-12 (S3178) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2036 MHz"
+    ],
+    [
+     "Downlink",
+     "8.027 GHz, 8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261020-02889",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Moynk Properties, LLC",
+   "call_sign": "E230174",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-02",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=6",
+   "facts": [
+    [
+     "Details",
+     "On December 2, 2026, Moynk Properties, LLC was granted a 60-day special temporary authority (STA) beginning on December 2, 2026, through January 30, 2027, to operate its fixed satellite earth station in Prudhoe Bay, AK to communicate with the NGSO Acadia-12 (S3178) satellite at the 2036 MHz with an emission bandwidth of listed bands with an emission bandwidth of listed bands with an emission bandwidth of listed bands."
+    ],
+    [
+     "Downlink",
+     "337.5 MHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: UHF",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261020-02888",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Haras Development",
+   "call_sign": "E181423",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-21",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-02",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=5",
+   "facts": [
+    [
+     "Details",
+     "On December 2, 2026, Haras Development was granted a 60-day special temporary authority (STA) beginning on December 2, 2026, through January 30, 2027, to operate its fixed satellite earth station in Dublin, OH to communicate with the NGSO Acadia-12 (S3178) satellite at the 2036 MHz with an emission bandwidth of listed bands with an emission bandwidth of listed bands with an emission bandwidth of listed bands."
+    ],
+    [
+     "Downlink",
+     "337.5 MHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: UHF",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260909-02528",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Globalstar Licensee LLC",
+   "call_sign": "E260292",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-05",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=5",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, Globalstar Licensee LLC, was granted a 60-day special temporary authority (STA) beginning December 2, 2026 through January 30, 2027, to operate its new third-generation feeder link satellite earth station antenna in Talkeetna, AK, to communicate with the Globalstar Big LEO MSS HIBLEO-4 system (S2115), and the non-geostationary satellite orbit (NGSO) HIBLEO-X GLOBALSTAR 2.0 system, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "5.091–5.092 GHz, 5.096–5.25 GHz"
+    ],
+    [
+     "Downlink",
+     "6.8759–6.8791 GHz, 6.9–7.055 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260909-02527",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Globalstar Licensee LLC",
+   "call_sign": "E260290",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-05",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=5",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, Globalstar Licensee LLC, was granted a 60-day special temporary authority (STA) beginning December 2, 2026 through January 30, 2027, to operate its new third-generation feeder link satellite earth station antenna in Talkeetna, AK, to communicate with the Globalstar Big LEO MSS HIBLEO-4 system (S2115), and the non-geostationary satellite orbit (NGSO) HIBLEO-X GLOBALSTAR 2.0 system, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "5.091–5.092 GHz, 5.096–5.25 GHz"
+    ],
+    [
+     "Downlink",
+     "6.8759–6.8791 GHz, 6.9–7.055 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260903-02498",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-09-03",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-25",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=4",
+   "facts": [
+    [
+     "Details",
+     "On November 25, 2026, Universal Space Network, Inc., was granted a 30-day special temporary authority (STA) beginning November 26, 2026 through December 25, 2026, to operate its satellite earth station in North Pole, AK, to provide telemetry, tracking, and command (TT&C) and in-orbit testing for the FORMOSAT-8A satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2039.646 MHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260902-02491",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260025",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=4",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261013-02776",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Moynk Properties, LLC",
+   "call_sign": "E202006",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-10-13",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-30",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=5",
+   "facts": [
+    [
+     "Details",
+     "On November 30, 2026, Moynk Properties, LLC was granted an additional 30-day special temporary authority (STA) beginning on December 1, 2026, through December 30, 2026, to operate its satellite earth station in Kapolei, HI to communicate with the ICEYE Tranche 3.1 (X74) satellite (S00757) at the 2086.9 MHz with an emission bandwidth of listed bands with an emission bandwidth of listed bands."
+    ],
+    [
+     "Downlink",
+     "375 MHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: UHF",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20260902-02483",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Parsons Corporation",
+   "call_sign": "E230134",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-09-02",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=4",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, Parsons Corporation was granted an additional 180-day special temporary authority (STA) beginning on December 1, 2026, through May 29, 2027, to operate its satellite earth station in Albuquerque, NM to communicate with the BlackJack ACES 1-4 satellites at the 2085.5 MHz with emission bandwidths of 20 kHz or 200 kHz (Earth-to-space) center frequency."
+    ],
+    [
+     "Site",
+     "PSN-01 · Albuquerque, NM"
+    ],
+    [
+     "Transmits",
+     "2085.4–2085.6 MHz, up to 52 dBW EIRP"
+    ],
+    [
+     "Antenna",
+     "6 m"
+    ],
+    [
+     "Widest channel",
+     "200 kHz"
+    ],
+    [
+     "Talks to",
+     "BlackJack (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band",
+    "At 2085.4–2085.6 MHz: about 40 dBi of gain, a 1.7° beam and 15 W into the antenna for 52 dBW (assumes a 60% efficient dish)",
+    "Blackjack is DARPA's low-orbit military satellite demonstration",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20260901-02467",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Parsons Corporation",
+   "call_sign": "E240058",
+   "report": "SES-02919",
+   "date": "2026-12-02",
+   "filed": "2026-09-02",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-01",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427655A1.pdf#page=3",
+   "facts": [
+    [
+     "Details",
+     "On December 1, 2026, Parsons Corporation was granted an additional 180-day special temporary authority (STA) beginning on December 1, 2026, through May 29, 2027, to operate its satellite earth station in Prudhoe Bay, AK to communicate with the BlackJack ACES 1-4 satellites at the 2085.5 MHz with emission bandwidths of 20 kHz or 200 kHz (Earth-to-space) center frequency."
+    ],
+    [
+     "Site",
+     "PSN-02 · Prudhoe Bay, AK"
+    ],
+    [
+     "Transmits",
+     "2085.4–2085.6 MHz, up to 52 dBW EIRP"
+    ],
+    [
+     "Antenna",
+     "6 m"
+    ],
+    [
+     "Widest channel",
+     "200 kHz"
+    ],
+    [
+     "Talks to",
+     "USBJ (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band",
+    "At 2085.4–2085.6 MHz: about 40 dBi of gain, a 1.7° beam and 15 W into the antenna for 52 dBW (assumes a 60% efficient dish)",
+    "Blackjack is DARPA's low-orbit military satellite demonstration",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SAT-MOD-20261106-00434",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Muon Space Inc.",
+   "call_sign": "S3173",
+   "report": "SAT-02058",
+   "date": "2026-11-27",
+   "filed": "2026-11-18",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427574A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "Muon Space Inc. seeks modification of its authorization to increase the authorized bandwidth for MuSat- 2's listed bands telemetry, tracking, and command (TT&C) channel (Earth to space) from 620 kHz to 980 kHz."
+    ],
+    [
+     "Also lists",
+     "2025–2110 MHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SAT-MOD-20261027-00416",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Intelsat License LLC",
+   "call_sign": "S2817",
+   "report": "SAT-02058",
+   "date": "2026-11-27",
+   "filed": "2026-10-27",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427574A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "Intelsat License LLC (Intelsat) seeks modification of Intelsat 18’s license by extending the license term to November 7, 2031. Intelsat."
+    ],
+    [
+     "Waivers",
+     "§ 25.114(d)(14)(ii)"
+    ]
+   ],
+   "inferred": [],
+   "score": 3
+  },
+  {
+   "id": "SES-LIC-20261109-03001",
+   "kind": "LIC",
+   "type": "New earth station license",
+   "company": "Intelsat License LLC",
+   "call_sign": "E260695",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-11-09",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=6",
+   "facts": [
+    [
+     "Site",
+     "Mclean, VA"
+    ],
+    [
+     "Transmits",
+     "14–14.5 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "11.7–12.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2.4 m"
+    ],
+    [
+     "Widest channel",
+     "36 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO), GALAXY 33 (133.00 W.L.), Intelsat 37e (S2972) (18.0 W.L.)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band",
+    "At 14–14.5 GHz: about 49 dBi of gain, a 0.61° beam and 26 W into the antenna for 63 dBW (assumes a 60% efficient dish)",
+    "Elevation from the site: GALAXY 33 18°, Intelsat 37e (S2972) 15°"
+   ],
+   "score": 4
+  },
+  {
+   "id": "SES-STA-20261116-03038",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260426",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=18",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning November 25, 2026 through January 23, 2027, to operate its quad-band gateway earth station with 40 technically identical 1.99 meter antennas in Atlanta, GA, to communicate with the non- geostationary satellite orbit (NGSO) Starlink NGSO Gen1 (S2983/3018) and Gen2 (S2992/3069) satellite system, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz"
+    ],
+    [
+     "Downlink",
+     "17.3–20.2 GHz, 37.5–42.5 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-STA-20261116-03035",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260416",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=18",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning November 25, 2026 through January 23, 2027, to operate its quad-band gateway earth station with 40 technically identical 1.99 meter antennas in Phoenix, AZ, to communicate with the non- geostationary satellite orbit (NGSO) Starlink NGSO Gen1 (S2983/3018) and Gen2 (S2992/3069) satellite system, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz"
+    ],
+    [
+     "Downlink",
+     "17.3–20.2 GHz, 37.5–42.5 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-STA-20261116-03024",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260447",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-17",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=16",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station with 40 technically identical 1.99 m antennas in North Miami Beach, FL to communicate with the Starlink NGSO Gen1 (S2983/3018) and Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz"
+    ],
+    [
+     "Downlink",
+     "17.3–20.2 GHz, 37.5–42.5 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-STA-20260905-02512",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260343",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=11",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc, was granted a 60-day special temporary authority (STA) beginning November 25, 2026 through January 23, 2027, to operate its quad-band gateway earth station with 20 technically identical 1.99 meter antennas, and its dual-band gateway earth station with 20 technically identical 1.85 meter antenna, to communicate with the non-geostationary satellite orbit (NGSO) Starlink NGSO Gen1 (S2983/3018) and Gen2 (S2992/3069) satellite system, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz"
+    ],
+    [
+     "Downlink",
+     "17.3–20.2 GHz, 37.5–42 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band"
+   ],
+   "score": 3.5
+  },
+  {
+   "id": "SES-MOD-20261106-02998",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Kuiper Systems LLC",
+   "call_sign": "E230164",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-11-06",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=9",
+   "facts": [
+    [
+     "Site",
+     "CT Blanket"
+    ],
+    [
+     "Transmits",
+     "28.35–29.1 GHz, 29.5–30 GHz, up to 46 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.3–18.6 GHz, 18.8–19.4 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "3 sizes, 0.158 to 0.366 m"
+    ],
+    [
+     "Widest channel",
+     "500 MHz"
+    ],
+    [
+     "Talks to",
+     "Kuiper Gen-1, Gen-2, Polar (S3105/S3051) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "User terminals, licensed as a group rather than by site",
+    "Bands: Ka-band",
+    "At 28.35–29.1 GHz: about 39 dBi of gain, a 2° beam and 5.5 W into the antenna for 46 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SES-MOD-20261106-02997",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Kuiper Systems LLC",
+   "call_sign": "E240075",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-11-06",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=7",
+   "facts": [
+    [
+     "Site",
+     "ESIM Blanket"
+    ],
+    [
+     "Transmits",
+     "28.4–29.1 GHz, 29.5–30 GHz, up to 46 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.3–18.6 GHz, 18.8–19.4 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "3 sizes, 0.158 to 0.366 m"
+    ],
+    [
+     "Widest channel",
+     "500 MHz"
+    ],
+    [
+     "Talks to",
+     "Kuiper Gen-1, Gen-2, Polar (S3105/S3051) (NGSO)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band",
+    "At 28.4–29.1 GHz: about 39 dBi of gain, a 2° beam and 5.5 W into the antenna for 46 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SES-STA-20261027-02932",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260503",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=16",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Mayer, AZ to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02931",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260362",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=16",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Eloy, AZ to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02930",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260418",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=16",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Banning, CA to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02929",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260352",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=15",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Harlingen, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02928",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260555",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=15",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Sherman, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02927",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260443",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=15",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Mission, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02926",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260468",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=15",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Fort Lauderdale, FL to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02925",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260428",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=14",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Oxford, GA to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02924",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260528",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=14",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Ponce, PR to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02923",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260346",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=14",
+   "facts": [
+    [
+     "Details",
+     "On November 23, 2026, Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Fort Worth, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02922",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260350",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=14",
+   "facts": [
+    [
+     "Details",
+     "On November 23, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Roma, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02920",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260343",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=13",
+   "facts": [
+    [
+     "Details",
+     "On November 23, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Goodyear, AZ to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02918",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260422",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=13",
+   "facts": [
+    [
+     "Details",
+     "On November 23, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Hawthorne, CA to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261027-02917",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260424",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-28",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=13",
+   "facts": [
+    [
+     "Details",
+     "On November 23, 2026, SpaceX Services, Inc. was granted a 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Hidalgo, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band"
+   ],
+   "score": 2.75
+  },
+  {
+   "id": "SES-STA-20261116-03031",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260356",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=17",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc was granted an additional 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station with 40 technically identical 1.99 m antennas in Hillsboro, TX to communicate with the Starlink NGSO Gen1 (S2983/3018) and Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz"
+    ],
+    [
+     "Downlink",
+     "17.3–20.2 GHz, 37.5–42.5 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-STA-20261116-03028",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260314",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=17",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc was granted an additional 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station with 40 technically identical 1.99 m antennas in Bastrop, TX to communicate with the Starlink NGSO Gen1 (S2983/3018) and Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–30 GHz, 47.2–50.2 GHz, 50.4–52.4 GHz, 81–86 GHz, 92–94 GHz, 94.1–100 GHz, 102–109.5 GHz, 111.8–114.25 GHz"
+    ],
+    [
+     "Downlink",
+     "17.3–20.2 GHz, 37.5–42.5 GHz, 71–76 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Ka-band, Q/V-band, E-band, W-band, D-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-AMD-20260921-02627",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Viasat, Inc.",
+   "call_sign": "E260454",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-10-23",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Aero-1"
+    ],
+    [
+     "Transmits",
+     "27.5–28.6 GHz, 29.3–30 GHz, up to 50 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "17.7–18.8 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "0.3 m"
+    ],
+    [
+     "Widest channel",
+     "500 MHz"
+    ],
+    [
+     "Talks to",
+     "ABSM (S2978) (NGSO), VIASAT-3F3 (158.55° E.L.), ViaSat-1 (115 W.L.), ViaSat-2 (69.9 W.L.), ViaSat-3 F1 (89 W.L.) and 3 more"
+    ]
+   ],
+   "inferred": [
+    "In-flight terminals",
+    "Bands: Ka-band",
+    "At 27.5–28.6 GHz: about 37 dBi of gain, a 2.5° beam and 21 W into the antenna for 50 dBW (assumes a 60% efficient dish)"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SES-STA-20261016-02862",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Gogo Business Aviation LLC",
+   "call_sign": "",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-18",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=13",
+   "facts": [
+    [
+     "Details",
+     "On November 18, 2026, Gogo Business Aviation, was granted a 30-day special temporary authority (STA) beginning November 19, 2026 through December 18, 2026, to operate a Ka-band aero terminal system to test, validate, and gather performance data with the O3b Limited Constellation (S2935), in the listed bands."
+    ],
+    [
+     "Uplink",
+     "28.6–29.1 GHz"
+    ],
+    [
+     "Downlink",
+     "18.8–19.3 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261015-02848",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Planet Labs PBC",
+   "call_sign": "",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-15",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Planet Labs PBC was granted a 30-day special temporary authority (STA) beginning on November 24, 2026, through December 23, 2026, to operate and test its new satellite earth station antenna in Duluth, GA. The antenna will communicate with the non-geostationary satellite orbit (NGSO) Planet Flock/SkySat (S2912) satellite constellation at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2056.6 MHz, 2066.1 MHz, 2086.1 MHz, 2096.1 MHz"
+    ],
+    [
+     "Downlink",
+     "8.03 GHz, 8.04 GHz, 25.552 GHz, 25.6384 GHz, 25.7248 GHz, 25.8112 GHz, 25.8976 GHz, 25.984 GHz and 10 more"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band, Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261002-02695",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Kongsberg Satellite Services AS",
+   "call_sign": "",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-10-02",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Kongsberg Satellite Services AS, was granted a 60-day special temporary authority (STA) beginning November 24, 2026 through January 22, 2027, to operate its satellite earth station in Fairbanks, AK, to communicate with the Impulse-3 (S3228) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2055 MHz, 2093 MHz"
+    ],
+    [
+     "Downlink",
+     "8.493 GHz, 8.497 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260916-02618",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SES Networks Lux, S.a.r.l.",
+   "call_sign": "E260466",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SES Networks Lux S.a.r.l., was granted a 60-day special temporary authority (STA) beginning November 25, 2026 through January 23, 2027, to operate 1000 Thinkom KA2517 earth station aboard aircraft (ESAA) terminals to communicate with the non-geostationary satellite orbit (NGSO) O3b (S2935) satellite within the United States and U.S.-flagged aircraft outside of the United States, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "28.4–29.1 GHz, 29.5–30 GHz"
+    ],
+    [
+     "Downlink",
+     "17.8–18.6 GHz, 18.8–19.4 GHz, 19.6–20.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "In-flight terminals",
+    "Bands: Ka-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260915-02603",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Intelsat License LLC",
+   "call_sign": "E7465",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-15",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=12",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Intelsat License LLC, was granted a 60-day special temporary authority (STA) beginning November 25, 2026 through January 23, 2027, to operate its new antenna intended to replace the ATL-C04 antenna in Ellenwood, GA, to communicate with the Intelsat 21 (S2863) satellite, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "5.925–6.425 GHz"
+    ],
+    [
+     "Downlink",
+     "4–4.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260910-02543",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Haras Development",
+   "call_sign": "E181423",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-10",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=11",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Haras Development, was granted a 30-day special temporary authority (STA) beginning November 25, 2026 through December 24, 2026, to operate its fixed satellite earth station in Dublin, OH, to communicate with the Acadia-1 and Acadia-2 (S3162) satellites, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2036 MHz"
+    ],
+    [
+     "Downlink",
+     "8.027 GHz, 8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band",
+    "Acadia is Capella Space's radar imaging satellite line"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260903-02506",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Moynk Properties, LLC",
+   "call_sign": "E202006",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-03",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=11",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Moynk Properties, LLC, was granted a 30-day special temporary authority (STA) beginning November 25, 2026 through December 24, 2026, to operate its fixed earth station to communicate with the non-geostationary satellite orbit (NGSO) ICEYE (S3165/S3224) satellite as an additional point of communication, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2086.9 MHz"
+    ],
+    [
+     "Downlink",
+     "8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260903-02505",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Moynk Properties, LLC",
+   "call_sign": "E230174",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-03",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=11",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Moynk Properties, LLC, was granted a 30-day special temporary authority (STA) beginning November 25, 2026 through December 24, 2026, to operate its satellite earth station in Prudhoe Bay, AK, to communicate with the non-geostationary satellite orbit (NGSO) WorldView 1 - 3 and WorldView-Legion (S2129) satellites. Operations will be performed at."
+    ],
+    [
+     "Uplink",
+     "2085.688 MHz"
+    ],
+    [
+     "Downlink",
+     "8.185 GHz, 8.38 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260901-02475",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Intelsat License LLC",
+   "call_sign": "",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-09-01",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=10",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Intelsat License LLC, was granted a 30-day special temporary authority (STA) beginning November 25, 2026 through December 24, 2026, to operate its 0.65 meter Ku-band antenna in Ellenwood, GA, to perform stationary testing, to communicate with the Intelsat 14 (S2785), Intelsat 34 (S2915), Intelsat 40e (S3066), Galaxy 3C (S2381), Galaxy 18 (S2733), Galaxy 33 (S3015), SES-15 (S2951), and Amazonas Nexus (S3086) satellites, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "14–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "11.7–12.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260826-02402",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Intelsat License LLC",
+   "call_sign": "",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-08-26",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=10",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, Intelsat License LLC, was granted a 180-day special temporary authority (STA) beginning November 25, 2026 through May 23, 2027, to operate a 4.9 meter Ku-band antenna in Nuevo, CA, to conduct testing, demonstrations, and customer service with the Galaxy 16 (S2687) satellite, in the listed bands."
+    ],
+    [
+     "Uplink",
+     "14–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "11.7–12.2 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261116-03041",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260472",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=18",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted special temporary authority for an additional 60 days, beginning on November 25, 2026 through January 23, 2027, to operate its quad-band gateway earth station in Wills Point, TX, to communicate with the non-geostationary satellite orbit (NGSO) Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1.75
+  },
+  {
+   "id": "SES-STA-20261116-03037",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260420",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=18",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted an additional 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Dallas, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1.75
+  },
+  {
+   "id": "SES-STA-20261116-03029",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "SpaceX Services, Inc.",
+   "call_sign": "E260348",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-11-18",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-24",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=17",
+   "facts": [
+    [
+     "Details",
+     "On November 24, 2026, SpaceX Services, Inc. was granted an additional 60-day special temporary authority (STA) beginning on November 25, 2026, through January 23, 2027, to operate its quad-band gateway earth station in Falfurrias, TX to communicate with the Starlink NGSO Gen2 (S2992/3069) satellite system in the listed bands."
+    ],
+    [
+     "Downlink",
+     "42–42.5 GHz"
+    ]
+   ],
+   "inferred": [
+    "Gateway station",
+    "Bands: Q/V-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1.75
+  },
+  {
+   "id": "SES-STA-20261021-02894",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Comtech Telecommunications Corp.",
+   "call_sign": "",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-10-21",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=11",
+   "facts": [
+    [
+     "Request",
+     "Comtech Telecommunications Corp. requests special temporary authority (STA) for an additional 180 days, to operate its earth station located in Yona, GU to communicate with the H3 launch vehicles during their multiple operations to launch satellites by the Japan Aerospace Exploration Agency (JAXA) in the listed bands."
+    ],
+    [
+     "Uplink",
+     "2070.96 MHz, 2093.46 MHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20260924-02645",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Heighliner Corp",
+   "call_sign": "",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-09-25",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=11",
+   "facts": [
+    [
+     "Request",
+     "Heighliner Corp. requests an additional 180-day special temporary authority (STA) to operate its fixed earth station in Petaluma, CA and Southbury, CT to provide telemetry, tracking, and control (TT&C) support for the Astranis Arcturus (S3092) satellite, and for the Astranis Block 2 satellites, licensed by the United Kingdom and composed of the AstranisAero East, AstranisAero West, AGILA, and the UtilitySat satellites in the listed bands."
+    ],
+    [
+     "Uplink",
+     "28.35–28.5 GHz"
+    ],
+    [
+     "Downlink",
+     "19.7–19.8 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Ka-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-STA-20260915-02604",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Kongsberg Satellite Services AS",
+   "call_sign": "E260377",
+   "report": "SES-02916",
+   "date": "2026-11-25",
+   "filed": "2026-09-16",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427557A1.pdf#page=11",
+   "facts": [
+    [
+     "Request",
+     "Kongsberg Satellite Services AS requests special temporary authority (STA) for an additional 180 days to operate its earth station located in Fairbanks, AK to provide telemetry, tracking, and command (TT&C) during launch and early orbit phase (LEOP). The earth station will communicate with the USPWSA-T1TL satellites."
+    ],
+    [
+     "Uplink",
+     "2048.6 MHz, 2048.7 MHz, 2048.8 MHz, 2049 MHz, 2049.2 MHz, 2049.4 MHz, 2049.5 MHz, 2049.6 MHz and 5 more"
+    ],
+    [
+     "Downlink",
+     "2223.45 MHz, 2223.7 MHz, 2223.95 MHz, 2224.45 MHz, 2224.95 MHz, 2225.45 MHz, 2225.7 MHz, 2225.95 MHz and 5 more"
+    ]
+   ],
+   "inferred": [
+    "Launch and early orbit support",
+    "Bands: S-band",
+    "T1TL is the Space Development Agency's Tranche 1 Transport Layer, a US military LEO network",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
+  {
+   "id": "SES-RWL-20250415-00508",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Intelsat License LLC",
+   "call_sign": "E000048",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2025-04-05",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-20",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=2",
+   "facts": [
+    [
+     "Site",
+     "Ellenwood, GA"
+    ],
+    [
+     "Transmits",
+     "13.75–13.77 GHz, 13.78–14.5 GHz, up to 89 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "10.95–11.2 GHz, 11.45–12.2 GHz"
+    ],
+    [
+     "Antenna",
+     "13 m"
+    ],
+    [
+     "Widest channel",
+     "72 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO), INTELSAT 31 (S2924) (95.05 W.L.), INTELSAT 14 (S2785) (45.0 W.L.)"
+    ]
+   ],
+   "inferred": [],
+   "score": 1
+  },
+  {
+   "id": "SES-RWL-20260312-00627",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2446",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=10",
+   "facts": [
+    [
+     "Site",
+     "Port Lions, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 57 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "1.15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260312-00622",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2237",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=9",
+   "facts": [
+    [
+     "Site",
+     "Holy Cross, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "13.9 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260312-00621",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2233",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=8",
+   "facts": [
+    [
+     "Site",
+     "Perryville, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260306-00752",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2306",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=7",
+   "facts": [
+    [
+     "Site",
+     "Kaltag, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, 29.5–30 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz, 19.7–20.2 GHz"
+    ],
+    [
+     "Antenna",
+     "2 sizes, 1.2 to 4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260306-00750",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2281",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-19",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=6",
+   "facts": [
+    [
+     "Site",
+     "Chitina, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 63 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "1.15 MHz, up to QPSK"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00670",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2227",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=5",
+   "facts": [
+    [
+     "Site",
+     "Chignik, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 60 dBW EIRP"
+    ],
+    [
+     "Receives",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "15 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SES-RWL-20260305-00669",
+   "kind": "RWL",
+   "type": "License renewal",
+   "company": "Alascom, Inc.",
+   "call_sign": "E2223",
+   "report": "SES-02917",
+   "date": "2026-11-25",
+   "filed": "2026-03-16",
+   "decision": "Grant of Authority",
+   "decided": "2026-11-19",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427558A1.pdf#page=4",
+   "facts": [
+    [
+     "Site",
+     "Meshik, AK"
+    ],
+    [
+     "Transmits",
+     "5.925–6.425 GHz, up to 70 dBW EIRP"
+    ],
+    [
+     "Antenna",
+     "4.5 m"
+    ],
+    [
+     "Widest channel",
+     "1.77 MHz"
+    ],
+    [
+     "Talks to",
+     "PERMITTED LIST (GSO)"
+    ]
+   ],
+   "inferred": [],
+   "score": 0
+  },
+  {
+   "id": "SAT-MOD-20261014-00392",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "AST & Science, LLC",
+   "call_sign": "S3065",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-10-24",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "AST & Science, LLC seeks modification of its authorization for its 248-satellite non-geostationary orbit (NGSO) system to add satellite direct-to-device (D2D) service links to authorized user terminals within and outside the United States."
+    ],
+    [
+     "Uplink",
+     "43.5–47 GHz, 50.4–51.4 GHz, 81–84 GHz"
+    ],
+    [
+     "Downlink",
+     "40–41 GHz, 43.5–45.5 GHz, 71–74 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 2.106 (use of a band outside its US frequency allocation), § 25.157 (the processing round for non-geostationary systems)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Q/V-band, E-band"
+   ],
+   "score": 5.5
+  },
+  {
+   "id": "SAT-MOD-20261105-00433",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Intelsat License LLC",
+   "call_sign": "S2948",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-11-10",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=4",
+   "facts": [
+    [
+     "Request",
+     "Intelsat License LLC requests modification of authority for the Intelsat 36 space station to operate at the 57.0° E.L. orbital location instead of the 68.5° E.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "5.925–6.725 GHz, 13–13.25 GHz, 17.3–18.1 GHz"
+    ],
+    [
+     "Downlink",
+     "3.65–4.2 GHz, 11.2–11.45 GHz, 11.7–12.5 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 25.210(j), § 25.114(d)(14)(ii)"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band, Ku-band, Ka-band"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SAT-MOD-20261028-00418",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "HawkEye 360, Inc.",
+   "call_sign": "S3042",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-11-09",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=3",
+   "facts": [
+    [
+     "Request",
+     "HawkEye seeks authority for modification of its license, beginning with Cluster 17 satellites, to utilize either its new propulsion system or its already approved, water-based propulsion system; and add drag sails, as necessary, to ensure compliance with the 5-year deorbit rule."
+    ]
+   ],
+   "inferred": [],
+   "score": 3
+  },
+  {
+   "id": "SAT-MOD-20260903-00357",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Intelsat License LLC",
+   "call_sign": "S2750",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-09-22",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "See supra, ICFS file no. SAT-AMD-20261016-00400."
+    ]
+   ],
+   "inferred": [],
+   "score": 3
+  },
+  {
+   "id": "SAT-AMD-20261016-00400",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Intelsat License LLC",
+   "call_sign": "S2750",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-10-29",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "Intelsat License LLC requests modification of authority for the Intelsat 16 space station to operate at the 85.15° E.L. orbital location instead of the 76.2° W.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "10.95–11.2 GHz, 11.7–12.2 GHz, 13.75–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "12.1982 GHz, 12.1988 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band"
+   ],
+   "score": 2.5
+  },
+  {
+   "id": "SAT-MOD-20261021-00404",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "SES Americom, Inc.",
+   "call_sign": "S2347",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-10-21",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=3",
+   "facts": [
+    [
+     "Request",
+     "SES Americom, Inc. requests modification of the operating authority for the AMC-6 space station to extend the license term from November 1, 2026, to November 1, 2031. AMC-6 operates at the 135.05° W.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "5.925–6.425 GHz, 11.45–12.2 GHz, 13.75–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "3.7–4.2 GHz, 11.702 GHz, 12.198 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 25.114(d)(14)(ii)"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band, Ku-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SAT-AMD-20261015-00394",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "SES Americom, Inc.",
+   "call_sign": "S2826",
+   "report": "SAT-02056",
+   "date": "2026-11-20",
+   "filed": "2026-10-15",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-427341A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "SES amends its modification request for the SES-2 space station, ICFS File No. SAT-MOD-20260814- 00338, by requesting to (1) extend the license term of SES-2 through September 30, 2029, and (2) waive the analysis requirement in 47 C.F.R. § 25.114(d)(14)(ii). SES-2 operates at the 87.0° W.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "5.925–6.425 GHz, 14–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "3.7–4.2 GHz, 11.7–12.2 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 25.114(d)(14)(ii)"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band, Ku-band"
+   ],
+   "score": 1.5
+  }
+ ]
+}
