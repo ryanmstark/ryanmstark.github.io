@@ -122,6 +122,44 @@
     .recipe .rnote ul { margin-top: 6px; padding-left: 18px; }
     .recipe .rnote li { font-size: 13px; color: var(--muted); margin-bottom: 2px; }
     .recipe .rnote li.far { color: var(--accent); }
+    /* Shopping list. The script adds the button to every recipe with an Ingredients list. */
+    html { overflow-anchor: none; } /* the script keeps the page still when the list above grows */
+    .ihead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0 8px; }
+    .recipe .ihead h3 { margin: 0; }
+    .add {
+      min-height: 40px; padding: 8px 16px; border: 0; border-radius: 999px; background: var(--accent); color: #0E1116;
+      font: 600 14px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
+    }
+    .add.on { background: #232A36; color: var(--text); }
+    .shop { --cat: var(--text); margin-bottom: 12px; border-bottom: 1px dashed #3A4252; padding-bottom: 12px; }
+    .shop[open] > summary .chev { transform: rotate(180deg); }
+    .shop .chev { stroke: var(--text); }
+    .left { margin-left: auto; font: 500 13px Inter, -apple-system, Arial, sans-serif; color: var(--muted); }
+    .shop summary.label { gap: 10px; }
+    .group { background: #171B22; border: 1px solid var(--line); border-radius: 12px; padding: 4px 6px 6px 12px; }
+    .group + .group { margin-top: 6px; }
+    .ghead { display: flex; align-items: center; gap: 8px; }
+    .ghead a { flex: 1; padding: 11px 0; font: 700 16px/20px var(--display); color: var(--cat); text-decoration: none; }
+    .ghead .drop { width: 44px; height: 42px; border: 0; background: none; color: var(--muted); font-size: 20px; cursor: pointer; }
+    .group ul { list-style: none; }
+    .group label { display: flex; align-items: flex-start; gap: 12px; padding: 9px 6px 9px 0; font-size: 15px; line-height: 22px; cursor: pointer; }
+    .group input { flex-shrink: 0; width: 22px; height: 22px; accent-color: var(--cat); cursor: pointer; }
+    .group input:checked + span { color: var(--muted); text-decoration: line-through; }
+    .shop .clear, .undo button {
+      min-height: 44px; padding: 10px 18px; border: 0; border-radius: 999px; background: #232A36; color: var(--text);
+      font: 600 14px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
+    }
+    .shop .clear { display: block; width: 100%; margin-top: 8px; }
+    .shop .clear.done { background: var(--text); color: #0E1116; }
+    .undo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 8px 0 12px; padding: 6px 6px 6px 14px; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; color: var(--muted); }
+    .jump {
+      position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); min-height: 46px; padding: 12px 20px;
+      border: 0; border-radius: 999px; background: var(--text); color: #0E1116; box-shadow: 0 4px 20px #000A; white-space: nowrap;
+      font: 600 15px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
+    }
+    .has-list { padding-bottom: 84px; }
+    .add:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+    .shop, .shop * { touch-action: manipulation; }
     /* Quick repeat taps should not zoom the page. Pinch zoom still works. */
     summary, button, .scaler, .scaler * { touch-action: manipulation; }
     [hidden] { display: none !important; }
@@ -134,6 +172,13 @@
     <a class="back" href="/">← Sandbox Apps</a>
     <button class="toggle-all" id="toggle-all" type="button">Hide all</button>
   </div>
+
+  <div class="undo" id="undo" role="status" hidden><span></span><button type="button">Undo</button></div>
+  <details class="shop" id="shopping-list" hidden>
+    <summary class="label">Shopping list<span class="left"></span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="groups"></div>
+    <button class="clear" type="button">Clear list</button>
+  </details>
 
   <details class="cat entrees" open>
   <summary class="label">Entrees<svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -810,6 +855,7 @@
   </div>
   </details>
 </div>
+<button class="jump" id="jump" type="button" hidden></button>
 <script>
   // Hide or show every category at once
   const cats = [...document.querySelectorAll('.cat')];
@@ -973,6 +1019,147 @@
     pick(1); // the browser may have kept an old number after a reload
     box.hidden = false;
   });
+
+  // Shopping list, kept in this browser only: [{ id, name, size, items: [{ text, done }] }]
+  const LIST_KEY = 'recipes-shopping-list', OPEN_KEY = 'recipes-shopping-list-open';
+  const shop = document.getElementById('shopping-list'), undo = document.getElementById('undo');
+  const jump = document.getElementById('jump'), clear = shop.querySelector('.clear');
+  const readList = () => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(LIST_KEY));
+      return Array.isArray(saved) ? saved.filter(r => r && r.id && Array.isArray(r.items)) : [];
+    } catch { return []; }
+  };
+  let shopping = readList(), shopInView = false, before = null;
+  const saveList = () => {
+    try {
+      if (shopping.length) localStorage.setItem(LIST_KEY, JSON.stringify(shopping));
+      else { localStorage.removeItem(LIST_KEY); localStorage.removeItem(OPEN_KEY); }
+    } catch { /* storage is blocked or full: the list still works until the page closes */ }
+  };
+  const make = (tag, className, text) => {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text) el.textContent = text;
+    return el;
+  };
+  const goTo = el => {
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
+  };
+
+  const adders = [];
+  const showCounts = () => {
+    const items = shopping.flatMap(r => r.items), left = items.filter(i => !i.done).length;
+    const count = left ? left + ' of ' + items.length + ' left' : 'All done';
+    shop.querySelector('.left').textContent = count;
+    clear.classList.toggle('done', !left);
+    jump.textContent = 'Shopping list · ' + count;
+    jump.hidden = !shopping.length || shopInView;
+  };
+  const showButtons = () => adders.forEach(({ id, button, items }) => {
+    const saved = shopping.find(r => r.id === id);
+    const same = saved && JSON.stringify(saved.items.map(i => i.text)) === JSON.stringify(items());
+    button.dataset.state = same ? 'on' : 'add';
+    button.classList.toggle('on', Boolean(same));
+    button.textContent = same ? '✓ On shopping list' : saved ? 'Update shopping list'
+      : shopping.length ? 'Add to shopping list' : 'Make shopping list';
+  });
+  const showList = () => {
+    shop.querySelector('.groups').replaceChildren(...shopping.map(r => {
+      const group = make('div', 'group'), head = make('div', 'ghead'), ul = make('ul');
+      const recipe = document.getElementById(r.id);
+      if (recipe) group.style.setProperty('--cat', getComputedStyle(recipe).getPropertyValue('--cat'));
+      const link = make('a', '', r.name + (r.size ? ' (' + r.size + ')' : ''));
+      link.href = '#' + r.id;
+      link.addEventListener('click', e => {
+        if (!recipe) return;
+        e.preventDefault();
+        recipe.closest('.cat').open = true;
+        recipe.open = true;
+        goTo(recipe);
+      });
+      const drop = make('button', 'drop', '×');
+      drop.type = 'button';
+      drop.setAttribute('aria-label', 'Remove ' + r.name + ' from the shopping list');
+      drop.addEventListener('click', () => replaceList(shopping.filter(x => x !== r), r.name + ' removed'));
+      head.append(link, drop);
+      r.items.forEach(item => {
+        const li = make('li'), label = make('label'), box = make('input');
+        box.type = 'checkbox';
+        box.checked = Boolean(item.done);
+        box.addEventListener('change', () => { item.done = box.checked; saveList(); showCounts(); });
+        label.append(box, make('span', '', item.text));
+        li.append(label);
+        ul.append(li);
+      });
+      group.append(head, ul);
+      return group;
+    }));
+    shop.hidden = !shopping.length;
+    document.body.classList.toggle('has-list', shopping.length > 0);
+    showCounts();
+    showButtons();
+  };
+  // With a message, the old list can be brought back with Undo
+  const replaceList = (next, message) => {
+    before = message ? shopping : null;
+    shopping = next;
+    undo.hidden = !message;
+    undo.querySelector('span').textContent = message || '';
+    saveList();
+    showList();
+    if (message && undo.getBoundingClientRect().top < 0) undo.scrollIntoView();
+  };
+  clear.addEventListener('click', () => replaceList([], 'Shopping list cleared'));
+  undo.querySelector('button').addEventListener('click', () => { shop.open = true; replaceList(before); });
+  // Remember whether the list was open, so a reload in the store does not close it
+  try { shop.open = localStorage.getItem(OPEN_KEY) === 'yes'; } catch { /* storage is blocked */ }
+  shop.addEventListener('toggle', () => {
+    if (!shopping.length) return;
+    try { localStorage.setItem(OPEN_KEY, shop.open ? 'yes' : 'no'); } catch { /* storage is blocked */ }
+  });
+  jump.addEventListener('click', () => { shop.open = true; goTo(shop); });
+
+  document.querySelectorAll('.recipe').forEach(recipe => {
+    const title = [...recipe.querySelectorAll('.body > h3')].find(h => h.textContent.trim() === 'Ingredients');
+    const list = title && title.nextElementSibling;
+    if (!list || list.tagName !== 'UL') return;
+    const items = () => [...list.children].map(li => li.textContent.replace(/≈ /g, '').replace(/\s+/g, ' ').trim());
+    const button = make('button', 'add'), head = make('div', 'ihead');
+    button.type = 'button';
+    title.replaceWith(head);
+    head.append(title, button);
+    adders.push({ id: recipe.id, button, items });
+    button.addEventListener('click', () => {
+      if (button.dataset.state === 'on') { shop.open = true; goTo(shop); return; }
+      const top = button.getBoundingClientRect().top;
+      const old = shopping.find(r => r.id === recipe.id);
+      const size = recipe.querySelector('[data-times][aria-pressed="true"]');
+      const entry = {
+        id: recipe.id,
+        name: recipe.querySelector('h2').textContent,
+        size: size && size.dataset.times !== '1' ? size.textContent + '×' : '',
+        // An item stays checked only if its amount did not change
+        items: items().map(text => ({ text, done: Boolean(old && old.items.some(i => i.text === text && i.done)) }))
+      };
+      if (!shopping.length) shop.open = true;
+      replaceList(old ? shopping.map(r => r === old ? entry : r) : [...shopping, entry]);
+      window.scrollBy({ top: button.getBoundingClientRect().top - top, behavior: 'instant' });
+    });
+    // Sizes reset on reload, so go back to the size on the list
+    const saved = shopping.find(r => r.id === recipe.id);
+    const sizes = [...recipe.querySelectorAll('[data-times]')];
+    const size = saved && saved.size && sizes.find(b => b.textContent + '×' === saved.size);
+    if (size) size.click();
+    sizes.forEach(b => b.addEventListener('click', showButtons));
+  });
+  new IntersectionObserver(([entry]) => { shopInView = entry.isIntersecting; showCounts(); }).observe(shop);
+  // Pick up changes made in another tab, or while this page was in the background
+  const reread = () => { shopping = readList(); before = null; undo.hidden = true; showList(); };
+  window.addEventListener('storage', e => { if (e.key === LIST_KEY || e.key === null) reread(); });
+  window.addEventListener('pageshow', e => { if (e.persisted) reread(); });
+  showList();
 
   // Open a recipe when linked directly, e.g. /recipes/#cookies
   const target = location.hash && document.getElementById(location.hash.slice(1));
