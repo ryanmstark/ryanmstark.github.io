@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/games/scorekeeper.css">
+  <link rel="stylesheet" href="/games/scorekeeper.css?v=2">
   <style>
     :root {
       --primary:      #4A1878;
@@ -16,17 +16,9 @@
       --tint:         #C9A8F0;
       --winner-text: #F4C430;
     }
-    .round-info { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-    .round-dealer { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
-    .round-dealer select { min-width: 0; background: var(--surface-2); }
     .row-actions { text-align: right; white-space: nowrap; }
     .row-actions button { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
     .reorder-btn { margin-right: auto; }
-    /* Past dealers: an invisible select over the name, so one tap opens the picker */
-    .editable-dealer { position: relative; }
-    .editable-dealer span { text-decoration: underline dotted; text-underline-offset: 3px; }
-    .editable-dealer select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
-    .editable-dealer:focus-within { outline: 2px solid var(--tint); outline-offset: -2px; }
   </style>
 </head>
 <body>

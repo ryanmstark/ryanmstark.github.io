@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/games/scorekeeper.css">
+  <link rel="stylesheet" href="/games/scorekeeper.css?v=2">
   <style>
     :root {
       --primary:      #1565C0;
@@ -86,6 +86,20 @@
     }
 
     function setDealer(idx) { mutate(() => { state.firstDealerIndex = idx; }); }
+
+    // These save without a re-render, so scores being typed for the current round are kept.
+    function mutateInPlace(fn) {
+      snapshot(); fn(); saveToStorage();
+      document.getElementById('btn-undo').disabled = false;
+    }
+    // Later rounds keep rotating from the chosen dealer. Past rounds store their own dealer.
+    function setCurrentDealer(idx) {
+      const n = state.players.length;
+      mutateInPlace(() => { state.firstDealerIndex = (((idx - state.rounds.length) % n) + n) % n; });
+    }
+    function editPastDealer(roundIdx, idx) {
+      mutateInPlace(() => { state.rounds[roundIdx].dealerIndex = idx; });
+    }
     function startGame()    { if (state.players.length >= 2) mutate(() => { state.phase = 'playing'; }); }
     function resetGame()    { snapshot(); state = blankState(); render(); }
     function undo()         { if (history.length) { state = JSON.parse(history.pop()); render(); } }
@@ -151,6 +165,15 @@
       return details;
     }
 
+    function makeDealerSelect(selected, label, onPick) {
+      const sel = el('select');
+      sel.setAttribute('aria-label', label);
+      state.players.forEach((name, i) => sel.appendChild(el('option', { value: i, textContent: name })));
+      sel.value = selected;
+      sel.onchange = () => onPick(+sel.value);
+      return sel;
+    }
+
     // ── Setup ─────────────────────────────────────────────────────────────────
 
     function renderSetup() {
@@ -205,7 +228,10 @@
       const wrap = el('div');
 
       const info = el('div', { className: 'round-info' });
-      info.textContent = `Round ${ri + 1} · Dealer: ${state.players[dealerFor(ri)]}`;
+      info.appendChild(el('span', { textContent: `Round ${ri + 1}` }));
+      const dealer = el('div', { className: 'round-dealer' });
+      dealer.append('Dealer:', makeDealerSelect(dealerFor(ri), 'Dealer this round', setCurrentDealer));
+      info.appendChild(dealer);
       wrap.appendChild(info);
 
       const table = el('table', { className: 'entry-table' });
@@ -287,7 +313,15 @@
       const dealerTr = el('tr', { className: 'dealer-hist' });
       dealerTr.appendChild(el('td', { className: 'player-name', textContent: 'Dealer' }));
       dealerTr.appendChild(makeTd(''));
-      state.rounds.forEach(r => dealerTr.appendChild(makeTd(state.players[r.dealerIndex])));
+      state.rounds.forEach((r, ri) => {
+        const td = el('td', { className: 'editable-dealer' });
+        const name = el('span', { textContent: state.players[r.dealerIndex] });
+        td.append(name, makeDealerSelect(r.dealerIndex, `Dealer in round ${ri + 1}`, idx => {
+          editPastDealer(ri, idx);
+          name.textContent = state.players[idx];
+        }));
+        dealerTr.appendChild(td);
+      });
       dealerTr.appendChild(makeTd(''));
       tbody.appendChild(dealerTr);
 
