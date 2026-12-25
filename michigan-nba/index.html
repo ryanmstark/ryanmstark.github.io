@@ -33,13 +33,7 @@
     header::before, header::after { content: ""; position: absolute; inset: 0 calc(50% - 50vw); }
     header::before { z-index: -2; background: var(--navy); border-bottom: 4px solid #fff; box-shadow: 0 3px 12px #0008; }
     header::after { z-index: -1; opacity: .2; background: var(--mark) right -40px center / 230px no-repeat; }
-    /* Court lines: the center circle, half hidden by the header. */
-    #players { position: relative; isolation: isolate; padding-top: 6px; }
-    #players::before {
-      content: ""; position: absolute; z-index: -1; left: 50%; top: -150px; width: 300px; height: 300px;
-      transform: translateX(-50%); border: 4px solid #ffffffd9; border-radius: 50%;
-      background: color-mix(in srgb, var(--school) 38%, transparent); clip-path: inset(150px 0 0);
-    }
+    #players { padding-top: 6px; }
     main { max-width: 720px; margin: 0 auto; }
     .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; }
     .back { padding: 6px 0; font-size: 13px; line-height: 16px; font-weight: 600; color: inherit; text-decoration: none; }
@@ -58,12 +52,21 @@
     .schools [data-school="michigan"][aria-pressed="true"] { background: #FFFFFF24; color: #FFCB05; box-shadow: inset 0 0 0 2px #FFCB05; }
     .schools [data-school="illinois"][aria-pressed="true"] { background: #FFFFFF24; box-shadow: inset 0 0 0 2px #FF5F05; }
 
-    .past { margin-top: 14px; padding-top: 10px; border-top: 4px solid #ffffffd9; }
+    /* The half-court line, with the school logo in the center circle. */
+    .past { position: relative; isolation: isolate; margin-top: 18px; padding-top: 15px; border-top: 4px solid #fff; }
+    .today:has(ul) + .past { margin-top: 70px; } /* room for the circle below today's tiles */
+    .past h2 { margin-bottom: 21px; }
+    .past::before {
+      content: ""; position: absolute; z-index: -1; left: 50%; top: -2px; width: 108px; height: 108px;
+      transform: translate(-50%, -50%); border: 4px solid #fff; border-radius: 50%;
+      background: var(--mark) center / 68px no-repeat var(--navy);
+    }
+    @media (max-width: 370px) { .past::before { left: 72%; } }
     h2 {
       width: max-content; margin: 4px 0 8px; padding: 4px 12px 5px; border-radius: 8px; background: var(--navy); color: var(--school);
       font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700;
     }
-    .none { width: max-content; padding: 4px 12px; border-radius: 8px; background: color-mix(in srgb, var(--navy) 85%, transparent); font-size: 14px; font-weight: 500; }
+    .none { width: max-content; padding: 4px 12px; border-radius: 8px; background: color-mix(in srgb, var(--navy) 85%, transparent); font-size: 13px; font-weight: 500; }
     ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
     /* Darkened team color with a huge, faint logo running off the right edge. */
     .player {
