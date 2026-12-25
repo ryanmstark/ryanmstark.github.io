@@ -32,12 +32,13 @@
 
     .schools { display: flex; gap: 4px; margin: 8px 0 2px; padding: 4px; border-radius: 14px; background: #171B22; border: 1px solid #242A35; }
     .schools button {
-      flex: 1; min-height: 40px; border: 0; border-radius: 10px; background: none; color: var(--muted);
+      flex: 1; display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 54px; border: 0; border-radius: 10px; background: none; color: var(--muted);
       font: 700 15px var(--display); cursor: pointer; touch-action: manipulation;
     }
+    .schools img { width: 42px; height: 42px; object-fit: contain; pointer-events: none; }
     .schools button:hover { color: var(--text); }
-    .schools [data-school="michigan"][aria-pressed="true"] { background: #FFCB05; color: #00274C; }
-    .schools [data-school="illinois"][aria-pressed="true"] { background: #FF5F05; color: #13294B; }
+    .schools [data-school="michigan"][aria-pressed="true"] { background: #00274C; color: #FFCB05; box-shadow: inset 0 0 0 2px #FFCB05; }
+    .schools [data-school="illinois"][aria-pressed="true"] { background: #13294B; color: #FFF; box-shadow: inset 0 0 0 2px #FF5F05; }
 
     /* Section headings. Tiles use their team's colors. */
     .today { --cat: #FFCB52; }
@@ -45,13 +46,21 @@
     h2 { padding: 10px 4px 8px; font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700; color: var(--cat); }
     .none { padding: 0 4px 4px; font-size: 14px; color: var(--muted); }
     ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    /* Team color with a huge logo running off the right edge. */
     .player {
-      padding: 7px 12px 8px; border-radius: 12px;
-      background: color-mix(in srgb, var(--team, #3A4252) 62%, #12161C);
-      border: 1px solid color-mix(in srgb, var(--team2, #9AA3B2) 45%, var(--team, #3A4252));
-      border-left: 5px solid var(--edge, var(--team2, #9AA3B2));
+      position: relative; overflow: hidden; isolation: isolate;
+      padding: 8px 12px 9px; border-radius: 14px; text-shadow: 0 1px 3px #000A;
+      background: linear-gradient(100deg, color-mix(in srgb, var(--team, #3A4252) 72%, #0B0D12) 30%, color-mix(in srgb, var(--team, #3A4252) 92%, #fff));
     }
-    /* NBA team colors by ESPN team id: tile color, then a light one for text and the border. */
+    .player::after {
+      content: ""; position: absolute; z-index: -1; inset: 0;
+      background: linear-gradient(90deg, transparent 45%, color-mix(in srgb, var(--team, #3A4252) 40%, #0B0D1299));
+    }
+    .logo {
+      position: absolute; z-index: -1; right: -22px; top: 50%; width: 172px; height: 172px;
+      object-fit: contain; transform: translateY(-50%) rotate(-10deg); opacity: .5;
+    }
+    /* NBA team colors by ESPN team id: tile color, then a light one for text. */
     .t1 { --team: #C8102E; --team2: #FDB927; } /* ATL */
     .t2 { --team: #008348; --team2: #FFFFFF; } /* BOS */
     .t3 { --team: #0A2240; --team2: #D9BC7E; } /* NO */
@@ -59,11 +68,11 @@
     .t5 { --team: #860038; --team2: #FDBB30; } /* CLE */
     .t6 { --team: #0064B1; --team2: #C9D1D8; } /* DAL */
     .t7 { --team: #0E2240; --team2: #FEC524; } /* DEN */
-    .t8 { --team: #1D428A; --team2: #FFB3BC; --edge: #E0203F; } /* DET */
+    .t8 { --team: #1D428A; --team2: #FFB3BC; } /* DET */
     .t9 { --team: #1D428A; --team2: #FFC72C; } /* GS */
     .t10 { --team: #CE1141; --team2: #C4CED4; } /* HOU */
     .t11 { --team: #0C2340; --team2: #FFD520; } /* IND */
-    .t12 { --team: #12173F; --team2: #FF9DA9; --edge: #C8102E; } /* LAC */
+    .t12 { --team: #12173F; --team2: #FF9DA9; } /* LAC */
     .t13 { --team: #552583; --team2: #FDB927; } /* LAL */
     .t14 { --team: #98002E; --team2: #F9B04B; } /* MIA */
     .t15 { --team: #00471B; --team2: #EEE1C6; } /* MIL */
@@ -78,20 +87,19 @@
     .t24 { --team: #5B6167; --team2: #E3E9ED; } /* SA */
     .t25 { --team: #007AC1; --team2: #FFC05C; } /* OKC */
     .t26 { --team: #4E008E; --team2: #A9C8F0; } /* UTAH */
-    .t27 { --team: #002B5C; --team2: #FFA3B1; --edge: #E31837; } /* WSH */
+    .t27 { --team: #002B5C; --team2: #FFA3B1; } /* WSH */
     .t28 { --team: #CE1141; --team2: #E3E3E3; } /* TOR */
     .t29 { --team: #5D76A9; --team2: #F5D27A; } /* MEM */
     .t30 { --team: #008CA8; --team2: #C9F3FA; } /* CHA */
     .row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 10px; }
-    h3 { font-family: var(--display); font-size: 16px; line-height: 20px; font-weight: 700; }
-    .team { margin-left: 2px; font: 500 12px Inter, -apple-system, Arial, sans-serif; color: var(--team2, var(--text)); }
-    .avg { font-size: 12px; line-height: 16px; color: #DDE2E9; }
+    h3 { font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700; }
+    .avg { font-size: 12px; line-height: 16px; color: #fff; }
     .stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 3px 0 2px; }
     .stats div { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: baseline; gap: 3px; }
-    .stats dt { font-size: 12px; color: #DDE2E9; }
+    .stats dt { font-size: 12px; color: #fff; }
     .stats dd { font-family: var(--display); font-size: 18px; line-height: 22px; font-weight: 700; }
-    .small { font-size: 12px; line-height: 16px; color: #DDE2E9; }
-    .live { padding: 0 6px; border-radius: 999px; background: #E8EAEE; color: #B3122E; font-weight: 600; }
+    .small { font-size: 12px; line-height: 16px; color: #fff; }
+    .live { padding: 0 6px; border-radius: 999px; background: #E8EAEE; color: #B3122E; font-weight: 600; text-shadow: none; }
     .soon { color: var(--team2, var(--text)); font-weight: 600; }
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   </style>
@@ -104,12 +112,12 @@
     </div>
     <h1 id="title">Michigan in the NBA</h1>
     <div class="schools" id="schools" role="group" aria-label="School">
-      <button type="button" data-school="michigan" aria-pressed="true">Michigan</button>
-      <button type="button" data-school="illinois" aria-pressed="false">Illinois</button>
+      <button type="button" data-school="michigan" aria-pressed="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/130.png&amp;w=96&amp;h=96" alt="" onerror="this.remove()">Michigan</button>
+      <button type="button" data-school="illinois" aria-pressed="false"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/356.png&amp;w=96&amp;h=96" alt="" onerror="this.remove()">Illinois</button>
     </div>
     <div id="players"></div>
     <noscript><p class="status">This page needs JavaScript to load the stats.</p></noscript>
   </main>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

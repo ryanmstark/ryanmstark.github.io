@@ -23,6 +23,11 @@ const SCHOOLS = {
   illinois: { name: 'Illinois', extra: ['Brandin Podziemski', 'Morez Johnson Jr.'] },
 };
 
+// Logos come from ESPN's image server, shrunk to the size the page needs.
+const logoUrl = (path, size) => (
+  `https://a.espncdn.com/combiner/i?img=/i/teamlogos/${path}.png&w=${size}&h=${size}`);
+const teamLogo = (abbr) => logoUrl(`nba/500-dark/${encodeURIComponent(abbr.toLowerCase())}`, 344);
+
 const STATS = [['PTS', 'pts'], ['MIN', 'min'], ['+/-', '+/-'], ['AST', 'ast'], ['REB', 'reb']];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
@@ -233,7 +238,8 @@ function tile(player) {
 
   return `
     <li class="player t${esc(player.teamId)}">
-      <div class="row"><h3>${esc(player.name)} <span class="team">${esc(player.team)}</span></h3><p class="avg">${averagesText(player)}</p></div>
+      <img class="logo" src="${esc(teamLogo(player.team))}" alt="${esc(player.team)}" onerror="this.remove()">
+      <div class="row"><h3>${esc(player.name)}</h3><p class="avg">${averagesText(player)}</p></div>
       ${absent ? `<p class="small">${absent}</p>` : ''}
       ${shown?.stats ? `<dl class="stats">${STATS.map(([key, label]) => (
         `<div><dt>${label}</dt><dd>${esc(shown.stats[key] ?? '–')}</dd></div>`)).join('')}</dl>` : ''}
