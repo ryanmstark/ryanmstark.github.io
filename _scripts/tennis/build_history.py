@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Rebuild the past results behind /tennis/ from ESPN's public scoreboard feed.
+"""Rebuild the last 24 months of results behind /tennis/ from ESPN's public scoreboard feed.
 
-    python3 _scripts/tennis/build_history.py [--first 2017] [--cache DIR]
+Runs every Monday (.github/workflows/tennis.yml). Results older than that drop out.
+
+    python3 _scripts/tennis/build_history.py [--cache DIR]
 
 Writes tennis/data/:
-  index.json    tournament levels and the last 12 months of tournaments
-  recent.json   player id -> tournaments played in the last 12 months
+  index.json    tournament levels and the finished tournaments, newest first
+  recent.json   player id -> tournaments played
   t/<id>.json   every singles main draw of one tournament, by year
 
 Live scores are not here: the page reads those from ESPN itself.
@@ -150,47 +152,44 @@ def read_event(event, people):
 
 def main():
     args = argparse.ArgumentParser()
-    args.add_argument("--first", type=int, default=2017)
     args.add_argument("--cache", type=pathlib.Path, help="keep downloads here between runs")
     args = args.parse_args()
     if args.cache:
         args.cache.mkdir(parents=True, exist_ok=True)
 
     today = dt.date.today()
-    year_ago = (today - dt.timedelta(days=370)).isoformat()
+    oldest = (today - dt.timedelta(days=731)).isoformat()
     level = {g: {i: lv for lv, ids in table.items() for i in ids} for g, table in LEVELS.items()}
     tournaments, season, recent = {}, {}, {}
-    for year in range(args.first, today.year + 1):
+    for year in range(today.year - 2, today.year + 1):
         for league in ("atp", "wta"):
             for quarter in QUARTERS:
-                if f"{year}{quarter[0]}" > today.strftime("%Y%m%d"):
+                if not oldest <= f"{year}-{quarter[1][:2]}-{quarter[1][2:]}" or f"{year}{quarter[0]}" > today.strftime("%Y%m%d"):
                     continue
                 for event in fetch(league, year, quarter, args.cache).get("events", []):
                     tid, edition = event["id"].split("-")
                     if event["endDate"][:10] > today.isoformat():
                         continue  # still being played: the page has it live
+                    if event["endDate"][:10] < oldest:
+                        continue
                     people = {}
                     for gender, draw in read_event(event, people):
-                        is_recent = event["endDate"][:10] >= year_ago
-                        if gender == "w" and int(tid) not in level["w"] and not is_recent:
-                            continue  # older 125s
                         t = tournaments.setdefault(tid, {"y": {}, "p": {}})
                         t["y"].setdefault(edition, {
                             "n": event["name"], "s": event["date"][:10], "e": event["endDate"][:10],
                         })[gender] = draw
-                        if is_recent:
-                            row = season.setdefault(event["id"], {
-                                "id": event["id"], "n": event["name"],
-                                "v": (event.get("venue") or {}).get("displayName", ""),
-                                "s": event["date"][:10], "e": event["endDate"][:10], "g": "",
-                            })
-                            if gender not in row["g"]:
-                                row["g"] += gender
-                            for m in draw["m"]:
-                                for pid in m[1:3]:
-                                    played = recent.setdefault(str(pid), [])
-                                    if event["id"] not in played:
-                                        played.append(event["id"])
+                        row = season.setdefault(event["id"], {
+                            "id": event["id"], "n": event["name"],
+                            "v": (event.get("venue") or {}).get("displayName", ""),
+                            "s": event["date"][:10], "e": event["endDate"][:10], "g": "",
+                        })
+                        if gender not in row["g"]:
+                            row["g"] += gender
+                        for m in draw["m"]:
+                            for pid in m[1:3]:
+                                played = recent.setdefault(str(pid), [])
+                                if event["id"] not in played:
+                                    played.append(event["id"])
                     if tid in tournaments:
                         tournaments[tid]["p"].update(people)
 
@@ -201,6 +200,9 @@ def main():
     def write(name, data):
         (OUT / name).write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n")
 
+    for old in (OUT / "t").glob("*.json"):
+        if old.stem not in tournaments:
+            old.unlink()
     for tid, t in tournaments.items():
         write(f"t/{tid}.json", t)
     write("index.json", {
@@ -209,7 +211,7 @@ def main():
         "season": sorted(season.values(), key=lambda r: r["s"], reverse=True),
     })
     write("recent.json", recent)
-    print(f"{len(tournaments)} tournaments, {len(season)} in the last year, {len(recent)} players")
+    print(f"{len(tournaments)} tournaments, {len(season)} editions, {len(recent)} players")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,40 @@
+name: Tennis Results Update
+
+on:
+  schedule:
+    - cron: '23 10 * * 1'  # Mondays, once the weekend's finals are over
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: '3.11'
+
+      - name: Rebuild the last 24 months of results
+        run: python _scripts/tennis/build_history.py
+
+      - name: Commit and push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A tennis/data
+          git diff --staged --quiet || git commit -m "Update tennis results"
+          git pull --rebase -X theirs
+          git push

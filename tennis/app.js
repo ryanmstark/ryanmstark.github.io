@@ -366,7 +366,7 @@ function viewHome() {
     tiles.push(`<section class="tile"><div class="head"><div><h2>Coming up</h2></div></div><ul class="rows">${upcoming.slice(0, 8)
       .map((e) => row(e, esc([dateRange(e.start, e.end), e.venue].filter(Boolean).join(' · ')))).join('')}</ul></section>`);
   }
-  const past = index.season.filter((s) => s.g.includes(state.tour)).map((s) => ({
+  const past = index.season.filter((s) => s.g.includes(state.tour) && +new Date(s.e) > Date.now() - 366 * DAY).map((s) => ({
     ...s, tour: state.tour, name: s.n, level: levelOf(state.tour, s.id.split('-')[0], +s.id.split('-')[1]) }));
   const open = state.expanded.has('past');
   tiles.push(`<section class="tile"><div class="head"><div><h2>Past tournaments</h2><p class="muted">Open one for its bracket, results and points.</p></div></div>
@@ -681,12 +681,12 @@ async function openPlayer(id) {
     const years = Object.keys(file.y).filter((y) => +y < e.year).sort().reverse()
       .map((y) => pastEvent(file, e.tid, y, tour)).filter((x) => x && matchesOf(x, id).length);
     rest += `<h3 style="margin-top:24px">Past years at ${esc(e.name)}</h3>${years.map((x) => `<div class="year"><strong>${x.year}</strong><span>${esc(finish(x, id))}</span></div>${results(x, id)}`).join('')
-      || '<p class="muted">No earlier main draw matches here since 2017.</p>'}`;
+      || '<p class="muted">No other main draw matches here in the last 24 months.</p>'}`;
   }
-  const others = (recent[id] || []).filter((x) => x !== e?.id)
+  const others = (recent[id] || []).filter((x) => x.split('-')[0] !== e?.tid) // this tournament's other years are above
     .map((x) => index.season.find((s) => s.id === x)).filter(Boolean).sort((a, b) => b.s.localeCompare(a.s));
   if (others.length) {
-    rest += `<h3 style="margin-top:24px">Other tournaments, year to ${esc(new Date(`${index.built}T12:00`).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' }))}</h3><div id="p-more">
+    rest += `<h3 style="margin-top:24px">Other tournaments, 24 months to ${esc(new Date(`${index.built}T12:00`).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' }))}</h3><div id="p-more">
       <button class="pill" data-more="${esc(others.map((o) => o.id).join(','))}">Show ${others.length} more</button></div>`;
   }
   paint(rest);
@@ -703,7 +703,7 @@ async function moreResults(ids) {
     return pastEvent(await history_(tid), tid, year, tour);
   }));
   if (sheetFor !== mine) return;
-  $('p-more').innerHTML = list.filter(Boolean).map((x) => `<div class="year"><strong>${esc(x.name)}</strong><span>${esc(finish(x, id))}</span></div>${results(x, id)}`).join('');
+  $('p-more').innerHTML = list.filter(Boolean).map((x) => `<div class="year"><strong>${esc(x.name)} ${x.year}</strong><span>${esc(finish(x, id))}</span></div>${results(x, id)}`).join('');
 }
 function currentVersion(e) {
   if (state.demo) return state.demo.event;
