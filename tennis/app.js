@@ -52,7 +52,8 @@ const state = {
   opened: {},                    // events opened by address, by "m/189-2026"
   ranks: {},
   favs: store.get('tennis-favorites', []),
-  expanded: new Set(), day: null, sort: 'rank', who: 'all',
+  expanded: new Set(), round: {}, // the round picked by hand, by "m/189-2026"
+  sort: 'rank', who: 'all',
   loadedAt: 0, failed: false, demo: null,
 };
 
@@ -160,7 +161,8 @@ const sizeOf = (e, r) => ({ 7: 2, 6: 4, 5: 8 }[r] || 16 * 2 ** (lastNumbered(e) 
 
 function roundName(e, r, short) {
   if (r === 15) return short ? 'RR' : 'Round robin';
-  if (r > 7) return short ? 'Q' : 'Qualifying';
+  if (r === 14) return short ? 'Q last' : 'Last qualifying round';
+  if (r > 7) return short ? `Q${r - 10}` : `Qualifying round ${r - 10}`;
   if (r === 7) return short ? 'F' : 'Final';
   if (r === 6) return short ? 'SF' : 'Semifinal';
   if (r === 5) return short ? 'QF' : 'Quarterfinal';
@@ -283,10 +285,10 @@ function side(m, i, name) {
 }
 
 function matchCard(e, m, showEvent) {
-  let right = m.how || (m.st === 'post' ? 'Final' : '');
+  let right = [m.how || (m.st === 'post' ? 'Final' : ''), m.st === 'post' && !sameDay(m.t, Date.now()) && dayName(m.t)].filter(Boolean).join(' · ');
   if (m.st === 'pre' && !m.how) right = m.timed ? `${sameDay(m.t, Date.now()) ? '' : `${dayName(m.t)}, `}${clock(m.t)}` : `${dayName(m.t)}, time TBD`;
   if (m.st === 'in') right = `<b>${esc(m.how || `Set ${Math.max(1, m.p[0].sets.length)}`)}</b>`; else right = esc(right);
-  const left = [showEvent && e.name, roundName(e, m.r), m.court].filter(Boolean).join(' · ');
+  const left = (showEvent ? [e.name, roundName(e, m.r)] : [m.court || roundName(e, m.r)]).filter(Boolean).join(' · ');
   return `<div class="match ${m.st}"><div class="info"><span>${esc(left)}</span><span>${right}</span></div>${side(m, 0, String)}${side(m, 1, String)}</div>`;
 }
 
@@ -309,7 +311,7 @@ function todays(e) {
   };
 }
 
-function groups(key, { live, next, done }) {
+function groups(key, { live, next, done }, most) {
   const show = (id, title, list, cap, cls = '') => {
     if (!list.length) return '';
     const open = state.expanded.has(id);
@@ -317,7 +319,7 @@ function groups(key, { live, next, done }) {
     return `<h3 class="${cls}">${title}</h3>${cards(shown)}${list.length > cap
       ? `<button class="more" data-expand="${esc(id)}">${open ? 'Show fewer' : `Show all ${list.length}`}</button>` : ''}`;
   };
-  return show(`${key}.l`, 'Live', live, 99, 'live') + show(`${key}.n`, 'Up next', next, 6) + show(`${key}.d`, 'Completed', done, 6);
+  return show(`${key}.l`, 'Live', live, 99, 'live') + show(`${key}.n`, 'Up next', next, most) + show(`${key}.d`, 'Completed', done, most);
 }
 
 const link = (e, tab) => `#${e.tour}/${e.id}${tab ? `/${tab}` : ''}`;
@@ -344,11 +346,12 @@ function viewHome() {
   let quiet = true;
   for (const e of events) {
     const t = todays(e);
-    if (!t.live.length && !t.next.length && !t.done.length) continue;
+    // Also keep a tournament on a rest day between rounds.
+    const between = e.start < Date.now() && !eventDone(e) && e.end > Date.now() && e.matches.some(real);
+    if (!t.live.length && !t.next.length && !t.done.length && !between) continue;
     quiet = false;
-    const rounds = [...new Set([...t.live, ...t.next, ...t.done].map(([, m]) => m.r))].sort((a, b) => order(b) - order(a));
-    tiles.push(`<section class="tile"><div class="head"><div><h2>${esc(e.name)}</h2><p class="muted">${esc([roundName(e, rounds[0]), e.venue].filter(Boolean).join(' · '))}</p></div>${badge(e.level)}</div>
-      <div class="links">${go(link(e, 'bracket'), 'Bracket')}${go(link(e, 'points'), 'Points')}${go(link(e), 'All matches')}</div>${groups(e.id, t)}</section>`);
+    tiles.push(`<section class="tile"><div class="head"><div><h2>${esc(e.name)}</h2><p class="muted">${esc(e.venue)}</p></div>${badge(e.level)}</div>
+      <div class="links">${go(link(e, 'bracket'), 'Bracket')}${go(link(e, 'points'), 'Points')}${go(link(e), 'All matches')}</div>${viewRound(e, 6)}</section>`);
   }
   if (state.demo) return tiles.join('');
   if (quiet) {
@@ -387,24 +390,41 @@ function viewEvent() {
   const won = champion(e);
   return `<div class="head"><div><h2>${esc(e.name)} ${e.year}</h2><p class="muted">${esc([won ? `Won by ${won.n}` : dateRange(e.start, e.end), e.venue].filter(Boolean).join(' · '))}</p></div>${badge(e.level)}</div>
     <div class="switch small" role="group" aria-label="View">${tabs.map(([id, name]) => `<button data-go="${esc(link(e, id === 'scores' ? '' : id))}" data-replace aria-pressed="${state.tab === id}">${name}</button>`).join('')}</div>
-    ${{ scores: viewDays, bracket: viewBracket, points: viewPoints }[state.tab](e)}`;
+    ${{ scores: (x) => `<section class="tile">${viewRound(x, 16)}</section>`, bracket: viewBracket, points: viewPoints }[state.tab](e)}`;
 }
 
-function viewDays(e) {
-  const list = e.matches.filter(real);
-  if (!list.length) return '<section class="tile"><p class="muted">The draw isn’t out yet. Matches appear here once ESPN has it.</p></section>';
-  const key = (m) => new Date(m.t).toDateString();
-  const days = [...new Map(list.sort((a, b) => a.t - b.t).map((m) => [key(m), m.t]))];
-  const now = new Date(state.demo ? state.demo.now : Date.now()).toDateString();
-  const day = days.some(([d]) => d === state.day) ? state.day
-    : days.some(([d]) => d === now) ? now : (days.filter(([, t]) => t < Date.now()).at(-1) || days[0])[0];
-  const on = list.filter((m) => key(m) === day || (day === now && m.st === 'in')).map((m) => [e, m]);
-  return `<div class="chips" data-keep="days">${days.map(([d, t]) => `<button class="pill" data-day="${esc(d)}" aria-pressed="${d === day}">${esc(dayName(t))}</button>`).join('')}</div>
-    <section class="tile" style="padding-top:2px">${groups(`${e.id}.${day}`, {
-    live: on.filter(([, m]) => m.st === 'in').sort(byWeight),
-    next: on.filter(([, m]) => m.st === 'pre').sort((a, b) => a[1].t - b[1].t),
-    done: on.filter(([, m]) => m.st === 'post').sort(byWeight),
-  })}</section>`;
+// The round being played: the one with the most live matches, else the one with the next
+// match to start, else the last one finished.
+function roundNow(e) {
+  const known = e.matches.filter((m) => real(m) && m.how !== 'Canceled');
+  const live = known.filter((m) => m.st === 'in').map((m) => m.r);
+  if (live.length) return live.sort((a, b) => live.filter((r) => r === b).length - live.filter((r) => r === a).length || order(b) - order(a))[0];
+  const next = known.filter((m) => m.st === 'pre').sort((a, b) => a.t - b.t)[0];
+  return (next || known.sort((a, b) => order(b.r) - order(a.r))[0])?.r;
+}
+
+function viewRound(e, cap) {
+  const rounds = [...new Set(e.matches.filter(real).map((m) => m.r))].sort((a, b) => order(a) - order(b));
+  if (!rounds.length) return '<p class="muted" style="padding:10px 4px 4px">The draw isn’t out yet. Matches appear here once ESPN has it.</p>';
+  const key = `${e.tour}/${e.id}`;
+  const now = roundNow(e);
+  const r = rounds.includes(state.round[key]) ? state.round[key] : now;
+  if (r === now) delete state.round[key]; // follow the tournament again from here
+  const at = rounds.indexOf(r);
+  const step = (i, label, arrow) => (rounds[i] === undefined ? `<button class="step" disabled aria-label="${label}">${arrow}</button>`
+    : `<button class="step" data-round="${esc(key)}|${rounds[i]}" data-key="${esc(key)}${arrow}" aria-label="${label}: ${roundName(e, rounds[i])}">${arrow}</button>`);
+  const list = e.matches.filter((m) => m.r === r && real(m)).map((m) => [e, m]);
+  const fav = ([, m]) => m.p.some((p) => isFav(p.id));
+  const by = (dir) => (a, b) => fav(b) - fav(a) || dir * (a[1].t - b[1].t);
+  const all = e.matches.filter((m) => m.r === r && m.how !== 'Canceled'); // with the ones still waiting for players
+  const done = all.filter((m) => m.st === 'post').length;
+  return `<div class="stepper">${step(at - 1, 'Previous round', '‹')}<div aria-live="polite"><strong>${roundName(e, r)}${r === 5 || r === 6 ? 's' : ''}</strong>
+      <small>${done < all.length ? `${done} of ${all.length} finished` : 'Finished'}</small></div>${step(at + 1, 'Next round', '›')}</div>
+    ${groups(`${key}.${r}`, {
+    live: list.filter(([, m]) => m.st === 'in').sort(by(1)),
+    next: list.filter(([, m]) => m.st === 'pre').sort(by(1)),
+    done: list.filter(([, m]) => m.st === 'post').sort(by(-1)),
+  }, cap)}`;
 }
 
 /* ---------- Bracket ---------- */
@@ -793,7 +813,7 @@ function route() {
   state.player = /^\d+$/.test(player || '') ? player : null;
   if (was !== `${state.tour}/${state.event}/${state.tab}` || !lastDrawn) {
     if (state.demo && state.demo.event.tour !== state.tour) { startDemo(); return; }
-    lastDrawn = ''; state.day = null;
+    lastDrawn = ''; 
     render(); scrollTo(0, 0); refresh();
   }
   const sheet = $('sheet');
@@ -829,7 +849,11 @@ document.addEventListener('click', (ev) => {
     const both = state.event && (state.demo || index.season.some((s) => s.id.split('-')[0] === state.event.split('-')[0] && s.g.length > 1));
     location.hash = both && !state.demo ? hashNow().replace(/^#./, `#${v}`) : `#${v}`;
   } else if ((v = hit('expand')) !== undefined) { if (!state.expanded.delete(v)) state.expanded.add(v); render(); }
-  else if ((v = hit('day')) !== undefined) { state.day = v; render(); }
+  else if ((v = hit('round')) !== undefined) {
+    const [key, round] = v.split('|');
+    state.round[key] = +round;
+    render();
+  }
   else if ((v = hit('sort')) !== undefined) { state.sort = v; render(); }
   else if ((v = hit('who')) !== undefined) { state.who = v; render(); }
   else if ((v = hit('from')) !== undefined) { view.from = +v; view.k = 0; render(); }

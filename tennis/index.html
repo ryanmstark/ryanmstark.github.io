@@ -89,6 +89,13 @@
     .flash { animation: flash 1.4s ease-out; }
     @keyframes flash { from { background: #fff; color: #111; } }
 
+    .stepper { display: flex; align-items: center; gap: 8px; margin-top: 12px; padding: 4px; border-radius: 14px; background: #12161C; }
+    main > .tile > .stepper:first-child { margin-top: -4px; }
+    .stepper > div { flex: 1; min-width: 0; text-align: center; }
+    .stepper strong { display: block; font: 700 16px/20px var(--display); }
+    .stepper small { display: block; font-size: 12px; line-height: 16px; color: var(--muted); }
+    .step { width: 48px; height: 44px; border-radius: 10px; background: var(--raised); font-size: 26px; line-height: 1; padding-bottom: 4px; }
+    .step:hover { background: #2A313D; } .step:disabled { opacity: .3; cursor: default; }
     .more { width: 100%; min-height: 40px; margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
     .more:hover { color: var(--text); }
     .rows { list-style: none; margin-top: 8px; }
@@ -193,6 +200,6 @@
   </div>
   <dialog id="sheet" aria-label="Player"></dialog>
   <noscript>This page needs JavaScript to load scores.</noscript>
-  <script src="app.js?v=1"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
