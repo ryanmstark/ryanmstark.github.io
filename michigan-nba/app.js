@@ -7,7 +7,8 @@
 const ESPN = 'https://site.web.api.espn.com/apis';
 const API = `${ESPN}/site/v2/sports/basketball/nba`;
 const GAMELOG = `${ESPN}/common/v3/sports/basketball/nba/athletes`;
-const ROSTER_KEY = 'michigan-nba-rosters-v2';
+const ROSTER_KEY = 'michigan-nba-rosters-v3';
+const SCHOOL_KEY = 'michigan-nba-school';
 const ROSTER_MAX_AGE = 6 * 60 * 60 * 1000;
 const LOG_MAX_AGE = 10 * 60 * 1000;
 const LIVE_REFRESH = 30 * 1000;
@@ -15,9 +16,12 @@ const TEAM_IDS = Array.from({ length: 30 }, (_, i) => i + 1); // ESPN numbers th
 const IDLE_REFRESH = 5 * 60 * 1000;
 
 // ESPN lists one college per player, usually the last one. Players whose listed
-// college is Michigan are found automatically; these also played at Michigan
-// but finished somewhere else.
-const TRANSFERRED_OUT = ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'];
+// college matches are found automatically; "extra" names the ones who also
+// played there but finished somewhere else.
+const SCHOOLS = {
+  michigan: { name: 'Michigan', extra: ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'] },
+  illinois: { name: 'Illinois', extra: ['Brandin Podziemski', 'Morez Johnson Jr.'] },
+};
 
 const STATS = [['PTS', 'pts'], ['MIN', 'min'], ['+/-', '+/-'], ['AST', 'ast'], ['REB', 'reb']];
 
@@ -48,12 +52,15 @@ async function loadRosters() {
 }
 
 async function fetchRosters() {
-  const extra = new Set(TRANSFERRED_OUT.map(norm));
+  const schoolsOf = (a) => Object.keys(SCHOOLS).filter((key) => norm(a.college?.name) === key
+    || SCHOOLS[key].extra.some((name) => norm(name) === norm(a.displayName)));
   const rosters = await Promise.all(TEAM_IDS.map(async (id) => {
     const { team, athletes } = await getJson(`${API}/teams/${id}/roster`);
     return athletes
-      .filter((a) => norm(a.college?.name) === 'michigan' || extra.has(norm(a.displayName)))
-      .map((a) => ({ id: a.id, name: a.displayName, teamId: team.id, team: team.abbreviation }));
+      .map((a) => ({
+        id: a.id, name: a.displayName, teamId: team.id, team: team.abbreviation, schools: schoolsOf(a),
+      }))
+      .filter((p) => p.schools.length);
   }));
   const players = rosters.flat();
   try {
@@ -252,16 +259,17 @@ function draw(players) {
 /* ---------- Refreshing ---------- */
 
 const statusEl = document.getElementById('status');
+const drawn = {}; // last players shown for each school, so switching back is instant
+let school = 'michigan';
 let timer;
-let busy = false;
+let run = 0;
 
 async function refresh() {
-  if (busy) return;
-  busy = true;
+  const thisRun = ++run; // a newer refresh, such as a school switch, replaces this one
   clearTimeout(timer);
   let live = false;
   try {
-    const roster = await loadRosters();
+    const roster = (await loadRosters()).filter((p) => p.schools.includes(school));
     const teams = new Map(await Promise.all([...new Set(roster.map((p) => p.teamId))].map(
       async (id) => [id, await loadTeam(id).catch(() => null)])));
     const players = await Promise.all(roster.map(async (p) => {
@@ -277,20 +285,50 @@ async function refresh() {
       }
       return player;
     }));
+    if (thisRun !== run) return;
+    drawn[school] = players;
     draw(players);
     live = players.some(isLive);
     statusEl.textContent = `Updated ${timeFmt.format(new Date())} · ESPN`;
   } catch (err) {
+    if (thisRun !== run) return;
     console.error(err);
     statusEl.innerHTML = 'Couldn’t load the stats from ESPN. <button type="button">Try again</button>';
     statusEl.querySelector('button').addEventListener('click', refresh);
   }
-  busy = false;
   if (!document.hidden) timer = setTimeout(refresh, live ? LIVE_REFRESH : IDLE_REFRESH);
 }
+
+function pickSchool(key) {
+  school = key;
+  const title = `${SCHOOLS[key].name} in the NBA`;
+  document.title = title;
+  document.getElementById('title').textContent = title;
+  document.querySelectorAll('#schools button').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.school === key));
+  });
+  if (drawn[key]) draw(drawn[key]);
+  else document.getElementById('players').textContent = '';
+  statusEl.textContent = 'Loading games…';
+  refresh();
+}
+
+document.getElementById('schools').addEventListener('click', (e) => {
+  const key = e.target.dataset.school;
+  if (!key || key === school) return;
+  try { localStorage.setItem(SCHOOL_KEY, key); } catch { /* fine without it */ }
+  history.replaceState(null, '', `#${key}`);
+  pickSchool(key);
+});
 
 document.addEventListener('visibilitychange', () => {
   clearTimeout(timer);
   if (!document.hidden) refresh();
 });
-refresh();
+
+// #illinois or #michigan in the address wins, then the last school picked here.
+let first = location.hash.slice(1);
+if (!Object.hasOwn(SCHOOLS, first)) {
+  try { first = localStorage.getItem(SCHOOL_KEY); } catch { first = null; }
+}
+pickSchool(first && Object.hasOwn(SCHOOLS, first) ? first : 'michigan');

@@ -30,6 +30,15 @@
     .status button { font: inherit; color: var(--accent); background: none; border: 0; padding: 8px 4px; cursor: pointer; }
     h1 { margin: 2px 0 2px 4px; font-family: var(--display); font-size: 24px; line-height: 30px; font-weight: 700; letter-spacing: -0.02em; }
 
+    .schools { display: flex; gap: 4px; margin: 8px 0 2px; padding: 4px; border-radius: 14px; background: #171B22; border: 1px solid #242A35; }
+    .schools button {
+      flex: 1; min-height: 40px; border: 0; border-radius: 10px; background: none; color: var(--muted);
+      font: 700 15px var(--display); cursor: pointer; touch-action: manipulation;
+    }
+    .schools button:hover { color: var(--text); }
+    .schools [data-school="michigan"][aria-pressed="true"] { background: #FFCB05; color: #00274C; }
+    .schools [data-school="illinois"][aria-pressed="true"] { background: #FF5F05; color: #13294B; }
+
     /* Section headings. Tiles use their team's colors. */
     .today { --cat: #FFCB52; }
     .past { --cat: #7CC0FF; margin-top: 12px; border-top: 1px dashed #3A4252; }
@@ -93,10 +102,14 @@
       <a class="back" href="/">← Home</a>
       <p class="status" id="status" role="status">Loading games…</p>
     </div>
-    <h1>Michigan in the NBA</h1>
+    <h1 id="title">Michigan in the NBA</h1>
+    <div class="schools" id="schools" role="group" aria-label="School">
+      <button type="button" data-school="michigan" aria-pressed="true">Michigan</button>
+      <button type="button" data-school="illinois" aria-pressed="false">Illinois</button>
+    </div>
     <div id="players"></div>
     <noscript><p class="status">This page needs JavaScript to load the stats.</p></noscript>
   </main>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
