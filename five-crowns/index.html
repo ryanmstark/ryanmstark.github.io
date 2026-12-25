@@ -16,6 +16,14 @@
       --tint:         #C9A8F0;
       --winner-text: #F4C430;
     }
+    .round-info { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+    .round-dealer { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+    .round-dealer select { min-width: 0; background: var(--surface-2); }
+    /* Past dealers: an invisible select over the name, so one tap opens the picker */
+    .editable-dealer { position: relative; }
+    .editable-dealer span { text-decoration: underline dotted; text-underline-offset: 3px; }
+    .editable-dealer select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+    .editable-dealer:focus-within { outline: 2px solid var(--tint); outline-offset: -2px; }
   </style>
 </head>
 <body>
@@ -85,6 +93,20 @@
     }
 
     function setDealer(idx)   { mutate(() => { state.firstDealerIndex = idx; }); }
+
+    // These save without a re-render, so scores being typed for the current round are kept.
+    function mutateInPlace(fn) {
+      snapshot(); fn(); saveToStorage();
+      document.getElementById('btn-undo').disabled = false;
+    }
+    // Later rounds keep rotating from the chosen dealer. Past rounds store their own dealer.
+    function setCurrentDealer(idx) {
+      const n = state.players.length;
+      mutateInPlace(() => { state.firstDealerIndex = (((idx - state.rounds.length) % n) + n) % n; });
+    }
+    function editPastDealer(roundIdx, idx) {
+      mutateInPlace(() => { state.rounds[roundIdx].dealerIndex = idx; });
+    }
     function startGame()      { if (state.players.length >= 2) mutate(() => { state.phase = 'playing'; }); }
     function resetGame()      { snapshot(); state = blankState(); render(); }
     function undo()           { if (history.length) { state = JSON.parse(history.pop()); render(); } }
@@ -137,6 +159,15 @@
         inp.focus(); inp.select();
       };
       return td;
+    }
+
+    function makeDealerSelect(selected, label, onPick) {
+      const sel = el('select');
+      sel.setAttribute('aria-label', label);
+      state.players.forEach((name, i) => sel.appendChild(el('option', { value: i, textContent: name })));
+      sel.value = selected;
+      sel.onchange = () => onPick(+sel.value);
+      return sel;
     }
 
     // ── Setup ─────────────────────────────────────────────────────────────────
@@ -195,7 +226,10 @@
       const wrap = el('div');
 
       const info = el('div', { className: 'round-info' });
-      info.textContent = `Round ${cfg.num} · Wild: ${cfg.wild} · Dealer: ${state.players[dealerFor(ri)]}`;
+      info.appendChild(el('span', { textContent: `Round ${cfg.num} · Wild: ${cfg.wild}` }));
+      const dealer = el('div', { className: 'round-dealer' });
+      dealer.append('Dealer:', makeDealerSelect(dealerFor(ri), 'Dealer this round', setCurrentDealer));
+      info.appendChild(dealer);
       wrap.appendChild(info);
 
       const table = el('table', { className: 'entry-table' });
@@ -252,11 +286,13 @@
       const thead = el('thead');
       const hrow = el('tr');
       hrow.appendChild(makeTh('Player'));
-      state.rounds.forEach(r => {
+      const dealerTitle = r => `Round ${ROUNDS[r.roundIndex].num} · Dealer: ${state.players[r.dealerIndex]}`;
+      const roundThs = state.rounds.map(r => {
         const cfg = ROUNDS[r.roundIndex];
         const th = makeTh(cfg.wild);
-        th.title = `Round ${cfg.num} · Dealer: ${state.players[r.dealerIndex]}`;
+        th.title = dealerTitle(r);
         hrow.appendChild(th);
+        return th;
       });
       hrow.appendChild(makeTh('Total'));
       thead.appendChild(hrow);
@@ -267,7 +303,17 @@
 
       const dealerTr = el('tr', { className: 'dealer-hist' });
       dealerTr.appendChild(el('td', { className: 'player-name', textContent: 'Dealer' }));
-      state.rounds.forEach(r => dealerTr.appendChild(makeTd(state.players[r.dealerIndex])));
+      state.rounds.forEach((r, ri) => {
+        const td = el('td', { className: 'editable-dealer' });
+        const name = el('span', { textContent: state.players[r.dealerIndex] });
+        const sel = makeDealerSelect(r.dealerIndex, `Dealer in round ${ROUNDS[r.roundIndex].num}`, idx => {
+          editPastDealer(ri, idx);
+          name.textContent = state.players[idx];
+          roundThs[ri].title = dealerTitle(state.rounds[ri]);
+        });
+        td.append(name, sel);
+        dealerTr.appendChild(td);
+      });
       dealerTr.appendChild(makeTd(''));
       tbody.appendChild(dealerTr);
 
