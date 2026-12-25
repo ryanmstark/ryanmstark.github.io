@@ -157,11 +157,12 @@
     }
     .own input::placeholder { color: var(--muted); opacity: 1; }
     .own button { min-width: 64px; }
-    .shop .clear, .own button, .undo button {
+    .shop .clear, .shop .copy, .own button, .undo button {
       min-height: 44px; padding: 10px 18px; border: 0; border-radius: 999px; background: #232A36; color: var(--text);
       font: 600 14px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
     }
-    .shop .clear { display: block; width: 100%; margin-top: 8px; }
+    .acts { display: flex; gap: 8px; margin-top: 8px; }
+    .acts button { flex: 1; }
     .shop .clear.done { background: var(--text); color: #0E1116; }
     .undo span { min-width: 0; overflow-wrap: anywhere; }
     .undo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 8px 0 12px; padding: 6px 6px 6px 14px; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; color: var(--muted); }
@@ -171,7 +172,7 @@
       font: 600 15px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
     }
     .has-list { padding-bottom: 84px; }
-    .add:focus-visible, .own input:focus-visible, .own button:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+    .add:focus-visible, .own input:focus-visible, .own button:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .copy:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
     .shop, .shop * { touch-action: manipulation; }
     /* Quick repeat taps should not zoom the page. Pinch zoom still works. */
     summary, button, .scaler, .scaler * { touch-action: manipulation; }
@@ -194,7 +195,10 @@
       <button type="submit">Add</button>
     </form>
     <div class="groups"></div>
-    <button class="clear" type="button">Clear list</button>
+    <div class="acts">
+      <button class="copy" type="button" aria-live="polite">Copy list</button>
+      <button class="clear" type="button">Clear list</button>
+    </div>
   </details>
 
   <details class="cat entrees" open>
@@ -1041,7 +1045,7 @@
   const LIST_KEY = 'recipes-shopping-list', OPEN_KEY = 'recipes-shopping-list-open';
   const shop = document.getElementById('shopping-list'), undo = document.getElementById('undo');
   const own = shop.querySelector('.own'), OWN_ID = '#own'; // typed items are one more entry, listed first
-  const jump = document.getElementById('jump'), clear = shop.querySelector('.clear');
+  const jump = document.getElementById('jump'), clear = shop.querySelector('.clear'), copy = shop.querySelector('.copy');
   const readList = () => {
     try {
       const saved = JSON.parse(localStorage.getItem(LIST_KEY));
@@ -1076,6 +1080,8 @@
     shop.querySelector('.left').textContent = count;
     clear.classList.toggle('done', !left);
     clear.hidden = !items.length;
+    copy.hidden = !left;
+    copy.textContent = 'Copy list';
     jump.textContent = 'Shopping list · ' + count;
     jump.hidden = !shopping.length || shopInView;
   };
@@ -1154,6 +1160,28 @@
     ]);
     input.value = '';
     input.focus(); // ready for the next item
+  });
+  // Copy what is still needed as a question for an AI chat. It ends at "Store:" so the store can be typed right after pasting.
+  const copyText = async text => {
+    try { await navigator.clipboard.writeText(text); return true; } catch { /* try the older way */ }
+    const area = make('textarea');
+    area.value = text;
+    area.style.cssText = 'position:fixed;top:0;opacity:0;font-size:16px';
+    document.body.append(area);
+    area.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch { /* not supported */ }
+    area.remove();
+    return ok;
+  };
+  let copyTimer;
+  copy.addEventListener('click', async () => {
+    const needed = shopping.flatMap(r => r.items).filter(i => !i.done).map(i => '- ' + i.text);
+    const ok = await copyText('What aisle is each of these items in at the store named at the end? List them in aisle order.\n\n'
+      + needed.join('\n') + '\n\nStore: ');
+    copy.textContent = ok ? '✓ Copied ' + needed.length + (needed.length > 1 ? ' items' : ' item') : 'Could not copy';
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { copy.textContent = 'Copy list'; }, 3000);
   });
   clear.addEventListener('click', () => replaceList([], 'Shopping list cleared'));
   undo.querySelector('button').addEventListener('click', () => { shop.open = true; replaceList(before); });
