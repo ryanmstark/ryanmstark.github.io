@@ -260,10 +260,13 @@ function tile(player) {
 }
 
 function draw(players) {
-  // Live games first, then by points per game this season.
+  // Today: live, then upcoming, then completed, each by start time. Ties and past
+  // games go by points per game this season.
   const ppg = (p) => Number.parseFloat(p.avg?.pts ?? -1);
-  players.sort((a, b) => isLive(b) - isLive(a) || ppg(b) - ppg(a) || a.name.localeCompare(b.name));
-  const today = players.filter(isToday);
+  const status = (p) => (isLive(p) ? 0 : playsLaterToday(p) ? 1 : 2);
+  const start = (p) => new Date(status(p) === 1 ? p.next.date : p.latest.date);
+  players.sort((a, b) => ppg(b) - ppg(a) || a.name.localeCompare(b.name));
+  const today = players.filter(isToday).sort((a, b) => status(a) - status(b) || start(a) - start(b));
   const past = players.filter((p) => !isToday(p));
   const list = (group) => `<ul>${group.map(tile).join('')}</ul>`;
   document.getElementById('players').innerHTML = `
