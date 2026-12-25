@@ -151,6 +151,7 @@
     .group li { display: flex; align-items: flex-start; }
     .group label { flex: 1; min-width: 0; overflow-wrap: anywhere; }
     .group li .drop { height: 40px; }
+    .parts { display: block; font-size: 13px; line-height: 18px; color: var(--muted); }
     .own { display: flex; gap: 8px; margin-bottom: 8px; }
     .own input { /* 16px text keeps iPhones from zooming in */
       flex: 1; min-width: 0; height: 44px; padding: 0 14px; border: 1px solid #3A4252; border-radius: 12px;
@@ -1139,9 +1140,100 @@
     el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
   };
 
+  // Combine an ingredient that more than one recipe on the list needs into one line with the total.
+  // Amounts are read from the ingredient text. Names match after dropping prep words, or through SAME_AS.
+  const SAME_AS = {
+    'salted butter': 'butter', 'all-purpose flour': 'flour', 'granulated sugar': 'sugar', 'light brown sugar': 'brown sugar',
+    'dried oregano': 'oregano', 'steamed rice': 'rice', 'cloves garlic': 'garlic cloves', 'clove garlic': 'garlic clove',
+    'semi-sweet chocolate chips': 'semisweet chocolate chips', 'semi-sweet chocolate chips or chunks': 'semisweet chocolate chips'
+  };
+  const PREP = /\b(packed|large|medium|small|cold|melted|softened|sliced|diced|chopped|minced|freshly (cracked|ground|grated))\s+/g;
+  const UNITS = { // unit: [kind, size]. Volumes are in teaspoons and weights in ounces.
+    tsp: ['volume', 1], tbsp: ['volume', 3], cup: ['volume', 48], stick: ['volume', 24],
+    oz: ['weight', 1], lb: ['weight', 16], can: ['cans', 1]
+  };
+  const PARTS = { '⅛': 1/8, '¼': 1/4, '⅓': 1/3, '⅜': 3/8, '½': 1/2, '⅝': 5/8, '⅔': 2/3, '¾': 3/4, '⅞': 7/8 };
+  const NUMBER = '\\d*[' + Object.keys(PARTS).join('') + ']|\\d+/\\d+|\\d+(?:\\.\\d+)?';
+  const AMOUNT = new RegExp('^(?:(?:' + NUMBER + ')\\s*[–-]\\s*)?(' + NUMBER + ')\\s*(?:(' + Object.keys(UNITS).join('|') + ')s?\\b)?\\s*');
+  const toNumber = text => {
+    const part = PARTS[text.slice(-1)];
+    if (part) return Number(text.slice(0, -1) || 0) + part;
+    const [top, bottom = 1] = text.split('/');
+    return top / bottom;
+  };
+  const singular = name => name.replace(/oes$/, 'o').replace(/([^s])s$/, '$1');
+  // Returns { key, name, amounts: { kind: total }, more }. A range counts as its larger number.
+  const readItem = text => {
+    const amounts = {};
+    let rest = text.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim().replace(/^about /, '');
+    const more = /plus more/.test(rest);
+    rest = rest.split(',')[0];
+    const terms = rest.split(' + ');
+    if (terms.every(t => /\b(eggs?|yolks?)$/.test(t) && AMOUNT.test(t))) {
+      // An egg yolk still means buying an egg. Part of an egg is listed as beaten egg.
+      terms.forEach(t => {
+        const [, n, unit] = t.match(AMOUNT), yolk = /yolks?$/.test(t), kind = yolk ? 'yolks' : 'eggs';
+        const whole = unit ? toNumber(n) * UNITS[unit][1] / (yolk ? 3.5 : 9.75) : toNumber(n);
+        amounts[kind] = (amounts[kind] || 0) + whole;
+      });
+      return { key: 'egg', name: 'eggs', amounts, more };
+    }
+    for (let m; (m = rest.match(AMOUNT));) {
+      const [kind, size] = UNITS[m[2]] || ['count', 1];
+      amounts[kind] = (amounts[kind] || 0) + toNumber(m[1]) * size;
+      rest = rest.slice(m[0].length);
+      if (!rest.startsWith('+ ')) break;
+      rest = rest.slice(2);
+    }
+    const measured = Object.keys(amounts).length > 0;
+    let name = rest.replace(/^(pinch )?of /, '').replace(PREP, '').trim();
+    name = SAME_AS[name] || name;
+    return { key: singular(name), name, amounts, more: more || !measured };
+  };
+  const addUp = found => {
+    const total = {}, { key } = found[0];
+    found.forEach(f => Object.entries(f.amounts).forEach(([kind, n]) => { total[kind] = (total[kind] || 0) + n; }));
+    const more = found.some(f => f.more);
+    if (key === 'egg') {
+      const n = Math.ceil((total.eggs || 0) - 1e-6) + Math.ceil((total.yolks || 0) - 1e-6);
+      return n + (n > 1 ? ' eggs' : ' egg');
+    }
+    const plural = (found.find(f => f.name !== key) || {}).name;
+    const name = total.count > 1 ? plural || key + (key.endsWith('o') ? 'es' : 's') : plural && !total.count ? plural : key;
+    const amount = [
+      total.count && num(total.count),
+      total.volume && volume(total.volume)[0] + (key === 'butter' && total.volume >= 12 ? ' (' + FORMAT.stick(total.volume / 24)[0] + ')' : ''),
+      total.weight && (total.weight >= 16 ? num(total.weight / 16) + ' lb' : FORMAT.oz(total.weight)[0]),
+      total.cans && num(total.cans) + (total.cans > 1 ? ' cans' : ' can')
+    ].filter(Boolean).join(' + ');
+    return amount ? amount + ' ' + name + (more ? ', plus more' : '') : name[0].toUpperCase() + name.slice(1);
+  };
+  // The rows to show: { text, done, recipe, items }, with parts when it is a total. Checked items are
+  // added up apart from needed ones, so adding a recipe later asks only for the extra amount.
+  const readRows = () => {
+    const rows = [], matches = new Map();
+    shopping.forEach(recipe => recipe.items.forEach(item => {
+      const row = { text: item.text, done: Boolean(item.done), recipe, items: [item] };
+      rows.push(row);
+      if (recipe.id === OWN_ID) return;
+      const found = readItem(item.text), key = row.done + found.key;
+      if (!matches.has(key)) matches.set(key, []);
+      matches.get(key).push({ row, found });
+    }));
+    matches.forEach(same => {
+      if (new Set(same.map(s => s.row.recipe)).size < 2) return;
+      const [first, ...others] = same.map(s => s.row);
+      first.parts = same.map(s => s.row.text.replace(/ \([^)]*\d[^)]*\)/g, ''));
+      first.items = same.flatMap(s => s.row.items);
+      first.text = addUp(same.map(s => s.found));
+      others.forEach(row => rows.splice(rows.indexOf(row), 1));
+    });
+    return rows;
+  };
+
   const adders = [];
   const showCounts = () => {
-    const items = shopping.flatMap(r => r.items), left = items.filter(i => !i.done).length;
+    const items = readRows(), left = items.filter(i => !i.done).length;
     const count = !items.length ? '' : left ? left + ' of ' + items.length + ' left' : 'All done';
     shop.querySelector('.left').textContent = count;
     clear.classList.toggle('done', !left);
@@ -1176,6 +1268,10 @@
     const checked = make('div', 'group'), checkedList = make('ul');
     checked.append(make('div', 'ghead'), checkedList);
     checked.firstChild.append(make('b', '', 'Checked off'));
+    const shared = make('div', 'group'), sharedList = make('ul');
+    shared.append(make('div', 'ghead'), sharedList);
+    shared.firstChild.append(make('b', '', 'In more than one recipe'));
+    const rows = readRows();
     const groups = shopping.map(r => {
       const group = make('div', 'group'), head = make('div', 'ghead'), ul = make('ul');
       const recipe = document.getElementById(r.id);
@@ -1195,30 +1291,32 @@
       drop.setAttribute('aria-label', 'Remove ' + r.name + ' from the shopping list');
       drop.addEventListener('click', () => replaceList(shopping.filter(x => x !== r), r.name + ' removed'));
       head.append(link, drop);
-      r.items.forEach(item => {
+      rows.filter(row => row.recipe === r).forEach(row => {
         const li = make('li'), label = make('label'), box = make('input');
         box.type = 'checkbox';
-        box.checked = Boolean(item.done);
-        box.addEventListener('change', () => { item.done = box.checked; saveList(); showCounts(); moveChecked(); });
-        label.append(box, make('span', '', item.text));
+        box.checked = row.done;
+        box.addEventListener('change', () => { row.items.forEach(i => { i.done = box.checked; }); saveList(); showCounts(); moveChecked(); });
+        const words = make('span', '', row.text);
+        if (row.parts && !row.done) words.append(make('span', 'parts', row.parts.join(' · ')));
+        label.append(box, words);
         li.append(label);
         if (r.id === OWN_ID) {
           const cut = make('button', 'drop', '×');
           cut.type = 'button';
-          cut.setAttribute('aria-label', 'Remove ' + item.text);
+          cut.setAttribute('aria-label', 'Remove ' + row.text);
           cut.addEventListener('click', () => {
-            const items = r.items.filter(i => i !== item);
-            replaceList(shopping.flatMap(x => x !== r ? [x] : items.length ? [{ ...r, items }] : []), item.text + ' removed');
+            const items = r.items.filter(i => i !== row.items[0]);
+            replaceList(shopping.flatMap(x => x !== r ? [x] : items.length ? [{ ...r, items }] : []), row.text + ' removed');
           });
           li.append(cut);
         }
-        if (color) li.style.setProperty('--cat', color);
-        (item.done ? checkedList : ul).append(li);
+        if (color && !row.parts) li.style.setProperty('--cat', color);
+        (row.done ? checkedList : row.parts ? sharedList : ul).append(li);
       });
       group.append(head, ul);
       return group;
     });
-    shop.querySelector('.groups').replaceChildren(...[...groups, checked].filter(g => g.querySelector('li')));
+    shop.querySelector('.groups').replaceChildren(...[shared, ...groups, checked].filter(g => g.querySelector('li')));
     shop.hidden = false;
     document.body.classList.toggle('has-list', shopping.length > 0);
     showCounts();
@@ -1261,7 +1359,7 @@
   };
   let copyTimer;
   copy.addEventListener('click', async () => {
-    const needed = shopping.flatMap(r => r.items).filter(i => !i.done).map(i => '- ' + i.text);
+    const needed = readRows().filter(i => !i.done).map(i => '- ' + i.text);
     const ok = await copyText('What aisle is each of these items in at the store named at the end? List them in aisle order.\n\n'
       + needed.join('\n') + '\n\nStore: ');
     copy.textContent = ok ? '✓ Copied ' + needed.length + (needed.length > 1 ? ' items' : ' item') : 'Could not copy';
