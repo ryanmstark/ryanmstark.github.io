@@ -51,32 +51,31 @@
     .hero {
       min-height: 200px; padding: 20px;
       display: flex; flex-direction: column; justify-content: space-between;
-      background: #14213D; border-color: #23345A;
+      background: linear-gradient(170deg, #101A34, #1D3160); border-color: #23345A;
     }
     .hero h2 { font-size: 24px; margin-bottom: 6px; }
-    .hero p { color: #C5CEDD; font-size: 14px; max-width: 240px; position: relative; }
-    .hero .rings { position: absolute; right: -80px; bottom: -120px; width: 220px; height: 220px; }
+    .hero p { color: #C5CEDD; font-size: 14px; max-width: 218px; }
+    @media (max-width: 374px) { .hero .art { opacity: .3; } }
+    @media (min-width: 560px) { .hero p { max-width: 340px; } }
+    .hero .art { position: absolute; right: -16px; bottom: -12px; width: 196px; height: 196px; }
+    .hero > :not(.art) { position: relative; }
     .badge {
-      align-self: flex-start; padding: 5px 10px; border-radius: 999px;
+      align-self: flex-start; margin-bottom: 18px; padding: 5px 10px; border-radius: 999px;
       background: rgba(242,166,90,0.16); color: var(--accent);
       font-size: 12px; font-weight: 600;
     }
 
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .square { min-height: 172px; display: flex; flex-direction: column; justify-content: space-between; }
-    .icon {
-      width: 40px; height: 40px; border-radius: 12px; background: #232A36;
-      display: flex; align-items: center; justify-content: center;
-    }
+    .square .art { width: 104px; height: 70px; margin-left: -10px; }
     .stock { background: #15402B; border-color: #1F5A3D; }
+    .stock .art { width: 100%; height: 60px; margin-left: 0; }
     .stock p { color: #B9DCC7; }
 
     .row { display: flex; align-items: center; gap: 16px; }
     .row .grow { flex: 1; min-width: 0; }
-    .row .big-icon {
-      width: 56px; height: 56px; flex-shrink: 0; border-radius: 16px; background: #7A3B14;
-      display: flex; align-items: center; justify-content: center;
-    }
+    .row .art { width: 68px; height: 68px; flex-shrink: 0; border-radius: 18px; }
+    .tile.row { padding-left: 13px; padding-top: 13px; padding-bottom: 13px; }
 
     .label {
       margin: 14px 4px 0; font-size: 12px; font-weight: 600;
@@ -84,13 +83,29 @@
     }
 
     .games { display: flex; flex-direction: column; gap: 16px; }
-    .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding: 4px 2px; }
     .chip {
-      height: 64px; border-radius: 14px; color: #fff;
+      height: 66px; border-radius: 10px; border: 3px solid #F4F1EA; color: #fff; box-shadow: 0 5px 12px #0007;
       display: flex; align-items: center; justify-content: center;
       font-family: var(--display); font-weight: 700; font-size: 20px;
     }
-    .chip-names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: -8px; font-size: 11px; color: var(--muted); text-align: center; }
+    .chip:nth-child(1) { transform: rotate(-5deg); }
+    .chip:nth-child(2) { transform: rotate(2deg) translateY(-2px); }
+    .chip:nth-child(3) { transform: rotate(-2deg); }
+    .chip:nth-child(4) { transform: rotate(5deg); }
+    .schools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .schools .chip:nth-child(1) { transform: rotate(-1.5deg); }
+    .schools .chip:nth-child(2) { transform: rotate(1.5deg); }
+    .chip-names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: -4px; font-size: 11px; color: var(--muted); text-align: center; }
+
+    /* Small movements, off for people who ask for less motion */
+    @keyframes steam { 0%, 100% { transform: translateY(1.5px); opacity: .55; } 50% { transform: translateY(-1.5px); opacity: 1; } }
+    @keyframes signal { 0%, 100% { opacity: .15; } 40% { opacity: 1; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .steam { animation: steam 3.4s ease-in-out infinite; }
+      .wave path { animation: signal 2.4s infinite; }
+      .wave path:nth-child(2) { animation-delay: .3s; }
+    }
   </style>
 </head>
 <body>
@@ -102,13 +117,7 @@
 
     <!-- EE & Satcom Radar -->
     <a class="tile hero" href="/news/">
-      <svg class="rings" viewBox="0 0 220 220" aria-hidden="true">
-        <g fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5">
-          <circle cx="110" cy="110" r="40"/><circle cx="110" cy="110" r="75"/><circle cx="110" cy="110" r="108"/>
-        </g>
-        <line x1="110" y1="110" x2="190" y2="40" stroke="#F2A65A" stroke-width="2.5"/>
-        <circle cx="168" cy="62" r="5" fill="#F2A65A"/>
-      </svg>
+      <svg class="art" aria-hidden="true" viewBox="0 0 220 220"><g fill="#fff"><circle cx="30" cy="40" r="1.3"/><circle cx="74" cy="18" r="1"/><circle cx="120" cy="52" r="1.5"/><circle cx="196" cy="30" r="1.2"/><circle cx="52" cy="92" r="1"/><circle cx="168" cy="82" r="1"/><circle cx="204" cy="112" r="1.4"/></g><circle cx="182" cy="52" r="17" fill="#F7E3BC"/><circle cx="175" cy="47" r="15" fill="#14213D"/><path d="M0 206c40-26 78-22 112-12s70 4 108-14v40H0z" fill="#0C1630"/><g transform="translate(120 150)"><path d="M-3 12-16 50h34L8 12z" fill="#3A4F80"/><g transform="rotate(-38)"><path d="M-38-6a38 30 0 0 0 76 0z" fill="#DCE6FA"/><path d="M0-6a38 30 0 0 0 38 0a38 30 0 0 1-38 30z" fill="#9FB4E0"/><ellipse cy="-6" rx="38" ry="7" fill="#7F98CF"/><path d="M0-6v-22" stroke="#DCE6FA" stroke-width="2.5"/><circle cy="-30" r="4" fill="#F2A65A"/></g></g><g class="wave" fill="none" stroke="#F2A65A" stroke-width="2.4" stroke-linecap="round"><path d="M84 112a14 14 0 0 1 8-13"/><path d="M75 108a24 24 0 0 1 14-20"/></g></svg>
       <span class="badge">Updates 6:30 &amp; 11:30 AM PT</span>
       <div>
         <h2>EE &amp; Satcom Radar</h2>
@@ -119,9 +128,7 @@
     <div class="pair">
       <!-- Flashcards -->
       <a class="tile square" href="/flashcards/">
-        <div class="icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#C3CCD8" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="15" height="12" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v10"/></svg>
-        </div>
+        <svg class="art" aria-hidden="true" viewBox="0 0 96 64"><rect x="44" y="9" width="33" height="46" rx="6" fill="#E8785A" transform="rotate(17 60 32)"/><rect x="31" y="7" width="33" height="46" rx="6" fill="#F2C14E" transform="rotate(4 47 30)"/><g transform="rotate(-9 31 32)"><rect x="15" y="9" width="33" height="46" rx="6" fill="#F4F1EA"/><path d="M31.5 20a7 7 0 0 1 4 12.7V36h-8v-3.3a7 7 0 0 1 4-12.7z" fill="#5E8BEA"/><path d="M28.5 39.5h6M29.5 42.5h4" stroke="#5E8BEA" stroke-width="1.8" stroke-linecap="round"/></g></svg>
         <div>
           <h2>Flashcards</h2>
           <p>5 new cards every morning</p>
@@ -130,7 +137,7 @@
 
       <!-- Stock Report -->
       <a class="tile square stock" href="/stock-report/">
-        <svg width="100%" height="48" viewBox="0 0 140 48" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,40 20,30 40,34 60,18 80,24 100,8 120,12 140,4" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="art" aria-hidden="true" viewBox="0 0 140 58" preserveAspectRatio="xMinYMid meet"><g stroke-width="2" stroke-linecap="round"><g stroke="#7FE8AE" fill="#7FE8AE"><path d="M8 30v24M44 22v26M62 14v24M98 8v26M130 2v24"/><rect x="4" y="36" width="8" height="12" rx="2"/><rect x="40" y="27" width="8" height="15" rx="2"/><rect x="58" y="18" width="8" height="14" rx="2"/><rect x="94" y="12" width="8" height="16" rx="2"/><rect x="126" y="6" width="8" height="15" rx="2"/></g><g stroke="#FFB59E" fill="#FFB59E"><path d="M26 30v20M80 16v20M114 8v18"/><rect x="22" y="34" width="8" height="10" rx="2"/><rect x="76" y="20" width="8" height="10" rx="2"/><rect x="110" y="12" width="8" height="9" rx="2"/></g></g></svg>
         <div>
           <h2>Stock Report</h2>
           <p>10 AM &amp; 4 PM ET</p>
@@ -138,23 +145,9 @@
       </a>
     </div>
 
-    <!-- Apartment Summary -->
-    <a class="tile row" href="/apartments/">
-      <div class="big-icon">
-        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F4C430" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><rect x="10" y="14" width="4" height="6"/></svg>
-      </div>
-      <div class="grow">
-        <h2>Apartment Summary</h2>
-        <p>SF 1BR hunt, small landlords first</p>
-      </div>
-      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
-    </a>
-
     <!-- Recipes -->
     <a class="tile row" href="/recipes/">
-      <div class="big-icon" style="background:#5A2A12">
-        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F2B27F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 7 0 0 1-18 0z"/><path d="M9 7q-1-1.5 0-3M12 7q-1-1.5 0-3M15 7q-1-1.5 0-3"/></svg>
-      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" fill="#4A2416"/><path d="M0 48h64v16H0z" fill="#7A3E22"/><ellipse cx="31" cy="50" rx="23" ry="4" fill="#0003"/><path d="M57 34c8 0 7 10-6 10" fill="none" stroke="#E9DCC6" stroke-width="3"/><path d="M8 31h48a24 19 0 0 1-48 0z" fill="#F4EBDA"/><path d="M8 31h48a24 19 0 0 1-5 11C36 46 18 43 8 31z" fill="#fff"/><path d="M8 31a24 6 0 0 1 48 0z" fill="#E8623E"/><circle cx="23" cy="29" r="3" fill="#FFD36B"/><circle cx="40" cy="28.5" r="2.5" fill="#FFD36B"/><path d="M29 29c1-5 7-6 8-5-1 4-4 6-8 5z" fill="#79C27A"/><g class="steam" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2.2" stroke-linecap="round"><path d="M23 20c-3-4 3-6 0-10"/><path d="M33 19c-3-4 3-6 0-12"/><path d="M43 20c-3-4 3-6 0-10"/></g></svg>
       <div class="grow">
         <h2>Recipes</h2>
         <p>Sea bass, chicken casserole, fries, potatoes, burger sauce, pasta sauce, cookies, mint cookies, lava cake</p>
@@ -187,13 +180,29 @@
     <p class="label">Basketball</p>
 
     <!-- Michigan and Illinois in the NBA -->
-    <a class="tile row" href="/michigan-nba/">
-      <div class="big-icon" style="background:#00274C">
-        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFCB05" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6a9 9 0 0 1 0 12.8M18.4 5.6a9 9 0 0 0 0 12.8"/></svg>
+    <a class="tile games" href="/michigan-nba/">
+      <div class="row">
+        <svg class="art" aria-hidden="true" viewBox="0 0 64 64"><defs><linearGradient id="ball" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFB469"/><stop offset="1" stop-color="#E8702A"/></linearGradient></defs><rect width="64" height="64" fill="#16315C"/><rect x="12" y="5" width="40" height="27" rx="3" fill="#F2F5FA"/><rect x="23" y="13" width="18" height="14" fill="none" stroke="#E8702A" stroke-width="2.2"/><path d="M20 34l4 18M26 34l3 18M32 34v18M38 34l-3 18M44 34l-4 18M21 40h22M23 46h18" stroke="#fff" stroke-opacity=".8" stroke-width="1.3" fill="none"/><path d="M18 33h28" stroke="#E8702A" stroke-width="3.6" stroke-linecap="round"/><g><circle cx="50" cy="46" r="11" fill="url(#ball)"/><path d="M50 35v22M39 46h22M42.2 38.2a11 11 0 0 1 0 15.6M57.8 38.2a11 11 0 0 0 0 15.6" stroke="#5C2508" stroke-width="1.3" fill="none"/></g></svg>
+        <div class="grow">
+          <h2>NBA Alumni Stats</h2>
+          <p>Former Michigan and Illinois players</p>
+        </div>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
       </div>
+      <div class="chips schools" aria-hidden="true">
+        <div class="chip" style="background:#00274C"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/130.png&amp;w=144&amp;h=144" alt="" width="48" height="48" onerror="this.remove()"></div>
+        <div class="chip" style="background:#E8EAEE"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/356.png&amp;w=144&amp;h=144" alt="" width="48" height="48" onerror="this.remove()"></div>
+      </div>
+    </a>
+
+    <p class="label">Apartments</p>
+
+    <!-- Apartment Summary -->
+    <a class="tile row" href="/apartments/">
+      <svg class="art" aria-hidden="true" viewBox="0 0 64 64"><defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#20294A"/><stop offset="1" stop-color="#6B4664"/></linearGradient></defs><rect width="64" height="64" fill="url(#dusk)"/><circle cx="50" cy="13" r="5" fill="#F7E3BC"/><path d="M2 64V36l10-11 10 11v28z" fill="#E9A7A0"/><path d="M22 64V30l10-12 10 12v34z" fill="#8FC1C9"/><path d="M42 64V36l10-11 10 11v28z" fill="#F0CF8E"/><path d="M1 37 12 25l11 12M21 31l11-13 11 13M41 37l11-12 11 12" fill="none" stroke="#FFF6E5" stroke-width="2" stroke-linejoin="round"/><g fill="#FFE9A8"><rect x="7" y="40" width="4" height="7" rx="1"/><rect x="13" y="40" width="4" height="7" rx="1"/><rect x="27" y="35" width="4" height="8" rx="1"/><rect x="33" y="35" width="4" height="8" rx="1"/><rect x="47" y="40" width="4" height="7" rx="1"/><rect x="53" y="40" width="4" height="7" rx="1"/></g><g fill="#3A2A3E"><path d="M9 64V54h6v10zM29 64V51h6v13zM49 64V54h6v10z"/></g></svg>
       <div class="grow">
-        <h2>NBA Alumni Stats</h2>
-        <p>Former Michigan and Illinois players</p>
+        <h2>Apartment Summary</h2>
+        <p>SF 1BR hunt, small landlords first</p>
       </div>
       <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
