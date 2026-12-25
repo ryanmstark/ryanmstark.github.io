@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T19:38:18.152812+00:00",
- "since": "2026-12-18",
+ "generated_at": "2026-12-25T19:25:29.689948+00:00",
+ "since": "2026-12-19",
  "items": [
   {
    "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
@@ -38,44 +38,6 @@
    "week_score": 1.4650583333333334,
    "appearances": 1,
    "first_run": "2026-12-22-midday"
-  },
-  {
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "source": "Ars Technica",
-   "published": "2026-12-18T17:59:32+00:00",
-   "topics": [
-    "Subsea cables",
-    "Robotics / drones"
-   ],
-   "rumor": true,
-   "why": "Europe procured Greyshark drones that use dolphin‑like acoustic signaling to conceal communications while hunting submarines.",
-   "repeat": false,
-   "score": 3.7693,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.4641083333333333,
-   "appearances": 2,
-   "first_run": "2026-12-18-am"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=URerum-bNnI",
-   "title": "Checking the final boxes for Starship Flight 16 - Starbase Summary",
-   "source": "NASASpaceflight",
-   "published": "2026-12-18T00:48:28+00:00",
-   "eng_label": "101,751 views · 3,030 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Shows final pre‑launch checks and hardware status for Starship Flight 16, the latest heavy‑lift launch attempt.",
-   "repeat": false,
-   "score": 3.4722,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.43935,
-   "appearances": 2,
-   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=HK1onbPc5Uw",
@@ -155,23 +117,6 @@
    "week_score": 1.3949416666666665,
    "appearances": 2,
    "first_run": "2026-12-19-am"
-  },
-  {
-   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
-   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
-   "source": "Hackaday",
-   "published": "2026-12-18T15:00:11+00:00",
-   "topics": [
-    "Apple / Qualcomm modems"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 2.767,
-   "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.3805833333333333,
-   "appearances": 2,
-   "first_run": "2026-12-18-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
@@ -289,6 +234,26 @@
    "week_score": 1.2938,
    "appearances": 1,
    "first_run": "2026-12-23-midday"
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+   "source": "Tom's Hardware",
+   "published": "2026-12-25T12:30:00+00:00",
+   "topics": [
+    "Semiconductors",
+    "Filings",
+    "AI hardware"
+   ],
+   "rumor": true,
+   "why": "A lawsuit alleges Cerebras’ wafer‑scale AI chips degrade far faster than the company’s IPO filings claimed.",
+   "repeat": false,
+   "score": 3.5138,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.2928166666666667,
+   "appearances": 1,
+   "first_run": "2026-12-25-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bpzisccs2f",
@@ -449,6 +414,25 @@
    "first_run": "2026-12-19-midday"
   },
   {
+   "url": "https://community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783",
+   "title": "SatNOGS Station Kit (setup wizard, dashboard, waterfall, scheduler, grader and gr-satellite decoder)",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-25T01:04:50.319000+00:00",
+   "eng_label": "2 replies · 1 likes · 88 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "New SatNOGS Station Kit adds setup wizard, dashboard, waterfall, scheduler, grader, and decoder for ground stations.",
+   "repeat": false,
+   "score": 1.9175,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1597916666666666,
+   "appearances": 1,
+   "first_run": "2026-12-25-midday"
+  },
+  {
    "url": "https://resources.telegeography.com/2026-in-telecom",
    "title": "2026 in Telecom",
    "source": "TeleGeography Blog",
@@ -479,6 +463,22 @@
    "rank_norm": 1.0,
    "category": "blogs",
    "week_score": 1.1479916666666667,
+   "appearances": 1,
+   "first_run": "2026-12-24-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5ghegbpzc27",
+   "title": "Spacewalk continues with the astronauts struggling to disconnect not-so-\"quick disconnects\" which have become cold-welded after 24 years in orbit.",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-24T16:02:15.298000+00:00",
+   "eng_label": "49 likes · 5 reposts · 1 replies",
+   "rumor": false,
+   "why": "Astronauts encounter cold‑welded quick‑disconnects after 24 years, highlighting long‑term hardware degradation in orbit.",
+   "repeat": false,
+   "score": 1.5172,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.1264333333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
   }

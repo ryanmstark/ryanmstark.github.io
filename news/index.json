@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T19:38:18.152812+00:00",
+ "updated": "2026-12-25T19:25:29.689948+00:00",
  "runs": [
+  {
+   "id": "2026-12-25-midday",
+   "label": "Fri Dec 25 \u00b7 11:30 AM",
+   "counts": {
+    "social": 4,
+    "blogs": 0,
+    "reddit": 0,
+    "news": 7,
+    "forums": 1,
+    "youtube": 0
+   }
+  },
   {
    "id": "2026-12-24-midday",
    "label": "Thu Dec 24 \u00b7 11:30 AM",
@@ -143,18 +155,6 @@
     "news": 12,
     "forums": 1,
     "youtube": 2
-   }
-  },
-  {
-   "id": "2026-12-16-midday",
-   "label": "Wed Dec 16 \u00b7 11:30 AM",
-   "counts": {
-    "social": 3,
-    "blogs": 2,
-    "reddit": 0,
-    "news": 12,
-    "forums": 1,
-    "youtube": 3
    }
   }
  ]
