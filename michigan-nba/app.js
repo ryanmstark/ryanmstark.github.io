@@ -203,9 +203,13 @@ function resultText(game, teamId) {
 }
 
 // The game and the season in two rows under shared headings.
-function statTable(player, stats) {
+function statTable(player, game) {
+  const stats = game?.lines.get(player.id)?.stats;
+  let label = 'Last game';
+  if (isLive(player)) label = 'This game';
+  else if (game && daysAway(game.date) === 0) label = 'Stats today';
   const cells = (values) => values.map((v) => `<td>${esc(v ?? '–')}</td>`).join('');
-  const gameRow = stats ? `<tr class="now"><th scope="row">${isLive(player) ? 'This game' : 'Last game'}</th>${
+  const gameRow = stats ? `<tr class="now"><th scope="row">${label}</th>${
     cells(STATS.map(([key]) => stats[key]))}</tr>` : '';
   const seasonRow = player.avg
     ? `<tr><th scope="row">Season</th>${cells(STATS.map(([, name]) => player.avg[name]))}</tr>`
@@ -251,7 +255,7 @@ function tile(player) {
       <img class="logo" src="${esc(teamLogo(player.team))}" alt="${esc(player.team)}" onerror="this.remove()">
       <h3>${esc(player.name)}</h3>
       ${absent ? `<p class="small">${absent}</p>` : ''}
-      ${statTable(player, shown?.stats)}
+      ${statTable(player, game)}
       <div class="row small">
         <p>${result}</p>
         <p>${nextText(player)}</p>
