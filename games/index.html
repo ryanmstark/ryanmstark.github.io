@@ -44,6 +44,7 @@
     }
     .game:hover { transform: translateY(-2px); }
     .game:focus-visible { outline: 2px solid #F2A65A; outline-offset: 3px; }
+    .game:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 160px; }
     .mark { font-family: var(--display); font-size: 44px; font-weight: 700; line-height: 1; color: rgba(255,255,255,0.9); }
     .game h2 { font-family: var(--display); font-size: 20px; font-weight: 700; margin-bottom: 4px; color: #fff; }
     .game p { font-size: 13px; line-height: 1.4; color: rgba(255,255,255,0.78); }
@@ -87,6 +88,14 @@
         <div>
           <h2>Flip 7</h2>
           <p>Press your luck. Bust on a duplicate. Highest wins.</p>
+        </div>
+      </a>
+
+      <a class="game" href="/sea-salt-paper/" style="background:#0B6E69">
+        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5v21L8 26zM27 11l12 15H27z" fill="#fff" opacity=".92"/><path d="M27 11v15h12z" fill="#7FDDD2"/><path d="M4 30h40l-9 12H13z" fill="#fff"/><path d="M24 30h20l-9 12z" fill="#7FDDD2"/></svg>
+        <div>
+          <h2>Sea Salt &amp; Paper</h2>
+          <p>Stop, or bet on Last Chance. Counts your cards. Highest wins.</p>
         </div>
       </a>
     </div>

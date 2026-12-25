@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sea Salt &amp; Paper</title>
+  <meta name="theme-color" content="#0E1116">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/games/scorekeeper.css?v=2">
+  <style>
+    :root {
+      --primary:      #0B6E69;
+      --primary-dark: #095753;
+      --tint:         #7FDDD2;
+    }
+    .entry-table td.row-actions { text-align: right; white-space: nowrap; }
+    .row-actions button { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
+
+    /* How the round ended */
+    .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .choices button { padding: 0 8px; }
+    .choices button[aria-pressed="true"], .toggles button[aria-pressed="true"] { background: var(--primary); border-color: var(--tint); color: #fff; }
+    .caller-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 14px; color: var(--muted); }
+    .caller-row select { min-width: 0; max-width: 100%; }
+
+    .entry-table th { padding: 10px 6px 0; font-size: 12px; font-weight: 500; color: var(--muted); text-align: center; }
+    .entry-table td { padding: 8px 6px; text-align: center; }
+    .entry-table .entry-name { text-align: left; padding-left: 12px; min-width: 0; width: 100%; overflow-wrap: anywhere; }
+    .entry-table td:last-child { padding-right: 12px; }
+    .entry-table .entry-score { display: block; font-size: 12px; font-weight: 500; color: var(--tint); }
+    .entry-table input { width: 68px; }
+    .count-btn { padding: 0 12px; }
+    @media (max-width: 359px) {
+      .entry-table .score-cell, .entry-table input { width: 48px; }
+      .entry-table td { padding: 8px 4px; }
+      .entry-table .count-btn { padding: 0 8px; }
+    }
+    .outcome { min-height: 20px; margin-bottom: 14px; font-size: 14px; line-height: 1.45; color: var(--muted); }
+    table.score-history thead small { display: block; font-size: 11px; font-weight: 400; opacity: 0.85; }
+
+    /* Card counter */
+    #counter {
+      width: min(460px, 100%); max-width: none; max-height: 100dvh; margin: auto auto 0;
+      padding: 0; border: 1px solid var(--border); border-radius: 24px 24px 0 0;
+      background: var(--surface); color: var(--text);
+    }
+    #counter[open] { display: flex; flex-direction: column; }
+    #counter::backdrop { background: rgba(0,0,0,0.6); }
+    .counter-head, .counter-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; }
+    .counter-head h2 { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--display); font-size: 20px; }
+    .counter-body { overflow-y: auto; padding: 0 16px 12px; }
+    .counter-body h3 { margin: 14px 0 2px; font-size: 13px; font-weight: 600; color: var(--tint); }
+    .count-row { display: flex; align-items: center; gap: 8px; min-height: 52px; border-bottom: 1px solid var(--border); font-size: 15px; }
+    .count-row .grow { flex: 1; min-width: 0; }
+    .count-row small { display: block; font-size: 12px; color: var(--muted); }
+    .count-row button { width: 44px; padding: 0; font-size: 20px; touch-action: manipulation; }
+    .count-row output { width: 28px; text-align: center; font-weight: 700; font-size: 17px; }
+    .toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .toggles button { height: auto; min-height: 52px; padding: 6px 8px; }
+    .toggles small { display: block; font-size: 12px; font-weight: 400; opacity: 0.8; }
+    .counter-foot { border-top: 1px solid var(--border); padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+    .counter-total { font-family: var(--display); font-size: 18px; font-weight: 700; }
+    .counter-total small { display: block; font-family: Inter, Arial, sans-serif; font-size: 12px; font-weight: 500; color: var(--tint); }
+    @media (min-width: 600px) { #counter { margin: auto; border-radius: 24px; max-height: 92dvh; } }
+
+    /* Number pad, used in place of the phone keyboard */
+    .score-cell {
+      width: 68px; height: 44px; padding: 0 6px; vertical-align: middle;
+      font-size: 16px; font-weight: 400; border-radius: 10px; background: var(--bg);
+    }
+    .score-cell.empty { color: #6E7685; }
+    [data-pad] { scroll-margin: 16px 0 calc(var(--pad-height, 0px) + 16px); }
+    [data-pad].pad-active { outline: 2px solid var(--tint); outline-offset: -2px; }
+    [data-pad].pad-fresh span { background: var(--primary); box-shadow: 0 0 0 3px var(--primary); }
+    #pad {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+      padding: 10px 12px calc(12px + env(safe-area-inset-bottom));
+      background: var(--surface); border-top: 1px solid var(--border);
+      touch-action: manipulation; user-select: none; -webkit-user-select: none;
+    }
+    #pad[hidden] { display: none; }
+    .pad-head, .pad-keys { max-width: 420px; margin: 0 auto; }
+    .pad-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+    .pad-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--display); font-weight: 700; color: var(--tint); }
+    .pad-close { min-height: 36px; flex: none; }
+    .pad-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .pad-keys button { height: 52px; padding: 0; font-size: 22px; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+    .pad-keys button:active:not(.primary) { background: #3A4351; }
+    .pad-keys button.primary { font-size: 17px; }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <a href="/games/" class="back-link">‹ Games</a>
+    <h1>Sea Salt &amp; Paper</h1>
+  </header>
+
+  <main>
+    <div class="top-bar">
+      <button id="btn-new">New Game</button>
+      <button id="btn-undo" disabled>Undo</button>
+    </div>
+    <div id="app"></div>
+    <details class="phase-ref" style="margin-top:20px">
+      <summary>Scoring rules</summary>
+      <p><b>Ending a round:</b> you need at least 7 card points to call Stop or Last Chance.</p>
+      <p><b>Stop:</b> everyone scores their card points. No color bonus.</p>
+      <p><b>Last Chance:</b> everyone else takes one more turn. If the caller has the most card points, or ties for the most, they score card points plus their color bonus and everyone else scores only their color bonus. If someone beats the caller, the caller scores only their color bonus and everyone else scores card points.</p>
+      <p><b>Color bonus:</b> 1 point per card of your most common color.</p>
+      <p><b>Deck runs out:</b> nobody scores the round.</p>
+      <p><b>Four mermaids:</b> you win the game right away.</p>
+      <p><b>Winning:</b> the game ends at 40 points with 2 players, 35 with 3 or 30 with 4. Highest total wins. The best last round breaks a tie.</p>
+    </details>
+  </main>
+
+  <dialog id="counter" aria-labelledby="counter-title"></dialog>
+
+  <div id="pad" role="group" aria-label="Number pad" hidden>
+    <div class="pad-head">
+      <span class="pad-label" aria-live="polite"></span>
+      <button type="button" class="pad-close">Close</button>
+    </div>
+    <div class="pad-keys"></div>
+  </div>
+
+  <script>
+    const TARGETS = { 2: 40, 3: 35, 4: 30 };
+    const MAX_PLAYERS = 4;
+    const ENDINGS = {
+      stop:     { label: 'Stop',          short: 'Stop' },
+      last:     { label: 'Last Chance',   short: 'Last' },
+      deck:     { label: 'Deck Ran Out',  short: 'Deck' },
+      mermaids: { label: 'Four Mermaids', short: '' },
+    };
+
+    const STORAGE_KEY = 'sea-salt-paper-state';
+    function saveToStorage() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+    function loadFromStorage() {
+      try { const s = localStorage.getItem(STORAGE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; }
+    }
+
+    let state = loadFromStorage() || blankState();
+    let history = [];
+
+    // points, bonus and cards are what has been entered so far for each player this round
+    function blankDraft() { return { ending: 'stop', caller: null, points: [], bonus: [], cards: [] }; }
+    function blankState() {
+      return { phase: 'setup', players: [], rounds: [], mermaidWinner: null, draft: blankDraft() };
+    }
+
+    function snapshot() { history.push(JSON.stringify(state)); }
+    function mutate(fn) { snapshot(); fn(); render(); }
+
+    function addPlayer(name) {
+      name = name.trim();
+      if (!name || state.players.length >= MAX_PLAYERS) return;
+      mutate(() => { state.players = [...state.players, name]; });
+      document.getElementById('player-name-input')?.focus();
+    }
+    function removePlayer(idx) {
+      mutate(() => { state.players = state.players.filter((_, i) => i !== idx); });
+    }
+    function movePlayer(from, to) {
+      mutate(() => { [state.players[from], state.players[to]] = [state.players[to], state.players[from]]; });
+      const [up, down] = document.querySelectorAll(`[data-move="${to}"]`);
+      const btn = to < from ? up : down;
+      (btn.disabled ? (btn === up ? down : up) : btn).focus({ preventScroll: true });
+    }
+    function startGame() { if (state.players.length >= 2) mutate(() => { state.phase = 'playing'; }); }
+    function resetGame() { snapshot(); state = blankState(); render(); }
+    function undo()      { if (history.length) { state = JSON.parse(history.pop()); render(); } }
+    function editScore(roundIdx, playerIdx, value) {
+      mutate(() => { state.rounds[roundIdx].scores[playerIdx] = value; });
+    }
+
+    // ── Scoring ───────────────────────────────────────────────────────────────
+
+    function target() { return TARGETS[state.players.length]; }
+    function runningTotals() {
+      return state.players.map((_, pi) => state.rounds.reduce((s, r) => s + r.scores[pi], 0));
+    }
+    // Worked out from the totals, so correcting an old score can end or reopen the game.
+    function isOver() {
+      return state.mermaidWinner !== null || runningTotals().some(t => t >= target());
+    }
+    function winnerIndexes() {
+      if (state.mermaidWinner !== null) return [state.mermaidWinner];
+      const totals = runningTotals();
+      const last = state.rounds.at(-1).scores;
+      const best = Math.max(...totals);
+      const tied = totals.flatMap((t, i) => t === best ? [i] : []);
+      const bestLast = Math.max(...tied.map(i => last[i]));
+      return tied.filter(i => last[i] === bestLast);
+    }
+
+    function toScore(v) { return Math.max(0, parseInt(v, 10) || 0); }
+    // The caller wins Last Chance with the most card points, ties included.
+    function callerWins(points, caller) { return points.every(p => p <= points[caller]); }
+    function roundScores({ ending, caller, points, bonus }) {
+      const pts = state.players.map((_, i) => toScore(points[i]));
+      const extra = state.players.map((_, i) => toScore(bonus[i]));
+      if (ending === 'deck') return pts.map(() => 0);
+      if (ending === 'stop') return pts;
+      const won = callerWins(pts, caller);
+      return pts.map((p, i) => {
+        if (i === caller) return won ? p + extra[i] : extra[i];
+        return won ? extra[i] : p;
+      });
+    }
+
+    function submitRound() {
+      const d = state.draft;
+      mutate(() => {
+        if (d.ending === 'mermaids') state.mermaidWinner = d.caller;
+        else state.rounds.push({ ending: d.ending, caller: d.ending === 'last' ? d.caller : null, scores: roundScores(d) });
+        state.draft = blankDraft();
+      });
+      window.scrollTo(0, 0);
+    }
+
+    // ── Card values ───────────────────────────────────────────────────────────
+
+    const CARD_GROUPS = [
+      { title: 'Pairs', cards: [
+        { key: 'crab',    name: 'Crabs',    max: 9, score: c => Math.floor(c.crab / 2) },
+        { key: 'boat',    name: 'Boats',    max: 8, score: c => Math.floor(c.boat / 2) },
+        { key: 'fish',    name: 'Fish',     max: 7, score: c => Math.floor(c.fish / 2) },
+        { key: 'shark',   name: 'Sharks',   max: 5, score: c => Math.min(c.shark, c.swimmer), note: 'pairs with a swimmer' },
+        { key: 'swimmer', name: 'Swimmers', max: 5, score: () => 0, note: 'pairs with a shark' },
+      ] },
+      { title: 'Collections', cards: [
+        { key: 'shell',   name: 'Shells',    max: 6, score: c => [0, 0, 2, 4, 6, 8, 10][c.shell] },
+        { key: 'octopus', name: 'Octopuses', max: 5, score: c => [0, 0, 3, 6, 9, 12][c.octopus] },
+        { key: 'penguin', name: 'Penguins',  max: 3, score: c => [0, 1, 3, 5][c.penguin] },
+        { key: 'sailor',  name: 'Sailors',   max: 2, score: c => [0, 0, 5][c.sailor] },
+      ] },
+    ];
+    const MULTIPLIERS = [
+      { key: 'lighthouse', name: 'Lighthouse',     note: '1 per boat',    score: c => c.boat },
+      { key: 'shoal',      name: 'Shoal of Fish',  note: '1 per fish',    score: c => c.fish },
+      { key: 'colony',     name: 'Penguin Colony', note: '2 per penguin', score: c => 2 * c.penguin },
+      { key: 'captain',    name: 'Captain',        note: '3 per sailor',  score: c => 3 * c.sailor },
+    ];
+    const COLOR_LABELS = ['Most common color', '2nd most common color', '3rd most common color', '4th most common color'];
+
+    function blankCards() {
+      const c = { mermaid: 0, colors: [0, 0, 0, 0] };
+      CARD_GROUPS.forEach(g => g.cards.forEach(k => { c[k.key] = 0; }));
+      MULTIPLIERS.forEach(m => { c[m.key] = 0; });
+      return c;
+    }
+    // Each mermaid scores a different color, starting with the most common.
+    function mermaidPoints(c) {
+      return [...c.colors].sort((a, b) => b - a).slice(0, c.mermaid).reduce((s, n) => s + n, 0);
+    }
+    function cardPoints(c) {
+      const fixed = CARD_GROUPS.flatMap(g => g.cards).reduce((s, k) => s + k.score(c), 0);
+      const multi = MULTIPLIERS.reduce((s, m) => s + (c[m.key] ? m.score(c) : 0), 0);
+      return fixed + multi + mermaidPoints(c);
+    }
+
+    function el(tag, props = {}) {
+      const e = document.createElement(tag);
+      Object.assign(e, props);
+      return e;
+    }
+    function makeTh(text) { return el('th', { textContent: text }); }
+
+    // ── Card counter ──────────────────────────────────────────────────────────
+
+    const counterEl = document.getElementById('counter');
+
+    function openCounter(i) {
+      const draft = state.draft;
+      const last = draft.ending === 'last';
+      const c = draft.cards[i] ? structuredClone(draft.cards[i]) : blankCards();
+      const updates = [];
+      const refresh = () => updates.forEach(fn => fn());
+
+      function stepper(name, max, get, set, describe) {
+        const row = el('div', { className: 'count-row' });
+        const label = el('div', { className: 'grow', textContent: name });
+        const note = el('small');
+        label.appendChild(note);
+        const out = el('output');
+        out.setAttribute('aria-label', name);
+        const make = (text, word, by) => {
+          const b = el('button', { type: 'button', textContent: text });
+          b.setAttribute('aria-label', `${word} ${name}`);
+          b.onclick = () => { set(Math.min(max, Math.max(0, get() + by))); refresh(); };
+          return b;
+        };
+        const minus = make('−', 'Fewer', -1), plus = make('+', 'More', 1);
+        updates.push(() => {
+          out.textContent = get();
+          note.textContent = describe();
+          minus.disabled = get() === 0;
+          plus.disabled = get() === max;
+        });
+        row.append(label, minus, out, plus);
+        return row;
+      }
+      const pts = n => `${n} pt${n === 1 ? '' : 's'}`;
+
+      const head = el('div', { className: 'counter-head' });
+      const cancel = el('button', { type: 'button', textContent: 'Cancel' });
+      cancel.onclick = () => counterEl.close();
+      head.append(el('h2', { id: 'counter-title', textContent: `${state.players[i]}’s cards` }), cancel);
+
+      const body = el('div', { className: 'counter-body' });
+      CARD_GROUPS.forEach(g => {
+        body.appendChild(el('h3', { textContent: g.title }));
+        g.cards.forEach(k => body.appendChild(stepper(k.name, k.max, () => c[k.key], n => { c[k.key] = n; },
+          () => k.key === 'swimmer' ? k.note : pts(k.score(c)) + (k.note ? `, ${k.note}` : ''))));
+      });
+
+      body.appendChild(el('h3', { textContent: 'Bonus cards' }));
+      const toggles = el('div', { className: 'toggles' });
+      MULTIPLIERS.forEach(m => {
+        const b = el('button', { type: 'button', textContent: m.name });
+        b.appendChild(el('small', { textContent: m.note }));
+        b.onclick = () => { c[m.key] = c[m.key] ? 0 : 1; refresh(); };
+        updates.push(() => b.setAttribute('aria-pressed', !!c[m.key]));
+        toggles.appendChild(b);
+      });
+      body.appendChild(toggles);
+
+      body.appendChild(el('h3', { textContent: last ? 'Mermaids and colors' : 'Mermaids' }));
+      body.appendChild(stepper('Mermaids', 4, () => c.mermaid, n => { c.mermaid = n; },
+        () => c.mermaid === 4 ? 'Four mermaids wins the game!' : pts(mermaidPoints(c))));
+      COLOR_LABELS.forEach((name, k) => {
+        const row = stepper(name, 20, () => c.colors[k], n => { c.colors[k] = n; }, () => 'cards of that color');
+        updates.push(() => {
+          row.hidden = k >= Math.max(last ? 1 : 0, c.mermaid);
+          row.style.display = row.hidden ? 'none' : '';
+          if (row.hidden) c.colors[k] = 0;
+        });
+        body.appendChild(row);
+      });
+
+      const foot = el('div', { className: 'counter-foot' });
+      const total = el('div', { className: 'counter-total' });
+      total.setAttribute('aria-live', 'polite');
+      updates.push(() => {
+        total.textContent = `${cardPoints(c)} card points`;
+        if (last) total.appendChild(el('small', { textContent: `Color bonus: ${Math.max(...c.colors)}` }));
+      });
+      const save = el('button', { type: 'button', className: 'primary', textContent: 'Use Score' });
+      save.onclick = () => {
+        draft.cards[i] = c;
+        draft.points[i] = String(cardPoints(c));
+        if (last) draft.bonus[i] = String(Math.max(...c.colors));
+        if (c.mermaid === 4) { draft.ending = 'mermaids'; draft.caller = i; }
+        counterEl.close();
+        const y = window.scrollY;
+        render();
+        window.scrollTo(0, y);
+        document.querySelector(`[data-count="${i}"]`)?.focus({ preventScroll: true });
+      };
+      foot.append(total, save);
+
+      counterEl.replaceChildren(head, body, foot);
+      refresh();
+      counterEl.showModal();
+      body.scrollTop = 0;
+    }
+
+    // ── Number pad ────────────────────────────────────────────────────────────
+    // Phone number keyboards have no Enter key, so touch screens get this pad.
+    // Score cells are buttons or table cells there, so the phone keyboard never opens.
+    // A pad target is { key, label, value, onInput, onEnter, onClose }, and its cell has data-pad="key".
+
+    const TOUCH = matchMedia('(pointer: coarse)').matches;
+    const padEl = document.getElementById('pad');
+    let pad = null;
+
+    function paintPad() {
+      document.querySelectorAll('.pad-active').forEach(c => c.classList.remove('pad-active', 'pad-fresh'));
+      if (!pad) return;
+      const cell = document.querySelector(`[data-pad="${pad.key}"]`);
+      paintCell(cell, pad.value);
+      cell.classList.add('pad-active');
+      cell.classList.toggle('pad-fresh', pad.fresh && pad.value !== '');
+      padEl.querySelector('.pad-label').textContent = pad.value === '' ? pad.label : `${pad.label}: ${pad.value}`;
+    }
+    function paintCell(cell, value) {
+      cell.replaceChildren(el('span', { textContent: value === '' ? '0' : value }));
+      cell.classList.toggle('empty', value === '');
+      cell.value = value;
+    }
+    function openPad(target) {
+      if (pad?.key === target.key) return;
+      const prev = pad;
+      pad = null;
+      prev?.onClose?.(prev.value);
+      // fresh: the first digit replaces the old score, like typing over selected text
+      pad = { ...target, value: String(target.value), fresh: true };
+      padEl.hidden = false;
+      document.body.style.setProperty('--pad-height', `${padEl.offsetHeight}px`);
+      document.body.style.paddingBottom = `${padEl.offsetHeight}px`;
+      paintPad();
+      document.querySelector(`[data-pad="${pad.key}"]`).scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+    function closePad() {
+      const prev = pad;
+      pad = null;
+      padEl.hidden = true;
+      document.body.style.paddingBottom = '';
+      paintPad();
+      prev?.onClose?.(prev.value);
+    }
+    function pressPad(key) {
+      if (!pad) return;
+      if (key === 'Enter') { pad.onEnter(); return; }
+      const old = pad.fresh ? '' : pad.value;
+      const next = key === 'Backspace' ? old.slice(0, -1) : (old + key).replace(/^0+(?=\d)/, '');
+      if (next.length > 4) return;
+      pad.value = next;
+      pad.fresh = false;
+      pad.onInput?.(next);
+      paintPad();
+    }
+
+    // The cells to fill in this round, in order: card points, then color bonus if it counts.
+    function entryFields() {
+      const kinds = state.draft.ending === 'last' ? ['points', 'bonus'] : ['points'];
+      return state.players.flatMap((_, i) => kinds.map(kind => ({ kind, i })));
+    }
+    function setEntry(kind, i, v) {
+      state.draft[kind][i] = v;
+      state.draft.cards[i] = null; // typed over, so the counted cards no longer match
+      saveToStorage();
+      updateOutcome();
+    }
+    function entryTarget(n) {
+      const { kind, i } = entryFields()[n];
+      return {
+        key: `${kind}-${i}`,
+        label: `${state.players[i]}, ${kind === 'points' ? 'card points' : 'color bonus'}`,
+        value: state.draft[kind][i] ?? '',
+        onInput: v => setEntry(kind, i, v),
+        onEnter: () => {
+          if (n + 1 < entryFields().length) { openPad(entryTarget(n + 1)); return; }
+          closePad();
+          const btn = document.querySelector('.submit-row .primary');
+          btn.focus({ preventScroll: true });
+          btn.scrollIntoView({ block: 'nearest' });
+        },
+      };
+    }
+    function pastScoreTarget(roundIdx, playerIdx) {
+      const old = state.rounds[roundIdx].scores[playerIdx];
+      return {
+        key: `past-${roundIdx}-${playerIdx}`, label: `${state.players[playerIdx]}, round ${roundIdx + 1}`, value: old,
+        onEnter: closePad,
+        onClose: v => { const n = toScore(v); if (n !== old) editScore(roundIdx, playerIdx, n); else render(); },
+      };
+    }
+
+    ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'Backspace', '0', 'Enter'].forEach(key => {
+      const btn = el('button', { type: 'button', textContent: key === 'Backspace' ? '⌫' : key });
+      if (key === 'Backspace') btn.setAttribute('aria-label', 'Delete');
+      if (key === 'Enter') {
+        // On click, not press: Enter can close the pad, and the tap must not land on what is under it.
+        btn.className = 'primary';
+        btn.onclick = () => pressPad(key);
+      } else {
+        btn.onpointerdown = () => pressPad(key);
+        btn.onclick = e => { if (e.detail === 0) pressPad(key); };
+      }
+      padEl.querySelector('.pad-keys').appendChild(btn);
+    });
+    padEl.querySelector('.pad-close').onclick = closePad;
+    // Capture phase, so an edited score is saved before the tapped button acts.
+    document.addEventListener('click', e => {
+      if (pad && !e.target.closest('#pad, [data-pad]')) closePad();
+    }, true);
+    document.addEventListener('keydown', e => {
+      if (!pad || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'Escape') closePad();
+      else if (/^\d$/.test(e.key) || e.key === 'Backspace') pressPad(e.key);
+      else if (e.key === 'Enter' && !padEl.contains(document.activeElement)) pressPad('Enter');
+      else return;
+      e.preventDefault();
+    });
+
+    function makeScoreTd(value, roundIdx, playerIdx) {
+      const td = el('td', { className: 'editable-score' });
+      if (TOUCH) {
+        td.dataset.pad = `past-${roundIdx}-${playerIdx}`;
+        td.textContent = value;
+        td.onclick = () => openPad(pastScoreTarget(roundIdx, playerIdx));
+        return td;
+      }
+      td.textContent = value;
+      td.onclick = () => {
+        if (td.querySelector('input')) return;
+        td.textContent = '';
+        const inp = el('input', { className: 'score-edit-input' });
+        inp.type = 'text'; inp.value = value;
+        inp.setAttribute('inputmode', 'numeric');
+        const commit = () => {
+          const v = parseInt(inp.value, 10);
+          editScore(roundIdx, playerIdx, isNaN(v) ? 0 : Math.max(0, v));
+        };
+        inp.onblur = commit;
+        inp.onkeydown = e => {
+          if (e.key === 'Enter') inp.blur();
+          if (e.key === 'Escape') { inp.onblur = null; td.textContent = value; }
+        };
+        td.appendChild(inp);
+        inp.focus(); inp.select();
+      };
+      return td;
+    }
+
+    // ── Setup ─────────────────────────────────────────────────────────────────
+
+    function makeMoveButtons(idx) {
+      return [[-1, '↑', 'up'], [1, '↓', 'down']].map(([by, arrow, word]) => {
+        const btn = el('button', { type: 'button', textContent: arrow });
+        btn.setAttribute('aria-label', `Move ${state.players[idx]} ${word}`);
+        btn.dataset.move = idx;
+        btn.disabled = !(idx + by in state.players);
+        btn.onclick = () => movePlayer(idx, idx + by);
+        return btn;
+      });
+    }
+
+    function renderSetup() {
+      const wrap = el('div');
+
+      if (state.players.length < MAX_PLAYERS) {
+        const addRow = el('div', { className: 'add-row' });
+        const nameInput = el('input', { type: 'text', placeholder: 'Player name', id: 'player-name-input' });
+        nameInput.setAttribute('aria-label', 'Player name');
+        const addBtn = el('button', { textContent: 'Add Player' });
+        addBtn.onclick = () => addPlayer(nameInput.value);
+        nameInput.onkeydown = e => { if (e.key === 'Enter') addPlayer(nameInput.value); };
+        addRow.append(nameInput, addBtn);
+        wrap.appendChild(addRow);
+      }
+
+      if (state.players.length) {
+        const list = el('table', { className: 'entry-table' });
+        const tbody = el('tbody');
+        state.players.forEach((name, i) => {
+          const tr = el('tr');
+          tr.appendChild(el('td', { className: 'entry-name', textContent: name }));
+          const rm = el('button', { type: 'button', textContent: '×' });
+          rm.setAttribute('aria-label', `Remove ${name}`);
+          rm.onclick = () => removePlayer(i);
+          const td = el('td', { className: 'row-actions' });
+          td.append(...makeMoveButtons(i), rm);
+          tr.appendChild(td);
+          tbody.appendChild(tr);
+        });
+        list.appendChild(tbody);
+        wrap.appendChild(list);
+      }
+
+      if (state.players.length >= 2) {
+        const startBtn = el('button', { className: 'primary', textContent: 'Start Game' });
+        startBtn.onclick = startGame;
+        wrap.append(startBtn, el('p', { className: 'hint', textContent: `With ${state.players.length} players, the game ends at ${target()} points.` }));
+      } else {
+        wrap.appendChild(el('p', { className: 'hint', textContent: 'Add 2 to 4 players to start.' }));
+      }
+      return wrap;
+    }
+
+    // ── Score entry ───────────────────────────────────────────────────────────
+
+    // Runs on every key press, so it updates text in place instead of rendering again.
+    function updateOutcome() {
+      const d = state.draft;
+      const needsCaller = d.ending === 'last' || d.ending === 'mermaids';
+      const btn = document.querySelector('.submit-row .primary');
+      if (!btn) return;
+      btn.disabled = needsCaller && d.caller === null;
+
+      let text = '';
+      let scores = null;
+      if (d.ending === 'deck') text = 'Nobody scores this round.';
+      else if (d.ending === 'mermaids') text = d.caller === null ? 'Pick who has all four mermaids.' : `${state.players[d.caller]} wins the game right away.`;
+      else if (d.ending === 'last') {
+        const filled = state.players.every((_, i) => (d.points[i] ?? '') !== '' && (d.bonus[i] ?? '') !== '');
+        if (d.caller === null) text = 'Pick who called Last Chance.';
+        else if (!filled) text = 'Enter everyone’s card points and color bonus to see who wins the bet.';
+        else {
+          const name = state.players[d.caller];
+          text = callerWins(d.points.map(toScore), d.caller)
+            ? `${name} wins the bet and scores card points plus color bonus. Everyone else scores only their color bonus.`
+            : `${name} loses the bet and scores only their color bonus. Everyone else scores card points.`;
+          scores = roundScores(d);
+        }
+      }
+      document.querySelector('.outcome').textContent = text;
+      document.querySelectorAll('.entry-score').forEach((s, i) => { s.textContent = scores ? `Scores ${scores[i]}` : ''; });
+    }
+
+    function buildScoreEntry() {
+      const d = state.draft;
+      const wrap = el('div');
+      wrap.appendChild(el('div', { className: 'round-info', textContent: `Round ${state.rounds.length + 1} · First to ${target()}` }));
+
+      const choices = el('div', { className: 'choices', role: 'group', ariaLabel: 'How the round ended' });
+      Object.entries(ENDINGS).forEach(([key, { label }]) => {
+        const b = el('button', { type: 'button', textContent: label });
+        b.setAttribute('aria-pressed', d.ending === key);
+        b.dataset.ending = key;
+        b.onclick = () => {
+          if (d.ending === key) return;
+          d.ending = key;
+          d.caller = null;
+          render();
+          document.querySelector(`[data-ending="${key}"]`).focus({ preventScroll: true });
+        };
+        choices.appendChild(b);
+      });
+      wrap.appendChild(choices);
+
+      if (d.ending === 'last' || d.ending === 'mermaids') {
+        const row = el('label', { className: 'caller-row' });
+        const sel = el('select');
+        sel.appendChild(el('option', { value: '', textContent: 'Choose player', disabled: true }));
+        state.players.forEach((name, i) => sel.appendChild(el('option', { value: i, textContent: name })));
+        sel.value = d.caller ?? '';
+        sel.onchange = () => { d.caller = +sel.value; saveToStorage(); updateOutcome(); };
+        row.append(d.ending === 'last' ? 'Called by' : 'Who has them?', sel);
+        wrap.appendChild(row);
+      }
+
+      const submit = el('button', { className: 'primary', textContent: d.ending === 'mermaids' ? 'End Game' : 'Submit Round' });
+      if (d.ending === 'stop' || d.ending === 'last') wrap.appendChild(buildEntryTable(submit));
+
+      wrap.appendChild(el('p', { className: 'outcome' }));
+      const submitRow = el('div', { className: 'submit-row' });
+      submit.onclick = submitRound;
+      submitRow.appendChild(submit);
+      wrap.appendChild(submitRow);
+      return wrap;
+    }
+
+    function buildEntryTable(submit) {
+      const d = state.draft;
+      const fields = entryFields();
+      const table = el('table', { className: 'entry-table' });
+      const hrow = el('tr');
+      hrow.append(makeTh(''), makeTh('Card points'));
+      if (d.ending === 'last') hrow.appendChild(makeTh('Color bonus'));
+      hrow.appendChild(makeTh(''));
+      const thead = el('thead');
+      thead.appendChild(hrow);
+      const tbody = el('tbody');
+      const inputs = [];
+
+      state.players.forEach((name, i) => {
+        const tr = el('tr');
+        const nameTd = el('td', { className: 'entry-name', textContent: name });
+        nameTd.appendChild(el('span', { className: 'entry-score' }));
+        tr.appendChild(nameTd);
+        fields.forEach((f, n) => {
+          if (f.i !== i) return;
+          const what = f.kind === 'points' ? 'Card points' : 'Color bonus';
+          const value = d[f.kind][i] ?? '';
+          const inp = el(TOUCH ? 'button' : 'input');
+          if (TOUCH) {
+            inp.type = 'button'; inp.className = 'score-cell';
+            inp.dataset.pad = `${f.kind}-${i}`;
+            inp.setAttribute('aria-description', `${what} for ${name}`);
+            paintCell(inp, value);
+            inp.onclick = () => openPad(entryTarget(n));
+          } else {
+            inp.type = 'text'; inp.placeholder = '0'; inp.value = value;
+            inp.setAttribute('inputmode', 'numeric');
+            inp.setAttribute('aria-label', `${what} for ${name}`);
+            inp.oninput = () => setEntry(f.kind, i, inp.value);
+            inp.onkeydown = e => {
+              if (e.key !== 'Enter') return;
+              e.preventDefault();
+              if (inputs[n + 1]) { inputs[n + 1].focus(); inputs[n + 1].select(); } else submit.focus();
+            };
+          }
+          inputs[n] = inp;
+          const td = el('td');
+          td.appendChild(inp);
+          tr.appendChild(td);
+        });
+        const count = el('button', { type: 'button', className: 'count-btn', textContent: 'Count' });
+        count.setAttribute('aria-label', `Count ${name}’s cards`);
+        count.dataset.count = i;
+        count.onclick = () => openCounter(i);
+        const td = el('td');
+        td.appendChild(count);
+        tr.appendChild(td);
+        tbody.appendChild(tr);
+      });
+      table.append(thead, tbody);
+      return table;
+    }
+
+    // ── History table (players as rows) ───────────────────────────────────────
+
+    function buildHistoryTable() {
+      if (state.rounds.length === 0) return null;
+      const wrapper = el('div', { className: 'table-wrapper' });
+      const table = el('table', { className: 'score-history' });
+
+      const thead = el('thead');
+      const hrow = el('tr');
+      hrow.appendChild(makeTh('Player'));
+      state.rounds.forEach((r, ri) => {
+        const th = makeTh(ri + 1);
+        th.appendChild(el('small', { textContent: ENDINGS[r.ending].short }));
+        th.title = ENDINGS[r.ending].label + (r.caller !== null ? `, called by ${state.players[r.caller]}` : '');
+        hrow.appendChild(th);
+      });
+      hrow.appendChild(makeTh('Total'));
+      thead.appendChild(hrow);
+
+      const tbody = el('tbody');
+      const totals = runningTotals();
+      state.players.forEach((name, pi) => {
+        const tr = el('tr');
+        tr.appendChild(el('td', { className: 'player-name', textContent: name }));
+        state.rounds.forEach((r, ri) => tr.appendChild(makeScoreTd(r.scores[pi], ri, pi)));
+        tr.appendChild(el('td', { className: 'player-total', textContent: totals[pi] }));
+        tbody.appendChild(tr);
+      });
+      table.append(thead, tbody);
+      wrapper.appendChild(table);
+      return wrapper;
+    }
+
+    // ── Rendering ─────────────────────────────────────────────────────────────
+
+    function buildWinner() {
+      const winners = winnerIndexes();
+      const names = winners.map(i => state.players[i]).join(' & ');
+      const how = state.mermaidWinner !== null ? 'four mermaids' : `${runningTotals()[winners[0]]} pts`;
+      return el('div', { className: 'winner', textContent: `${winners.length === 1 ? 'Winner' : 'Tie'}: ${names}, ${how}` });
+    }
+
+    function renderGame() {
+      const wrap = el('div');
+      wrap.appendChild(isOver() ? buildWinner() : buildScoreEntry());
+      const hist = buildHistoryTable();
+      if (hist) wrap.appendChild(hist);
+      return wrap;
+    }
+
+    function render() {
+      document.getElementById('app').replaceChildren(state.phase === 'setup' ? renderSetup() : renderGame());
+      updateOutcome();
+      document.getElementById('btn-undo').disabled = history.length === 0;
+      saveToStorage();
+      requestAnimationFrame(() => {
+        const wrapper = document.querySelector('.table-wrapper');
+        if (wrapper) wrapper.scrollLeft = wrapper.scrollWidth;
+      });
+    }
+
+    document.getElementById('btn-new').onclick = resetGame;
+    document.getElementById('btn-undo').onclick = undo;
+    render();
+  </script>
+</body>
+</html>

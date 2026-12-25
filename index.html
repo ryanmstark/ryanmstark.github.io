@@ -79,7 +79,7 @@
     .tile.row { padding-left: 13px; padding-top: 13px; padding-bottom: 13px; }
 
     .games { display: flex; flex-direction: column; gap: 16px; }
-    .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .chips { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
     .chip {
       height: 64px; border-radius: 14px; color: #fff;
       /* Glass: nearly even color, a soft sheen from the top left and a bright rim */
@@ -111,7 +111,7 @@
     .tennis::before { background: linear-gradient(90deg, #041A1EF2, #041A1EDB 27%, #041A1E80 40%, transparent 54%); }
     .tennis::after { background: linear-gradient(172deg, #FFFFFF38, #FFFFFF0F 34%, transparent 34.6%), linear-gradient(0deg, #FFFFFF14, transparent 22%); }
     .tennis h2 { position: relative; z-index: 1; }
-    .chip-names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: -8px; font-size: 11px; color: var(--muted); text-align: center; }
+    .chip-names { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: -8px; font-size: 11px; color: var(--muted); text-align: center; }
   </style>
 </head>
 <body>
@@ -165,7 +165,7 @@
       <div class="row">
         <div class="grow">
           <h2>Game Scorekeepers</h2>
-          <p>4 games</p>
+          <p>5 games</p>
         </div>
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
       </div>
@@ -174,9 +174,10 @@
         <div class="chip" style="--c:#1565C0">10</div>
         <div class="chip" style="--c:#0277BD">-2</div>
         <div class="chip" style="--c:#D84315">7</div>
+        <div class="chip" style="--c:#0B6E69"><svg width="30" height="30" viewBox="0 0 48 48"><path d="M24 5v21L8 26zM27 11l12 15H27z" fill="#fff" opacity=".92"/><path d="M27 11v15h12z" fill="#7FDDD2"/><path d="M4 30h40l-9 12H13z" fill="#fff"/><path d="M24 30h20l-9 12z" fill="#7FDDD2"/></svg></div>
       </div>
       <div class="chip-names">
-        <span>Five Crowns</span><span>Phase 10</span><span>Skyjo</span><span>Flip 7</span>
+        <span>Five Crowns</span><span>Phase 10</span><span>Skyjo</span><span>Flip 7</span><span>Sea Salt</span>
       </div>
     </a>
 
