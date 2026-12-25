@@ -19,8 +19,8 @@ const IDLE_REFRESH = 5 * 60 * 1000;
 // college matches are found automatically; "extra" names the ones who also
 // played there but finished somewhere else.
 const SCHOOLS = {
-  michigan: { name: 'Michigan', extra: ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'] },
-  illinois: { name: 'Illinois', extra: ['Brandin Podziemski', 'Morez Johnson Jr.'] },
+  michigan: { name: 'Michigan', color: '#FFCB05', extra: ['Colin Castleton', 'Tre Donaldson', 'Tarris Reed Jr.'] },
+  illinois: { name: 'Illinois', color: '#FF5F05', extra: ['Brandin Podziemski', 'Morez Johnson Jr.'] },
 };
 
 // Logos come from ESPN's image server, shrunk to the size the page needs.
@@ -318,6 +318,8 @@ function pickSchool(key) {
   school = key;
   const title = `${SCHOOLS[key].name} in the NBA`;
   document.title = title;
+  document.body.dataset.school = key; // colors and background logo, set in index.html
+  document.querySelector('meta[name="theme-color"]').content = SCHOOLS[key].color;
   document.getElementById('title').textContent = title;
   document.querySelectorAll('#schools button').forEach((b) => {
     b.setAttribute('aria-pressed', String(b.dataset.school === key));
