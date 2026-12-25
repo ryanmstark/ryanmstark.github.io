@@ -118,6 +118,7 @@
     .stepper input::-webkit-inner-spin-button, .stepper input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
     .scaler button:focus-visible, .stepper input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .scaled { color: var(--accent); }
+    .scaled[data-apiece] { color: inherit; }
     .rnote { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
     .rtitle { font-size: 13px; font-weight: 600; }
     .recipe .rnote ul { margin-top: 6px; padding-left: 18px; }
@@ -525,15 +526,25 @@
       <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
     </summary>
     <div class="body">
-
+    <div class="scaler" hidden>
+      <p class="slabel" id="size-burger-sauce">Recipe size</p>
+      <div class="sizes" role="group" aria-labelledby="size-burger-sauce">
+        <button type="button" data-times="0.5" aria-pressed="false">½</button>
+        <button type="button" data-times="1" aria-pressed="true">1</button>
+        <button type="button" data-times="1.5" aria-pressed="false">1½</button>
+        <button type="button" data-times="2" aria-pressed="false">2</button>
+        <button type="button" data-times="3" aria-pressed="false">3</button>
+      </div>
+      <div class="rnote" hidden></div>
+    </div>
     <h3>Ingredients</h3>
     <ul>
-      <li>4 tbsp mayonnaise</li>
-      <li>4 tbsp ketchup</li>
-      <li>1 tbsp yellow mustard</li>
-      <li>1 tbsp ponzu</li>
-      <li>½ tbsp hot sauce</li>
-      <li>1 tsp sweet relish <span class="opt">(optional)</span></li>
+      <li><span data-tsp="12">4 tbsp</span> mayonnaise</li>
+      <li><span data-tsp="12">4 tbsp</span> ketchup</li>
+      <li><span data-tsp="3">1 tbsp</span> yellow mustard</li>
+      <li><span data-tsp="3">1 tbsp</span> ponzu</li>
+      <li><span data-tsp="1.5">½ tbsp</span> hot sauce</li>
+      <li><span data-tsp="1">1 tsp</span> sweet relish <span class="opt">(optional)</span></li>
     </ul>
 
     <h3>Instructions</h3>
@@ -564,22 +575,33 @@
       <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
     </summary>
     <div class="body">
-
+    <div class="scaler" hidden>
+      <p class="slabel" id="size-pasta-sauce">Recipe size</p>
+      <div class="sizes" role="group" aria-labelledby="size-pasta-sauce">
+        <button type="button" data-times="0.5" aria-pressed="false">½</button>
+        <button type="button" data-times="1" aria-pressed="true">1</button>
+        <button type="button" data-times="1.5" aria-pressed="false">1½</button>
+        <button type="button" data-times="2" aria-pressed="false">2</button>
+        <button type="button" data-times="3" aria-pressed="false">3</button>
+      </div>
+      <p class="sub larger" hidden>Use a bigger pot and brown the meat in batches.</p>
+      <div class="rnote" hidden></div>
+    </div>
     <h3>Ingredients</h3>
     <ul>
-      <li>2 tbsp olive oil</li>
-      <li>1 lb bulk mild Italian sausage</li>
-      <li>1 lb ground sirloin</li>
-      <li>1 small yellow onion, diced</li>
-      <li>6 garlic cloves, sliced</li>
-      <li>4 cans (14.5 oz each) stewed tomatoes, undrained</li>
-      <li>2 cans (15 oz each) crushed tomatoes, undrained</li>
-      <li>1 tsp dried oregano</li>
-      <li>½ tsp crushed red pepper</li>
-      <li>½ tsp freshly cracked black pepper</li>
-      <li>2½ tsp kosher salt</li>
-      <li>½ tsp sugar</li>
-      <li>¼ cup fresh basil leaves, chopped</li>
+      <li><span data-tsp="6">2 tbsp</span> olive oil</li>
+      <li><span data-lb="1">1 lb</span> bulk mild Italian sausage</li>
+      <li><span data-lb="1">1 lb</span> ground sirloin</li>
+      <li><span data-onion="1">1 small yellow onion</span>, diced</li>
+      <li><span data-n="6">6</span> garlic cloves, sliced</li>
+      <li><span data-can="4">4 cans</span> (14.5 oz each) stewed tomatoes, undrained</li>
+      <li><span data-can="2">2 cans</span> (15 oz<span data-apiece="2"> each</span>) crushed tomatoes, undrained</li>
+      <li><span data-tsp="1">1 tsp</span> dried oregano</li>
+      <li><span data-tsp="0.5">½ tsp</span> crushed red pepper</li>
+      <li><span data-tsp="0.5">½ tsp</span> freshly cracked black pepper</li>
+      <li><span data-tsp="2.5">2½ tsp</span> kosher salt</li>
+      <li><span data-tsp="0.5">½ tsp</span> sugar</li>
+      <li><span data-tsp="12">¼ cup</span> fresh basil leaves, chopped</li>
     </ul>
 
     <h3>Instructions</h3>
@@ -950,6 +972,7 @@
     tsp: volume,
     g: x => [Math.round(x) + 'g', Math.round(x)],
     oz: x => { const n = near(x, 0.25); return [num(n) + ' oz', n]; },
+    lb: x => { const n = near(x, 0.25); return [num(n) + ' lb', n]; },
     stick: x => {
       const n = Math.max(near(x, 0.125), 0.125), w = Math.floor(n);
       return [(w || '') + ['', '⅛', '¼', '⅜', '½', '⅝', '¾', '⅞'][Math.round((n - w) * 8)] + (n > 1 ? ' sticks' : ' stick'), n];
@@ -957,13 +980,17 @@
     egg: x => eggs(x, 'large egg', 'large eggs', 3.25, 0.5, 'tbsp', 'beaten egg'),
     yolk: x => eggs(x, 'egg yolk', 'egg yolks', 3.5, 0.5, 'tsp', 'beaten yolk'),
     n: x => { const n = Math.ceil(x - 1e-6); return [String(n), n]; },
+    onion: x => { const n = near(x, 0.5); return [num(n) + ' small yellow onion' + (n > 1 ? 's' : ''), n]; },
+    can: x => { const n = Math.ceil(x - 1e-6); return [n + (n > 1 ? ' cans' : ' can'), n]; },
+    apiece: x => [x > 1 ? ' each' : '', x], // "(15 oz each)" is "(15 oz)" for one can
     word: x => [WORDS[x] || String(x), x]
   };
   const dec = x => String(Number(x.toFixed(2)));
   const EXACT = { // the unrounded amount, in decimals
     tsp: v => v < 3 ? dec(v) + ' tsp' : v < 12 ? dec(v / 3) + ' tbsp' : dec(v / 48) + ' cups',
     g: x => dec(x) + 'g', oz: x => dec(x) + ' oz', stick: x => dec(x) + ' sticks',
-    egg: x => dec(x) + ' eggs', yolk: x => dec(x) + ' yolks', n: dec, word: dec
+    egg: x => dec(x) + ' eggs', yolk: x => dec(x) + ' yolks', lb: x => dec(x) + ' lb',
+    onion: dec, can: x => dec(x) + ' cans', apiece: dec, n: dec, word: dec
   };
   document.querySelectorAll('.scaler').forEach(box => {
     const base = Number(box.dataset.base), input = box.querySelector('input');
@@ -1008,7 +1035,7 @@
       note.replaceChildren(title, ...(rounded.size ? [ul] : []));
     };
     const sizes = [...box.querySelectorAll('[data-times]')];
-    const each = box.querySelector('.each'), makes = box.querySelector('.makes'), grams = Number(box.dataset.each);
+    const each = box.querySelector('.each'), makes = box.querySelector('.makes'), larger = box.querySelector('.larger'), grams = Number(box.dataset.each);
     let times = 1;
     const clamp = n => Math.min(200, Math.max(1, Math.round(n) || 1));
     // Same dough, different number of cookies: say how the size of each one changes
@@ -1027,6 +1054,7 @@
       // A leftover part of a cookie is shared out, so round the count down
       if (input) { input.value = clamp(Math.floor(base * t)); showEach(Number(input.value)); }
       if (makes) makes.textContent = 'Makes ' + base * t + ' cakes in the same size ramekins. Same bake time.';
+      if (larger) larger.hidden = t <= 1;
     };
     sizes.forEach(b => b.addEventListener('click', () => pick(Number(b.dataset.times))));
     if (input) {
