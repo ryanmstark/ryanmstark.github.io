@@ -92,10 +92,11 @@
     /* NBA: Michigan on the left half, Illinois on the right, text on top */
     .tile.nba { min-height: 96px; padding: 13px 18px; background: linear-gradient(90deg, #00274C 50%, #C84113 50%); }
     .nba .half { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-    .nba .half img { flex-shrink: 0; filter: brightness(0); opacity: .5; }
-    .nba .right img { opacity: .26; }
-    .nba .left { left: 0; }
-    .nba .right { right: 0; }
+    .nba .half svg { height: 66px; }
+    .nba .left { left: 0; fill: #8F6B00; }
+    .nba .left svg { transform: translateX(12px); } /* clear of the basketball */
+    @media (max-width: 374px) { .nba > svg:first-of-type { display: none; } }
+    .nba .right { right: 0; fill: #13294B; }
     .nba > :not(.half) { position: relative; }
     .tile.nba h2, .tile.nba p { color: #fff; }
     .chip-names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: -8px; font-size: 11px; color: var(--muted); text-align: center; }
@@ -174,8 +175,8 @@
 
     <!-- Michigan and Illinois in the NBA -->
     <a class="tile row nba" href="/michigan-nba/">
-      <div class="half left" aria-hidden="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/130.png&amp;w=300&amp;h=300" alt="" width="130" height="130" onerror="this.remove()"></div>
-      <div class="half right" aria-hidden="true"><img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500-dark/356.png&amp;w=300&amp;h=300" alt="" width="130" height="130" onerror="this.remove()"></div>
+      <div class="half left" aria-hidden="true"><svg viewBox="69 70 222 159"><polygon points="69,70 135,70 180,133 225,70 291,70 291,115 273,115 273,184 291,184 291,229 207,229 207,184 225,184 225,139 180,201 135,139 135,184 153,184 153,229 69,229 69,184 87,184 87,115 69,115"/></svg></div>
+      <div class="half right" aria-hidden="true"><svg viewBox="470 48 136 204"><polygon points="470,48 606,48 606,90 572,90 572,209 606,209 606,252 470,252 470,209 504,209 504,90 470,90"/></svg></div>
       <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FFCB05"/><path d="M32 1v62M1 32h62M10.1 10.1a31 31 0 0 1 0 43.8M53.9 10.1a31 31 0 0 0 0 43.8" fill="none" stroke="#00274C" stroke-width="3.5"/></svg>
       <div class="grow">
         <h2>NBA Alumni Stats</h2>
