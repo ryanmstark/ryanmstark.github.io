@@ -6,6 +6,7 @@ const API = `${ESPN}/site/v2/sports/basketball/nba`;
 const GAMELOG = `${ESPN}/common/v3/sports/basketball/nba/athletes`;
 const ROSTER_KEY = 'michigan-nba-rosters-v1';
 const ROSTER_MAX_AGE = 6 * 60 * 60 * 1000;
+const LOG_MAX_AGE = 10 * 60 * 1000;
 const LIVE_REFRESH = 30 * 1000;
 const TEAM_IDS = Array.from({ length: 30 }, (_, i) => i + 1); // ESPN numbers the NBA teams 1 to 30
 const IDLE_REFRESH = 5 * 60 * 1000;
@@ -110,11 +111,34 @@ async function loadTeam(teamId) {
     if (game.state !== 'pre') { latest = game; break; }
     upcoming = [event, ...upcoming]; // tip-off is running late
   }
-  return { latest, next: upcoming[0] ?? null };
+  return { latest, next: upcoming[0] ?? null, season: data.season?.displayName };
 }
 
-async function loadLastPlayed(playerId) {
-  const log = await getJson(`${GAMELOG}/${encodeURIComponent(playerId)}/gamelog`);
+const logs = new Map();
+
+async function loadLog(playerId) {
+  const saved = logs.get(playerId);
+  if (saved && Date.now() - saved.at < LOG_MAX_AGE) return saved.log;
+  try {
+    const log = await getJson(`${GAMELOG}/${encodeURIComponent(playerId)}/gamelog`);
+    logs.set(playerId, { at: Date.now(), log });
+    return log;
+  } catch (err) {
+    if (saved) return saved.log;
+    throw err;
+  }
+}
+
+// Regular-season points per game. Players without a game this season get -1,
+// because ESPN then sends last season's log instead.
+function pointsPerGame(log, season) {
+  const current = (log.seasonTypes ?? []).find((t) => t.displayName === `${season} Regular Season`);
+  const averages = current?.summary?.stats?.find((row) => row.type === 'avg');
+  const ppg = Number.parseFloat(averages?.stats[log.names.indexOf('points')]);
+  return Number.isNaN(ppg) ? -1 : ppg;
+}
+
+async function loadLastPlayed(playerId, log) {
   const ids = Object.values(log.events ?? {})
     .sort((a, b) => new Date(b.gameDate) - new Date(a.gameDate))
     .map((e) => e.id);
@@ -186,9 +210,9 @@ function nextBlock(player) {
 }
 
 function draw(players) {
-  const rank = (p) => (p.latest?.state === 'in' ? 0 : p.latest?.lines.get(p.id)?.stats ? 1 : 2);
-  const shown = (p) => new Date((rank(p) === 2 ? p.lastPlayed : p.latest)?.date ?? 0);
-  players.sort((a, b) => rank(a) - rank(b) || shown(b) - shown(a) || a.name.localeCompare(b.name));
+  // Live games first, then by points per game this season.
+  const live = (p) => (p.latest?.state === 'in' ? 1 : 0);
+  players.sort((a, b) => live(b) - live(a) || b.ppg - a.ppg || a.name.localeCompare(b.name));
   document.getElementById('players').innerHTML = players.map((p) => `
     <li class="player">
       <div class="top"><h2>${esc(p.name)}</h2><p class="team">${esc(p.team)}</p></div>
@@ -214,9 +238,14 @@ async function refresh() {
       async (id) => [id, await loadTeam(id).catch(() => null)])));
     const players = await Promise.all(roster.map(async (p) => {
       const team = teams.get(p.teamId);
-      const player = { ...p, ...team, failed: !team };
-      if (!player.latest?.lines.get(p.id)?.stats) {
-        player.lastPlayed = await loadLastPlayed(p.id).catch(() => { player.failed = true; return null; });
+      const player = { ...p, ...team, failed: !team, ppg: -1 };
+      const needsLastPlayed = !player.latest?.lines.get(p.id)?.stats;
+      try {
+        const log = await loadLog(p.id);
+        player.ppg = pointsPerGame(log, player.season);
+        if (needsLastPlayed) player.lastPlayed = await loadLastPlayed(p.id, log);
+      } catch {
+        if (needsLastPlayed) player.failed = true;
       }
       return player;
     }));
