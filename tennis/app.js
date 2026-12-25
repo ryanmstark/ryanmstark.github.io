@@ -3,6 +3,7 @@
 // results are the files in data/, built by _scripts/tennis/build_history.py.
 //
 // Addresses: #m, #w                       today's scores
+//            #m/rankings                  the tour's rankings
 //            #m/189-2026[/bracket|/points] one tournament
 //            ...?p=2375                    a player's sheet on top of either
 
@@ -46,7 +47,7 @@ const store = {
 };
 
 const state = {
-  tour: 'm', event: null, tab: 'scores', player: null,
+  tour: 'm', event: null, tab: 'scores', rankings: false, player: null,
   today: { m: null, w: null },   // events on now
   soon: { m: null, w: null },    // events in the next four weeks
   opened: {},                    // events opened by address, by "m/189-2026"
@@ -143,7 +144,7 @@ async function loadRanks(tour) {
   state.ranks[tour] = {
     updated: (list.update || '').slice(0, 10),
     rows: list.ranks.map((r) => ({
-      id: String(r.athlete.id), n: r.athlete.displayName, rank: r.current, pts: r.points,
+      id: String(r.athlete.id), n: r.athlete.displayName, rank: r.current, was: r.previous, pts: r.points,
       c: (/\/500\/([a-z]+)\.png/.exec(r.athlete.flag) || [])[1] || '',
     })),
   };
@@ -374,6 +375,30 @@ function viewHome() {
     .map((e) => row(e, esc(`${dateRange(+new Date(e.s), +new Date(e.e))}, ${e.s.slice(0, 4)} · ${e.v}`))).join('')}</ul>
     <button class="more" data-expand="past">${open ? 'Show fewer' : `Show all ${past.length} from the last year`}</button></section>`);
   return tiles.join('');
+}
+
+const homeSwitch = () => `<div class="switch small" role="group" aria-label="View">
+  ${[['', 'Scores'], ['/rankings', 'Rankings']].map(([to, name]) => `<button data-go="#${state.tour}${to}" data-replace aria-pressed="${state.rankings === (to !== '')}">${name}</button>`).join('')}</div>`;
+
+function viewRankings() {
+  const ranks = state.ranks[state.tour];
+  if (!ranks) {
+    loadRanks(state.tour).then(render, (err) => { console.warn(err); $('ranks-note').textContent = 'The rankings couldn’t be loaded. Try again in a minute.'; });
+    return '<section class="tile"><p class="muted" id="ranks-note">Loading rankings…</p></section>';
+  }
+  const favs = state.who === 'fav';
+  const rows = ranks.rows.filter((r) => !favs || isFav(r.id));
+  const move = (r) => {
+    const d = (r.was || r.rank) - r.rank;
+    return d ? `<span class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '▲' : '▼'}${Math.abs(d)}</span>` : '<span class="muted">–</span>';
+  };
+  const updated = ranks.updated && new Date(`${ranks.updated}T12:00`).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' });
+  return `<div class="chips">${[['all', 'Top 150'], ['fav', 'Favorites']].map(([id, name]) => `<button class="pill" data-who="${id}" aria-pressed="${favs === (id === 'fav')}">${name}</button>`).join('')}</div>
+    <section class="tile"><p class="muted" style="padding:0 4px 6px">${state.tour === 'm' ? 'ATP' : 'WTA'} singles rankings${updated ? `, updated ${esc(updated)}` : ''}.</p>
+    <table class="ranks"><thead><tr><th>Player</th><th>Change</th><th>Points</th></tr></thead><tbody>${rows.map((r) => `<tr class="${isFav(r.id) ? 'fav' : ''}">
+      <td><button class="who" data-player="${esc(r.id)}" data-key="r${esc(r.id)}"><small>${r.rank}</small>${flag(r.c)}<span>${esc(r.n)}</span></button></td>
+      <td>${move(r)}</td><td>${Math.round(r.pts).toLocaleString('en-US')}</td></tr>`).join('')
+      || '<tr><td colspan="3" style="max-width:none;text-align:left" class="muted">None of your favorites are in the top 150.</td></tr>'}</tbody></table></section>`;
 }
 
 function currentEvent() {
@@ -686,8 +711,8 @@ async function openPlayer(id) {
   const others = (recent[id] || []).filter((x) => x.split('-')[0] !== e?.tid) // this tournament's other years are above
     .map((x) => index.season.find((s) => s.id === x)).filter(Boolean).sort((a, b) => b.s.localeCompare(a.s));
   if (others.length) {
-    rest += `<h3 style="margin-top:24px">Other tournaments, 24 months to ${esc(new Date(`${index.built}T12:00`).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' }))}</h3><div id="p-more">
-      <button class="pill" data-more="${esc(others.map((o) => o.id).join(','))}">Show ${others.length} more</button></div>`;
+    rest += `<h3 style="margin-top:24px">${e ? 'Other tournaments' : 'Results'}, 24 months to ${esc(new Date(`${index.built}T12:00`).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' }))}</h3><div id="p-more">
+      <button class="pill" data-more="${esc(others.map((o) => o.id).join(','))}">Show ${others.length} tournament${others.length === 1 ? '' : 's'}</button></div>`;
   }
   paint(rest);
 }
@@ -745,7 +770,7 @@ function render() {
   if (e && e.last === undefined && lastYear.has(`${e.tour}/${e.id}`)) e.last = lastYear.get(`${e.tour}/${e.id}`);
 
   const sample = state.demo ? '<div class="sample"><span>Sample: a US Open 2026 day replayed. The points are made up.</span><button data-demo>End sample</button></div>' : '';
-  main.innerHTML = sample + (state.event ? viewEvent() : viewHome());
+  main.innerHTML = sample + (state.event ? viewEvent() : homeSwitch() + (state.rankings ? viewRankings() : viewHome()));
   document.querySelectorAll('.switch [data-tour]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.tour === state.tour));
   $('back').textContent = state.event ? '← All tournaments' : '← Home';
   $('back').href = state.event ? `#${state.tour}` : '/';
@@ -804,14 +829,16 @@ async function refresh() {
 function route() {
   const [path, query] = location.hash.slice(1).split('?');
   const [tour, event, tab] = path.split('/');
-  const was = `${state.tour}/${state.event}/${state.tab}`;
+  const place = () => [state.tour, state.event, state.tab, state.rankings].join('/');
+  const was = place();
   state.tour = tour === 'w' || tour === 'm' ? tour : store.get('tennis-tour', 'm');
   store.set('tennis-tour', state.tour);
   state.event = /^\d+-\d{4}$/.test(event || '') ? event : null;
+  state.rankings = event === 'rankings';
   state.tab = ['bracket', 'points'].includes(tab) ? tab : 'scores';
   const player = new URLSearchParams(query).get('p');
   state.player = /^\d+$/.test(player || '') ? player : null;
-  if (was !== `${state.tour}/${state.event}/${state.tab}` || !lastDrawn) {
+  if (was !== place() || !lastDrawn) {
     if (state.demo && state.demo.event.tour !== state.tour) { startDemo(); return; }
     lastDrawn = ''; 
     render(); scrollTo(0, 0); refresh();
@@ -820,7 +847,7 @@ function route() {
   if (state.player) openPlayer(state.player);
   else if (sheet.open && sheetFor !== 'favorites') sheet.close();
 }
-const hashNow = (player) => `#${state.tour}${state.event ? `/${state.event}` : ''}${state.tab !== 'scores' ? `/${state.tab}` : ''}${player ? `?p=${player}` : ''}`;
+const hashNow = (player) => `#${state.tour}${state.rankings ? '/rankings' : ''}${state.event ? `/${state.event}` : ''}${state.tab !== 'scores' ? `/${state.tab}` : ''}${player ? `?p=${player}` : ''}`;
 
 async function startDemo() {
   const { tour } = state;
@@ -828,13 +855,13 @@ async function startDemo() {
   const event = readEvent(await getJson(`${API}/${LEAGUE[tour]}/scoreboard/189-2026`), tour);
   state.demo?.stop();
   state.demo = window.tennisDemo(event, render);
-  state.event = null; state.tab = 'scores'; view.key = ''; seen.clear();
+  state.event = null; state.tab = 'scores'; state.rankings = false; view.key = ''; seen.clear();
   history.replaceState(null, '', `#${tour}`);
   render(); scrollTo(0, 0);
 }
 function stopDemo() {
   state.demo.stop(); state.demo = null; view.key = ''; lastDrawn = '';
-  history.replaceState(null, '', `#${state.tour}`); state.event = null; state.tab = 'scores';
+  history.replaceState(null, '', `#${state.tour}`); state.event = null; state.tab = 'scores'; state.rankings = false;
   render(); refresh();
 }
 
@@ -847,7 +874,7 @@ document.addEventListener('click', (ev) => {
   } else if ((v = hit('tour')) !== undefined) {
     // Stay in the tournament when both tours play it.
     const both = state.event && (state.demo || index.season.some((s) => s.id.split('-')[0] === state.event.split('-')[0] && s.g.length > 1));
-    location.hash = both && !state.demo ? hashNow().replace(/^#./, `#${v}`) : `#${v}`;
+    location.hash = state.rankings || (both && !state.demo) ? hashNow().replace(/^#./, `#${v}`) : `#${v}`;
   } else if ((v = hit('expand')) !== undefined) { if (!state.expanded.delete(v)) state.expanded.add(v); render(); }
   else if ((v = hit('round')) !== undefined) {
     const [key, round] = v.split('|');

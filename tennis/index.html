@@ -157,6 +157,9 @@
     .up { color: var(--up) !important; } .down { color: var(--down) !important; }
     @media (max-width: 480px) { td .flag { display: none; } table { font-size: 13px; } }
 
+    .ranks th { padding: 8px 4px; text-align: right; } .ranks th:first-child { text-align: left; }
+    .ranks td:first-child { width: 64%; } .ranks .flag { display: block; }
+
     /* Player and favorites sheets */
     dialog {
       margin: auto auto 0; width: 100%; max-width: 640px; max-height: 88dvh; border: 1px solid var(--border); border-radius: 24px 24px 0 0;
@@ -200,6 +203,6 @@
   </div>
   <dialog id="sheet" aria-label="Player"></dialog>
   <noscript>This page needs JavaScript to load scores.</noscript>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
