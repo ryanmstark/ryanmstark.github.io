@@ -27,22 +27,6 @@
       ],
       "figures": [
         {
-          "type": "bars",
-          "title": "Round-trip latency",
-          "items": [
-            {
-              "label": "Relay through ground stations",
-              "value": 40,
-              "text": "30\u201340 ms"
-            },
-            {
-              "label": "Laser links between satellites",
-              "value": 10,
-              "text": "under 10 ms"
-            }
-          ]
-        },
-        {
           "type": "flow",
           "title": "One laser link",
           "steps": [

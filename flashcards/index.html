@@ -152,12 +152,14 @@ function mathHtml(s) {
       .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
   }
   return s
-    .replace(/(^|[^A-Za-z0-9_])([A-Za-z\u0370-\u03ff]{1,4})_([A-Za-z0-9\u0370-\u03ff]{1,5})(?![A-Za-z0-9_])/g, '$1$2<sub>$3</sub>')
+    .replace(/([\u0370-\u03ff])_([A-Za-z0-9]{1,5})(?![A-Za-z0-9_])/g, '$1<sub>$2</sub>')
+    .replace(/(^|[^A-Za-z_])([A-Za-z\u0370-\u03ff]{1,4})_([A-Za-z0-9\u0370-\u03ff]{1,5})(?![A-Za-z0-9_])/g, '$1$2<sub>$3</sub>')
     .replace(/([A-Za-z0-9)\u0370-\u03ff>])\^([0-9A-Za-z])/g, '$1<sup>$2</sup>');
 }
 function rich(s) {
   return esc(s).split(/(`[^`]*`)/).map(function(part) {
-    return part[0] === '`' ? '<code>' + part.slice(1, -1) + '</code>' : mathHtml(part).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+    return part[0] === '`' ? '<code>' + part.slice(1, -1) + '</code>' : mathHtml(part).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+      .replace(/(^|[\s(])\*([^*\s](?:[^*]*[^*\s])?)\*(?![\w*])/g, '$1<i>$2</i>');
   }).join('');
 }
 

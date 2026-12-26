@@ -86,7 +86,21 @@ async function fetchRosters() {
 
 /* ---------- Games ---------- */
 
-const finished = new Map(); // summaries of completed games never change
+// Summaries of completed games never change, so they are kept between visits.
+const FINISHED_KEY = 'nba-finished-games';
+const FINISHED_MAX = 60;
+const finished = new Map();
+try {
+  for (const g of JSON.parse(localStorage.getItem(FINISHED_KEY)) ?? []) finished.set(g.id, { ...g, lines: new Map(g.lines) });
+} catch { finished.clear(); }
+
+function keepFinished(game) {
+  finished.set(game.id, game);
+  try {
+    localStorage.setItem(FINISHED_KEY, JSON.stringify([...finished.values()].slice(-FINISHED_MAX)
+      .map((g) => ({ ...g, lines: [...g.lines] }))));
+  } catch { /* storage is full or off: this visit still has them */ }
+}
 
 async function loadGame(id) {
   if (finished.has(id)) return finished.get(id);
@@ -115,7 +129,7 @@ async function loadGame(id) {
       });
     }
   }
-  if (game.state === 'post') finished.set(id, game);
+  if (game.state === 'post') keepFinished(game);
   return game;
 }
 

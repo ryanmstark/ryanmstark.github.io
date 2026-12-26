@@ -78,7 +78,7 @@ td.r small, .ticker-link small { display: block; font-size: 13px; font-weight: 4
 .price-block { text-align: right; flex-shrink: 0; font-variant-numeric: tabular-nums; }
 .price-block .price { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1.3; }
 .price-block .change { font-size: 14px; }
-.chart-wrap { height: 130px; margin-bottom: 14px; }
+.chart-wrap { overflow: hidden; height: 130px; margin-bottom: 14px; }
 
 .ticker-summary { margin-bottom: 16px; font-size: 15px; line-height: 1.6; }
 .ticker-summary p + p { margin-top: 10px; }
@@ -569,6 +569,9 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
     date_str = f"{local:%A, %B} {local.day}, {local.year}"
     time_str = f"{local:%I:%M %p}".lstrip("0") + " Pacific"
 
+    last_day = next((s["history"][-1]["t"] for s in stocks if s.get("history")), "")
+    prices_from = f"<br>Prices as of {html.escape(last_day)}" if last_day else ""
+
     overview_html = ""
     if summaries.get("overview"):
         overview_html = (
@@ -608,7 +611,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
 <header class="page-head" id="top">
   <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
   <h1>Stock Report</h1>
-  <p class="subtitle">{date_str} &middot; Updated {time_str}</p>
+  <p class="subtitle">{date_str} &middot; Updated {time_str}{prices_from}</p>
 </header>
 <main>
   {overview_html}
@@ -731,7 +734,7 @@ def _render_chart(stock: dict) -> str:
         f"${first['c']:,.2f} to ${last['c']:,.2f}"
     )
     points = html.escape(json.dumps([[p["t"], p["c"]] for p in history]))
-    trend = "up" if stock["change"] >= 0 else "down"
+    trend = "up" if last["c"] >= first["c"] else "down"
     return (
         f'<div class="chart-wrap"><canvas role="img" aria-label="{html.escape(label)}" '
         f'data-trend="{trend}" data-points="{points}"></canvas></div>'

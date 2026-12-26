@@ -103,7 +103,7 @@
 
   <dialog id="counter" aria-labelledby="counter-title"></dialog>
 
-  <script src="/games/scorekeeper.js?v=2"></script>
+  <script src="/games/scorekeeper.js?v=3"></script>
   <script>
     const TARGETS = { 2: 40, 3: 35, 4: 30 };
     const MAX_PLAYERS = 4;
@@ -135,7 +135,11 @@
     function movePlayer(from, to) {
       mutate(() => { [state.players[from], state.players[to]] = [state.players[to], state.players[from]]; });
     }
-    function startGame() { if (state.players.length >= 2) mutate(() => { state.phase = 'playing'; }); }
+    function startGame() {
+      if (state.players.length < 2) return;
+      mutate(() => { state.phase = 'playing'; });
+      focusRound();
+    }
     function resetGame() {
       if (state.phase !== 'setup' || state.players.length) mutate(() => { state = blankState(); });
     }
@@ -203,6 +207,7 @@
         state.draft = blankDraft();
       });
       window.scrollTo(0, 0);
+      focusRound();
     }
 
     // ── Card values ───────────────────────────────────────────────────────────
@@ -383,7 +388,7 @@
     function canSubmit() {
       const d = state.draft;
       if ((d.ending === 'last' || d.ending === 'mermaids') && d.caller === null) return false;
-      return d.ending === 'deck' || d.ending === 'mermaids' || [...d.points, ...d.bonus].some(v => readScore(v ?? '') !== null);
+      return d.ending === 'deck' || d.ending === 'mermaids' || [...d.points, ...(d.ending === 'last' ? d.bonus : [])].some(v => readScore(v ?? '') !== null);
     }
 
     // Runs on every key press, so it updates text in place instead of rendering again.

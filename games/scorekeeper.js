@@ -151,6 +151,13 @@ function readScore(text, negative) {
   return negative ? n : Math.max(0, n);
 }
 
+// Keeps typed text to digits, plus a minus in front where scores can be negative.
+function cleanTyped(input, negative) {
+  const text = input.value.replace(negative ? /(?!^-)[^0-9]/g : /[^0-9]/g, '');
+  if (text !== input.value) input.value = text;
+  return text;
+}
+
 // A past score: a button that opens the pad on touch screens and turns into a text box elsewhere.
 // Leaving it empty or unchanged keeps the old score.
 function makeScoreTd({ value, key, label, negative, onSave }) {
@@ -180,6 +187,7 @@ function makeScoreTd({ value, key, label, negative, onSave }) {
     }
     const inp = el('input', { type: 'text', className: 'score-edit-input', maxLength: 5, value, inputMode: 'numeric' });
     inp.setAttribute('aria-label', label);
+    inp.oninput = () => cleanTyped(inp, negative);
     let done = false;
     const finish = (text, refocus) => {
       if (done) return;
@@ -201,7 +209,7 @@ function makeScoreTd({ value, key, label, negative, onSave }) {
 }
 
 // The box for a score typed this round. `next` runs on Enter.
-function makeEntryCell({ key, label, value, onInput, next }) {
+function makeEntryCell({ key, label, value, negative, onInput, next }) {
   let cell;
   if (TOUCH) {
     cell = el('button', { type: 'button', className: 'score-cell' });
@@ -212,7 +220,7 @@ function makeEntryCell({ key, label, value, onInput, next }) {
   } else {
     cell = el('input', { type: 'text', placeholder: '0', maxLength: 5, value, inputMode: 'numeric', enterKeyHint: 'next' });
     cell.setAttribute('aria-label', label);
-    cell.oninput = () => onInput(cell.value);
+    cell.oninput = () => onInput(cleanTyped(cell, negative));
     cell.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); next(); } };
   }
   return cell;
@@ -223,6 +231,14 @@ function isDoubleTap() {
   const now = Date.now(), twice = now - lastSubmit < 700;
   if (!twice) lastSubmit = now;
   return twice;
+}
+
+// Puts the keyboard and screen readers at the new round after a button that is gone.
+function focusRound() {
+  const title = document.querySelector('.round-info h2');
+  if (!title) return;
+  title.tabIndex = -1;
+  title.focus({ preventScroll: true });
 }
 
 // Moves on to the next score box, or to the submit button after the last one.
@@ -371,6 +387,7 @@ function runScorekeeper(game) {
       state.draft = [];
       if (game.isOver?.(state, totals())) state.phase = 'complete';
     });
+    focusRound();
   }
   function countPhases() {
     if (game.phases) state.playerPhases = state.players.map((_, i) => 1 + state.rounds.filter(r => r.advanced?.[i]).length);
@@ -425,7 +442,8 @@ function runScorekeeper(game) {
     wrap.append(
       el('div', { className: 'dealer-row' }, 'First dealer: ',
         makeDealerSelect(state.firstDealerIndex, 'First dealer', idx => mutate(() => { state.firstDealerIndex = idx; }))),
-      el('button', { type: 'button', className: 'primary', textContent: 'Start Game', onclick: () => mutate(() => { state.phase = 'playing'; }) }));
+      el('button', { type: 'button', className: 'primary', textContent: 'Start Game',
+        onclick: () => { mutate(() => { state.phase = 'playing'; }); focusRound(); } }));
     return wrap;
   }
 
@@ -442,7 +460,7 @@ function runScorekeeper(game) {
     const tbody = el('tbody');
     state.players.forEach((name, i) => {
       const cell = makeEntryCell({
-        key: `entry-${i}`, label: `Score for ${name}`, value: state.draft[i] ?? '',
+        key: `entry-${i}`, label: `Score for ${name}`, value: state.draft[i] ?? '', negative: game.negative,
         onInput: v => { state.draft = state.players.map((_, k) => k === i ? v : state.draft[k] ?? ''); submit.disabled = !anythingTyped(); save(); },
         next: () => goToCell(cells[i + 1], submit),
       });
