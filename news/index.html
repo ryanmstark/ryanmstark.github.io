@@ -4,87 +4,68 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EE &amp; Satcom Radar</title>
+  <meta name="description" content="The day’s satellite, RF, chip and telecom news in one ranked list, plus FCC filings.">
+  <meta name="theme-color" content="#0E1116">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="EE &amp; Satcom Radar">
+  <meta property="og:description" content="The day’s satellite, RF, chip and telecom news in one ranked list, plus FCC filings.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/news/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css">
   <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  background: #f4f5f7; color: #14213d; min-height: 100vh;
-}
-header {
-  background: #14213d; color: white; padding: 14px 24px;
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 16px; flex-wrap: wrap; border-bottom: 4px solid #e07a1f;
-}
-header h1 { font-size: 1.1rem; font-weight: 700; letter-spacing: 0.02em; }
-header h1 a { color: inherit; text-decoration: none; opacity: 0.6; margin-right: 8px; }
-.run-nav { display: flex; align-items: center; gap: 8px; }
-.run-nav button, .run-nav select {
-  background: rgba(255,255,255,0.15); border: none; color: white;
-  padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem;
-}
-.run-nav select option { color: #14213d; }
-.run-nav button:hover { background: rgba(255,255,255,0.27); }
-.run-nav button:disabled { opacity: 0.3; cursor: default; }
-.tabs {
-  display: flex; gap: 6px; flex-wrap: wrap; padding: 14px 16px 0;
-  max-width: 1000px; margin: 0 auto;
-}
-.tab {
-  border: 1px solid #d9dce4; background: white; color: #333; border-radius: 18px;
-  padding: 7px 14px; font-size: 0.85rem; cursor: pointer; display: flex; gap: 6px; align-items: center;
-}
-.tab .n { font-size: 0.72rem; color: #888; }
-.tab.active { background: #14213d; color: white; border-color: #14213d; }
-.tab.active .n { color: #f2b37a; }
-.tab.week { border-color: #e07a1f; color: #b45309; }
-.tab.week.active { background: #e07a1f; color: white; }
-.tab.week.active .n { color: #fff3e6; }
-main { max-width: 1000px; margin: 0 auto; padding: 16px 16px 48px; }
-.blurb { font-size: 0.8rem; color: #666; margin: 2px 2px 14px; line-height: 1.5; }
-.card {
-  background: white; border-radius: 10px; padding: 14px 16px; border: 1px solid #e4e5ef;
-  margin-bottom: 10px; display: grid; grid-template-columns: 30px 1fr; gap: 4px 10px;
-}
-.card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.07); }
-.rank { font-size: 0.8rem; font-weight: 700; color: #e07a1f; padding-top: 2px; }
-.title { font-size: 0.97rem; font-weight: 600; line-height: 1.35; }
-.title a { color: #14213d; text-decoration: none; }
-.title a:hover { color: #1f5fad; text-decoration: underline; }
-.why { font-size: 0.86rem; color: #3a4252; line-height: 1.5; margin-top: 4px; }
-.meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 7px; font-size: 0.76rem; color: #666; }
-.src { font-weight: 600; color: #333; }
-.eng { color: #166534; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 1px 8px; }
-.chip { background: #eef2ff; color: #3730a3; border-radius: 10px; padding: 1px 8px; }
-.rumor { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 10px; padding: 1px 8px; font-weight: 600; }
-.repeat { background: #f5f5f5; color: #777; border-radius: 10px; padding: 1px 8px; }
-.cat { background: #fff7ed; color: #9a3412; border-radius: 10px; padding: 1px 8px; }
-.meta a { color: #1f5fad; text-decoration: none; }
+.run-nav { display: flex; align-items: center; gap: 8px; margin: 10px 0 14px; }
+.run-nav .btn { width: 44px; padding: 0; font-size: 18px; }
+.run-nav select { min-width: 0; height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2); font-size: 16px; }
+.pill .n { font-size: 12px; color: var(--muted); }
+.pill[aria-pressed="true"] .n { color: #4A5260; }
+.week { border-color: #8A6238; color: var(--accent); }
+.week[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); }
+.week[aria-pressed="true"] .n { color: #3D2A14; }
+.blurb { font-size: 14px; color: var(--muted); margin: 0 2px 14px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 16px 18px; margin-bottom: 12px; display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 4px 8px; }
+.rank { font-family: var(--display); font-size: 15px; font-weight: 700; color: var(--accent); padding-top: 1px; }
+.title { font-size: 17px; font-weight: 700; overflow-wrap: anywhere; }
+.title a { color: var(--text); text-decoration: none; }
+.title a:hover { text-decoration: underline; }
+.why { font-size: 15px; color: #C3C9D3; margin-top: 6px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.src { font-weight: 600; color: var(--text); }
+.eng, .chip, .rumor, .repeat, .cat { border-radius: 999px; padding: 2px 10px; background: var(--surface-2); border: 1px solid var(--border); }
+.eng { color: var(--good); }
+.rumor { color: var(--bad); font-weight: 600; }
+.cat { color: var(--accent); }
+.meta a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: none; }
 .meta a:hover { text-decoration: underline; }
-.empty, .loading { text-align: center; color: #999; padding: 60px 0; font-size: 0.9rem; }
-.seg { display: flex; gap: 6px; margin: 0 0 14px; }
+.seg { display: flex; gap: 8px; margin: 0 0 14px; }
 details.day { margin-bottom: 18px; }
-details.day > summary { font-size: 0.9rem; font-weight: 700; color: #14213d; padding: 6px 2px 10px; cursor: pointer; }
+details.day > summary { font-family: var(--display); font-size: 16px; font-weight: 700; padding: 11px 2px; }
 .filing { display: block; }
-.facts { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 4px 12px; margin-top: 8px; font-size: 0.86rem; line-height: 1.45; overflow-wrap: anywhere; }
-.facts dt { color: #666; }
-.facts dd { color: #26303f; }
-.derived { margin-top: 10px; padding: 8px 12px; background: #f4f5f7; border-radius: 8px; font-size: 0.84rem; line-height: 1.45; color: #3a4252; overflow-wrap: anywhere; }
+.facts { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 4px 12px; margin-top: 10px; font-size: 14px; overflow-wrap: anywhere; }
+.facts dt { color: var(--muted); }
+.derived { margin-top: 12px; padding: 10px 14px; background: var(--surface-2); border-radius: 12px; font-size: 14px; color: #C3C9D3; overflow-wrap: anywhere; }
 .derived ul { padding-left: 18px; }
-.more { margin: 0 0 10px; font-size: 0.84rem; color: #555; }
-.more > summary { cursor: pointer; padding: 6px 2px; }
-.more li { margin: 4px 0 4px 20px; }
-@media (max-width: 520px) { .facts { grid-template-columns: minmax(0, 1fr); gap: 0; } .facts dd { margin-bottom: 6px; } }
-details.log { margin-top: 28px; font-size: 0.75rem; color: #777; }
-details.log pre { white-space: pre-wrap; background: #fff; border: 1px solid #e4e5ef; padding: 10px; border-radius: 8px; margin-top: 6px; max-height: 320px; overflow: auto; }
+.more { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+.more > summary { padding: 11px 2px; }
+.more li { margin: 8px 0 8px 20px; }
+@media (max-width: 520px) { .facts { grid-template-columns: minmax(0, 1fr); gap: 0; } .facts dd { margin-bottom: 8px; } }
+details.log { margin-top: 20px; font-size: 14px; color: var(--muted); }
+details.log > summary { padding: 11px 2px; }
+details.log pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; background: var(--surface); border: 1px solid var(--border); padding: 12px; border-radius: 12px; max-height: 320px; overflow: auto; }
   </style>
 </head>
 <body>
-  <header>
-    <h1><a href="/">&larr;</a>EE &amp; Satcom Radar</h1>
+  <header class="page-head">
+    <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
+    <h1>EE &amp; Satcom Radar</h1>
     <div class="run-nav" id="run-nav"></div>
+    <nav class="pills" id="tabs" aria-label="Sources"></nav>
   </header>
-  <div class="tabs" id="tabs"></div>
-  <main id="main"><div class="loading">Loading&hellip;</div></main>
+  <main id="main"><p class="state" role="status">Loading&hellip;</p></main>
 <script>
 const CATS = [
   ["social",  "Twitter / Social", "Posts from people worth following (Bluesky; X when available), plus X/Bluesky posts that are taking off on Reddit and Hacker News."],
@@ -94,6 +75,10 @@ const CATS = [
   ["forums",  "Forums & HN", "Hacker News (keyword-filtered, weighted by points), Lobsters, SatNOGS/Libre Space, NASASpaceflight and EEVblog forums."],
   ["youtube", "YouTube", "New videos from technical channels, ranked by views and likes per hour since upload."],
 ];
+const COULD_NOT_LOAD = `<div class="state" role="alert"><p>Couldn't load this. Check your connection.</p><button class="btn" onclick="start()">Try again</button></div>`;
+const failed = new Set();       // files that could not be loaded
+let extrasLoaded = false, runFailed = false;
+const waiting = text => `<p class="state">${extrasLoaded ? text : "Loading&hellip;"}</p>`;
 let INDEX = null, FILINGS = null, filingView = "application", RUN = null, WEEK = null, BRIEF = null, runIdx = 0, tab = "news";
 
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? esc(u) : "#";
@@ -114,7 +99,7 @@ function card(it, i, showCat) {
   return `<div class="card">
     <div class="rank">${i + 1}</div>
     <div>
-      <div class="title"><a href="${safeUrl(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+      <h2 class="title"><a href="${safeUrl(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h2>
       ${it.why ? `<div class="why">${esc(it.why)}</div>` : ""}
       ${it.try ? `<div class="why"><b>Try:</b> ${esc(it.try)}</div>` : ""}
       <div class="meta">
@@ -134,25 +119,25 @@ function card(it, i, showCat) {
 function renderNav() {
   const runs = INDEX.runs;
   document.getElementById("run-nav").innerHTML = `
-    <button onclick="go(1)" ${runIdx >= runs.length - 1 ? "disabled" : ""} title="Older">&larr;</button>
-    <select onchange="pick(this.value)">${runs.map((r, i) => `<option value="${i}" ${i === runIdx ? "selected" : ""}>${esc(r.label)}</option>`).join("")}</select>
-    <button onclick="go(-1)" ${runIdx <= 0 ? "disabled" : ""} title="Newer">&rarr;</button>`;
+    <button class="btn" onclick="go(1)" ${runIdx >= runs.length - 1 ? "disabled" : ""} aria-label="Older update">&larr;</button>
+    <select aria-label="Choose an update" onchange="pick(this.value)">${runs.map((r, i) => `<option value="${i}" ${i === runIdx ? "selected" : ""}>${esc(r.label)}</option>`).join("")}</select>
+    <button class="btn" onclick="go(-1)" ${runIdx <= 0 ? "disabled" : ""} aria-label="Newer update">&rarr;</button>`;
 }
 
 function renderTabs() {
   const counts = RUN ? RUN.categories : {};
   document.getElementById("tabs").innerHTML =
-    CATS.map(([id, name]) => `<button class="tab ${tab === id ? "active" : ""}" onclick="setTab('${id}')">${name}<span class="n">${(counts[id] || []).length}</span></button>`).join("") +
-    `<button class="tab week ${tab === "week" ? "active" : ""}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>` +
-    `<button class="tab ${tab === "ai" ? "active" : ""}" onclick="setTab('ai')">AI Brief<span class="n">${BRIEF ? BRIEF.editions[0].items.length : ""}</span></button>` +
-    `<button class="tab ${tab === "filings" ? "active" : ""}" onclick="setTab('filings')">FCC Filings<span class="n">${FILINGS ? FILINGS.filings.filter(f => f.status === "application" && !f.admin).length : ""}</span></button>`;
+    CATS.map(([id, name]) => `<button class="pill" aria-pressed="${tab === id}" onclick="setTab('${id}')">${name}<span class="n">${(counts[id] || []).length}</span></button>`).join("") +
+    `<button class="pill week" aria-pressed="${tab === "week"}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>` +
+    `<button class="pill" aria-pressed="${tab === "ai"}" onclick="setTab('ai')">AI Brief<span class="n">${BRIEF ? BRIEF.editions[0].items.length : ""}</span></button>` +
+    `<button class="pill" aria-pressed="${tab === "filings"}" onclick="setTab('filings')">FCC Filings<span class="n">${FILINGS ? FILINGS.filings.filter(f => f.status === "application" && !f.admin).length : ""}</span></button>`;
 }
 
 const shortDate = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"});
 
 function filingCard(f) {
   return `<div class="card filing">
-    <div class="title"><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.company)}</a></div>
+    <h2 class="title"><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.company)}</a></h2>
     <div class="meta">
       <span class="src">${esc(f.type)}</span>
       ${f.decision ? `<span class="eng">${esc(f.decision)}${f.decided ? `, ${shortDate(f.decided)}` : ""}</span>` : ""}
@@ -179,69 +164,99 @@ function filingDay(list) {
 }
 
 function renderFilings(m) {
-  if (!FILINGS) { m.innerHTML = `<div class="empty">No filings yet.</div>`; return; }
+  if (!FILINGS) { m.innerHTML = failed.has("filings.json") ? COULD_NOT_LOAD : waiting("No filings yet."); return; }
   const list = FILINGS.filings.filter(f => f.status === filingView), days = {};
   list.forEach(f => (days[f.date] ||= []).push(f));
   const seg = [["application", "New applications"], ["decision", "Decisions"]];
   m.innerHTML = `<div class="blurb">Satellite and earth station filings from the FCC's public notices for the last 60 days. "Inferred" lines are calculated from the listed values or added background, not stated by the FCC. Checked ${ago(FILINGS.updated)}.</div>
-    <div class="seg">${seg.map(([id, name]) => `<button class="tab ${filingView === id ? "active" : ""}" aria-pressed="${filingView === id}" onclick="filingView='${id}';renderMain()">${name}</button>`).join("")}</div>` +
+    <div class="seg">${seg.map(([id, name]) => `<button class="pill" aria-pressed="${filingView === id}" onclick="filingView='${id}';renderMain()">${name}</button>`).join("")}</div>` +
     (Object.entries(days).map(([d, fs], i) => `<details class="day" ${i < 2 ? "open" : ""}><summary>${shortDate(d)} · ${fs.length} filing${fs.length === 1 ? "" : "s"}</summary>${filingDay(fs)}</details>`).join("") ||
-      `<div class="empty">Nothing in the last 60 days.</div>`);
+      `<p class="state">Nothing in the last 60 days.</p>`);
 }
 
-const briefCards = ed => ed.items.map((it, i) => card(it, i, false)).join("") || `<div class="empty">Nothing worth your time this week.</div>`;
+const briefCards = ed => ed.items.map((it, i) => card(it, i, false)).join("") || `<p class="state">Nothing worth your time this week.</p>`;
 
 function renderMain() {
   const m = document.getElementById("main");
   if (tab === "filings") { renderFilings(m); return; }
   if (tab === "ai") {
-    if (!BRIEF) { m.innerHTML = `<div class="empty">No AI brief yet.</div>`; return; }
+    if (!BRIEF) { m.innerHTML = failed.has("ai-brief.json") ? COULD_NOT_LOAD : waiting("No AI brief yet."); return; }
     const [now, ...older] = BRIEF.editions;
     m.innerHTML = `<div class="blurb">Up to three AI changes worth knowing about, each with something to try. Updated on Fridays. This one covers ${esc(now.label)}.</div>` +
       briefCards(now) +
-      older.map(ed => `<details class="log"><summary>${esc(ed.label)}</summary><br>${briefCards(ed)}</details>`).join("");
+      older.map(ed => `<details class="log"><summary>${esc(ed.label)}</summary>${briefCards(ed)}</details>`).join("");
     return;
   }
   if (tab === "week") {
-    if (!WEEK) { m.innerHTML = `<div class="empty">No weekly roundup yet.</div>`; return; }
+    if (!WEEK) { m.innerHTML = failed.has("top-week.json") ? COULD_NOT_LOAD : waiting("No weekly roundup yet."); return; }
     m.innerHTML = `<div class="blurb">The best links from every update since ${esc(WEEK.since)}, across all sources, in case you missed something. Links that made several updates rank higher.</div>` +
       WEEK.items.map((it, i) => card(it, i, true)).join("");
     return;
   }
+  if (runFailed) { m.innerHTML = COULD_NOT_LOAD; return; }
   const meta = CATS.find(c => c[0] === tab);
   const items = (RUN && RUN.categories[tab]) || [];
   m.innerHTML = `<div class="blurb">${meta[2]}</div>` +
-    (items.length ? items.map((it, i) => card(it, i, false)).join("") : `<div class="empty">Nothing new and relevant here this update.</div>`) +
+    (items.length ? items.map((it, i) => card(it, i, false)).join("") : `<p class="state">Nothing new and relevant here this update.</p>`) +
     (RUN && RUN.log ? `<details class="log"><summary>Source log for this update</summary><pre>${esc(RUN.log.join("\n"))}</pre></details>` : "");
 }
 
-function setTab(t) { tab = t; history.replaceState(null, "", "#" + t); renderTabs(); renderMain(); }
+function setTab(t) {
+  tab = t;
+  history.replaceState(null, "", "#" + t);
+  renderTabs(); renderMain();
+  document.querySelector("#tabs [aria-pressed=true]").focus({preventScroll: true});
+  showTab();
+}
+// Keeps the chosen tab in view on a phone, where the row scrolls sideways.
+function showTab() {
+  const row = document.getElementById("tabs"), b = row.querySelector("[aria-pressed=true]");
+  if (b.offsetLeft < row.scrollLeft + 16 || b.offsetLeft + b.offsetWidth > row.scrollLeft + row.clientWidth - 16)
+    row.scrollLeft = b.offsetLeft - (row.clientWidth - b.offsetWidth) / 2;
+}
+async function getJson(url) {
+  const r = await fetch(url, {cache: "no-cache"});
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return r.json();
+}
 function go(d) { pick(runIdx + d); }
 async function pick(i) {
   runIdx = Number(i);
+  const asked = runIdx;
   renderNav();
-  document.getElementById("main").innerHTML = `<div class="loading">Loading&hellip;</div>`;
-  try {
-    RUN = await (await fetch(`runs/${INDEX.runs[runIdx].id}.json`, {cache: "no-cache"})).json();
-  } catch { RUN = null; }
-  renderTabs(); renderMain();
+  document.getElementById("main").innerHTML = `<p class="state" role="status">Loading&hellip;</p>`;
+  let run = null;
+  try { run = await getJson(`runs/${INDEX.runs[asked].id}.json`); } catch {}
+  if (asked !== runIdx) return; // another update was picked meanwhile
+  RUN = run;
+  runFailed = !run;
+  renderTabs(); renderMain(); showTab();
 }
 
-(async () => {
-  const h = location.hash.slice(1);
-  if (h === "week" || h === "ai" || h === "filings" || CATS.some(c => c[0] === h)) tab = h;
-  try {
-    INDEX = await (await fetch("index.json", {cache: "no-cache"})).json();
-  } catch {
-    document.getElementById("main").innerHTML = `<div class="empty">No updates yet. The first one runs at 6:30 AM or 11:30 AM Pacific.</div>`;
-    return;
-  }
-  try { WEEK = await (await fetch("top-week.json", {cache: "no-cache"})).json(); } catch {}
-  try { BRIEF = await (await fetch("ai-brief.json", {cache: "no-cache"})).json(); } catch {}
-  try { FILINGS = await (await fetch("filings.json", {cache: "no-cache"})).json(); } catch {}
-  if (!INDEX.runs.length) { renderTabs(); renderMain(); return; }
-  pick(0);
-})();
+// The other tabs' files load next to the update, so the first story never waits for them.
+async function loadExtras() {
+  const get = async (url, set) => { try { set(await getJson(url)); failed.delete(url); } catch { failed.add(url); } };
+  await Promise.all([
+    get("top-week.json", d => { WEEK = d; }),
+    get("ai-brief.json", d => { BRIEF = d; }),
+    get("filings.json", d => { FILINGS = d; }),
+  ]);
+  extrasLoaded = true;
+  renderTabs(); showTab();
+  if (["week", "ai", "filings"].includes(tab)) renderMain();
+}
+async function start() {
+  document.getElementById("main").innerHTML = `<p class="state" role="status">Loading&hellip;</p>`;
+  try { INDEX = await getJson("index.json"); }
+  catch { document.getElementById("main").innerHTML = COULD_NOT_LOAD; return; }
+  loadExtras();
+  if (INDEX.runs.length) pick(0);
+  else { renderTabs(); document.getElementById("main").innerHTML = `<p class="state">No updates yet. The first one runs at 6:30 AM or 11:30 AM Pacific.</p>`; }
+}
+
+const h = location.hash.slice(1);
+if (h === "week" || h === "ai" || h === "filings" || CATS.some(c => c[0] === h)) tab = h;
+start();
 </script>
 </body>
 </html>

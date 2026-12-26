@@ -27,6 +27,7 @@ import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import re
 
@@ -46,209 +47,97 @@ _NEWS_TITLE_BLOCKLIST = frozenset(["cramer"])
 _NEWS_PUBLISHER_BLOCKLIST = frozenset(["thestreet"])
 
 _CSS = """
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.page-head, main { --page: 860px; }
+.subtitle { color: var(--muted); font-size: 14px; }
+main { display: flex; flex-direction: column; gap: 14px; }
+.card-title, .section-label { font-family: var(--display); font-size: 16px; font-weight: 700; margin-bottom: 10px; }
 
-body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background: #f5f7fa;
-    color: #1a1a2e;
-    font-size: 15px;
-    line-height: 1.5;
-}
-
-header {
-    background: #0d1117;
-    color: #e6edf3;
-    padding: 28px 40px;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
-}
-
-header h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
-.subtitle { color: #8b949e; font-size: 0.85rem; margin-top: 4px; }
-
-main { max-width: 1000px; margin: 0 auto; padding: 36px 24px; }
-
-.digest-card {
-    background: white;
-    border-radius: 10px;
-    padding: 24px 28px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
-    margin-bottom: 32px;
-    border-left: 4px solid #0969da;
-}
-
-.digest-text p {
-    font-size: 0.95rem;
-    line-height: 1.75;
-    color: #24292f;
-    margin-bottom: 12px;
-}
-
-.digest-text p:last-child { margin-bottom: 0; }
-
-.digest-text ul { list-style: none; padding: 0; margin: 0; }
-.digest-text li {
-    font-size: 0.95rem;
-    line-height: 1.7;
-    color: #24292f;
-    padding: 10px 0 10px 24px;
-    position: relative;
-    border-bottom: 1px solid #f0f0f0;
-}
+.digest-text ul { list-style: none; }
+.digest-text li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.digest-text li:first-child { padding-top: 0; }
 .digest-text li:last-child { border-bottom: none; padding-bottom: 0; }
-.digest-text li::before {
-    content: "→";
-    position: absolute;
-    left: 0;
-    color: #0969da;
-    font-weight: 700;
-}
-
-.summary-card, .ticker-card {
-    background: white;
-    border-radius: 10px;
-    padding: 24px 28px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
-}
-
-.summary-card { margin-bottom: 40px; }
-.ticker-card { margin-bottom: 20px; scroll-margin-top: 90px; }
-
-.card-title, .section-label {
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: #57606a;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    margin-bottom: 14px;
-}
 
 table { width: 100%; border-collapse: collapse; }
-
-th {
-    text-align: left;
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: #57606a;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    padding: 8px 12px;
-    border-bottom: 2px solid #e1e4e8;
-}
-
-th.r { text-align: right; }
-td { padding: 13px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
-td.r { text-align: right; font-variant-numeric: tabular-nums; }
-tbody tr:last-child td { border-bottom: none; }
-tbody tr:hover { background: #f6f8fa; cursor: pointer; }
-
-.ticker-link { font-weight: 700; font-size: 0.95rem; color: #0969da; text-decoration: none; }
+th { text-align: left; font-size: 13px; font-weight: 500; color: var(--muted); padding: 0 0 8px; }
+td { padding: 9px 0; border-top: 1px solid var(--border); font-size: 15px; }
+th + th, td + td { padding-left: 12px; }
+th.r, td.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.r small, .ticker-link small { display: block; font-size: 13px; font-weight: 400; }
+.ticker-link { display: block; min-height: 44px; font-weight: 700; text-decoration: none; }
+.ticker-link small { color: var(--muted); }
 .ticker-link:hover { text-decoration: underline; }
 
-.pos { color: #1a7f37; font-weight: 500; }
-.neg { color: #cf222e; font-weight: 500; }
-.neu { color: #57606a; }
+.pos { color: var(--good); }
+.neg { color: var(--bad); }
+.neu { color: var(--muted); }
 
-.ticker-head {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 16px;
-    padding-bottom: 18px;
-    border-bottom: 1px solid #e1e4e8;
-    margin-bottom: 20px;
-}
+.ticker-card { scroll-margin-top: 12px; }
+.ticker-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.ticker-head h2 { font-size: 22px; }
+.co-name { color: var(--muted); font-size: 14px; }
+.price-block { text-align: right; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+.price-block .price { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1.3; }
+.price-block .change { font-size: 14px; }
+.chart-wrap { height: 130px; margin-bottom: 14px; }
 
-.ticker-head h2 { font-size: 1.4rem; font-weight: 700; color: #0d1117; }
-.co-name { color: #57606a; font-size: 0.9rem; margin-top: 3px; }
+.ticker-summary { margin-bottom: 16px; font-size: 15px; line-height: 1.6; }
+.ticker-summary p + p { margin-top: 10px; }
 
-.price-block { text-align: right; flex-shrink: 0; }
-.price-block .price { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.price-block .change { font-size: 0.88rem; margin-top: 3px; }
+.event-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 8px 12px; }
+.chip-label { font-size: 13px; color: var(--muted); }
+.chip-value { font-weight: 600; font-size: 14px; }
+.chip-eps { font-size: 13px; }
 
-.ticker-summary {
-    background: #f6f8fa;
-    border-radius: 8px;
-    padding: 14px 16px;
-    margin-bottom: 20px;
-}
-
-.ticker-summary p {
-    font-size: 0.92rem;
-    line-height: 1.7;
-    color: #24292f;
-    margin-bottom: 10px;
-}
-
-.ticker-summary p:last-child { margin-bottom: 0; }
-
-.events { margin-bottom: 20px; }
-
-.event-chips { display: flex; gap: 10px; flex-wrap: wrap; }
-
-.chip {
-    background: #f6f8fa;
-    border: 1px solid #e1e4e8;
-    border-radius: 8px;
-    padding: 8px 14px;
-}
-
-.chip.chip-past {
-    background: #f0f0ff;
-    border-color: #c8c8f0;
-}
-
-.chip-label { font-size: 0.68rem; color: #57606a; text-transform: uppercase; letter-spacing: 0.05em; }
-.chip-value { font-weight: 600; font-size: 0.88rem; margin-top: 2px; }
-.chip-eps { font-size: 0.78rem; margin-top: 3px; }
-
-.news-item { padding: 12px 0; border-bottom: 1px solid #f0f0f0; }
-.news-item:last-child { border-bottom: none; padding-bottom: 0; }
-
-.news-item a {
-    color: #0d1117;
-    text-decoration: none;
-    font-size: 0.95rem;
-    font-weight: 500;
-    line-height: 1.45;
-    display: block;
-}
-
-.news-item a:hover { color: #0969da; text-decoration: underline; }
-.news-meta { font-size: 0.76rem; color: #8b949e; margin-top: 3px; }
-
-.error-tag {
-    display: inline-block;
-    background: #ffebe9;
-    color: #cf222e;
-    border: 1px solid #ffcecb;
-    border-radius: 5px;
-    padding: 3px 8px;
-    font-size: 0.78rem;
-    font-weight: 500;
-}
-
-.no-data { color: #8b949e; font-size: 0.88rem; font-style: italic; }
-
-.back-top { display: inline-block; margin-top: 18px; font-size: 0.8rem; color: #0969da; text-decoration: none; }
+.news-list { margin-top: 14px; border-top: 1px solid var(--border); }
+.news-list summary { min-height: 48px; padding: 12px 0; font-weight: 600; font-size: 15px; color: var(--link); }
+.news-item { padding: 10px 0; border-top: 1px solid var(--border); }
+.news-item a { display: block; color: var(--text); text-decoration: none; font-size: 15px; font-weight: 500; overflow-wrap: anywhere; }
+.news-item a:hover { text-decoration: underline; }
+.news-meta { font-size: 13px; color: var(--muted); margin-top: 3px; }
+.error-tag { color: var(--bad); font-size: 14px; }
+.no-data { color: var(--muted); font-size: 14px; margin-top: 12px; }
+.back-top { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; text-decoration: none; }
 .back-top:hover { text-decoration: underline; }
+"""
 
-.chart-wrap { height: 120px; margin-bottom: 20px; }
+PACIFIC = ZoneInfo("America/Los_Angeles")
 
-@media (max-width: 640px) {
-    header { padding: 18px 20px; }
-    header h1 { font-size: 1.2rem; }
-    main { padding: 20px 12px; }
-    .summary-card, .ticker-card, .digest-card { padding: 16px; overflow-x: auto; }
-    .ticker-head { flex-direction: column; gap: 8px; }
-    .price-block { text-align: left; }
-    .price-block .price { font-size: 1.2rem; }
-    td, th { padding: 10px 8px; font-size: 0.82rem; }
-    .event-chips { gap: 8px; }
+# Draws each chart when it comes near the screen, instead of all of them at once.
+_CHART_JS = """
+function drawChart(canvas) {
+  const points = JSON.parse(canvas.dataset.points);
+  const color = canvas.dataset.trend === 'up' ? '#7BD6A0' : '#FF9A91';
+  const muted = '#9AA3B2';
+  new Chart(canvas, {
+    type: 'line',
+    data: {
+      labels: points.map(p => p[0]),
+      datasets: [{ data: points.map(p => p[1]), borderColor: color, backgroundColor: color + '1A', borderWidth: 2, pointRadius: 0, fill: true, tension: 0.1 }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      animation: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { display: false },
+        tooltip: { displayColors: false, callbacks: { label: ctx => '$' + ctx.parsed.y.toFixed(2) } }
+      },
+      scales: {
+        x: { grid: { display: false }, border: { display: false }, ticks: { color: muted, font: { family: 'Inter', size: 11 }, maxTicksLimit: 4, maxRotation: 0 } },
+        y: { position: 'right', grid: { color: '#2A303B' }, border: { display: false }, ticks: { color: muted, font: { family: 'Inter', size: 11 }, maxTicksLimit: 4, callback: v => '$' + (v < 100 && v % 1 ? v.toFixed(1) : v.toFixed(0)) } }
+      }
+    }
+  });
 }
+addEventListener('DOMContentLoaded', () => {
+  if (!window.Chart) { document.querySelectorAll('.chart-wrap').forEach(w => w.remove()); return; }
+  const near = new IntersectionObserver(seen => seen.forEach(e => {
+    if (e.isIntersecting) { near.unobserve(e.target); drawChart(e.target); }
+  }), { rootMargin: '400px' });
+  document.querySelectorAll('canvas[data-points]').forEach(c => near.observe(c));
+});
 """
 
 
@@ -352,6 +241,12 @@ def _error_result(symbol: str, message: str) -> dict:
     }
 
 
+def _pacific_time(when: datetime) -> str:
+    """Formats a timezone-aware datetime in Pacific time, e.g. 'Dec 25, 4:05 PM'."""
+    local = when.astimezone(PACIFIC)
+    return f"{local:%b} {local.day}, {local:%I:%M %p}".replace(", 0", ", ")
+
+
 def _parse_news(raw_news: list) -> list[dict]:
     """
     Normalizes yfinance news items into a consistent structure.
@@ -369,7 +264,7 @@ def _parse_news(raw_news: list) -> list[dict]:
             title (str): Headline text.
             link (str): URL to the full article.
             publisher (str): Name of the news source.
-            published (str): Formatted UTC publication time.
+            published (str): Formatted Pacific publication time.
     """
     items = []
     for item in raw_news[:8]:
@@ -385,9 +280,7 @@ def _parse_news(raw_news: list) -> list[dict]:
             publisher = (content.get("provider") or {}).get("displayName", "")
             pub_raw = content.get("pubDate", "")
             try:
-                pub_str = datetime.fromisoformat(pub_raw.replace("Z", "+00:00")).strftime(
-                    "%b %d, %Y %H:%M UTC"
-                )
+                pub_str = _pacific_time(datetime.fromisoformat(pub_raw.replace("Z", "+00:00")))
             except Exception:
                 pub_str = pub_raw
         else:
@@ -395,11 +288,7 @@ def _parse_news(raw_news: list) -> list[dict]:
             link = item.get("link", "")
             publisher = item.get("publisher", "")
             ts = item.get("providerPublishTime")
-            pub_str = (
-                datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%b %d, %Y %H:%M UTC")
-                if ts
-                else ""
-            )
+            pub_str = _pacific_time(datetime.fromtimestamp(ts, tz=timezone.utc)) if ts else ""
 
         if not title or not re.match(r"https?://", link or ""):
             continue
@@ -568,7 +457,7 @@ def generate_summaries(stocks: list[dict]) -> dict:
         "Return ONLY valid JSON. No backticks, no explanation outside the JSON object."
     )
 
-    today = datetime.now(tz=timezone.utc).strftime("%A, %B %d, %Y")
+    today = datetime.now(tz=PACIFIC).strftime("%A, %B %d, %Y")
     ticker_blocks = []
     for stock in stocks:
         if stock["error"]:
@@ -661,7 +550,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
     Renders the complete HTML report as a string.
 
     Intent:
-        Produces a self-contained, styled HTML file with a sticky header,
+        Produces a styled HTML file (shared styles in /site.css) with a header,
         an optional AI-generated digest summary, a clickable overview table,
         and per-ticker sections containing a prose summary, events (including
         previous earnings), and news articles.
@@ -674,14 +563,15 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
     Returns:
         str: Complete HTML document, ready to write to disk.
     """
-    date_str = generated_at.strftime("%A, %B %d, %Y")
-    time_str = generated_at.strftime("%H:%M UTC")
+    local = generated_at.astimezone(PACIFIC)
+    date_str = f"{local:%A, %B} {local.day}, {local.year}"
+    time_str = f"{local:%I:%M %p}".lstrip("0") + " Pacific"
 
     overview_html = ""
     if summaries.get("overview"):
         overview_html = (
-            f'<div class="digest-card">'
-            f'<div class="card-title">Today\'s Digest</div>'
+            f'<div class="tile digest-card">'
+            f'<h2 class="card-title">Today\'s Digest</h2>'
             f'<div class="digest-text">{_render_bullets(summaries["overview"])}</div>'
             f'</div>'
         )
@@ -695,28 +585,39 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stock Digest &mdash; {date_str}</title>
+  <title>Stock Report</title>
+  <meta name="description" content="Prices, charts and news for a personal watchlist, updated on market days.">
+  <meta name="theme-color" content="#0E1116">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Stock Report">
+  <meta property="og:description" content="Prices, charts and news for a personal watchlist, updated on market days.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/stock-report/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css">
   <style>{_CSS}</style>
-  <script src="/vendor/chartjs/chart.umd.min.js"></script>
+  <script defer src="/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body>
-<header id="top">
-  <a href="/" style="display:block;color:rgba(255,255,255,0.7);font-size:0.8rem;text-decoration:none;margin-bottom:6px;">← Home</a>
-  <h1>Stock Digest</h1>
-  <p class="subtitle">{date_str} &nbsp;&middot;&nbsp; Generated {time_str}</p>
+<header class="page-head" id="top">
+  <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
+  <h1>Stock Report</h1>
+  <p class="subtitle">{date_str} &middot; Updated {time_str}</p>
 </header>
 <main>
   {overview_html}
-  <div class="summary-card">
-    <div class="card-title">Overview</div>
+  <div class="tile summary-card">
+    <h2 class="card-title">Overview</h2>
     <table>
       <thead>
         <tr>
-          <th>Ticker</th>
-          <th>Company</th>
+          <th>Stock</th>
           <th class="r">Price</th>
           <th class="r">Change</th>
-          <th class="r">Change %</th>
         </tr>
       </thead>
       <tbody>
@@ -726,6 +627,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
   </div>
   {detail_sections}
 </main>
+<script>{_CHART_JS}</script>
 </body>
 </html>"""
 
@@ -737,9 +639,8 @@ def _summary_row(stock: dict) -> str:
     if stock["error"]:
         return (
             f'<tr>'
-            f'<td><a class="ticker-link" href="#{symbol}">{symbol}</a></td>'
-            f'<td>{name}</td>'
-            f'<td colspan="3" class="r"><span class="error-tag">Fetch error</span></td>'
+            f'<td><a class="ticker-link" href="#{symbol}">{symbol}<small>{name}</small></a></td>'
+            f'<td colspan="2" class="r"><span class="error-tag">Fetch error</span></td>'
             f'</tr>'
         )
 
@@ -756,12 +657,10 @@ def _summary_row(stock: dict) -> str:
         change_str, pct_str = "$0.00", "0.00%"
 
     return (
-        f'<tr onclick="location.href=\'#{symbol}\'">'
-        f'<td><a class="ticker-link" href="#{symbol}">{symbol}</a></td>'
-        f'<td>{name}</td>'
+        f'<tr>'
+        f'<td><a class="ticker-link" href="#{symbol}">{symbol}<small>{name}</small></a></td>'
         f'<td class="r">{price_str}</td>'
-        f'<td class="r {css}">{change_str}</td>'
-        f'<td class="r {css}">{pct_str}</td>'
+        f'<td class="r {css}">{pct_str}<small>{change_str}</small></td>'
         f'</tr>'
     )
 
@@ -787,7 +686,7 @@ def _prev_earnings_chip(prev: dict) -> str:
     estimated = prev.get("estimated_eps")
 
     if reported is not None:
-        eps_str = f"EPS ${reported:.2f}"
+        eps_str = f"EPS {'-' if reported < 0 else ''}${abs(reported):.2f}"
         eps_css = "neu"
         if estimated is not None:
             diff = reported - estimated
@@ -807,79 +706,33 @@ def _prev_earnings_chip(prev: dict) -> str:
 
 def _render_chart(stock: dict) -> str:
     """
-    Renders a 30-day price chart for a single ticker as a canvas + inline script.
+    Renders the canvas for a ticker's 30-day closing-price chart.
 
     Intent:
-        Embeds chart data as JSON and initialises a Chart.js line chart showing
-        the closing price for each trading day over the past month. The line is
-        green when the day's change is positive, red otherwise.
+        The prices go in a data attribute, and _CHART_JS draws each chart when it
+        nears the screen. The line is green when the day's change is positive, red
+        otherwise.
 
     Parameters:
         stock (dict): Result from fetch_ticker_data(), must contain 'history'.
 
     Returns:
-        str: HTML string with a <div>, <canvas>, and <script> block, or '' if
-             fewer than 5 data points are available.
+        str: HTML for the chart, or '' if fewer than 5 data points are available.
     """
     history = stock.get("history", [])
     if len(history) < 5:
         return ""
 
-    symbol = stock["symbol"]
-    canvas_id = f"chart-{symbol}"
-    labels_json = json.dumps([p["t"] for p in history])
-    prices_json = json.dumps([p["c"] for p in history])
-    color = "#1a7f37" if stock["change"] >= 0 else "#cf222e"
-    fill_color = "rgba(26,127,55,0.06)" if stock["change"] >= 0 else "rgba(207,34,46,0.06)"
-
-    span_label = f"{history[0]['t']} – {history[-1]['t']}"
-
-    script = f"""(function() {{
-  var c = document.getElementById('{canvas_id}');
-  new Chart(c, {{
-    type: 'line',
-    data: {{
-      labels: {labels_json},
-      datasets: [{{
-        data: {prices_json},
-        borderColor: '{color}',
-        backgroundColor: '{fill_color}',
-        borderWidth: 1.5,
-        pointRadius: 0,
-        fill: true,
-        tension: 0.1
-      }}]
-    }},
-    options: {{
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {{
-        legend: {{ display: false }},
-        title: {{
-          display: true,
-          text: '{span_label}',
-          position: 'bottom',
-          font: {{ size: 9, weight: 'normal' }},
-          color: '#aaa',
-          padding: {{ top: 4, bottom: 0 }}
-        }},
-        tooltip: {{ callbacks: {{ label: function(ctx) {{ return '$' + ctx.parsed.y.toFixed(2); }} }} }}
-      }},
-      scales: {{
-        x: {{ display: false }},
-        y: {{
-          position: 'right',
-          grid: {{ color: '#f0f0f0' }},
-          ticks: {{ font: {{ size: 10 }}, callback: function(v) {{ return '$' + v.toFixed(0); }} }}
-        }}
-      }}
-    }}
-  }});
-}})();"""
-
+    first, last = history[0], history[-1]
+    label = (
+        f"{stock['symbol']} closing price from {first['t']} to {last['t']}: "
+        f"${first['c']:,.2f} to ${last['c']:,.2f}"
+    )
+    points = html.escape(json.dumps([[p["t"], p["c"]] for p in history]))
+    trend = "up" if stock["change"] >= 0 else "down"
     return (
-        f'<div class="chart-wrap"><canvas id="{canvas_id}"></canvas></div>'
-        f'<script>{script}</script>'
+        f'<div class="chart-wrap"><canvas role="img" aria-label="{html.escape(label)}" '
+        f'data-trend="{trend}" data-points="{points}"></canvas></div>'
     )
 
 
@@ -930,7 +783,7 @@ def _ticker_section(stock: dict, summary: str) -> str:
     if all_chips:
         events_html = (
             f'<div class="events">'
-            f'<div class="section-label">Events</div>'
+            f'<h3 class="section-label">Events</h3>'
             f'<div class="event-chips">{all_chips}</div>'
             f'</div>'
         )
@@ -948,10 +801,10 @@ def _ticker_section(stock: dict, summary: str) -> str:
             for n in stock["news"]
         )
         news_html = (
-            f'<div class="news-list">'
-            f'<div class="section-label">Recent News</div>'
+            f'<details class="news-list">'
+            f'<summary>Recent news ({len(stock["news"])})</summary>'
             f'{news_items}'
-            f'</div>'
+            f'</details>'
         )
     elif stock["error"]:
         news_html = f'<p class="no-data">Could not fetch data: {html.escape(stock["error"])}</p>'
@@ -959,7 +812,7 @@ def _ticker_section(stock: dict, summary: str) -> str:
         news_html = '<p class="no-data">No recent news available.</p>'
 
     return (
-        f'<div class="ticker-card" id="{symbol}">'
+        f'<div class="tile ticker-card" id="{symbol}">'
         f'<div class="ticker-head">'
         f'<div>'
         f'<h2>{symbol}</h2>'

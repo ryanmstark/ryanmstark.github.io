@@ -4,163 +4,165 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Apartment Summary</title>
+  <meta name="description" content="San Francisco one-bedroom listings with parking, newest first.">
+  <meta name="theme-color" content="#0E1116">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Apartment Summary">
+  <meta property="og:description" content="San Francisco one-bedroom listings with parking, newest first.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/apartments/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: monospace;
-      background: #f8f8f8;
-      color: #000;
-      padding: 28px 20px 56px;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-    a { color: #7a3b14; }
-    .back { font-size: 0.85rem; text-decoration: none; color: #555; }
-    h1 { font-size: 1.4rem; margin: 14px 0 6px; }
-    .sub { color: #555; font-size: 0.85rem; line-height: 1.5; margin-bottom: 22px; }
+    .sub, .section-note, .hood, .date, .rank, .updated .sub2 { font-size: 14px; color: var(--muted); }
+    .section { margin-top: 36px; scroll-margin-top: 12px; }
+    .section > h2 { font-size: 22px; margin-bottom: 4px; }
+    .section-note { margin-bottom: 14px; }
 
-    .updated {
-      display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
-      padding: 10px 14px; margin: 0 0 18px; font-size: 0.85rem; line-height: 1.5;
-      border: 1px solid #2e7d32; border-left-width: 6px; background: #edf7ee; color: #1b5e20;
-    }
-    .updated b { font-size: 0.95rem; color: #000; }
-    .updated .sub2 { color: #555; font-size: 0.78rem; }
-    .updated.stale { border-color: #b7791f; background: #fdf6e7; color: #7a4f0e; }
-    .updated.old { border-color: #c62828; background: #fdeeee; color: #8e1c1c; }
+    .updated { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 12px 16px; margin: 12px 0 14px; font-size: 14px; border-radius: 16px; border: 1px solid #2F5A41; background: #14241C; color: var(--good); }
+    .updated b { font-size: 15px; color: var(--text); }
+    .updated.stale { border-color: #6B5226; background: #272013; color: var(--warn); }
+    .updated.old { border-color: #6E3834; background: #2A1817; color: var(--bad); }
 
-    .criteria {
-      background: #fff; border: 1px solid #ccc; border-top: 4px solid #7a3b14;
-      padding: 12px 14px; margin-bottom: 30px; font-size: 0.8rem; line-height: 1.6;
-    }
-    .criteria div { display: flex; gap: 10px; }
-    .criteria div + div { margin-top: 4px; }
-    .criteria b { flex: 0 0 82px; color: #333; }
+    .criteria { margin: 16px 0 0; font-size: 15px; }
+    .criteria div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; }
+    .criteria div + div { margin-top: 8px; }
+    .criteria dt { font-weight: 600; color: var(--accent); }
 
-    .section { margin-bottom: 38px; }
-    .section-label {
-      font-size: 0.75rem; font-weight: bold; text-transform: uppercase;
-      letter-spacing: 0.1em; color: #777; margin-bottom: 6px;
-    }
-    .section-note { font-size: 0.8rem; color: #555; line-height: 1.5; margin-bottom: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); align-items: start; gap: 14px; }
+    .card { display: flex; flex-direction: column; }
+    .new-chip { align-self: flex-start; display: inline-block; padding: 3px 10px; margin-bottom: 8px; border-radius: 999px; background: #1E5A38; color: #fff; font-size: 13px; font-weight: 600; }
+    .card h3 { font-size: 19px; overflow-wrap: anywhere; }
+    .card h3 a { color: var(--text); text-decoration: none; }
+    .card h3 a:hover { text-decoration: underline; }
+    .about { font-size: 15px; margin: 2px 0 4px; }
+    .date { margin-top: 4px; }
+    .date b { color: var(--text); font-weight: 600; }
+    .price { font-family: var(--display); font-size: 24px; font-weight: 700; margin: 8px 0 0; }
+    .allin { font-size: 14px; color: var(--muted); }
+    .checks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; font-size: 14px; font-weight: 500; }
+    .yes { color: var(--good); }
+    .maybe { color: var(--warn); }
+    .no { color: var(--bad); }
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .more { margin-top: 12px; border-top: 1px solid var(--border); font-size: 15px; }
+    .more > summary { min-height: 48px; padding: 12px 0; font-weight: 600; color: var(--link); }
+    .more p { margin-bottom: 10px; overflow-wrap: anywhere; }
+    .tags { list-style: none; margin-bottom: 14px; }
+    .tags li { display: grid; grid-template-columns: 20px minmax(0, 1fr); padding: 3px 0; }
+    .tags li span:last-child { color: var(--text); }
+    .mini-map { height: 170px; border-radius: 14px; margin-bottom: 14px; background: var(--surface-2); isolation: isolate; }
+    .flag { color: var(--bad); }
+    .scam { padding: 10px 14px; border-radius: 12px; background: var(--surface-2); }
+    .scam b { color: var(--warn); }
+    .card .btn { margin-top: 12px; }
 
-    .card {
-      background: #fff; border: 1px solid #ccc; border-top: 4px solid #7a3b14;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.06); display: flex; flex-direction: column;
-    }
-    .card.is-new { border-top-color: #2e7d32; }
-    .new-banner {
-      background: #2e7d32; color: #fff; font-weight: bold; font-size: 0.75rem;
-      letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 14px;
-    }
-    .date { font-size: 0.75rem; color: #555; margin-top: 4px; }
-    .date b { color: #000; }
-    tr.is-new td { background: #edf7ee; }
-    .new-chip { display: inline-block; background: #2e7d32; color: #fff; font-size: 0.65rem; font-weight: bold; padding: 1px 5px; margin-left: 4px; letter-spacing: 0.06em; }
-    .addr { color: #555; }
-    .mini-map { height: 150px; border-bottom: 1px solid #ddd; background: #eef0ee; }
-    .map-note { font-size: 0.65rem; color: #888; padding: 3px 14px 0; }
-    .card-head { padding: 10px 14px 8px; }
-    .rank { font-size: 0.7rem; color: #777; letter-spacing: 0.08em; text-transform: uppercase; }
-    .card h2 { font-size: 1rem; margin: 3px 0 2px; }
-    .card h2 a { color: #000; text-decoration: none; border-bottom: 1px dotted #999; }
-    .card h2 a:hover { color: #7a3b14; border-bottom-color: #7a3b14; }
-    .hood { font-size: 0.8rem; color: #555; }
-    .price { font-size: 1.25rem; font-weight: bold; margin-top: 8px; }
-    .price small { font-size: 0.75rem; font-weight: normal; color: #555; }
-
-    .tags { padding: 0 14px 8px; display: flex; flex-wrap: wrap; gap: 5px; }
-    .tag { font-size: 0.7rem; padding: 2px 6px; border: 1px solid #ccc; background: #fafafa; }
-    .tag.yes { border-color: #2e7d32; color: #1b5e20; background: #edf7ee; }
-    .tag.no { border-color: #c62828; color: #8e1c1c; background: #fdeeee; }
-    .tag.maybe { border-color: #b7791f; color: #7a4f0e; background: #fdf6e7; }
-
-    .body { padding: 0 14px 12px; font-size: 0.8rem; line-height: 1.5; color: #333; flex: 1; }
-    .body p + p { margin-top: 6px; }
-    .flag { color: #8e1c1c; }
-    .scam { font-size: 0.75rem; color: #555; border-left: 3px solid #b7791f; padding-left: 8px; }
-    .scam b { color: #7a4f0e; }
-    .open-btn {
-      display: block; margin: 0 14px 14px; padding: 9px 12px; text-align: center;
-      background: #7a3b14; color: #fff; text-decoration: none; font-size: 0.85rem; font-weight: bold;
-    }
-    .open-btn:hover { background: #5c2c0f; }
-
-    #complex-map { height: 380px; border: 1px solid #ccc; margin-bottom: 14px; background: #eef0ee; }
+    #complex-map { height: 380px; border-radius: 20px; margin-bottom: 14px; background: var(--surface); border: 1px solid var(--border); isolation: isolate; }
+    .leaflet-container { font: 14px Inter, Arial, sans-serif; }
+    /* Darkens the map pictures only, not the pins or popups */
+    .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9); }
+    .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--surface-2); color: var(--text); }
+    .leaflet-container a, .leaflet-container a.leaflet-popup-close-button { color: var(--link); }
+    .leaflet-bar a, .leaflet-bar a:hover { width: 44px; height: 44px; line-height: 44px; background: var(--surface-2); color: var(--text); border-color: var(--border); }
+    .leaflet-container .leaflet-control-attribution { background: #0E1116CC; color: var(--muted); }
     .pin {
-      background: #7a3b14; color: #fff; border: 2px solid #fff; border-radius: 50%;
-      width: 24px !important; height: 24px !important; line-height: 20px; text-align: center;
-      font: bold 11px monospace; box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+      display: flex; align-items: center; justify-content: center; width: 28px !important; height: 28px !important;
+      background: var(--accent); color: #1B1206; border: 2px solid var(--bg); border-radius: 50%; font: 700 13px Inter, Arial, sans-serif;
     }
-    .pin.dot { width: 16px !important; height: 16px !important; }
+    .pin.dot { width: 18px !important; height: 18px !important; }
 
-    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.78rem; border: 1px solid #ccc; }
-    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e5e5e5; vertical-align: top; }
-    th { background: #f0f0f0; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: #555; }
-    td.num { font-weight: bold; color: #7a3b14; }
-    .table-wrap { overflow-x: auto; }
-    .count { font-weight: bold; }
-
-    details { background: #fff; border: 1px solid #ccc; padding: 10px 14px; font-size: 0.8rem; line-height: 1.55; }
-    details + details { margin-top: 10px; }
-    summary { cursor: pointer; font-weight: bold; }
-    details ul { margin: 8px 0 0 18px; }
-    details li + li { margin-top: 3px; }
-    .removed { font-size: 0.78rem; color: #555; line-height: 1.5; }
-
-    @media (max-width: 520px) {
-      body { padding: 20px 16px 48px; }
-      .grid { grid-template-columns: 1fr; }
+    .table-wrap { padding: 4px 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 10px 12px 0; vertical-align: top; }
+    th { font-size: 13px; font-weight: 500; color: var(--muted); }
+    tr + tr td, tbody tr:first-child td { border-top: 1px solid var(--border); }
+    td small { display: block; font-size: 13px; color: var(--muted); }
+    td.num { font-weight: 700; color: var(--accent); }
+    td summary { padding: 10px 0; font-weight: 600; color: var(--link); }
+    td.name a { display: inline-block; padding: 4px 0; }
+    .stands-out { min-width: 200px; }
+    .stands-out summary { padding-top: 0; }
+    td .new-chip { margin: 0 0 0 6px; padding: 1px 8px; }
+    /* On a phone each building is a block with labels, instead of a table nine columns wide */
+    @media (max-width: 899px) {
+      thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      table, tbody { display: block; }
+      tbody tr { display: grid; grid-template-columns: 28px minmax(0, 1fr); padding: 14px 0; }
+      tbody tr + tr { border-top: 1px solid var(--border); }
+      tr td, tr + tr td, tbody tr:first-child td { grid-column: 2; padding: 2px 0; border: none; }
+      tbody td.num { grid-column: 1; grid-row: 1; }
+      tbody td.name { grid-row: 1; font-size: 16px; }
+      td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); }
+      td small { display: inline; }
+      .stands-out summary { padding: 10px 0; }
       #complex-map { height: 300px; }
     }
+
+    .note { padding: 0 18px; font-size: 15px; }
+    .note + .note { margin-top: 10px; }
+    .note summary { min-height: 52px; padding: 14px 0; font-weight: 600; }
+    .note[open] { padding-bottom: 16px; }
+    .note ul { margin-left: 18px; }
+    .note li + li { margin-top: 8px; }
+    .note a { display: inline-block; padding: 4px 0; }
   </style>
 </head>
 <body>
-  <a class="back" href="/">← Sandbox Apps</a>
-  <h1>Apartment Summary</h1>
+  <header class="page-head">
+    <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
+    <h1>Apartment Summary</h1>
+  </header>
+  <main>
   <div class="updated" id="updated"><b>Page updated: loading…</b></div>
-  <p class="sub">
+  <nav class="pills" aria-label="On this page">
+    <a class="pill" href="#listings">Listings <span id="count-unique"></span></a>
+    <a class="pill" href="#complexes-section">Complexes <span id="count-complexes"></span></a>
+    <a class="pill" href="#checklists">Checklists</a>
+  </nav>
+  <p class="sub" style="margin-top:14px">
     San Francisco 1BR search · newest postings first.
     Removed or expired postings drop off automatically. "All-in" means rent plus parking.
   </p>
 
-  <div class="criteria">
-    <div><b>Must have</b> A designated parking spot that fits a compact sedan</div>
-    <div><b>Must have</b> A true 1BR with an exterior window in the bedroom (no studios, juniors or 2BRs)</div>
-    <div><b>Want</b> &gt;550 sq ft, in-unit laundry, dishwasher, a kitchen worth cooking in, light, balcony</div>
-    <div><b>Budget</b> ~$4,500 all-in is the goal; $5,000 is the ceiling</div>
-    <div><b>Where</b> Alamo Sq / NoPa / Hayes / Lower Haight / Cole Valley / Buena Vista first; Potrero / Dogpatch / Inner Sunset as alternates</div>
-    <div><b>Avoid</b> Units facing Oak St or Fell St, or with garage access off them. Corner buildings are fine if the unit and parking are on the side street.</div>
-    <div><b>Avoid</b> Listings that show the hallmarks of a rental scam (see the checklist below)</div>
-  </div>
+  <dl class="tile criteria">
+    <div><dt>Must have</dt><dd>A designated parking spot that fits a compact sedan</dd></div>
+    <div><dt>Must have</dt><dd>A true 1BR with an exterior window in the bedroom (no studios, juniors or 2BRs)</dd></div>
+    <div><dt>Want</dt><dd>&gt;550 sq ft, in-unit laundry, dishwasher, a kitchen worth cooking in, light, balcony</dd></div>
+    <div><dt>Budget</dt><dd>~$4,500 all-in is the goal; $5,000 is the ceiling</dd></div>
+    <div><dt>Where</dt><dd>Alamo Sq / NoPa / Hayes / Lower Haight / Cole Valley / Buena Vista first; Potrero / Dogpatch / Inner Sunset as alternates</dd></div>
+    <div><dt>Avoid</dt><dd>Units facing Oak St or Fell St, or with garage access off them. Corner buildings are fine if the unit and parking are on the side street.</dd></div>
+    <div><dt>Avoid</dt><dd>Listings that show the hallmarks of a rental scam (see the checklist below)</dd></div>
+  </dl>
 
-  <div class="section">
-    <div class="section-label">Unique listings · condos, flats &amp; small buildings</div>
-    <p class="section-note">One-off units from individual owners or small buildings, newest first. All have parking. Map pins are approximate (block level).</p>
+  <section class="section" id="listings">
+    <h2>Unique listings · condos, flats &amp; small buildings</h2>
+    <p class="section-note">One-off units from individual owners or small buildings, newest first. All have parking. Open a card for the map, the notes and the scam check. Map pins are approximate (block level).</p>
     <div class="grid" id="unique"></div>
-  </div>
+  </section>
 
-  <div class="section">
-    <div class="section-label">Repeat posters &amp; big complexes</div>
+  <section class="section" id="complexes-section">
+    <h2>Repeat posters &amp; big complexes</h2>
     <p class="section-note">
       Buildings and management companies that post the same units over and over, often with shifting prices,
       plus large managed complexes. Prices shown are for true 1-bedrooms only. Newest first; numbers match the map pins.
     </p>
     <div id="complex-map"></div>
-    <div class="table-wrap">
+    <div class="tile table-wrap">
       <table>
         <thead><tr><th>#</th><th>Complex</th><th>Address</th><th>Area</th><th>Posted</th><th>1BR price</th><th>Parking</th><th>What stands out</th><th>Seen</th></tr></thead>
         <tbody id="complexes"></tbody>
       </table>
     </div>
-  </div>
+  </section>
 
-  <div class="section">
-    <div class="section-label">Notes</div>
-    <details open>
+  <section class="section" id="checklists">
+    <h2>Checklists and notes</h2>
+    <details class="tile note" open>
       <summary>Scam checklist: skip a listing if it hits any of these</summary>
       <ul>
         <li><b>Price well below the neighborhood.</b> A large 1BR with parking for hundreds less than similar units is the most common bait.</li>
@@ -172,25 +174,25 @@
         <li><b>Check ownership.</b> For a by-owner condo, ask for the owner's name and compare it with the SF Assessor-Recorder records before paying anything.</li>
       </ul>
     </details>
-    <details>
+    <details class="tile note">
       <summary>Removed from earlier versions</summary>
-      <p class="removed">
+      <p>
         Potrero Hill loft ($3,600, 1,350 sq ft): its bedroom is glass-walled with no confirmed exterior window, and it hits two scam hallmarks
         (price far below market for the size, and no name or phone in the post).
         Listings without parking (920½ Broderick, 235 Mississippi) and buildings directly on Oak or Fell (600 Oak, 250 Fell) were also dropped.
         Avalon Hayes Valley was dropped because it lists no 1-bedroom prices. 368 Elm St (expired Oct 27) and 355 Fulton #308 (deleted by its author) are gone too.
       </p>
     </details>
-    <details>
+    <details class="tile note">
       <summary>Rent control: what to look for</summary>
       <ul>
-        <li>In SF, units built on or before June 13, 1979 may have rent control (capped annual increases). The best bets are flats in older 2+ unit buildings, like 339 Lyon below.</li>
+        <li>In SF, units built on or before June 13, 1979 may have rent control (capped annual increases). The best bets are flats in older 2+ unit buildings, like 339 Lyon.</li>
         <li>Most condos and single-family homes rented on or after Jan 1, 1996 have eviction protection but <i>not</i> rent control, so the rent can go up freely at renewal.</li>
         <li>Newer construction (e.g. the 2019 Dogpatch building) isn't rent controlled.</li>
         <li>To confirm a unit's status, ask for the year built or call the Rent Board at 415-252-4600. <a href="https://sf.gov/learn-about-san-francisco-rental-laws" target="_blank" rel="noopener">SF rental laws ↗</a></li>
       </ul>
     </details>
-    <details>
+    <details class="tile note">
       <summary>Questions to ask every landlord</summary>
       <ul>
         <li>Is the parking spot assigned to this unit, and does it fit a compact sedan (about 15 ft long)? Tandem or shared?</li>
@@ -200,7 +202,7 @@
         <li>Any required monthly fees beyond rent (utilities, trash, amenity fees)?</li>
       </ul>
     </details>
-    <details>
+    <details class="tile note">
       <summary>Where these came from</summary>
       <ul>
         <li>Craigslist SF apartments (Hayes Valley, Cole Valley, Potrero Hill and 1BR searches)</li>
@@ -208,9 +210,10 @@
         <li>Map tiles © OpenStreetMap contributors</li>
       </ul>
     </details>
-  </div>
+  </section>
+  </main>
 
-  <script src="/vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261222a"></script>
+  <script defer src="/vendor/leaflet/leaflet.js"></script>
+  <script defer src="app.js?v=20261226"></script>
 </body>
 </html>

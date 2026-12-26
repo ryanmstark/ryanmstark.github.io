@@ -4,279 +4,85 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Daily Flashcards</title>
-  <style>* { box-sizing: border-box; margin: 0; padding: 0; }
+  <meta name="description" content="A few new flashcards every day on engineering, news, history and AI.">
+  <meta name="theme-color" content="#0E1116">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Daily Flashcards">
+  <meta property="og:description" content="A few new flashcards every day on engineering, news, history and AI.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/flashcards/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css">
+  <style>main { --page: 720px; }
+.page-head { --page: 720px; }
+#week-nav { margin-bottom: 8px; }
 
-body {
-  font-family: monospace;
-  background: #f8f8f8;
-  color: #111;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
+.deck-nav { display: flex; justify-content: center; }
+/* A small dot inside a finger-sized button */
+.dot { width: 44px; height: 44px; border: none; background: none; }
+.dot::before { content: ""; display: block; width: 12px; height: 12px; margin: auto; border-radius: 50%; background: #4A5260; }
+.dot[aria-current="true"]::before { background: var(--cc); box-shadow: 0 0 0 4px var(--surface-2); }
 
-header {
-  background: #111;
-  color: #fff;
-  padding: 14px 20px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-header a { color: #aaa; text-decoration: none; font-size: 0.85rem; }
-header a:hover { color: #fff; }
-header h1 { font-size: 1rem; }
-
-main {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 24px 16px 48px;
-  max-width: 720px;
-  width: 100%;
-  margin: 0 auto;
-}
-
-.week-nav {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 20px;
-  width: 100%;
-}
-.week-btn {
-  padding: 6px 12px;
-  font-family: monospace;
-  font-size: 0.78rem;
-  background: #fff;
-  border: 1px solid #ccc;
-  cursor: pointer;
-  color: #444;
-}
-.week-btn:hover { background: #f0f0f0; }
-.week-btn.active { background: #111; color: #fff; border-color: #111; }
-
-.deck-nav {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-  width: 100%;
-  justify-content: center;
-}
-.dot {
-  width: 10px; height: 10px; border-radius: 50%;
-  background: #ccc;
-  cursor: pointer;
-  border: none;
-  padding: 0;
-  transition: background 0.15s;
-}
-.dot.active { background: var(--cc); }
-
-.card {
-  width: 100%;
-  background: #fff;
-  border: 1px solid #ddd;
-  border-top: 5px solid var(--cc);
-  padding: 24px 24px 20px;
-  display: none;
-}
+.card { display: none; border-top: 4px solid var(--cc); scroll-margin-top: 12px; }
 .card.visible { display: block; }
-
-.card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 10px;
-}
-.card-label {
-  font-size: 0.7rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--cc);
-}
-.save-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 1.2rem;
-  color: #ccc;
-  padding: 0 0 0 10px;
-  line-height: 1;
-  transition: color 0.15s;
-  flex-shrink: 0;
-}
-.save-btn:hover { color: #999; }
-.save-btn.saved { color: #e6a817; }
-
-.card h2 {
-  font-size: 1.05rem;
-  margin-bottom: 16px;
-  line-height: 1.4;
-}
-.card-body p {
-  font-size: 0.875rem;
-  line-height: 1.65;
-  color: #222;
-  margin-bottom: 12px;
-}
+.card:focus { outline: none; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.card-label, .why-label, .saved-topic { font-size: 13px; font-weight: 600; color: var(--cc); }
+.save-btn { width: 44px; height: 44px; margin: -8px -10px -4px 0; border: none; background: none; font-size: 24px; line-height: 1; color: var(--muted); flex-shrink: 0; }
+.save-btn[aria-pressed="true"] { color: var(--accent); }
+.card h2 { font-size: 20px; margin: 4px 0 14px; overflow-wrap: anywhere; }
+.card-body p { margin-bottom: 12px; line-height: 1.6; overflow-wrap: anywhere; }
 .card-body p:last-child { margin-bottom: 0; }
+.why-section { margin-top: 18px; padding: 12px 16px; background: var(--surface-2); border-radius: 14px; }
+.why-label { margin-bottom: 4px; }
+.why-section p { font-size: 15px; line-height: 1.6; }
+.card-sources { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+.card-sources a { display: inline-block; padding: 4px 0; }
 
-.why-section {
-  margin-top: 18px;
-  padding: 12px 14px;
-  background: #f7f7f7;
-  border-left: 3px solid var(--cc);
-}
-.why-label {
-  font-size: 0.65rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--cc);
-  margin-bottom: 6px;
-}
-.why-section p {
-  font-size: 0.85rem;
-  line-height: 1.6;
-  color: #333;
-}
+.prev-next { display: flex; gap: 12px; margin-top: 14px; }
+.prev-next .btn { flex: 1; min-height: 52px; font-size: 16px; }
 
-.card-sources {
-  margin-top: 18px;
-  padding-top: 12px;
-  border-top: 1px solid #eee;
-  font-size: 0.75rem;
-  color: #777;
-}
-.card-sources strong { color: #444; }
-.card-sources a { color: #555; text-decoration: underline; }
-.card-sources a:hover { color: #000; }
-
-.prev-next {
-  display: flex;
-  gap: 12px;
-  margin-top: 16px;
-  width: 100%;
-}
-.prev-next button {
-  flex: 1;
-  padding: 10px;
-  font-family: monospace;
-  font-size: 0.9rem;
-  background: #111;
-  color: #fff;
-  border: none;
-  cursor: pointer;
-}
-.prev-next button:hover { background: #333; }
-.prev-next button:disabled { background: #ccc; cursor: default; }
-
-.saved-panel {
-  width: 100%;
-  margin-top: 28px;
-  border: 1px solid #ddd;
-  background: #fff;
-}
-#saved-toggle {
-  width: 100%;
-  text-align: left;
-  padding: 12px 16px;
-  font-family: monospace;
-  font-size: 0.85rem;
-  background: none;
-  border: none;
-  cursor: pointer;
-  color: #333;
-}
-#saved-toggle:hover { background: #f5f5f5; }
-#saved-content {
-  border-top: 1px solid #eee;
-  padding: 12px 16px;
-}
-.saved-item {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  padding: 8px 0;
-  border-bottom: 1px solid #f0f0f0;
-  font-size: 0.8rem;
-}
+.saved-panel { margin-top: 28px; padding: 0; overflow: hidden; }
+#saved-toggle { width: 100%; min-height: 52px; padding: 0 18px; text-align: left; font-size: 15px; font-weight: 600; background: none; border: none; }
+#saved-content { border-top: 1px solid var(--border); padding: 6px 18px 18px; }
+.saved-item { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 15px; }
 .saved-item:last-of-type { border-bottom: none; }
-.saved-topic {
-  font-size: 0.65rem;
-  font-weight: bold;
-  color: var(--cc);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  flex-shrink: 0;
-}
-.saved-title { flex: 1; color: #222; }
-.saved-date { color: #aaa; font-size: 0.7rem; flex-shrink: 0; }
-.no-saved { color: #999; font-size: 0.85rem; padding: 4px 0; }
-#export-btn {
-  margin-top: 14px;
-  padding: 8px 14px;
-  font-family: monospace;
-  font-size: 0.8rem;
-  background: #111;
-  color: #fff;
-  border: none;
-  cursor: pointer;
-}
-#export-btn:hover { background: #333; }
-.export-note {
-  margin-top: 8px;
-  font-size: 0.72rem;
-  color: #999;
-  line-height: 1.5;
-}
-
-.loading, .error-msg {
-  font-size: 0.85rem;
-  color: #999;
-  padding: 40px 0;
-  text-align: center;
-  width: 100%;
-}
-.error-msg { color: #c62828; }
-
-@media (max-width: 480px) {
-  .card { padding: 18px 16px 16px; }
-  .week-btn { font-size: 0.72rem; padding: 5px 10px; }
-}</style>
+.saved-title { display: block; }
+.saved-date, .no-saved, .export-note { font-size: 13px; color: var(--muted); }
+.no-saved { padding: 10px 0; }
+#export-btn { margin: 14px 0 8px; }</style>
 </head>
 <body>
-  <header>
-    <a href="/">&#x2190; Home</a>
+  <header class="page-head">
+    <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
     <h1>Daily Flashcards</h1>
   </header>
   <main>
-    <div class="week-nav" id="week-nav"></div>
-    <div class="deck-nav" id="dot-nav"></div>
+    <div class="pills" id="week-nav" role="group" aria-label="Day"></div>
+    <div class="deck-nav" id="dot-nav" role="group" aria-label="Cards"></div>
     <div id="cards-container"></div>
     <div class="prev-next">
-      <button id="prev-btn" disabled>&#x2190; Prev</button>
-      <button id="next-btn">Next &#x2192;</button>
+      <button class="btn" id="prev-btn" disabled>&#x2190; Previous</button>
+      <button class="btn" id="next-btn">Next &#x2192;</button>
     </div>
-    <div class="saved-panel">
-      <button id="saved-toggle">&#x2606; Saved cards (0)</button>
+    <div class="tile saved-panel">
+      <button id="saved-toggle" aria-expanded="false">&#x2606; Saved cards (0)</button>
       <div id="saved-content" hidden>
         <div id="saved-list"></div>
-        <button id="export-btn">Download favorites.json</button>
+        <button class="btn" id="export-btn">Download favorites.json</button>
         <p class="export-note">
-          Commit the downloaded file to flashcards/favorites.json in the repo.<br>
-          The generator will use your saved cards as style examples for future decks.
+          Add the downloaded file to the site as flashcards/favorites.json, and future decks will use your saved cards as style examples.
         </p>
       </div>
     </div>
   </main>
   <script>
 const AVAILABLE_DATES = ["2026-12-25", "2026-12-24", "2026-12-23", "2026-12-21", "2026-12-20"];
-const TOPICS_CONFIG = {"ee_comms": {"label": "EE \u00b7 Comms & Space", "color": "#0d47a1"}, "ee_core": {"label": "EE \u00b7 Core Concepts", "color": "#1565c0"}, "news": {"label": "News", "color": "#c62828"}, "history": {"label": "History", "color": "#4a148c"}, "ai": {"label": "AI & Tools", "color": "#00695c"}};
+const TOPICS_CONFIG = {"ee_comms": {"label": "EE \u00b7 Comms & Space", "color": "#8DB4F5"}, "ee_core": {"label": "EE \u00b7 Core Concepts", "color": "#7FC8EE"}, "news": {"label": "News", "color": "#FF9A91"}, "history": {"label": "History", "color": "#F2A65A"}, "ai": {"label": "AI & Tools", "color": "#7FDDC4"}};
 
 let currentDate = AVAILABLE_DATES[0] || null;
 let currentDeck = null;
@@ -288,8 +94,12 @@ function esc(s) {
 function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? esc(u) : '#'; }
 
 function formatDateLabel(dateStr) {
-  const todayStr = new Date().toISOString().split('T')[0];
-  const yesterdayStr = new Date(Date.now() - 864e5).toISOString().split('T')[0];
+  // The visitor's own date: the UTC date is already tomorrow on a Pacific evening.
+  const local = function(d) { return d.toLocaleDateString('en-CA'); };
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  const todayStr = local(new Date());
+  const yesterdayStr = local(yesterday);
   if (dateStr === todayStr) return 'Today';
   if (dateStr === yesterdayStr) return 'Yesterday';
   const d = new Date(dateStr + 'T12:00:00Z');
@@ -301,7 +111,8 @@ function buildWeekNav() {
   nav.innerHTML = '';
   AVAILABLE_DATES.forEach(function(dateStr) {
     const btn = document.createElement('button');
-    btn.className = 'week-btn' + (dateStr === currentDate ? ' active' : '');
+    btn.className = 'pill';
+    btn.setAttribute('aria-pressed', dateStr === currentDate);
     btn.textContent = formatDateLabel(dateStr);
     btn.onclick = function() { loadDeck(dateStr); };
     nav.appendChild(btn);
@@ -311,19 +122,24 @@ function buildWeekNav() {
 async function loadDeck(dateStr) {
   currentDate = dateStr;
   buildWeekNav();
-  document.getElementById('cards-container').innerHTML = '<p class="loading">Loading…</p>';
+  document.getElementById('cards-container').innerHTML = '<p class="state" role="status">Loading…</p>';
   document.getElementById('dot-nav').innerHTML = '';
   document.getElementById('prev-btn').disabled = true;
   document.getElementById('next-btn').disabled = true;
   try {
     const resp = await fetch(dateStr + '.json');
     if (!resp.ok) throw new Error('not found');
-    currentDeck = await resp.json();
+    const deck = await resp.json();
+    if (dateStr !== currentDate) return; // another day was picked meanwhile
+    currentDeck = deck;
     currentCard = 0;
     renderDeck();
   } catch(e) {
+    if (dateStr !== currentDate) return;
+    currentDeck = null;
     document.getElementById('cards-container').innerHTML =
-      '<p class="error-msg">Could not load flashcards for this date.</p>';
+      '<div class="state" role="alert"><p>Couldn’t load these cards. Check your connection.</p><button class="btn" id="retry-btn">Try again</button></div>';
+    document.getElementById('retry-btn').onclick = function() { loadDeck(dateStr); };
   }
 }
 
@@ -335,10 +151,11 @@ function renderDeck() {
   dotNav.innerHTML = '';
   cards.forEach(function(card, i) {
     const dot = document.createElement('button');
-    dot.className = 'dot' + (i === 0 ? ' active' : '');
-    dot.setAttribute('aria-label', 'Card ' + (i + 1));
+    dot.className = 'dot';
+    dot.setAttribute('aria-current', i === 0);
     const meta = TOPICS_CONFIG[card.id] || {};
-    dot.style.setProperty('--cc', meta.color || '#888');
+    dot.setAttribute('aria-label', 'Card ' + (i + 1) + ': ' + (meta.label || card.id));
+    dot.style.setProperty('--cc', meta.color || '#9AA3B2');
     dot.onclick = function() { showCard(i); };
     dotNav.appendChild(dot);
   });
@@ -350,11 +167,12 @@ function renderDeck() {
 }
 
 function makeCardEl(card, idx) {
-  const meta = TOPICS_CONFIG[card.id] || { label: esc(card.id), color: '#888' };
+  const meta = TOPICS_CONFIG[card.id] || { label: esc(card.id), color: '#9AA3B2' };
   const saved = isSaved(currentDate, card.id);
 
   const div = document.createElement('div');
-  div.className = 'card' + (idx === currentCard ? ' visible' : '');
+  div.className = 'tile card' + (idx === currentCard ? ' visible' : '');
+  div.tabIndex = -1;
   div.style.setProperty('--cc', meta.color);
 
   const paras = (card.body || []).map(function(p) { return '<p>' + esc(p) + '</p>'; }).join('');
@@ -373,7 +191,7 @@ function makeCardEl(card, idx) {
   div.innerHTML =
     '<div class="card-top">' +
       '<div class="card-label">' + meta.label + '</div>' +
-      '<button class="save-btn' + (saved ? ' saved' : '') + '" title="' + (saved ? 'Unsave' : 'Save as favorite') + '">' +
+      '<button class="save-btn" aria-label="Save this card" aria-pressed="' + saved + '">' +
         (saved ? '★' : '☆') +
       '</button>' +
     '</div>' +
@@ -386,8 +204,7 @@ function makeCardEl(card, idx) {
     const btn = e.currentTarget;
     const nowSaved = toggleSave(card);
     btn.textContent = nowSaved ? '★' : '☆';
-    btn.classList.toggle('saved', nowSaved);
-    btn.title = nowSaved ? 'Unsave' : 'Save as favorite';
+    btn.setAttribute('aria-pressed', nowSaved);
     updateSavedPanel();
   };
 
@@ -397,8 +214,12 @@ function makeCardEl(card, idx) {
 function showCard(idx) {
   currentCard = idx;
   document.querySelectorAll('.card').forEach(function(c, i) { c.classList.toggle('visible', i === idx); });
-  document.querySelectorAll('.dot').forEach(function(d, i) { d.classList.toggle('active', i === idx); });
+  document.querySelectorAll('.dot').forEach(function(d, i) { d.setAttribute('aria-current', i === idx); });
   updateNavBtns();
+  // Start the new card at its top. Prev and Next sit below the card, often a full screen down.
+  const card = document.querySelector('.card.visible');
+  card.focus({ preventScroll: true });
+  if (card.getBoundingClientRect().top < 0) card.scrollIntoView();
 }
 
 function updateNavBtns() {
@@ -425,7 +246,7 @@ function toggleSave(card) {
     return false;
   }
   favs.push({
-    saved_at: new Date().toISOString().split('T')[0],
+    saved_at: new Date().toLocaleDateString('en-CA'),
     date: currentDate,
     topic: card.id,
     title: card.title,
@@ -445,15 +266,15 @@ function updateSavedPanel() {
 
   var list = document.getElementById('saved-list');
   if (n === 0) {
-    list.innerHTML = '<p class="no-saved">No saved cards yet. Click ☆ on any card to save it.</p>';
+    list.innerHTML = '<p class="no-saved">No saved cards yet. Tap ☆ on any card to save it.</p>';
     return;
   }
   list.innerHTML = favs.slice().reverse().map(function(f) {
-    var meta = TOPICS_CONFIG[f.topic] || { label: esc(f.topic), color: '#888' };
+    var meta = TOPICS_CONFIG[f.topic] || { label: esc(f.topic), color: '#9AA3B2' };
     return '<div class="saved-item" style="--cc:' + meta.color + '">' +
       '<span class="saved-topic">' + meta.label + '</span>' +
       '<span class="saved-title">' + esc(f.title) + '</span>' +
-      '<span class="saved-date">' + esc(f.date) + '</span>' +
+      '<span class="saved-date">' + esc(formatDateLabel(f.date)) + '</span>' +
       '</div>';
   }).join('');
 }
@@ -481,6 +302,7 @@ document.getElementById('saved-toggle').onclick = function() {
   var content = document.getElementById('saved-content');
   var willShow = content.hidden;
   content.hidden = !willShow;
+  this.setAttribute('aria-expanded', willShow);
   if (willShow) updateSavedPanel();
 };
 document.getElementById('export-btn').onclick = exportFavorites;

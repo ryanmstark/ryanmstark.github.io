@@ -60,30 +60,39 @@ function dateLine(l) {
   return 'Post date not shown';
 }
 
+const MARKS = { yes: ['✓', 'good'], maybe: ['?', 'to check'], no: ['✕', 'against'] };
+
 function card(l, i) {
-  const tags = l.tags.map(([t, k]) => `<span class="tag ${esc(k)}">${esc(t)}</span>`).join('');
+  const tags = l.tags.map(([t, k]) => `<li class="${esc(k)}"><span aria-label="${MARKS[k]?.[1] ?? ''}">${MARKS[k]?.[0] ?? '·'}</span><span>${esc(t)}</span></li>`).join('');
+  const checks = Object.entries(MARKS).map(([k, [mark, word]]) => {
+    const n = l.tags.filter(t => t[1] === k).length;
+    return n ? `<span class="${k}">${mark} ${n} ${word}</span>` : '';
+  }).join('');
   const notes = l.notes.map(n => `<p>${cleanHtml(n)}</p>`).join('');
   const url = safeUrl(l.url);
-  const fresh = isNew(l);
+  // "140 Dolores St #105 (1BR with large patio)" becomes a title and a line under it.
+  const [, name, about] = l.name.match(/^(.*?)\s*\((.*)\)$/) || [null, l.name, ''];
   return `
-    <div class="card${fresh ? ' is-new' : ''}">
-      ${fresh ? '<div class="new-banner">★ New posting · last 24 hrs</div>' : ''}
-      <div class="mini-map" id="map-${i}"></div>
-      ${l.approx ? '<div class="map-note">Pin is approximate: exact address not confirmed.</div>' : ''}
-      <div class="card-head">
-        <div class="rank">${esc(l.src)}</div>
-        <h2><a href="${url}" target="_blank" rel="noopener">${esc(l.name)} ↗</a></h2>
-        <div class="hood">${esc(l.hood)}</div>
-        <div class="date">${dateLine(l)}</div>
-        <div class="price">${fmt(l.rent)}<small>/mo · ${esc(l.allin)}</small></div>
-      </div>
-      <div class="tags">${tags}</div>
-      <div class="body">${notes}
+    <article class="tile card">
+      ${isNew(l) ? '<span class="new-chip">New in the last 24 hours</span>' : ''}
+      <h3>${esc(name)}</h3>
+      ${about ? `<p class="about">${esc(about)}</p>` : ''}
+      <p class="hood">${esc(l.hood)}</p>
+      <p class="price">${fmt(l.rent)}/mo</p>
+      <p class="allin">${esc(l.allin)}</p>
+      <p class="date">${dateLine(l)}</p>
+      <p class="checks">${checks}<span>Scam check: ${esc(l.scam[0].toLowerCase())}</span></p>
+      <details class="more" data-map="${i}">
+        <summary>Map, notes and scam check</summary>
+        <div class="mini-map" id="map-${i}" role="img" aria-label="Map of ${esc(name)}"></div>
+        ${l.approx ? '<p class="hood">The pin is approximate: exact address not confirmed.</p>' : ''}
+        <ul class="tags">${tags}</ul>
+        ${notes}
         <p class="scam"><b>Scam check: ${esc(l.scam[0])}.</b> ${esc(l.scam[1])}</p>
-        <p style="color:#777">${esc(l.who)}</p>
-      </div>
-      <a class="open-btn" href="${url}" target="_blank" rel="noopener">Open posting on ${esc(l.src)} ↗</a>
-    </div>`;
+        <p class="hood">${esc(l.who)}</p>
+      </details>
+      <a class="btn" href="${url}" target="_blank" rel="noopener" aria-label="Open on ${esc(l.src)} ↗ ${esc(name)}">Open on ${esc(l.src)} ↗</a>
+    </article>`;
 }
 
 const stamp = t => t.toLocaleString('en-US', {
@@ -111,6 +120,8 @@ function render(data) {
   const complexes = data.complexes.filter(live).sort((a, b) => sortKey(b) - sortKey(a));
 
   updatedBanner(data);
+  document.getElementById('count-unique').textContent = unique.length;
+  document.getElementById('count-complexes').textContent = complexes.length;
 
   document.getElementById('unique').innerHTML = unique.length
     ? unique.map(card).join('')
@@ -120,18 +131,17 @@ function render(data) {
   complexes.forEach(c => { c.num = c.lat != null ? ++n : null; });
   document.getElementById('complexes').innerHTML = complexes.map(c => {
     const p = parseDate(c.posted);
-    const fresh = isNew(c);
     return `
-      <tr class="${fresh ? 'is-new' : ''}">
+      <tr>
         <td class="num">${c.num ?? '–'}</td>
-        <td><a href="${safeUrl(c.url)}" target="_blank" rel="noopener"><b>${esc(c.name)}</b> ↗</a>${fresh ? '<span class="new-chip">NEW</span>' : ''}</td>
-        <td class="addr">${esc(c.addr)}</td>
-        <td>${esc(c.area)}</td>
-        <td>${p ? `${short(p)}<br><span class="addr">${ago(p)}</span>` : '<span class="addr">not shown</span>'}</td>
-        <td>${esc(c.price)}</td>
-        <td>${esc(c.parking)}</td>
-        <td>${esc(c.notes)}</td>
-        <td class="count">${esc(c.seen)}</td>
+        <td class="name"><a href="${safeUrl(c.url)}" target="_blank" rel="noopener"><b>${esc(c.name)}</b> ↗</a>${isNew(c) ? '<span class="new-chip">New</span>' : ''}</td>
+        <td>${esc(c.addr)}</td>
+        <td data-label="Area">${esc(c.area)}</td>
+        <td data-label="Posted">${p ? `${short(p)} <small>${ago(p)}</small>` : 'not shown'}</td>
+        <td data-label="1BR price">${esc(c.price)}</td>
+        <td data-label="Parking">${esc(c.parking)}</td>
+        <td class="stands-out"><details><summary>What stands out</summary>${cleanHtml(c.notes)}</details></td>
+        <td data-label="Seen">${esc(c.seen)}</td>
       </tr>`;
   }).join('');
 
@@ -146,32 +156,39 @@ function drawMaps(unique, complexes) {
   const tiles = () => L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19
   });
-  const pin = (label, cls) => L.divIcon({ className: 'pin ' + (cls || ''), html: label, iconSize: null, iconAnchor: cls === 'dot' ? [8, 8] : [12, 12] });
+  const pin = (label, cls) => L.divIcon({ className: 'pin ' + (cls || ''), html: label, iconSize: null, iconAnchor: cls === 'dot' ? [9, 9] : [14, 14] });
 
-  unique.forEach((l, i) => {
-    const m = L.map('map-' + i, {
+  // A card's map is drawn the first time the card is opened.
+  document.querySelectorAll('details[data-map]').forEach(d => d.addEventListener('toggle', () => {
+    const l = unique[d.dataset.map];
+    const m = L.map('map-' + d.dataset.map, {
       zoomControl: false, attributionControl: false, scrollWheelZoom: false, dragging: false,
       doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false
     }).setView([l.lat, l.lng], 15);
     tiles().addTo(m);
-    L.marker([l.lat, l.lng], { icon: pin('', 'dot'), interactive: false }).addTo(m);
-  });
+    L.marker([l.lat, l.lng], { icon: pin('', 'dot'), interactive: false, keyboard: false }).addTo(m);
+  }, { once: true }));
 
   const pts = complexes.filter(c => c.lat != null);
   if (!pts.length) return;
   const big = L.map('complex-map', { scrollWheelZoom: false });
-  tiles().addTo(big);
   pts.forEach(c => {
-    L.marker([c.lat, c.lng], { icon: pin(c.num) })
+    L.marker([c.lat, c.lng], { icon: pin(c.num), title: c.name, alt: `${c.num}, ${c.name}` })
       .bindPopup(`<b>${esc(c.name)}</b><br>${esc(c.addr)}<br>${esc(c.price)}<br><a href="${safeUrl(c.url)}" target="_blank" rel="noopener">Open posting ↗</a>`)
       .addTo(big);
   });
+  // The map pictures load when the map comes near the screen.
+  new IntersectionObserver((seen, o) => {
+    if (seen.some(e => e.isIntersecting)) { o.disconnect(); tiles().addTo(big); }
+  }, { rootMargin: '600px' }).observe(document.getElementById('complex-map'));
   big.fitBounds(L.latLngBounds(pts.map(c => [c.lat, c.lng])), { padding: [24, 24] });
 }
 
 fetch('listings.json?t=' + Date.now(), { cache: 'no-store' })
-  .then(r => r.json())
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(render)
   .catch(() => {
-    document.getElementById('unique').innerHTML = '<p class="section-note">Couldn\'t load listings. Try refreshing.</p>';
+    document.getElementById('updated').innerHTML = '<b>Couldn\'t load the listings</b>';
+    document.getElementById('updated').className = 'updated old';
+    document.getElementById('unique').innerHTML = '<div class="state" role="alert"><p>Check your connection.</p><button class="btn" onclick="location.reload()">Try again</button></div>';
   });
