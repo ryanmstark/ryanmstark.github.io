@@ -355,7 +355,10 @@ function viewHome() {
       <div class="links">${go(link(e, 'bracket'), 'Bracket')}${go(link(e, 'points'), 'Points')}${go(link(e), 'All matches')}</div>${viewRound(e, 6)}</section>`);
   }
   if (state.demo) return tiles.join('');
-  if (quiet) {
+  if (quiet && !state.today[state.tour] && state.failed) {
+    tiles.push(`<section class="tile"><div class="head"><div><h2>Couldn’t load today’s matches</h2>
+      <p class="muted">ESPN isn’t answering. The page keeps trying.</p></div><button class="pill" data-retry>Try now</button></div></section>`);
+  } else if (quiet) {
     tiles.push(`<section class="tile"><div class="head"><div><h2>${state.today[state.tour] ? 'No matches today' : 'Loading today’s matches…'}</h2>
       ${state.today[state.tour] ? '<p class="muted">Want to see how a busy day looks? Replay one from the US Open.</p>' : ''}</div>
       ${state.today[state.tour] ? '<button class="pill" data-demo>Sample day</button>' : ''}</div></section>`);
@@ -772,7 +775,7 @@ function render() {
   const sample = state.demo ? '<div class="sample"><span>Sample: a US Open 2026 day replayed. The points are made up.</span><button data-demo>End sample</button></div>' : '';
   main.innerHTML = sample + (state.event ? viewEvent() : homeSwitch() + (state.rankings ? viewRankings() : viewHome()));
   document.querySelectorAll('.switch [data-tour]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.tour === state.tour));
-  $('back').textContent = state.event ? '← All tournaments' : '← Home';
+  $('back').querySelector('span').textContent = state.event ? 'All tournaments' : 'Home';
   $('back').href = state.event ? `#${state.tour}` : '/';
   for (const el of main.querySelectorAll('[data-keep]')) {
     if (el.dataset.keep in scrolled) el.scrollLeft = scrolled[el.dataset.keep];
@@ -866,6 +869,7 @@ function stopDemo() {
 }
 
 document.addEventListener('click', (ev) => {
+  if (ev.target.closest('[data-retry]')) { refresh(); return; }
   const hit = (name) => ev.target.closest(`[data-${name}]`)?.dataset[name];
   let v;
   if ((v = hit('player')) !== undefined) location.hash = hashNow(v);

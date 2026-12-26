@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0E1116">
   <title>Tennis Scores</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+  <meta name="description" content="Live tennis scores, brackets, ranking points and past results.">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Tennis Scores">
+  <meta property="og:description" content="Live tennis scores, brackets, ranking points and past results.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/tennis/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
   <style>
     :root {
       --bg: #0E1116; --surface: #171B22; --raised: #1E242E; --border: #242A35;
@@ -26,10 +34,10 @@
     button { background: none; border: 0; cursor: pointer; touch-action: manipulation; }
     a { color: inherit; }
     :focus-visible { outline: 2px solid var(--fav); outline-offset: 2px; }
-    #page { max-width: 720px; margin: 0 auto; padding: 14px 12px 56px; }
+    #page { max-width: 720px; margin: 0 auto; padding: 4px 12px 56px; }
     .top { display: flex; align-items: center; justify-content: space-between; min-height: 32px; font-size: 13px; }
-    .back { padding: 6px 0; font-weight: 600; text-decoration: none; background: none; }
-    .back:hover { text-decoration: underline; }
+    .back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; min-width: 44px; font-size: 14px; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--text); }
     .status { color: var(--muted); font-size: 12px; text-align: right; }
     .status.bad { color: var(--down); }
     h1 { font: 700 28px/34px var(--display); letter-spacing: -0.02em; margin: 2px 0 10px; }
@@ -190,19 +198,21 @@
 </head>
 <body>
   <div id="page">
+    <header>
     <div class="top">
-      <a class="back" id="back" href="/">← Home</a>
+      <a class="back" id="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg><span>Home</span></a>
       <span class="status" id="status" role="status"></span>
     </div>
-    <h1 id="title">Tennis</h1>
+    <h1 id="title">Tennis Scores</h1>
     <div class="switch" role="group" aria-label="Tour">
       <button data-tour="m">Men</button>
       <button data-tour="w">Women</button>
     </div>
+    </header>
     <main id="main"></main>
   </div>
   <dialog id="sheet" aria-label="Player"></dialog>
   <noscript>This page needs JavaScript to load scores.</noscript>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

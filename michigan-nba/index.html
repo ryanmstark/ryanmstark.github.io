@@ -5,10 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#00274C">
   <meta name="robots" content="noindex, nofollow">
-  <title>Michigan in the NBA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+  <title>NBA Alumni Stats: Michigan</title>
+  <meta name="description" content="Latest NBA games and season averages for former Michigan and Illinois players.">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="NBA Alumni Stats">
+  <meta property="og:description" content="Latest NBA games and season averages for former Michigan and Illinois players.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/michigan-nba/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
   <style>
     :root {
       --text: #E8EAEE;
@@ -29,14 +37,15 @@
       content: ""; position: absolute; z-index: -2; inset: 0;
       background: linear-gradient(#0000004D, #0000004D), url("wood.svg?v=1");
     }
-    header { position: relative; isolation: isolate; padding: 10px 0 14px; color: var(--text); }
+    header { position: relative; isolation: isolate; padding: 4px 0 14px; color: var(--text); }
     header::before, header::after { content: ""; position: absolute; inset: 0 calc(50% - 50vw); }
     header::before { z-index: -2; background: var(--navy); border-bottom: 4px solid #fff; box-shadow: 0 3px 12px #0008; }
     header::after { z-index: -1; opacity: .2; inset-block: 0 4px; background: var(--mark) right 10px center / var(--mark-size) no-repeat; }
     #players { padding-top: 6px; }
     main { max-width: 720px; margin: 0 auto; }
     .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; }
-    .back { padding: 6px 0; font-size: 13px; line-height: 16px; font-weight: 600; color: inherit; text-decoration: none; }
+    .back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; min-width: 44px; font-size: 14px; color: inherit; text-decoration: none; }
+    .back svg { flex: none; }
     .back:hover { text-decoration: underline; }
     .back:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     .status { font-size: 12px; line-height: 16px; font-weight: 500; text-align: right; }
@@ -67,6 +76,7 @@
       font-family: var(--display); font-size: 17px; line-height: 20px; font-weight: 700;
     }
     .none { width: 86px; padding: 4px 11px; border-radius: 8px; background: color-mix(in srgb, var(--navy) 85%, transparent); font-size: 13px; line-height: 16px; font-weight: 500; }
+    .wait { width: max-content; max-width: 100%; margin: 14px 0; padding: 8px 14px; border-radius: 10px; background: var(--navy); font-size: 14px; line-height: 20px; }
     ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
     /* Darkened team color with a huge, faint logo running off the right edge. */
     .player {
@@ -127,7 +137,7 @@
   <main>
     <header>
     <div class="top">
-      <a class="back" href="/">← Home</a>
+      <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
       <p class="status" id="status" role="status">Loading games…</p>
     </div>
     <h1 id="title">Michigan in the NBA</h1>
@@ -139,6 +149,6 @@
     <div id="players"></div>
     <noscript><p class="status">This page needs JavaScript to load the stats.</p></noscript>
   </main>
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

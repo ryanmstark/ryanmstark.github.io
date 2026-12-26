@@ -5,7 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0E1116">
   <title>Recipes</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+  <meta name="description" content="Tested recipes with a shopping list and a step-by-step cooking view.">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Recipes">
+  <meta property="og:description" content="Tested recipes with a shopping list and a step-by-step cooking view.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/recipes/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -16,10 +26,10 @@
     body {
       background: var(--bg); color: var(--text);
       font-family: Inter, -apple-system, Arial, sans-serif;
-      min-height: 100vh; padding: 10px 12px 56px;
+      min-height: 100vh; padding: 4px 12px 56px;
     }
     .wrap { max-width: 720px; margin: 0 auto; }
-    .back { justify-self: start; margin-left: 4px; padding: 6px 0; white-space: nowrap; font-size: 13px; line-height: 16px; color: var(--muted); text-decoration: none; }
+    .back { justify-self: start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; min-width: 44px; white-space: nowrap; font-size: 14px; color: var(--muted); text-decoration: none; }
     .back:hover { color: var(--text); }
     h1 { margin: 2px 0; font-family: var(--display); font-size: 24px; line-height: 30px; font-weight: 700; letter-spacing: -0.02em; }
 
@@ -27,7 +37,7 @@
     .top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
     .toggle-all {
       justify-self: end;
-      padding: 7px 14px; border: 0; border-radius: 999px; background: #232A36; color: var(--muted);
+      min-height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: #232A36; color: var(--muted);
       font: 500 13px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
     }
     .toggle-all:hover { color: var(--text); }
@@ -218,9 +228,9 @@
   </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
   <div class="top">
-    <a class="back" href="/">← Sandbox Apps</a>
+    <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
     <h1>Recipes</h1>
     <button class="toggle-all" id="toggle-all" type="button">Hide all</button>
   </div>
@@ -1035,7 +1045,7 @@
   </details>
   </div>
   </details>
-</div>
+</main>
 <button class="jump" id="jump" type="button" hidden></button>
 <script>
   // Hide or show every category at once
@@ -1728,5 +1738,6 @@
   follow();
 }
 </script>
+  <script>navigator.serviceWorker?.register('/sw.js').catch(() => {});</script>
 </body>
 </html>

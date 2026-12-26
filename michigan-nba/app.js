@@ -9,6 +9,8 @@ const API = `${ESPN}/site/v2/sports/basketball/nba`;
 const GAMELOG = `${ESPN}/common/v3/sports/basketball/nba/athletes`;
 const ROSTER_KEY = 'michigan-nba-rosters-v3';
 const SCHOOL_KEY = 'michigan-nba-school';
+const DRAWN_KEY = 'michigan-nba-last-'; // plus the school
+const DRAWN_MAX_AGE = 3 * 24 * 60 * 60 * 1000;
 const ROSTER_MAX_AGE = 6 * 60 * 60 * 1000;
 const LOG_MAX_AGE = 10 * 60 * 1000;
 const LIVE_REFRESH = 30 * 1000;
@@ -280,8 +282,29 @@ function draw(players) {
 
 /* ---------- Refreshing ---------- */
 
+// The last stats shown are kept in the browser, so the next visit starts with
+// them while the new ones load. Live games are left out: old live scores mislead.
+function saveDrawn(key, players) {
+  if (players.some(isLive)) return;
+  const slim = (game, id) => game && { ...game, lines: [...game.lines].filter(([who]) => who === id) };
+  try {
+    localStorage.setItem(DRAWN_KEY + key, JSON.stringify({
+      at: Date.now(),
+      players: players.map((p) => ({ ...p, latest: slim(p.latest, p.id), lastPlayed: slim(p.lastPlayed, p.id) })),
+    }));
+  } catch { /* fine without it */ }
+}
+function readDrawn(key) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(DRAWN_KEY + key));
+    if (!saved || Date.now() - saved.at > DRAWN_MAX_AGE) return null;
+    const full = (game) => game && { ...game, lines: new Map(game.lines) };
+    return { at: saved.at, players: saved.players.map((p) => ({ ...p, latest: full(p.latest), lastPlayed: full(p.lastPlayed) })) };
+  } catch { return null; }
+}
+
 const statusEl = document.getElementById('status');
-const drawn = {}; // last players shown for each school, so switching back is instant
+const drawn = {}; // { at, players } last shown for each school, so switching back is instant
 let school = 'michigan';
 let timer;
 let run = 0;
@@ -294,6 +317,7 @@ async function refresh() {
     const roster = (await loadRosters()).filter((p) => p.schools.includes(school));
     const teams = new Map(await Promise.all([...new Set(roster.map((p) => p.teamId))].map(
       async (id) => [id, await loadTeam(id).catch(() => null)])));
+    if (roster.length && ![...teams.values()].some(Boolean)) throw new Error('No team could be loaded');
     const players = await Promise.all(roster.map(async (p) => {
       const team = teams.get(p.teamId);
       const player = { ...p, ...team, failed: !team, avg: null };
@@ -308,31 +332,39 @@ async function refresh() {
       return player;
     }));
     if (thisRun !== run) return;
-    drawn[school] = players;
+    drawn[school] = { at: Date.now(), players };
     draw(players);
+    saveDrawn(school, players);
     live = players.some(isLive);
     statusEl.textContent = `Updated ${timeFmt.format(new Date())} · ESPN`;
   } catch (err) {
     if (thisRun !== run) return;
     console.error(err);
-    statusEl.innerHTML = 'Couldn’t load the stats from ESPN. <button type="button">Try again</button>';
-    statusEl.querySelector('button').addEventListener('click', refresh);
+    const old = drawn[school];
+    statusEl.innerHTML = `${old ? `ESPN isn’t answering. Showing ${esc(when(new Date(old.at)))}, ${timeFmt.format(old.at)}.` : 'ESPN isn’t answering.'} <button type="button">Try again</button>`;
+    statusEl.querySelector('button').addEventListener('click', () => { statusEl.textContent = 'Loading games…'; refresh(); });
+    if (!old) message('Couldn’t load the stats. Check your connection or try again in a minute.');
   }
   if (!document.hidden) timer = setTimeout(refresh, live ? LIVE_REFRESH : IDLE_REFRESH);
+}
+
+function message(text) {
+  document.getElementById('players').innerHTML = `<p class="wait">${esc(text)}</p>`;
 }
 
 function pickSchool(key) {
   school = key;
   const title = `${SCHOOLS[key].name} in the NBA`;
-  document.title = title;
+  document.title = `NBA Alumni Stats: ${SCHOOLS[key].name}`;
   document.body.dataset.school = key; // colors and background logo, set in index.html
   document.querySelector('meta[name="theme-color"]').content = SCHOOLS[key].color;
   document.getElementById('title').textContent = title;
   document.querySelectorAll('#schools button').forEach((b) => {
     b.setAttribute('aria-pressed', String(b.dataset.school === key));
   });
-  if (drawn[key]) draw(drawn[key]);
-  else document.getElementById('players').textContent = '';
+  drawn[key] ??= readDrawn(key);
+  if (drawn[key]) draw(drawn[key].players);
+  else message('Loading every player’s latest game…');
   statusEl.textContent = 'Loading games…';
   refresh();
 }
