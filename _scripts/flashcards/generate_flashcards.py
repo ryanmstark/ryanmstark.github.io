@@ -786,7 +786,7 @@ def generate_card(
     if topic["id"] == "news":
         grounding = (
             "\n\nPick ONE of these real stories. State only what its title and summary say, plus long-established "
-            "background. Do not add details, dates, numbers, names or quotes that are not given. "
+            "background. Do not add details, dates, numbers, names, quotes, reactions or motives that are not given. "
             "1-3 short paragraphs are enough. Use the story's own link as the source:\n" + _story_lines(headlines)
         )
     else:
@@ -820,7 +820,7 @@ def generate_card(
         "- title: specific and informative (not generic)\n"
         "- body: 2-5 paragraphs, technically accurate, self-contained\n"
         "- facts: use only numbers, names, products and papers you are sure of, and leave out the rest. "
-        "Every number must be physically possible and agree with the others\n"
+        "Explain ideas first, with only a few standard numbers. Work out every calculation again before you answer\n"
         "- why: exactly 1 paragraph, plain English, explains broader significance\n"
         "- sources: 1-3 real, reputable pages you are sure exist, such as an encyclopedia article, a standard "
         "or a well-known paper. Never make up a URL\n"
@@ -893,7 +893,7 @@ def fact_check(client: Groq, card: dict, headlines: list[dict], today: str) -> d
         + json.dumps({k: card[k] for k in ("title", "body", "why", "figures")}, ensure_ascii=False)
         + (
             "\n\nThese recent stories are real, even if newer than your training data. "
-            "What they state is true. Remove details of a story that go beyond its title and summary, "
+            "What they state is true. Remove details of a story that go beyond its title and summary, including reactions and motives, "
             "and reject only if no story and nothing you know supports the main claim:\n" + _story_lines(headlines)
             if headlines else ""
         )
@@ -904,6 +904,7 @@ def fact_check(client: Groq, card: dict, headlines: list[dict], today: str) -> d
         "- Consistency: numbers, dates and equations must agree with each other, the title and the graphics.\n"
         "- Invention: remove any product, paper, version, quote or precise figure that you do not know to be real "
         "and that no story supports. A general statement you are sure of is better than a precise one you are not.\n"
+        "- Your own corrections: change a fact only when you are certain of the right one. Otherwise delete the claim.\n"
         "- Overstatement: tone down claims such as first, most or always unless they are certain.\n\n"
         "Reply with ONLY a JSON object, no markdown fences:\n"
         '- nothing to fix: {"verdict": "ok"}\n'
