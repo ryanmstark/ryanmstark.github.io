@@ -73,7 +73,7 @@ async function getJson(url) {
   return res.json();
 }
 let index = null;
-const history_ = (tid) => once(`data/t/${tid}.json?v=${index.built}`).catch(() => ({ y: {}, p: {} }));
+const history_ = (tid) => (extraEvents.some((e) => e.tid === tid) ? Promise.resolve({ y: {}, p: {} }) : once(`data/t/${tid}.json?v=${index.built}`).catch(() => ({ y: {}, p: {} })));
 
 const ymd = (t) => new Date(t).toISOString().slice(0, 10).replaceAll('-', '');
 const board = (tour, from, to) => getJson(`${API}/${LEAGUE[tour]}/scoreboard?dates=${ymd(from)}-${ymd(to)}&limit=500`)
@@ -154,13 +154,14 @@ const rankOf = (tour, id) => state.ranks[tour]?.rows.find((r) => r.id === id)?.r
 
 /* ---------- Tournament maths ---------- */
 
-const real = (m) => m.p.some((p) => p.id);
+const real = (m) => m.p.some((p) => p.id) || Boolean(m.from);
 const isDraw = (m) => m.r <= 7;      // the rest is qualifying and round robin
 const lastNumbered = (e) => Math.max(1, ...e.matches.filter((m) => m.r < 5).map((m) => m.r));
 // How many players are left when a round starts: 2 for the final, 4 for the semis...
 const sizeOf = (e, r) => ({ 7: 2, 6: 4, 5: 8 }[r] || 16 * 2 ** (lastNumbered(e) - r));
 
 function roundName(e, r, short) {
+  if (r === THIRD) return short ? '3rd' : 'Third-place match';
   if (r === 15) return short ? 'RR' : 'Round robin';
   if (r === 14) return short ? 'Q last' : 'Last qualifying round';
   if (r > 7) return short ? `Q${r - 10}` : `Qualifying round ${r - 10}`;
@@ -173,7 +174,8 @@ function roundName(e, r, short) {
 
 const matchesOf = (e, id) => e.matches.filter((m) => m.how !== 'Canceled' && m.p.some((p) => p.id === id))
   .sort((a, b) => order(a.r) - order(b.r) || a.t - b.t);
-const order = (r) => (r > 7 ? r - 20 : r); // qualifying and round robin come before round 1
+// Qualifying and round robin come before round 1, the third-place match just before the final.
+const order = (r) => (r === THIRD ? 6.5 : r > 7 ? r - 20 : r);
 
 // Points a player is guaranteed at this tournament so far. null: not in the main draw.
 function earned(e, id) {
@@ -328,7 +330,7 @@ const go = (hash, text, cls = 'pill') => `<button class="${cls}" data-go="${esc(
 
 function nowPlaying() {
   if (state.demo) return [state.demo.event];
-  return (state.today[state.tour] || []).slice().sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level) || a.start - b.start);
+  return [...(state.today[state.tour] || []), ...extrasNow(state.tour)].sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level) || a.start - b.start);
 }
 
 function retryTile(title) {
@@ -357,7 +359,7 @@ function viewHome() {
     if (!t.live.length && !t.next.length && !t.done.length && !between) continue;
     quiet = false;
     tiles.push(`<section class="tile"><div class="head"><div><h2>${esc(e.name)}</h2><p class="muted">${esc(e.venue)}</p></div>${badge(e.level)}</div>
-      <div class="links">${go(link(e, 'bracket'), 'Bracket')}${go(link(e, 'points'), 'Points')}${go(link(e), 'All matches')}</div>${viewRound(e, 6)}</section>`);
+      <div class="links">${go(link(e, 'bracket'), 'Bracket')}${go(link(e, 'points'), 'Points')}${go(link(e), 'All matches')}</div>${viewRound(e, 6)}${credit(e)}</section>`);
   }
   if (state.demo) return tiles.join('');
   if (quiet && !state.today[state.tour] && state.failed) {
@@ -374,8 +376,10 @@ function viewHome() {
     tiles.push(`<section class="tile"><div class="head"><div><h2>Coming up</h2></div></div><ul class="rows">${upcoming.slice(0, 8)
       .map((e) => row(e, esc([dateRange(e.start, e.end), e.venue].filter(Boolean).join(' · ')))).join('')}</ul></section>`);
   }
-  const past = index.season.filter((s) => s.g.includes(state.tour) && +new Date(s.e) > Date.now() - 366 * DAY).map((s) => ({
-    ...s, tour: state.tour, name: s.n, level: levelOf(state.tour, s.id.split('-')[0], +s.id.split('-')[1]) }));
+  const gone = extraEvents.filter((e) => Date.now() > e.end)
+    .map((e) => ({ id: e.id, n: e.name, s: new Date(e.start).toISOString(), e: new Date(e.end).toISOString(), v: e.venue, g: [e.tour] }));
+  const past = [...index.season, ...gone].sort((a, b) => b.s.localeCompare(a.s)).filter((s) => s.g.includes(state.tour) && +new Date(s.e) > Date.now() - 366 * DAY).map((s) => ({
+    ...s, tour: state.tour, name: s.n, level: extraEvent(state.tour, s.id)?.level || levelOf(state.tour, s.id.split('-')[0], +s.id.split('-')[1]) }));
   const open = state.expanded.has('past');
   tiles.push(`<section class="tile"><div class="head"><div><h2>Past tournaments</h2><p class="muted">Open one for its bracket, results and points.</p></div></div>
     <ul class="rows">${(open ? past : past.filter((e) => LEVEL_ORDER.indexOf(e.level) < 3).slice(0, 6))
@@ -411,7 +415,7 @@ function viewRankings() {
 function currentEvent() {
   if (!state.event) return null;
   if (state.demo?.event.id === state.event) return state.demo.event;
-  return state.opened[`${state.tour}/${state.event}`]
+  return extraEvent(state.tour, state.event) || state.opened[`${state.tour}/${state.event}`]
     || [...(state.today[state.tour] || []), ...(state.soon[state.tour] || [])].find((e) => e.id === state.event) || null;
 }
 
@@ -422,7 +426,7 @@ function viewEvent() {
   const won = champion(e);
   return `<div class="head"><div><h2>${esc(e.name)} ${e.year}</h2><p class="muted">${esc([won ? `Won by ${won.n}` : state.demo ? 'Fourth round' : dateRange(e.start, e.end), e.venue].filter(Boolean).join(' · '))}</p></div>${badge(e.level)}</div>
     <div class="switch small" role="group" aria-label="View">${tabs.map(([id, name]) => `<button data-go="${esc(link(e, id === 'scores' ? '' : id))}" data-replace aria-pressed="${state.tab === id}">${name}</button>`).join('')}</div>
-    ${{ scores: (x) => `<section class="tile">${viewRound(x, 16)}</section>`, bracket: viewBracket, points: viewPoints }[state.tab](e)}`;
+    ${{ scores: (x) => `<section class="tile">${viewRound(x, 16)}</section>`, bracket: viewBracket, points: viewPoints }[state.tab](e)}${credit(e)}`;
 }
 
 // The round being played: the one with the most live matches, else the one with the next
@@ -482,7 +486,8 @@ function layOut(e) {
     }
   }
   const slots = rounds.map((_, k) => Array(2 ** (n - 1 - k)).fill(null));
-  const feeders = (m, k) => m.p.map((p) => (k && p.id ? byRound[k - 1].find((f) => f.p.some((q) => q.id === p.id)) : null));
+  const feeders = (m, k) => m.p.map((p, s) => (k && m.from?.[s] ? byRound[k - 1].find((f) => m.from[s] === `w ${f.id}`)
+    : k && p.id ? byRound[k - 1].find((f) => f.p.some((q) => q.id === p.id)) : null));
   const fed = new Set(byRound.flatMap((list, k) => list.flatMap((m) => feeders(m, k))).filter(Boolean));
   const free = (k, i) => !slots[k][i] && (k === 0 || (free(k - 1, 2 * i) && free(k - 1, 2 * i + 1)));
   let loose = 0;
@@ -529,7 +534,7 @@ function viewBracket(e) {
       if (k === f) return;
       slot.m.p.forEach((p, s) => {
         const from = slots[k - 1][2 * i + s];
-        if (!from || !p.id || !from.m.p.some((q) => q.id === p.id)) return;
+        if (!from || !(slot.m.from?.[s] === `w ${from.m.id}` || (p.id && from.m.p.some((q) => q.id === p.id)))) return;
         const x = left(k) - GAP_X;
         const d = `M${x} ${mid(k - 1, 2 * i + s)}h${GAP_X / 2}V${y + (s ? 15 : -15)}h${GAP_X / 2}`;
         if (isFav(p.id)) gold += d; else lines += d;
@@ -537,13 +542,15 @@ function viewBracket(e) {
     });
   }
   const width = left(rounds.length) - GAP_X; const height = TOP + slots[f].length * (H + GAP_Y);
+  const third = e.matches.filter((m) => m.r === THIRD).map((m) => [e, m]);
   const groupStage = e.matches.filter((m) => m.r === 15).map((m) => [e, m]);
   return `<div class="bracket"><div class="tools"><div class="chips" data-keep="rounds" role="group" aria-label="Start from">
       ${rounds.map((r, k) => `<button class="pill" data-from="${k}" aria-pressed="${k === f}">${roundName(e, r, true)}</button>`).join('')}</div>
       <div class="zoom"><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="all" aria-label="Show the whole bracket">⤢</button></div></div>
     <div class="board" data-w="${width}" data-h="${height}"><div class="canvas" style="width:${width}px;height:${height}px"><svg width="${width}" height="${height}" aria-hidden="true"><path d="${lines}"/><path class="f" d="${gold}"/></svg>${nodes}</div></div>
     ${loose ? '<p class="muted" style="padding:0 6px">Matches without a connecting line are in the right round, but ESPN hasn’t said yet who their winner plays next.</p>' : ''}</div>
-    ${groupStage.length ? `<section class="tile"><h2 style="padding:0 4px 10px">Round robin</h2>${cards(groupStage)}</section>` : ''}`;
+    ${groupStage.length ? `<section class="tile"><h2 style="padding:0 4px 10px">Round robin</h2>${cards(groupStage)}</section>` : ''}
+    ${third.length ? `<section class="tile"><h2 style="padding:0 4px 10px">Third-place match</h2>${cards(third)}</section>` : ''}`;
 }
 
 const fitScale = (b) => Math.min(b.clientWidth / (+b.dataset.w + 24), b.clientHeight / (+b.dataset.h + 24), 1);
@@ -666,10 +673,11 @@ function resultRow(e, m, id) {
     <div>${them.id ? esc(them.n) : 'To be decided'}<small>${esc(roundName(e, m.r))}${m.st === 'in' ? ' · Live' : ''}</small></div><b>${[sets, esc(m.how), esc(when)].filter(Boolean).join(' · ')}</b></div>`;
 }
 function finish(e, id) {
-  const main = matchesOf(e, id).filter((m) => m.r <= 7 || m.r === 15);
+  const main = matchesOf(e, id).filter((m) => m.r <= THIRD || m.r === 15);
   const last = main.at(-1);
   if (!last) return 'Lost in qualifying';
   if (last.st !== 'post') return `In the ${roundName(e, last.r).toLowerCase()}`;
+  if (last.r === THIRD) return last.p.find((p) => p.id === id).win ? 'Third place' : 'Fourth place';
   if (last.p.find((p) => p.id === id).win && last.r !== 15) return last.r === 7 ? 'Champion' : `Won the ${roundName(e, last.r).toLowerCase()}`;
   return last.r === 7 ? 'Runner-up' : last.r === 15 ? 'Out in the round robin' : `Lost in the ${roundName(e, last.r).toLowerCase()}`;
 }
@@ -814,9 +822,10 @@ async function refresh() {
   try {
     const now = Date.now();
     const jobs = [board(tour, now - DAY, now + DAY).then((list) => { state.today[tour] = list; })];
+    jobs.push(refreshExtras(tour)); // handles its own failures
     if (!state.soon[tour]) jobs.push(board(tour, now, now + 28 * DAY).then((list) => { state.soon[tour] = list; }).catch(() => {}));
     await Promise.all(jobs);
-    if (event) {
+    if (event && !extraEvent(tour, event)) {
       const on = state.today[tour].find((e) => e.id === event);
       const key = `${tour}/${event}`;
       // A tournament that isn't on now won't change, so one download is enough.
@@ -831,7 +840,7 @@ async function refresh() {
     state.failed = true;
   }
   // Redraw only when something changed, so reading and scrolling aren't disturbed.
-  const now = JSON.stringify([tour, event, state.failed, state.today[tour]?.map((e) => e.matches), Boolean(currentEvent()), new Date().getHours()]);
+  const now = JSON.stringify([tour, event, state.failed, state.today[tour]?.map((e) => e.matches), extrasNow(tour).map((e) => [e.stale, e.matches]), Boolean(currentEvent()), new Date().getHours()]);
   if (now !== lastDrawn) { lastDrawn = now; render(); } else showStatus();
   timer = setTimeout(refresh, anyLive() ? LIVE_POLL : IDLE_POLL);
 }
