@@ -294,59 +294,6 @@
       ]
     },
     {
-      "id": "news",
-      "title": "U.S. Backed Political Deal Secures Transitional Government in Venezuela Amid International Controversy",
-      "body": [
-        "In early December 2026, a coalition of U.S. diplomats, Venezuelan opposition leaders, and a faction of the Maduro regime negotiated a power\u2011sharing agreement that installed a transitional government in Caracas. The deal, brokered behind closed doors in Panama, stipulated that President Nicol\u00e1s Maduro would step down in exchange for immunity from prosecution, while the opposition would oversee a 12\u2011month interim administration tasked with organizing free elections and restoring macro\u2011economic stability.",
-        "The arrangement was formalized through a joint communiqu\u00e9 signed by the United States Department of State, the Venezuelan National Assembly (controlled by the opposition), and the Revolutionary Bolivarian Front, a splinter group of the ruling United Socialist Party. International reaction has been split: the European Union welcomed the prospect of democratic restoration, whereas Russia and China condemned the process as a violation of Venezuelan sovereignty and an example of U.S. interference.",
-        "Implementation has faced immediate challenges. The transitional cabinet, composed of technocrats and former opposition figures, must address hyperinflation exceeding 2,000\u202f% annually, a collapsed health system, and widespread food shortages. Moreover, armed loyalist militias have staged sporadic protests, and the United Nations has called for a monitoring mission to ensure the fairness of the upcoming elections scheduled for mid\u20112027.",
-        "The deal also includes a provisional lifting of U.S. sanctions on Venezuela\u2019s oil sector, contingent on the transitional government meeting specific benchmarks related to democratic reforms and anti\u2011corruption measures. Oil exports, which had fallen to under 200,000 barrels per day after years of sanctions, could rebound if the benchmarks are achieved, potentially reshaping global energy markets."
-      ],
-      "why": "Understanding this U.S.-facilitated transition in Venezuela matters because it could dramatically alter regional stability, affect global oil supply, and set a precedent for how major powers intervene in contested elections. Engineers and technologists working on energy infrastructure, supply chains, or data systems for election monitoring need to anticipate shifts in market dynamics, regulatory environments, and security requirements that accompany such geopolitical changes.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/americas/us-backed-transitional-government-venezuela-2026-12-05/"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-transitional-government-us.html"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/world-latin-america-2026-12-06"
-        }
-      ],
-      "figures": [
-        {
-          "type": "flow",
-          "title": "Terms of the deal",
-          "steps": [
-            {
-              "label": "Maduro steps down",
-              "note": "in exchange for immunity"
-            },
-            {
-              "label": "Interim government",
-              "note": "runs for 12 months"
-            },
-            {
-              "label": "Benchmarks met",
-              "note": "reforms and anti-corruption"
-            },
-            {
-              "label": "Oil sanctions lifted",
-              "note": "provisionally"
-            },
-            {
-              "label": "Elections",
-              "note": "scheduled for mid-2027"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "history",
       "title": "The 1945 Founding of the United Nations: From Wartime Alliance to Global Governance",
       "body": [

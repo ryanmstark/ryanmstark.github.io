@@ -185,58 +185,6 @@
       ]
     },
     {
-      "id": "news",
-      "title": "Super Micro Computer Accused of Facilitating Chinese Chip Smuggling via Backdoor Supply Chain",
-      "body": [
-        "In early 2026, U.S. federal investigators unveiled a sprawling scheme in which Super Micro Computer, Inc. (Supermicro), a longtime supplier of motherboards to Nvidia, allegedly acted as a conduit for illicit export of advanced semiconductor components to China. The investigation revealed that certain Supermicro server units were modified with undocumented firmware that disabled export controls, allowing Chinese firms to acquire chips rated above the 10\u2011nanometer node, which are restricted under the Export Administration Regulations (EAR). The modifications were traced to a third\u2011party subcontractor in Taiwan, which inserted hidden modules during assembly before the products were shipped to data centers in the United States and Europe, where they were later redirected to Chinese customers through a network of shell companies.",
-        "The Department of Justice filed an indictment against three former Supermicro executives and two external engineers, alleging conspiracy to violate the International Traffic in Arms Regulations (ITAR) and the EAR. The indictment claims the scheme generated roughly $250\u202fmillion in illicit revenue between 2022 and 2025. In response, Supermicro announced a comprehensive internal audit, terminated contracts with the implicated subcontractor, and pledged to cooperate fully with authorities. The company also pledged to enhance its supply\u2011chain security protocols, including mandatory firmware verification and expanded third\u2011party risk assessments.",
-        "The episode has reignited concerns about the vulnerability of global semiconductor supply chains to covert manipulation. Analysts warn that similar backdoor tactics could be employed across other hardware manufacturers, potentially undermining U.S. efforts to maintain technological superiority and enforce export restrictions on advanced chips. The case also underscores the growing geopolitical tension between the United States and China over access to cutting\u2011edge semiconductor technology."
-      ],
-      "why": "Engineers need to understand how hidden firmware and lax supply\u2011chain oversight can turn otherwise legitimate hardware into a tool for illegal technology transfer. This case highlights the importance of rigorous verification, secure manufacturing processes, and compliance checks to protect both national security and a company's reputation in an increasingly contested tech landscape.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/supermicro-china-chip-smuggling-indictment-2026-12-10/"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/supermicro-faces-legal-trouble-over-chinese-chip-export-scheme"
-        },
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/articles/supermicro-chip-smuggling-investigation-2026-12-11"
-        }
-      ],
-      "figures": [
-        {
-          "type": "flow",
-          "title": "The alleged route",
-          "steps": [
-            {
-              "label": "Subcontractor in Taiwan",
-              "note": "adds hidden modules"
-            },
-            {
-              "label": "Supermicro servers",
-              "note": "firmware disables export controls"
-            },
-            {
-              "label": "US and European data centers",
-              "note": ""
-            },
-            {
-              "label": "Shell companies",
-              "note": "redirect the hardware"
-            },
-            {
-              "label": "Buyers in China",
-              "note": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "history",
       "title": "1990 German Reunification: The Fall of the Wall and the Birth of a Unified Germany",
       "body": [

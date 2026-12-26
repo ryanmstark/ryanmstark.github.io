@@ -236,53 +236,6 @@
       ]
     },
     {
-      "id": "news",
-      "title": "Finland Confirms Downed Object Likely Russian Cruise Missile Over Baltic Sea",
-      "body": [
-        "On December 20, 2026, Finnish air defense radar detected an unidentified aerial object entering Finnish airspace near the Gulf of Finland. Fighter jets intercepted the target, and after a brief engagement, the object was shot down over international waters. Finnish officials later identified the downed projectile as a likely Russian Kalibr cruise missile, based on debris analysis and telemetry data provided by NATO partners.",
-        "The incident occurred amid heightened tensions between NATO and Russia following a series of missile launches near the Black Sea. Russia has not officially confirmed the launch, but analysts link the missile to a recent Russian naval exercise off the Kaliningrad enclave. Finland\u2019s Defence Minister Antti Kaikkonen stated that the action was defensive, aimed at protecting Finnish sovereignty and preventing the missile from reaching civilian areas."
-      ],
-      "why": "This event shows how the conflict between Russia and NATO is spilling into the airspace of neutral states, raising the risk of accidental escalation. For engineers, especially those working on aerospace, communications, or defense systems, it underscores the need for robust detection, identification, and rapid response technologies to manage unexpected threats in crowded airspaces.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/europe/finland-downs-object-likely-russian-cruise-missile-2026-12-21/"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/world-europe-2026-12-21/finland-cruise-missile"
-        }
-      ],
-      "figures": [
-        {
-          "type": "flow",
-          "title": "What happened on December 20",
-          "steps": [
-            {
-              "label": "Radar contact",
-              "note": "object enters Finnish airspace"
-            },
-            {
-              "label": "Jets intercept",
-              "note": ""
-            },
-            {
-              "label": "Shot down",
-              "note": "over international waters"
-            },
-            {
-              "label": "Debris analyzed",
-              "note": "with NATO telemetry"
-            },
-            {
-              "label": "Identified",
-              "note": "likely a Russian Kalibr missile"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "history",
       "title": "The 2008 Global Financial Crisis: Collapse of Lehman, Bailouts, and the Rise of Regulatory Reform",
       "body": [

@@ -218,50 +218,6 @@
       ]
     },
     {
-      "id": "news",
-      "title": "India Supreme Court lifts five\u2011year ban on TikTok, restoring access to the short\u2011video platform",
-      "body": [
-        "On December 18, 2026, the Supreme Court of India ruled to overturn the government\u2019s 2021 order that banned TikTok and several other Chinese\u2011origin short\u2011video apps, citing insufficient evidence that the platforms posed a national security threat. The court ordered the Ministry of Electronics and Information Technology to lift the ban within 30 days and to review the procedural basis of the original decision, which had been based on a 2020 data\u2011privacy directive from the Ministry of Home Affairs.",
-        "The ruling follows a prolonged legal battle in which TikTok\u2019s parent company, ByteDance, argued that the ban violated constitutional guarantees of free speech and the right to conduct business. The court also noted that the government had not provided concrete proof that user data was being transmitted to foreign entities in a manner that endangered national security. The decision restores access for over 250\u202fmillion Indian users and opens the market again for advertisers, content creators, and ancillary services such as music licensing and e\u2011commerce integrations.",
-        "Industry analysts expect a rapid resurgence of short\u2011video advertising spend in India, potentially reaching $2\u202fbillion by 2028, as brands scramble to reclaim audiences lost during the ban. The judgment also sets a precedent for future challenges to technology bans, prompting the government to consider more transparent, evidence\u2011based processes for any future restrictions on digital platforms."
-      ],
-      "why": "This decision matters because it re\u2011opens a massive digital market for creators, advertisers, and tech companies, reshaping India\u2019s online ecosystem and influencing how governments can regulate foreign tech services. Engineers and product teams should watch the regulatory shift, as it may affect data\u2011handling practices, compliance requirements, and growth opportunities in one of the world\u2019s fastest\u2011expanding internet markets.",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/technology/india-tiktok-ban-supreme-court.html"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/india-court-overturns-tiktok-ban-2026-12-18/"
-        }
-      ],
-      "figures": [
-        {
-          "type": "timeline",
-          "title": "The ban and its end",
-          "events": [
-            {
-              "when": "2020",
-              "what": "Home Affairs data-privacy directive"
-            },
-            {
-              "when": "2021",
-              "what": "The government bans TikTok and other short-video apps"
-            },
-            {
-              "when": "December 18, 2026",
-              "what": "The Supreme Court overturns the ban"
-            },
-            {
-              "when": "Within 30 days",
-              "what": "The ministry must lift it"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "history",
       "title": "The 1968 Prague Spring and Warsaw Pact Invasion of Czechoslovakia",
       "body": [
