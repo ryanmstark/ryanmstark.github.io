@@ -1,11 +1,13 @@
 // Keeps the score apps and the recipes working without a connection.
 // Always tries the network first, so a saved copy is used only when the network fails or hangs.
-const CACHE = 'offline-v7';
+const CACHE = 'offline-v8';
 const PAGES = ['/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
 const OFFLINE = '/offline.html';
 const FILES = [
   '/games/scorekeeper.css?v=4', '/games/scorekeeper.js?v=3', '/vendor/fonts/fonts.css',
-  '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/tennis/tile.jpg?v=2', '/games/tile.jpg?v=1', '/recipes/tile.jpg?v=3', '/site.css', OFFLINE,
+  '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/tennis/tile.jpg?v=2', '/games/tile.jpg?v=1',
+  '/games/art/five-crowns.jpg?v=1', '/games/art/phase-10.jpg?v=1', '/games/art/skyjo.jpg?v=1', '/games/art/flip-7.jpg?v=1', '/games/art/sea-salt-paper.jpg?v=1',
+  '/recipes/tile.jpg?v=3', '/site.css', OFFLINE,
 ];
 const WAIT = 4000;
 

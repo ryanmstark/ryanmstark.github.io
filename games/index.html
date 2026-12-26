@@ -42,20 +42,23 @@
     .back:hover { color: var(--text); }
     h1 { font-family: var(--display); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; margin: 6px 0 14px; }
 
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    /* Photo tiles, as on the home page: a rendered scene behind glass, darker on the left for the title.
+       Each game sets its scene with --shot and the dark tint with --d. */
+    .games { display: flex; flex-direction: column; gap: 14px; }
     .game {
-      min-height: 200px; border-radius: 24px; padding: 18px;
-      border: 1px solid rgba(255,255,255,0.08);
-      display: flex; flex-direction: column; justify-content: space-between;
-      position: relative; overflow: hidden;
+      aspect-ratio: 360 / 112; border-radius: 24px; padding: 18px;
+      display: flex; align-items: center; position: relative; overflow: hidden;
+      border: 1px solid #FFFFFF40;
+      background: rgb(var(--d)) var(--shot) center / cover border-box;
+      box-shadow: inset 1px 1px 0 #FFFFFF59, inset -1px -1px 0 #FFFFFF26;
       transition: transform 0.15s ease;
     }
+    .game::before, .game::after { content: ""; position: absolute; inset: 0; }
+    .game::before { background: linear-gradient(90deg, rgb(var(--d) / .93), rgb(var(--d) / .75) 27%, rgb(var(--d) / .35) 40%, transparent 52%); }
+    .game::after { background: linear-gradient(172deg, #FFFFFF33, #FFFFFF0D 30%, transparent 30.5%), linear-gradient(0deg, #FFFFFF14, transparent 20%); }
     .game:hover { transform: translateY(-2px); }
     .game:focus-visible { outline: 2px solid #F2A65A; outline-offset: 3px; }
-    .game:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 160px; }
-    .mark { font-family: var(--display); font-size: 44px; font-weight: 700; line-height: 1; color: rgba(255,255,255,0.9); }
-    .game h2 { font-family: var(--display); font-size: 20px; font-weight: 700; margin-bottom: 4px; color: #fff; }
-    .game p { font-size: 13px; line-height: 1.4; color: #fff; }
+    .game h2 { font-family: var(--display); font-size: 20px; line-height: 25px; font-weight: 700; color: #fff; position: relative; z-index: 1; }
   </style>
 </head>
 <body>
@@ -66,46 +69,12 @@
     </a>
     <h1>Game Scorekeepers</h1>
 
-    <div class="grid">
-      <a class="game" href="/five-crowns/" style="background:#4A1878">
-        <span class="mark" style="font-family:Georgia,serif; font-weight:400; color:#F4C430" aria-hidden="true">♛</span>
-        <div>
-          <h2>Five Crowns</h2>
-          <p>11 rounds, rotating wild cards. Lowest score wins.</p>
-        </div>
-      </a>
-
-      <a class="game" href="/phase-10/" style="background:#1565C0">
-        <span class="mark" aria-hidden="true">10</span>
-        <div>
-          <h2>Phase 10</h2>
-          <p>Finish all 10 phases first. Lowest score breaks ties.</p>
-        </div>
-      </a>
-
-      <a class="game" href="/skyjo/" style="background:#0277BD">
-        <span class="mark" aria-hidden="true">-2</span>
-        <div>
-          <h2>Skyjo</h2>
-          <p>Build the lowest grid. Game ends at 100.</p>
-        </div>
-      </a>
-
-      <a class="game" href="/flip-7/" style="background:#D13F13">
-        <span class="mark" aria-hidden="true">7</span>
-        <div>
-          <h2>Flip 7</h2>
-          <p>Press your luck. Bust on a duplicate. Highest wins.</p>
-        </div>
-      </a>
-
-      <a class="game" href="/sea-salt-paper/" style="background:#0B6E69">
-        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5v21L8 26zM27 11l12 15H27z" fill="#fff" opacity=".92"/><path d="M27 11v15h12z" fill="#7FDDD2"/><path d="M4 30h40l-9 12H13z" fill="#fff"/><path d="M24 30h20l-9 12z" fill="#7FDDD2"/></svg>
-        <div>
-          <h2>Sea Salt &amp; Paper</h2>
-          <p>Stop, or bet on Last Chance. Counts your cards. Highest wins.</p>
-        </div>
-      </a>
+    <div class="games">
+      <a class="game" href="/five-crowns/" style="--d:24 6 44; --shot:url(/games/art/five-crowns.jpg?v=1)"><h2>Five Crowns</h2></a>
+      <a class="game" href="/phase-10/" style="--d:6 28 74; --shot:url(/games/art/phase-10.jpg?v=1)"><h2>Phase 10</h2></a>
+      <a class="game" href="/skyjo/" style="--d:2 40 66; --shot:url(/games/art/skyjo.jpg?v=1)"><h2>Skyjo</h2></a>
+      <a class="game" href="/flip-7/" style="--d:78 20 4; --shot:url(/games/art/flip-7.jpg?v=1)"><h2>Flip 7</h2></a>
+      <a class="game" href="/sea-salt-paper/" style="--d:3 40 40; --shot:url(/games/art/sea-salt-paper.jpg?v=1)"><h2>Sea Salt<br>&amp; Paper</h2></a>
     </div>
   </main>
   <script>navigator.serviceWorker?.register('/sw.js').catch(() => {});</script>
