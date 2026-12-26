@@ -206,6 +206,8 @@ def fetch_ticker_data(symbol: str) -> dict:
         try:
             info = ticker.info
             name = info.get("shortName") or info.get("longName") or symbol
+            if len(name) >= 30:  # Yahoo cuts short names off at about 31 characters
+                name = info.get("longName") or name
         except Exception:
             name = symbol
 

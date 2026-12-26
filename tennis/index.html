@@ -34,13 +34,13 @@
     button { background: none; border: 0; cursor: pointer; touch-action: manipulation; }
     a { color: inherit; }
     :focus-visible { outline: 2px solid var(--fav); outline-offset: 2px; }
-    #page { max-width: 720px; margin: 0 auto; padding: 4px 12px 56px; }
+    #page { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
     .top { display: flex; align-items: center; justify-content: space-between; min-height: 32px; font-size: 13px; }
     .back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; min-width: 44px; font-size: 14px; color: var(--muted); text-decoration: none; }
     .back:hover { color: var(--text); }
     .status { color: var(--muted); font-size: 12px; text-align: right; }
     .status.bad { color: var(--down); }
-    h1 { font: 700 28px/34px var(--display); letter-spacing: -0.02em; margin: 2px 0 10px; }
+    h1 { font: 700 32px/42px var(--display); letter-spacing: -0.02em; margin: 6px 0 12px; }
     h2 { font: 700 18px/22px var(--display); }
     h3 { font: 600 12px/16px Inter, Arial, sans-serif; color: var(--muted); margin: 14px 2px 8px; }
     h3.live { color: var(--ball); }
@@ -130,7 +130,7 @@
     .canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
     .canvas svg { position: absolute; left: 0; top: 0; overflow: visible; fill: none; stroke: #3B4454; stroke-width: 2; }
     .canvas svg .f { stroke: var(--fav); stroke-width: 3; }
-    .canvas h4 { position: absolute; top: 0; width: 228px; text-align: center; font: 600 13px/20px Inter, Arial, sans-serif; color: var(--muted); }
+    .canvas h3 { margin: 0; position: absolute; top: 0; width: 228px; text-align: center; font: 600 13px/20px Inter, Arial, sans-serif; color: var(--muted); }
     .node { position: absolute; width: 228px; height: 60px; border-radius: 10px; background: var(--raised); border: 1px solid #2E3643; overflow: hidden; }
     .node.in { border-color: var(--ball); }
     .node.tbd { background: none; border-style: dashed; }
@@ -146,7 +146,7 @@
     .far .node .who > span { text-overflow: clip; }
     .far .won { background: #39414F; }
     .far .won.fav { background: #7A5326; }
-    .far h4 { font-size: 26px; }
+    .far h3 { font-size: 26px; }
 
     /* Ranking points */
     .scroll { overflow-x: auto; }
@@ -213,6 +213,6 @@
   </div>
   <dialog id="sheet" aria-label="Player"></dialog>
   <noscript>This page needs JavaScript to load scores.</noscript>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

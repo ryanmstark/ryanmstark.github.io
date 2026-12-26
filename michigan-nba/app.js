@@ -46,18 +46,24 @@ async function getJson(url) {
 
 /* ---------- Who is on a roster ---------- */
 
+let checking = null;
+const rosterKey = (players) => players.map((p) => `${p.id}@${p.teamId}`).sort().join();
+
 async function loadRosters() {
   let saved = null;
   try {
     saved = JSON.parse(localStorage.getItem(ROSTER_KEY));
   } catch { /* storage blocked or damaged: load it fresh */ }
   if (saved && Date.now() - saved.at < ROSTER_MAX_AGE) return saved.players;
-  try {
-    return await fetchRosters();
-  } catch (err) {
-    if (saved) return saved.players; // a slightly old roster beats no page
-    throw err;
-  }
+  // A first visit starts from the copy published with the site, and checks the 30
+  // team rosters behind it. That way the first tiles don't wait for all of them.
+  const start = saved?.players ?? await getJson('rosters.json').catch(() => null);
+  if (!start) return fetchRosters();
+  checking ??= fetchRosters()
+    .then((players) => { if (rosterKey(players) !== rosterKey(start)) refresh(); })
+    .catch(() => {}) // a slightly old roster beats no page
+    .finally(() => { checking = null; });
+  return start;
 }
 
 async function fetchRosters() {

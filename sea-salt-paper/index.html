@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0E1116">
   <link rel="stylesheet" href="/vendor/fonts/fonts.css">
-  <link rel="stylesheet" href="/games/scorekeeper.css?v=3">
+  <link rel="stylesheet" href="/games/scorekeeper.css?v=4">
   <style>
     :root {
       --primary:      #0B6E69;
@@ -37,6 +37,11 @@
     .entry-table .entry-score { display: block; font-size: 12px; font-weight: 500; color: var(--tint); }
     .entry-table .score-cell, .entry-table input[type="text"] { width: 68px; }
     .count-btn { padding: 0 12px; }
+    @media (max-width: 480px) {
+      .entry-table .score-cell, .entry-table input[type="text"] { width: 54px; }
+      .entry-table .count-btn { padding: 0 9px; }
+      .entry-table td { padding: 8px 4px; }
+    }
     @media (max-width: 359px) {
       .entry-table .score-cell, .entry-table input[type="text"] { width: 48px; }
       .entry-table td { padding: 8px 4px; }
@@ -98,7 +103,7 @@
 
   <dialog id="counter" aria-labelledby="counter-title"></dialog>
 
-  <script src="/games/scorekeeper.js?v=1"></script>
+  <script src="/games/scorekeeper.js?v=2"></script>
   <script>
     const TARGETS = { 2: 40, 3: 35, 4: 30 };
     const MAX_PLAYERS = 4;
@@ -190,6 +195,7 @@
     }
 
     function submitRound() {
+      if (isDoubleTap() || !canSubmit()) return;
       const d = state.draft;
       mutate(() => {
         if (d.ending === 'mermaids') state.mermaidWinner = d.caller;
@@ -374,13 +380,18 @@
 
     // ── Score entry ───────────────────────────────────────────────────────────
 
+    function canSubmit() {
+      const d = state.draft;
+      if ((d.ending === 'last' || d.ending === 'mermaids') && d.caller === null) return false;
+      return d.ending === 'deck' || d.ending === 'mermaids' || [...d.points, ...d.bonus].some(v => readScore(v ?? '') !== null);
+    }
+
     // Runs on every key press, so it updates text in place instead of rendering again.
     function updateOutcome() {
       const d = state.draft;
-      const needsCaller = d.ending === 'last' || d.ending === 'mermaids';
       const btn = document.querySelector('.submit-row .primary');
       if (!btn) return;
-      btn.disabled = needsCaller && d.caller === null;
+      btn.disabled = !canSubmit();
 
       let text = '';
       let scores = null;

@@ -132,7 +132,8 @@ table.score-history .player-name { text-align: left; font-weight: 600; }
 table.score-history .player-phase { color: var(--tint); font-size: 12px; }
 table.score-history .player-total { font-weight: 700; background: var(--surface-2); color: var(--text); }
 table.score-history .over-limit { color: #FF7A70; font-weight: 700; }
-.advanced-mark { color: var(--tint); }
+.advanced-mark { min-width: 36px; padding: 0; border: none; background: transparent; color: var(--muted); }
+.advanced-mark[aria-pressed="true"] { color: var(--tint); }
 
 /* Sticky name and total columns */
 table.score-history th:first-child { position: sticky; left: 0; z-index: 2; background: var(--primary); }
@@ -206,6 +207,9 @@ table.score-history td.editable-score { padding: 0 2px; }
 @media (max-width: 480px) {
   main { padding: 16px 12px 40px; }
   .page-header { width: calc(100% - 24px); margin-top: 12px; }
+  /* A long name wraps instead of pushing the rounds off the screen */
+  table.score-history .player-name { white-space: normal; overflow-wrap: anywhere; min-width: 76px; max-width: 110px; }
+  table.score-history .editable-dealer span { display: inline-block; max-width: 72px; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
 }
 /* Three controls in a row on the smallest phones */
 @media (max-width: 359px) {

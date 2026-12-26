@@ -29,7 +29,7 @@
     body {
       background: var(--navy); color: var(--text);
       font-family: Inter, -apple-system, Arial, sans-serif;
-      position: relative; min-height: 100vh; padding: 0 12px 56px; overflow-x: clip;
+      position: relative; min-height: 100vh; padding: 0 16px 56px; overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
     /* The floor. */
@@ -37,7 +37,7 @@
       content: ""; position: absolute; z-index: -2; inset: 0;
       background: linear-gradient(#0000004D, #0000004D), url("wood.svg?v=1");
     }
-    header { position: relative; isolation: isolate; padding: 4px 0 14px; color: var(--text); }
+    header { position: relative; isolation: isolate; padding: 24px 0 14px; color: var(--text); }
     header::before, header::after { content: ""; position: absolute; inset: 0 calc(50% - 50vw); }
     header::before { z-index: -2; background: var(--navy); border-bottom: 4px solid #fff; box-shadow: 0 3px 12px #0008; }
     header::after { z-index: -1; opacity: .2; inset-block: 0 4px; background: var(--mark) right 10px center / var(--mark-size) no-repeat; }
@@ -50,7 +50,7 @@
     .back:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     .status { font-size: 12px; line-height: 16px; font-weight: 500; text-align: right; }
     .status button { font: inherit; font-weight: 700; text-decoration: underline; color: inherit; background: none; border: 0; padding: 8px 4px; cursor: pointer; }
-    h1 { margin: 2px 0 2px 4px; font-family: var(--display); font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.02em; color: var(--school); }
+    h1 { margin: 6px 0 4px; font-family: var(--display); font-size: 32px; line-height: 42px; font-weight: 700; letter-spacing: -0.02em; color: var(--school); }
 
     .schools { display: flex; gap: 4px; margin: 8px 0 2px; padding: 4px; border-radius: 14px; background: #0000004D; }
     .schools button {
@@ -149,6 +149,6 @@
     <div id="players"></div>
     <noscript><p class="status">This page needs JavaScript to load the stats.</p></noscript>
   </main>
-  <script src="app.js?v=12"></script>
+  <script src="app.js?v=13"></script>
 </body>
 </html>

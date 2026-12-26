@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>You’re offline</title>
+  <meta name="description" content="This page needs a connection.">
+  <meta name="theme-color" content="#0E1116">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="/site.css">
+  <style>
+    main { --page: 720px; padding-top: 18vh; }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin: 14px 0 6px; }
+    p { color: var(--muted); margin-bottom: 20px; }
+    .btn { background: var(--text); border-color: var(--text); color: var(--bg); }
+    .btn:hover { background: #fff !important; }
+    .plain { background: var(--surface-2); border-color: var(--border); color: var(--text); }
+    .plain:hover { background: #29303B !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/icons/icon.svg" width="72" height="72" alt="">
+    <h1>You’re offline</h1>
+    <p>This page needs a connection. The recipes and the game scorekeepers work without one.</p>
+    <a class="btn" href="">Try again</a>
+    <a class="btn plain" href="/recipes/">Recipes</a>
+    <a class="btn plain" href="/games/">Games</a>
+  </main>
+</body>
+</html>

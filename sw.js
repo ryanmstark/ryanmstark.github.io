@@ -1,10 +1,11 @@
 // Keeps the score apps and the recipes working without a connection.
 // Always tries the network first, so a saved copy is used only when the network fails or hangs.
-const CACHE = 'offline-v1';
+const CACHE = 'offline-v2';
 const PAGES = ['/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
+const OFFLINE = '/offline.html';
 const FILES = [
-  '/games/scorekeeper.css?v=3', '/games/scorekeeper.js?v=1', '/vendor/fonts/fonts.css',
-  '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/tennis/tile.jpg?v=2',
+  '/games/scorekeeper.css?v=4', '/games/scorekeeper.js?v=2', '/vendor/fonts/fonts.css',
+  '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/tennis/tile.jpg?v=2', '/site.css', OFFLINE,
 ];
 const WAIT = 4000;
 
@@ -23,7 +24,11 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   const path = url.pathname.replace(/index\.html$/, '');
-  if (!PAGES.includes(path) && !FILES.includes(url.pathname + url.search)) return;
+  if (!PAGES.includes(path) && !FILES.includes(url.pathname + url.search)) {
+    // Pages that need fresh data can't work offline, so say that and link to what can.
+    if (e.request.mode === 'navigate') e.respondWith(fetch(e.request).catch(async () => await caches.match(OFFLINE) || Response.error()));
+    return;
+  }
   const key = PAGES.includes(path) ? path : e.request;
 
   e.respondWith((async () => {

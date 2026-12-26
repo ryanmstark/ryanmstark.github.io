@@ -169,9 +169,15 @@ function renderFilings(m) {
   list.forEach(f => (days[f.date] ||= []).push(f));
   const seg = [["application", "New applications"], ["decision", "Decisions"]];
   m.innerHTML = `<div class="blurb">Satellite and earth station filings from the FCC's public notices for the last 60 days. "Inferred" lines are calculated from the listed values or added background, not stated by the FCC. Checked ${ago(FILINGS.updated)}.</div>
-    <div class="seg">${seg.map(([id, name]) => `<button class="pill" aria-pressed="${filingView === id}" onclick="filingView='${id}';renderMain()">${name}</button>`).join("")}</div>` +
+    <div class="seg">${seg.map(([id, name]) => `<button class="pill" aria-pressed="${filingView === id}" onclick="setFilings('${id}')">${name}</button>`).join("")}</div>` +
     (Object.entries(days).map(([d, fs], i) => `<details class="day" ${i < 2 ? "open" : ""}><summary>${shortDate(d)} · ${fs.length} filing${fs.length === 1 ? "" : "s"}</summary>${filingDay(fs)}</details>`).join("") ||
       `<p class="state">Nothing in the last 60 days.</p>`);
+}
+
+function setFilings(view) {
+  filingView = view;
+  renderMain();
+  document.querySelector(".seg [aria-pressed=true]").focus({preventScroll: true});
 }
 
 const briefCards = ed => ed.items.map((it, i) => card(it, i, false)).join("") || `<p class="state">Nothing worth your time this week.</p>`;
@@ -189,7 +195,7 @@ function renderMain() {
   }
   if (tab === "week") {
     if (!WEEK) { m.innerHTML = failed.has("top-week.json") ? COULD_NOT_LOAD : waiting("No weekly roundup yet."); return; }
-    m.innerHTML = `<div class="blurb">The best links from every update since ${esc(WEEK.since)}, across all sources, in case you missed something. Links that made several updates rank higher.</div>` +
+    m.innerHTML = `<div class="blurb">The best links from every update since ${/^\d{4}-\d\d-\d\d$/.test(WEEK.since) ? shortDate(WEEK.since) : esc(WEEK.since)}, across all sources, in case you missed something. Links that made several updates rank higher.</div>` +
       WEEK.items.map((it, i) => card(it, i, true)).join("");
     return;
   }
@@ -219,7 +225,12 @@ async function getJson(url) {
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   return r.json();
 }
-function go(d) { pick(runIdx + d); }
+function go(d) {
+  pick(runIdx + d);
+  // The arrows were drawn again. At either end the pressed one is off, so use the list.
+  const b = document.querySelector(`#run-nav button:${d > 0 ? "first" : "last"}-child`);
+  (b.disabled ? document.querySelector("#run-nav select") : b).focus({preventScroll: true});
+}
 async function pick(i) {
   runIdx = Number(i);
   const asked = runIdx;

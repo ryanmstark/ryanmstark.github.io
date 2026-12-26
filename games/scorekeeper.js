@@ -98,7 +98,9 @@ function paintPad() {
   padEl.querySelector('.pad-label').textContent = pad.value === '' ? pad.label : `${pad.label}: ${pad.value}`;
 }
 function paintCell(cell, value) {
-  cell.replaceChildren(el('span', { textContent: value === '' ? '0' : value }));
+  const shown = el('span', { textContent: value === '' ? '0' : value });
+  if (value === '') shown.setAttribute('aria-hidden', 'true'); // only a hint, not a score
+  cell.replaceChildren(shown);
   cell.classList.toggle('empty', value === '');
   cell.value = value;
   cell.setAttribute('aria-label', `${cell.dataset.label}: ${value === '' ? 'empty' : value}`);
@@ -176,7 +178,7 @@ function makeScoreTd({ value, key, label, negative, onSave }) {
       openPad({ key, label, value, onEnter: closePad, onClose: save });
       return;
     }
-    const inp = el('input', { type: 'text', className: 'score-edit-input', value, inputMode: 'numeric' });
+    const inp = el('input', { type: 'text', className: 'score-edit-input', maxLength: 5, value, inputMode: 'numeric' });
     inp.setAttribute('aria-label', label);
     let done = false;
     const finish = (text, refocus) => {
@@ -208,13 +210,21 @@ function makeEntryCell({ key, label, value, onInput, next }) {
     paintCell(cell, value);
     cell.onclick = () => openPad({ key, label, value: cell.value, onInput, onEnter: next });
   } else {
-    cell = el('input', { type: 'text', placeholder: '0', value, inputMode: 'numeric', enterKeyHint: 'next' });
+    cell = el('input', { type: 'text', placeholder: '0', maxLength: 5, value, inputMode: 'numeric', enterKeyHint: 'next' });
     cell.setAttribute('aria-label', label);
     cell.oninput = () => onInput(cell.value);
     cell.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); next(); } };
   }
   return cell;
 }
+// Turns a second tap on a submit button away, so it can't record an extra empty round.
+let lastSubmit = 0;
+function isDoubleTap() {
+  const now = Date.now(), twice = now - lastSubmit < 700;
+  if (!twice) lastSubmit = now;
+  return twice;
+}
+
 // Moves on to the next score box, or to the submit button after the last one.
 function goToCell(cell, submit) {
   if (cell && TOUCH) { cell.click(); return; }
@@ -345,20 +355,33 @@ function runScorekeeper(game) {
     });
   }
 
+  const anythingTyped = () => state.draft.some(v => readScore(v ?? '', game.negative) !== null);
   function submitRound() {
+    if (isDoubleTap() || !anythingTyped()) return;
     const roundIndex = state.rounds.length;
     const scores = state.players.map((_, i) => readScore(state.draft[i] ?? '', game.negative) ?? 0);
     mutate(() => {
       const round = { roundIndex, dealerIndex: dealerFor(roundIndex), scores };
       if (game.phases) {
         round.advanced = state.players.map((_, i) => !!state.draftAdvanced[i]);
-        state.playerPhases = state.playerPhases.map((p, i) => round.advanced[i] ? p + 1 : p);
         state.draftAdvanced = [];
       }
       state.rounds.push(round);
+      countPhases();
       state.draft = [];
       if (game.isOver?.(state, totals())) state.phase = 'complete';
     });
+  }
+  function countPhases() {
+    if (game.phases) state.playerPhases = state.players.map((_, i) => 1 + state.rounds.filter(r => r.advanced?.[i]).length);
+  }
+  function editPhase(ri, pi, done) {
+    mutate(() => {
+      state.rounds[ri].advanced[pi] = done;
+      countPhases();
+      state.phase = game.isOver(state, totals()) ? 'complete' : 'playing';
+    });
+    document.querySelector(`[data-phase="${ri}-${pi}"]`).focus({ preventScroll: true });
   }
   function editScore(ri, pi, value) {
     mutateInPlace(() => { state.rounds[ri].scores[pi] = value; });
@@ -414,13 +437,13 @@ function runScorekeeper(game) {
       el('div', { className: 'round-dealer' }, 'Dealer:', makeDealerSelect(dealerFor(ri), 'Dealer this round', idx =>
         mutateInPlace(() => { state.firstDealerIndex = firstDealerFrom(idx, ri); })))));
 
-    const submit = el('button', { type: 'button', className: 'primary', textContent: 'Submit Round', onclick: submitRound });
+    const submit = el('button', { type: 'button', className: 'primary', textContent: 'Submit Round', onclick: submitRound, disabled: !anythingTyped() });
     const cells = [];
     const tbody = el('tbody');
     state.players.forEach((name, i) => {
       const cell = makeEntryCell({
         key: `entry-${i}`, label: `Score for ${name}`, value: state.draft[i] ?? '',
-        onInput: v => { state.draft = state.players.map((_, k) => k === i ? v : state.draft[k] ?? ''); save(); },
+        onInput: v => { state.draft = state.players.map((_, k) => k === i ? v : state.draft[k] ?? ''); submit.disabled = !anythingTyped(); save(); },
         next: () => goToCell(cells[i + 1], submit),
       });
       cells.push(cell);
@@ -480,7 +503,14 @@ function runScorekeeper(game) {
           value: r.scores[pi], key: `past-${ri}-${pi}`, label: `${name}, round ${ri + 1}`,
           negative: game.negative, onSave: v => editScore(ri, pi, v),
         });
-        if (r.advanced?.[pi]) td.appendChild(el('span', { className: 'advanced-mark', textContent: '✓', title: 'Finished the phase' }));
+        if (r.advanced) {
+          const done = !!r.advanced[pi];
+          const mark = el('button', { type: 'button', className: 'advanced-mark', textContent: done ? '✓' : '○', onclick: () => editPhase(ri, pi, !done) });
+          mark.dataset.phase = `${ri}-${pi}`;
+          mark.setAttribute('aria-label', `${name} finished a phase in round ${ri + 1}`);
+          mark.setAttribute('aria-pressed', done);
+          td.appendChild(mark);
+        }
         tr.appendChild(td);
       });
       tr.appendChild(el('td', { className: 'player-total' }));

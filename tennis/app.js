@@ -331,6 +331,11 @@ function nowPlaying() {
   return (state.today[state.tour] || []).slice().sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level) || a.start - b.start);
 }
 
+function retryTile(title) {
+  return `<section class="tile"><div class="head"><div><h2>${title}</h2>
+    <p class="muted">ESPN isn’t answering.</p></div><button class="pill" data-retry>Try again</button></div></section>`;
+}
+
 function viewHome() {
   const events = nowPlaying();
   const tiles = [];
@@ -356,8 +361,7 @@ function viewHome() {
   }
   if (state.demo) return tiles.join('');
   if (quiet && !state.today[state.tour] && state.failed) {
-    tiles.push(`<section class="tile"><div class="head"><div><h2>Couldn’t load today’s matches</h2>
-      <p class="muted">ESPN isn’t answering. The page keeps trying.</p></div><button class="pill" data-retry>Try now</button></div></section>`);
+    tiles.push(retryTile('Couldn’t load today’s matches'));
   } else if (quiet) {
     tiles.push(`<section class="tile"><div class="head"><div><h2>${state.today[state.tour] ? 'No matches today' : 'Loading today’s matches…'}</h2>
       ${state.today[state.tour] ? '<p class="muted">Want to see how a busy day looks? Replay one from the US Open.</p>' : ''}</div>
@@ -386,7 +390,7 @@ const homeSwitch = () => `<div class="switch small" role="group" aria-label="Vie
 function viewRankings() {
   const ranks = state.ranks[state.tour];
   if (!ranks) {
-    loadRanks(state.tour).then(render, (err) => { console.warn(err); $('ranks-note').textContent = 'The rankings couldn’t be loaded. Try again in a minute.'; });
+    loadRanks(state.tour).then(render, (err) => { console.warn(err); if ($('ranks-note')) $('ranks-note').parentElement.outerHTML = retryTile('The rankings couldn’t be loaded'); });
     return '<section class="tile"><p class="muted" id="ranks-note">Loading rankings…</p></section>';
   }
   const favs = state.who === 'fav';
@@ -413,10 +417,10 @@ function currentEvent() {
 
 function viewEvent() {
   const e = currentEvent();
-  if (!e) return `<section class="tile"><p class="muted">${state.failed ? 'This tournament couldn’t be loaded.' : 'Loading…'}</p></section>`;
+  if (!e) return state.failed ? retryTile('This tournament couldn’t be loaded') : '<section class="tile"><p class="muted">Loading…</p></section>';
   const tabs = [['scores', 'Matches'], ['bracket', 'Bracket'], ['points', 'Points']];
   const won = champion(e);
-  return `<div class="head"><div><h2>${esc(e.name)} ${e.year}</h2><p class="muted">${esc([won ? `Won by ${won.n}` : dateRange(e.start, e.end), e.venue].filter(Boolean).join(' · '))}</p></div>${badge(e.level)}</div>
+  return `<div class="head"><div><h2>${esc(e.name)} ${e.year}</h2><p class="muted">${esc([won ? `Won by ${won.n}` : state.demo ? 'Fourth round' : dateRange(e.start, e.end), e.venue].filter(Boolean).join(' · '))}</p></div>${badge(e.level)}</div>
     <div class="switch small" role="group" aria-label="View">${tabs.map(([id, name]) => `<button data-go="${esc(link(e, id === 'scores' ? '' : id))}" data-replace aria-pressed="${state.tab === id}">${name}</button>`).join('')}</div>
     ${{ scores: (x) => `<section class="tile">${viewRound(x, 16)}</section>`, bracket: viewBracket, points: viewPoints }[state.tab](e)}`;
 }
@@ -513,7 +517,7 @@ function viewBracket(e) {
   const left = (k) => (k - f) * (W + GAP_X);
   let nodes = ''; let lines = ''; let gold = '';
   for (let k = f; k < rounds.length; k++) {
-    nodes += `<h4 style="left:${left(k)}px">${roundName(e, rounds[k], k >= rounds.length - 3 ? false : true).replace(/^R(\d+)$/, 'Round of $1')}</h4>`;
+    nodes += `<h3 style="left:${left(k)}px">${roundName(e, rounds[k], k >= rounds.length - 3 ? false : true).replace(/^R(\d+)$/, 'Round of $1')}</h3>`;
     slots[k].forEach((slot, i) => {
       const y = mid(k, i);
       const at = `left:${left(k)}px;top:${y - H / 2}px`;
@@ -604,7 +608,7 @@ function viewPoints(e) {
   const ranks = state.ranks[e.tour];
   if (!ranks || e.last === undefined) {
     loadPoints(e);
-    return `<section class="tile"><p class="muted">${state.failed ? 'The rankings couldn’t be loaded.' : 'Loading rankings…'}</p></section>`;
+    return state.failed ? retryTile('The rankings couldn’t be loaded') : '<section class="tile"><p class="muted">Loading rankings…</p></section>';
   }
   const { rows, counted, dropped } = pointsTable(e, ranks, e.last);
   const anyone = rows.some((r) => !r.absent);
@@ -622,7 +626,7 @@ function viewPoints(e) {
   };
   const year = e.year - 1;
   const note = counted
-    ? `This tournament is over and its points are already in the current rankings (${ranks.updated}).`
+    ? `This tournament is over and its points are already in the current rankings (${ranks.updated ? new Date(`${String(ranks.updated).slice(0, 10)}T12:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : 'latest'}).`
     : `Projection if the tournament ended now: current points, ${dropped ? '' : `minus ${year} points, `}plus points earned here. ${dropped ? `The ${year} points have already dropped off. ` : ''}It’s an estimate, because it leaves out other events and each tour’s limit on how many results count.`;
   return `<div class="chips">${[['all', 'Everyone'], ['alive', 'Still in'], ['fav', 'Favorites']].filter(([id]) => id !== 'alive' || !counted)
     .map(([id, name]) => `<button class="pill" data-who="${id}" aria-pressed="${state.who === id}">${name}</button>`).join('')}</div>
@@ -767,7 +771,10 @@ function listFavorites() {
 
 function render() {
   const main = $('main');
-  const focus = document.activeElement?.dataset?.key;
+  // The pressed button is drawn again below, so remember which one had the focus.
+  const active = main.contains(document.activeElement) ? document.activeElement.dataset : {};
+  const attr = 'key' in active ? 'key' : Object.keys(active)[0];
+  const focus = attr && [`[data-${attr}="${CSS.escape(active[attr])}"]`, `.step[data-${attr}]:not(:disabled)`, `[data-${attr}]`];
   const scrolled = Object.fromEntries([...main.querySelectorAll('[data-keep]')].map((el) => [el.dataset.keep, el.scrollLeft]));
   const e = currentEvent();
   if (e && e.last === undefined && lastYear.has(`${e.tour}/${e.id}`)) e.last = lastYear.get(`${e.tour}/${e.id}`);
@@ -781,7 +788,7 @@ function render() {
     if (el.dataset.keep in scrolled) el.scrollLeft = scrolled[el.dataset.keep];
     else { const on = el.querySelector('[aria-pressed="true"]'); if (on) el.scrollLeft = on.offsetLeft - el.clientWidth / 2; }
   }
-  if (focus) main.querySelector(`[data-key="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
+  if (focus) focus.map((s) => main.querySelector(s)).find((b) => b && !b.disabled)?.focus({ preventScroll: true });
   wireBoard();
   if ($('sheet').open) $('sheet').refresh?.();
   showStatus();
@@ -869,7 +876,7 @@ function stopDemo() {
 }
 
 document.addEventListener('click', (ev) => {
-  if (ev.target.closest('[data-retry]')) { refresh(); return; }
+  if (ev.target.closest('[data-retry]')) { render(); refresh(); return; }
   const hit = (name) => ev.target.closest(`[data-${name}]`)?.dataset[name];
   let v;
   if ((v = hit('player')) !== undefined) location.hash = hashNow(v);
@@ -912,4 +919,4 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) refr
 setInterval(showStatus, 1000);
 
 getJson('data/index.json').then((data) => { index = data; route(); })
-  .catch((err) => { console.warn(err); $('main').innerHTML = '<section class="tile"><p class="muted">The page couldn’t load. Check your connection and reload.</p></section>'; });
+  .catch((err) => { console.warn(err); $('main').innerHTML = '<section class="tile"><div class="head"><div><h2>Couldn’t load the page</h2><p class="muted">Check your connection.</p></div><button class="pill" onclick="location.reload()">Try again</button></div></section>'; });
