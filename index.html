@@ -76,20 +76,6 @@
     .row .art { width: 68px; height: 68px; flex-shrink: 0; border-radius: 18px; }
     .tile.row { padding-left: 13px; padding-top: 13px; padding-bottom: 13px; }
 
-    .games { display: flex; flex-direction: column; gap: 16px; }
-    .chips { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
-    .chip {
-      height: 64px; border-radius: 14px; color: #fff;
-      /* Glass: nearly even color, a soft sheen from the top left and a bright rim */
-      border: 1px solid color-mix(in srgb, var(--c) 80%, #fff);
-      background:
-        linear-gradient(150deg, #FFFFFF3D, #FFFFFF0A 42%, transparent 70%, #FFFFFF1A),
-        color-mix(in srgb, var(--c) 82%, var(--surface));
-      background-origin: border-box;
-      box-shadow: inset 1px 1px 0 #FFFFFF4D, inset -1px -1px 0 #FFFFFF1A;
-      display: flex; align-items: center; justify-content: center;
-      font-family: var(--display); font-weight: 700; font-size: 20px;
-    }
     /* NBA: Michigan on the left half, Illinois on the right, text on top */
     .tile.nba { min-height: 96px; padding: 13px 18px; border-color: #FFFFFF24;
       background: radial-gradient(90% 160% at 0% 0%, #0C4378 0%, transparent 60%), radial-gradient(90% 160% at 100% 0%, #E8602A 0%, transparent 60%), linear-gradient(90deg, #00274C 34%, #C84113 68%);
@@ -102,13 +88,16 @@
     .nba .right { right: 0; fill: #13294B; }
     .nba > :not(.half) { position: relative; }
     .tile.nba h2 { color: #fff; }
-    /* Tennis: a rendered court behind glass, darker on the left for the title */
-    .tile.tennis { aspect-ratio: 360 / 112; display: flex; align-items: center; color: #fff; border-color: #FFFFFF40;
-      background: #06211F url("/tennis/tile.jpg?v=2") center / cover border-box; box-shadow: inset 1px 1px 0 #FFFFFF59, inset -1px -1px 0 #FFFFFF26; }
-    .tennis::before, .tennis::after { content: ""; position: absolute; inset: 0; }
-    .tennis::before { background: linear-gradient(90deg, #041A1EF2, #041A1EDB 27%, #041A1E80 40%, transparent 54%); }
-    .tennis::after { background: linear-gradient(172deg, #FFFFFF38, #FFFFFF0F 34%, transparent 34.6%), linear-gradient(0deg, #FFFFFF14, transparent 22%); }
-    .tennis h2 { position: relative; z-index: 1; }
+    /* Photo tiles: a rendered scene behind glass, darker on the left for the title.
+       Each sets its scene with --shot and the dark tint with --d. */
+    .tile.shot { aspect-ratio: 360 / 112; display: flex; align-items: center; color: #fff; border-color: #FFFFFF40;
+      background: rgb(var(--d)) var(--shot) center / cover border-box; box-shadow: inset 1px 1px 0 #FFFFFF59, inset -1px -1px 0 #FFFFFF26; }
+    .shot::before, .shot::after { content: ""; position: absolute; inset: 0; }
+    .shot::before { background: linear-gradient(90deg, rgb(var(--d) / .95), rgb(var(--d) / .86) 27%, rgb(var(--d) / .5) 40%, transparent 54%); }
+    .shot::after { background: linear-gradient(172deg, #FFFFFF38, #FFFFFF0F 34%, transparent 34.6%), linear-gradient(0deg, #FFFFFF14, transparent 22%); }
+    .shot h2 { position: relative; z-index: 1; }
+    .tennis { --d: 4 26 30; --shot: url("/tennis/tile.jpg?v=2"); }
+    .games { --d: 5 24 15; --shot: url("/games/tile.jpg?v=1"); }
   </style>
 </head>
 <body>
@@ -154,21 +143,7 @@
     </a>
 
     <!-- Game Scorekeepers -->
-    <a class="tile games" href="/games/">
-      <div class="row">
-        <div class="grow">
-          <h2>Game Scorekeepers</h2>
-        </div>
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
-      </div>
-      <div class="chips" aria-hidden="true">
-        <div class="chip" style="--c:#4A1878; color:#F4C430; font-family:Georgia,serif; font-size:26px; font-weight:400">♛</div>
-        <div class="chip" style="--c:#1565C0">10</div>
-        <div class="chip" style="--c:#0277BD">-2</div>
-        <div class="chip" style="--c:#D84315">7</div>
-        <div class="chip" style="--c:#0B6E69"><svg width="30" height="30" viewBox="0 0 48 48"><path d="M24 5v21L8 26zM27 11l12 15H27z" fill="#fff" opacity=".92"/><path d="M27 11v15h12z" fill="#7FDDD2"/><path d="M4 30h40l-9 12H13z" fill="#fff"/><path d="M24 30h20l-9 12z" fill="#7FDDD2"/></svg></div>
-      </div>
-    </a>
+    <a class="tile shot games" href="/games/"><h2>Game<br>Scorekeepers</h2></a>
 
     <!-- Michigan and Illinois in the NBA -->
     <a class="tile row nba" href="/michigan-nba/">
@@ -182,7 +157,7 @@
     </a>
 
     <!-- Tennis Scores -->
-    <a class="tile tennis" href="/tennis/"><h2>Tennis Scores</h2></a>
+    <a class="tile shot tennis" href="/tennis/"><h2>Tennis Scores</h2></a>
 
     <!-- Apartment Summary -->
     <a class="tile row" href="/apartments/">
