@@ -317,13 +317,15 @@
  "bsky.app/profile/planet4589.bsky.social/post/3n5kxkp42wk2j": {
   "first": "2026-12-26",
   "runs": [
-   "2026-12-26-am"
+   "2026-12-26-am",
+   "2026-12-26-midday"
   ]
  },
  "bsky.app/profile/planet4589.bsky.social/post/3n5llnij64s2a": {
   "first": "2026-12-26",
   "runs": [
-   "2026-12-26-am"
+   "2026-12-26-am",
+   "2026-12-26-midday"
   ]
  },
  "cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027": {
@@ -374,7 +376,8 @@
  "community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795": {
   "first": "2026-12-26",
   "runs": [
-   "2026-12-26-am"
+   "2026-12-26-am",
+   "2026-12-26-midday"
   ]
  },
  "developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": {
@@ -478,6 +481,12 @@
   "first": "2026-12-17",
   "runs": [
    "2026-12-17-midday"
+  ]
+ },
+ "eevblog.com/forum/testgear/rohde-schwarz-cmu-200-new-free-open-source-windows-software/msg6435506": {
+  "first": "2026-12-26",
+  "runs": [
+   "2026-12-26-midday"
   ]
  },
  "github.com/RemiFM/USB-LiDAR-VL53L9": {
@@ -1689,7 +1698,8 @@
  "youtube.com/watch?v=uS1l_ewVI3Y": {
   "first": "2026-12-26",
   "runs": [
-   "2026-12-26-am"
+   "2026-12-26-am",
+   "2026-12-26-midday"
   ]
  },
  "youtube.com/watch?v=xLMwPl33QMU": {

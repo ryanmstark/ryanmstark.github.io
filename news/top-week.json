@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:16:49.655137+00:00",
+ "generated_at": "2026-12-26T19:01:45.416261+00:00",
  "since": "2026-12-20",
  "items": [
   {
@@ -159,6 +159,25 @@
    "first_run": "2026-12-23-midday"
   },
   {
+   "url": "https://community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795",
+   "title": "Why doesn't SatNOGS publish a satellite's framing?",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-26T16:40:54.810000+00:00",
+   "eng_label": "2 replies · 0 likes · 48 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Discusses why SatNOGS omits satellite framing details, revealing gaps in open‑source ground‑station data handling.",
+   "repeat": false,
+   "score": 1.9101,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.309175,
+   "appearances": 2,
+   "first_run": "2026-12-26-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bt2abd2k2f",
    "title": "Ship 43 landed at the Starbase OLP2 tower after a 22h 31min flight. Congrats to SpaceX on a fully successful Starship orbital flight. Next challenge: refly a flown Ship!",
    "source": "Jonathan McDowell (Bluesky)",
@@ -276,6 +295,22 @@
    "first_run": "2026-12-21-midday"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5kxkp42wk2j",
+   "title": "Launch on late Dec 25 or early Dec 26 of a Soyuz-2-1B/Fregat from Plesetsk, probably with an EKS/Kupol' infrared missile early warning satellite to Molniya orbit",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-26T11:02:44.699000+00:00",
+   "eng_label": "11 likes · 3 reposts · 0 replies",
+   "rumor": false,
+   "why": "Announces a Soyuz-2-1B/Fregat launch carrying an EKS/Kupol' infrared missile early warning satellite to Molniya orbit.",
+   "repeat": false,
+   "score": 1.0518,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.2492666666666665,
+   "appearances": 2,
+   "first_run": "2026-12-26-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223",
    "title": "OK, let's try again, after manually editing my TLE archives: Amazon LEO LE04 in blue, LF04 in red, no unexpected behaviour. Apologies for the earlier mistake.",
    "source": "Jonathan McDowell (Bluesky)",
@@ -293,6 +328,22 @@
    "week_score": 1.24035,
    "appearances": 1,
    "first_run": "2026-12-21-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uS1l_ewVI3Y",
+   "title": "EEVblog 1793 - A Very Merry Dumpster Sony Xmas",
+   "source": "EEVblog",
+   "published": "2026-12-25T22:03:46+00:00",
+   "eng_label": "35,657 views · 1,105 likes",
+   "rumor": false,
+   "why": "Shows a rare teardown of a Sony chipset from a discarded device, revealing component layout and packaging details.",
+   "repeat": false,
+   "score": 0.7808,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.2150666666666665,
+   "appearances": 2,
+   "first_run": "2026-12-26-am"
   },
   {
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
@@ -334,6 +385,24 @@
    "first_run": "2026-12-20-am"
   },
   {
+   "url": "https://www.eevblog.com/forum/testgear/rohde-schwarz-cmu-200-new-free-open-source-windows-software/msg6435506/#msg6435506",
+   "title": "Rohde & Schwarz CMU 200 – new free, open source Windows software",
+   "source": "EEVblog Forum",
+   "published": "2026-12-26T18:51:41+00:00",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "why": "Free open‑source Windows driver/software for the Rohde & Schwarz CMU‑200 vector network analyzer.",
+   "repeat": false,
+   "score": 2.1674,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1806166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-26-midday"
+  },
+  {
    "url": "https://community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783",
    "title": "SatNOGS Station Kit (setup wizard, dashboard, waterfall, scheduler, grader and gr-satellite decoder)",
    "source": "SatNOGS / Libre Space",
@@ -351,25 +420,6 @@
    "week_score": 1.1597916666666666,
    "appearances": 1,
    "first_run": "2026-12-25-midday"
-  },
-  {
-   "url": "https://community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795",
-   "title": "Why doesn't SatNOGS publish a satellite's framing?",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-26T16:40:54.810000+00:00",
-   "eng_label": "2 replies · 0 likes · 48 views",
-   "topics": [
-    "Ham / SDR"
-   ],
-   "rumor": false,
-   "why": "Discusses why SatNOGS omits satellite framing details, revealing gaps in open‑source ground‑station data handling.",
-   "repeat": false,
-   "score": 1.9101,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.159175,
-   "appearances": 1,
-   "first_run": "2026-12-26-am"
   },
   {
    "url": "https://resources.telegeography.com/2026-in-telecom",
@@ -420,58 +470,6 @@
    "week_score": 1.1264333333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
-  },
-  {
-   "url": "https://layle.me/posts/contentbomb/",
-   "title": "Pwning the Wii: Contentbomb",
-   "source": "Lobsters",
-   "published": "2026-12-20T02:49:29.883000-06:00",
-   "eng_label": "39 points · 0 comments",
-   "discussion": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
-   "topics": [
-    "RF / HW security"
-   ],
-   "rumor": false,
-   "why": "New step‑by‑step guide for building and operating a SatNOGS ground station kit.",
-   "repeat": false,
-   "score": 1.4348,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1195666666666666,
-   "appearances": 1,
-   "first_run": "2026-12-21-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5grhfl3uc2j",
-   "title": "Updated history of the ISS pump modules at planet4589.org/latest.html",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-24T19:02:52.634000+00:00",
-   "eng_label": "41 likes · 5 reposts · 2 replies",
-   "rumor": false,
-   "why": "Provides an updated, detailed timeline of ISS coolant pump module history.",
-   "repeat": false,
-   "score": 1.1137,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.0928083333333334,
-   "appearances": 1,
-   "first_run": "2026-12-25-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=uS1l_ewVI3Y",
-   "title": "EEVblog 1793 - A Very Merry Dumpster Sony Xmas",
-   "source": "EEVblog",
-   "published": "2026-12-25T22:03:46+00:00",
-   "eng_label": "35,657 views · 1,105 likes",
-   "rumor": false,
-   "why": "Shows a rare teardown of a Sony chipset from a discarded device, revealing component layout and packaging details.",
-   "repeat": false,
-   "score": 0.7808,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.0650666666666666,
-   "appearances": 1,
-   "first_run": "2026-12-26-am"
   }
  ]
 }
