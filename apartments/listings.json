@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-25",
-  "search_at": "2026-12-25T14:53:34Z",
-  "checked_at": "2026-12-26T10:09:42Z",
+  "asof": "2026-12-26",
+  "search_at": "2026-12-26T14:58:13Z",
+  "checked_at": "2026-12-26T14:58:13Z",
   "unique": [
     {
       "id": "3400-fulton-1",
@@ -56,7 +56,8 @@
         "A 1BR in a small 1923 building, listed by local manager Gaetani Real Estate and available now. The ad describes good natural light and a kitchen with a dishwasher. One-year lease, one month's deposit, 650+ credit and 3x income. Pets are allowed for a monthly fee.",
         "Found Dec 21 on Gaetani's own site and on Zumper at the same $4,095, with parking for an extra $400. Redfin's county records show 6 units, built in 1923, with 6 parking spaces in a basement garage. That suggests about one space per unit, and the building's age normally means rent control.",
         "<span class='flag'>Ask first: (1) is the $400 space an assigned garage spot that fits a compact sedan; (2) what is the square footage? County records show about 3,400 sq ft across 6 units, roughly 565 each on average, so it could miss your 575 minimum; (3) does the bedroom have an exterior window? #1 is probably on the lowest residential floor and Fulton is a busy street with the 5 bus, so check noise and light. Utilities are split among tenants (RUBS), so ask for a typical monthly figure.</span>",
-        "Dec 23 check: still on Zumper's Inner Sunset page (copy from Dec 22), $4,095 + $400/mo parking, updated a day earlier."
+        "Dec 23 check: still on Zumper's Inner Sunset page (copy from Dec 22), $4,095 + $400/mo parking, updated a day earlier.",
+        "Dec 26 check: still on Zumper's Inner Sunset page (copy from Dec 25) at $4,095 + $400/mo parking."
       ],
       "scam": [
         "Low risk",
@@ -208,7 +209,7 @@
       "rent": 3995,
       "allin": "$3,995 all-in on Zumper (one deeded parking space included); ApartmentList shows $3,420 with “first four weeks free” (confirm current price)",
       "posted": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "tags": [
         [
           "One secure deeded parking space included (confirm it fits a compact sedan)",
@@ -250,7 +251,8 @@
         "Dec 23 check: still on Zumper's Lower Haight page (Dec 22) at $3,995 with garage parking.",
         "Dec 23 evening: still on Zumper's Lower Haight page at $3,995 with one assigned garage space. Craigslist's SF one-bedroom search also shows a new post, “NEW! 1 Bed + Den @ The Hayes w/ Parking, Gym &amp; Shared Roof Deck”, at $4,995; it may be a different unit in this building (a matching ApartmentList page, updated Dec 23 9:24 AM, still shows $3,420 and the same (209) number). Ask the manager whether that is #727 or a second unit.",
         "Dec 24 check: still on Zumper's Lower Haight page (Dec 23) at $3,995 with one garage space. Separately, SF City Rents shows a different unit here (a 4th-floor 1BR + den at $3,995) as rented, so confirm #727 itself is still open.",
-        "Dec 25 check: ApartmentList still shows the 746 sq ft 1BR as available (page updated Dec 24) at $3,420 with one deeded parking space; it still lists a \"first four weeks free\" special, but its FAQ says no specials, so confirm."
+        "Dec 25 check: ApartmentList still shows the 746 sq ft 1BR as available (page updated Dec 24) at $3,420 with one deeded parking space; it still lists a \"first four weeks free\" special, but its FAQ says no specials, so confirm.",
+        "Dec 26 check: still on Zumper's Lower Haight page (copy from Dec 26) at $3,995 with one independent garage space."
       ],
       "scam": [
         "Low risk",
@@ -390,7 +392,7 @@
       "url": "https://www.zumper.com/apartments-for-rent/san-francisco-ca/western-addition",
       "status": "active",
       "posted": null,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "rent": 4020,
       "allin": "$4,020 + parking if any fee (Zumper tags assigned parking; fee not shown)",
       "tags": [
@@ -432,7 +434,8 @@
         "Dec 23 check: still on Zumper's Alamo Square and Western Addition pages (Dec 22) at $4,020, 744 sq ft, assigned parking tag.",
         "Dec 24 check: still on Zumper's NoPa and Western Addition pages (Dec 23) at $4,020, 744 sq ft, assigned parking tag.",
         "Dec 24 check: still on Zumper's Alamo Square page at $4,020, 744 sq ft, assigned parking, in-unit laundry, available Jan 7, 2027.",
-        "Dec 25 check: still on Zumper's Western Addition and Alamo Square pages at $4,020, 744 sq ft, assigned parking."
+        "Dec 25 check: still on Zumper's Western Addition and Alamo Square pages at $4,020, 744 sq ft, assigned parking.",
+        "Dec 26 check: still on Zumper's Western Addition, Hayes Valley and Cole Valley pages at $4,020, 744 sq ft, assigned parking, available Jan 7, 2027."
       ],
       "scam": [
         "Low risk",
@@ -487,7 +490,8 @@
       "notes": [
         "1BR/1BA, 750 sq ft, with in-unit W/D, a dishwasher and a reserved space in the building's ground-floor garage. ApartmentList shows it at $3,800 managed by PURE Property Management (showings via Tenant Turner); Zumper's address page lists unit #6 with the same features (updated Dec 14) but no price. At $3,800 with parking it lands in your &ldquo;excellent&rdquo; range.",
         "<span class='flag'>Price came from ApartmentList (date not shown) and Zumper shows no rent, so confirm the current price and that #6 is still available. Also confirm the bedroom has an exterior window, the garage spot fits a compact sedan, and the building's age (pre-1979 would mean rent control).</span>",
-        "<span class='flag'>Dec 21 check: Zillow's page for this building shows no units for rent, so #6 may be taken. Not confirmed; call before planning around it.</span>"
+        "<span class='flag'>Dec 21 check: Zillow's page for this building shows no units for rent, so #6 may be taken. Not confirmed; call before planning around it.</span>",
+        "<span class='flag'>Dec 26 check: Zumper's page for #6 still shows no rent and only a \"Notify me\" button, which usually means it isn't currently open. Call before planning around it.</span>"
       ],
       "scam": [
         "Low risk",
@@ -561,7 +565,7 @@
       "lng": -122.4472,
       "approx": true,
       "url": "https://www.redfin.com/CA/San-Francisco/1230-Clayton-St-94114/unit-7/apartment/194941428",
-      "status": "active",
+      "status": "removed",
       "posted": null,
       "updated": "2026-12-14",
       "rent": 4375,
@@ -614,7 +618,9 @@
         "Priced at market, and older listings name a real local manager (Cybus Management). The current Redfin page doesn't name the lister, so confirm who you're dealing with."
       ],
       "who": "Property manager via Redfin, (415) 471-0419; Cybus Management on older listings",
-      "src": "Redfin"
+      "src": "Redfin",
+      "removed_at": "2026-12-26T14:58:13Z",
+      "removed_reason": "Probably rented: gone from Zumper's Cole Valley page since Dec 19, and Rentable still shows every 1BR in the building as rented (checked 2026-12-26)."
     },
     {
       "id": "2111-26th-102",
@@ -2225,7 +2231,8 @@
         "<span class='flag'>Re-activated Dec 18: Zumper shows this house again (updated ~6 hrs before this run) at $5,500 with garage parking and in-unit laundry, and Rentler lists it \"Available Now\" at $4,000 through OMarshall, Inc. (San Bruno property manager, DRE# 02066937, 650-873-6844). Ask OMarshall which price is current: at $4,000 it's a strong fit, at $5,500 it's a stretch. Laundry is in the garage, not in the unit itself, and no dishwasher is mentioned, so confirm both. No pets allowed.</span>",
         "<span class='flag'>Dec 21: back on the list. The automatic link check dropped it on Dec 18 because of its Rentler link, but Zumper's Haight-Ashbury page (copy from Dec 20) still shows it at $5,500 with garage parking, so the link now goes to Zumper. The Rentler page still reads $4,000, undated. Call OMarshall for the real price and ask about a dishwasher first; at $5,500 without one it isn't worth a tour.</span>",
         "Dec 21 midday check: still on Zumper's Cole Valley page (updated today) at $5,500 with garage parking.",
-        "Dec 23 check: still on Zumper (Dec 22) at $5,500 with garage parking."
+        "Dec 23 check: still on Zumper (Dec 22) at $5,500 with garage parking.",
+        "Dec 26 check: still on Zumper's Cole Valley page (copy from Dec 25) at $5,500 with garage parking."
       ],
       "scam": [
         "Low risk",
@@ -4382,7 +4389,7 @@
       "updated": "2026-12-25",
       "price": "$4,795 base · #10 1BR/1BA, available now (sq ft not listed; building's smallest units ~566 sq ft)",
       "parking": "Garage / covered parking listed (whether assigned and any fee not shown; confirm)",
-      "notes": "9-unit 1928 building (likely rent controlled) managed by RentSFNow, leasing office (628) 304-5292. Zumper's Alamo Square page and RentCafe list #10 at $4,795 with washer/dryer and dishwasher; HotPads and Zillow describe on-site laundry and covered/garage parking. <span class='flag'>Ask: is there an assigned garage space that fits a compact sedan, and its fee; square footage; confirm the bedroom has an exterior window.</span> Upper-OK tier before any parking fee.",
+      "notes": "9-unit 1928 building (likely rent controlled) managed by RentSFNow, leasing office (628) 304-5292. Zumper's Alamo Square page and RentCafe list #10 at $4,795 with washer/dryer and dishwasher; HotPads and Zillow describe on-site laundry and covered/garage parking. <span class='flag'>Ask: is there an assigned garage space that fits a compact sedan, and its fee; square footage; confirm the bedroom has an exterior window.</span> Upper-OK tier before any parking fee. Dec 26 check: still on Zumper's Alamo Square page at $4,795 (garage parking, in-unit laundry, dishwasher).",
       "seen": "Zumper, RentCafe, HotPads",
       "url": "https://hotpads.com/1240-hayes-san-francisco-ca-94117-1m7e0fk/pad",
       "status": "active"
@@ -4398,7 +4405,7 @@
       "updated": "2026-12-17",
       "price": "$4,057–$4,147 base · 644 sq ft (Zumper, Dec 17 evening; $4,079–$4,147 earlier Dec 17)",
       "parking": "Assigned parking (cost not listed)",
-      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special. Dec 12 evening: Redfin's Inner Sunset page marks it new (~6 hrs) with a 644 sq ft 1BR from $3,469+ base; Redfin base prices run below Zumper's, so ask for the all-in number. Dec 13: Zumper's Inner Sunset and Cole Valley pages show $4,059–$4,099, in-unit laundry. Dec 14: Zumper's Cole Valley page shows $4,037–$4,099. Dec 21: Zumper still shows 1BRs at $4,057–$4,147.",
+      "notes": "In-unit W/D, dishwasher, 7 one-bedrooms available. 126-unit complex directly across Lincoln Way from Golden Gate Park. Dec 11: Redfin marks it new (~6 hrs) with 644 sq ft 1BRs from $3,469 base, well below Zumper's $4,039; ask whether that reflects a move-in special. Dec 12 evening: Redfin's Inner Sunset page marks it new (~6 hrs) with a 644 sq ft 1BR from $3,469+ base; Redfin base prices run below Zumper's, so ask for the all-in number. Dec 13: Zumper's Inner Sunset and Cole Valley pages show $4,059–$4,099, in-unit laundry. Dec 14: Zumper's Cole Valley page shows $4,037–$4,099. Dec 21: Zumper still shows 1BRs at $4,057–$4,147. Dec 26 check: still on Zumper's Inner Sunset and Cole Valley pages at $4,057–$4,147.",
       "seen": "Zumper",
       "url": "https://www.rentable.co/san-francisco-ca/park-west",
       "status": "active"
@@ -4564,7 +4571,7 @@
       "updated": "2026-12-21",
       "price": "$5,156–$5,600 · 630–760 sq ft (#305 $5,156 / 630, #506 $5,172 / 630, #411 $5,600 / 760; stretch before parking)",
       "parking": "Zumper lists assigned parking for the building; fee and whether every unit gets a spot not stated — confirm",
-      "notes": "Several 1BRs reposted by RentingSF (#305 $5,156 / 630 sq ft, #506 $5,172 / 630 sq ft avail. Nov 17, #411 $5,600 / 760 sq ft avail. Nov 16). Dishwasher and in-unit laundry listed. Great location for your priority areas (Duboce Park, Lower Haight, Hayes Valley all walkable; easy 101/280 access), but Church & Market is a busy, noisy intersection and pricing is in stretch territory before parking. Newer building, so no rent control. One #411 description mentions 2BR/2BA; verify the layout. Dec 13: reposted on Zumper (listed ~1 day ago, assigned parking tag) and Zillow again shows #305, #506 and #411 available now, so re-activated. <span class='flag'>All-in will be above $5,000 once parking is added: stretch tier only. Ask the parking fee and confirm #411 is a 1BR.</span> Dec 14: Zumper still shows $5,156–$5,600 with assigned parking and in-unit laundry. Dec 21: Zumper's Duboce Triangle page (listed ~2 days) still shows $5,156&ndash;$5,600 with assigned parking and in-unit laundry.",
+      "notes": "Several 1BRs reposted by RentingSF (#305 $5,156 / 630 sq ft, #506 $5,172 / 630 sq ft avail. Nov 17, #411 $5,600 / 760 sq ft avail. Nov 16). Dishwasher and in-unit laundry listed. Great location for your priority areas (Duboce Park, Lower Haight, Hayes Valley all walkable; easy 101/280 access), but Church & Market is a busy, noisy intersection and pricing is in stretch territory before parking. Newer building, so no rent control. One #411 description mentions 2BR/2BA; verify the layout. Dec 13: reposted on Zumper (listed ~1 day ago, assigned parking tag) and Zillow again shows #305, #506 and #411 available now, so re-activated. <span class='flag'>All-in will be above $5,000 once parking is added: stretch tier only. Ask the parking fee and confirm #411 is a 1BR.</span> Dec 14: Zumper still shows $5,156–$5,600 with assigned parking and in-unit laundry. Dec 21: Zumper's Duboce Triangle page (listed ~2 days) still shows $5,156&ndash;$5,600 with assigned parking and in-unit laundry. Dec 26 check: still on Zumper's Duboce Triangle page at $5,156–$5,600 with assigned parking.",
       "seen": "4 posts (Zumper ×2 + Rentable + Zillow)",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/2100-market-church-llc./BZ3GqZ/",
       "status": "active"
@@ -4614,7 +4621,7 @@
       "updated": "2026-12-14",
       "price": "$3,815–$5,478 · 631–788 sq ft (Redfin Dec 4: 3 one-bedrooms from $3,815, 676–788 sq ft; earlier #0115 671 sq ft $4,497; gated garage ~$300/mo)",
       "parking": "Garage parking listed; assignment and monthly fee not shown, so confirm an assigned space",
-      "notes": "Newer mid-size building with in-unit laundry (dishwasher not listed on HotPads, confirm). Best values: #0115 (671 sq ft, $4,562, available now) and #0413 (681 sq ft, $4,753, Dec 13). Walkable to Hayes Valley, Duboce Park and the Lower Haight, quick to the 101/280 on-ramp at Octavia. <span class='flag'>Parking would push all-in near or over $5,000; confirm the space is assigned and the fee.</span> Dec 14: Redfin still shows 1BRs from $3,815+ (676–788 sq ft), one month free.",
+      "notes": "Newer mid-size building with in-unit laundry (dishwasher not listed on HotPads, confirm). Best values: #0115 (671 sq ft, $4,562, available now) and #0413 (681 sq ft, $4,753, Dec 13). Walkable to Hayes Valley, Duboce Park and the Lower Haight, quick to the 101/280 on-ramp at Octavia. <span class='flag'>Parking would push all-in near or over $5,000; confirm the space is assigned and the fee.</span> Dec 14: Redfin still shows 1BRs from $3,815+ (676–788 sq ft), one month free. Dec 26 check: Redfin's Alamo Square page still shows 3 one-bedrooms from $3,815 (676–788 sq ft), 1 month free.",
       "seen": "HotPads + Redfin",
       "url": "https://www.zillow.com/apartments/san-francisco-ca/venn-on-market/5XnPbz/",
       "status": "active"
