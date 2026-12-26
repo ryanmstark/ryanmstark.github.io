@@ -44,34 +44,24 @@
     }
     .tile:hover { transform: translateY(-2px); border-color: #3A4252; }
     .tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-    .tile h2 { font-family: var(--display); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
-    .tile h2:last-child { margin-bottom: 0; }
-    .tile p { font-size: 13px; line-height: 1.4; color: var(--muted); }
+    .tile h2 { font-family: var(--display); font-size: 18px; font-weight: 700; }
 
     /* Radar: hero tile */
     .hero {
-      min-height: 200px; padding: 20px;
-      display: flex; flex-direction: column; justify-content: space-between;
+      min-height: 152px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: flex-end;
       background: linear-gradient(170deg, #101A34, #1D3160); border-color: #23345A;
     }
-    .hero h2 { font-size: 24px; margin-bottom: 6px; }
-    .hero p { color: #C5CEDD; font-size: 14px; max-width: 218px; }
+    .hero h2 { font-size: 24px; }
     @media (max-width: 374px) { .hero .art { opacity: .3; } }
-    @media (min-width: 560px) { .hero p { max-width: 340px; } }
     .hero .art { position: absolute; right: -16px; bottom: -12px; width: 196px; height: 196px; }
     .hero > :not(.art) { position: relative; }
-    .badge {
-      align-self: flex-start; margin-bottom: 18px; padding: 5px 10px; border-radius: 999px;
-      background: rgba(242,166,90,0.16); color: var(--accent);
-      font-size: 12px; font-weight: 600;
-    }
 
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .square { min-height: 172px; display: flex; flex-direction: column; justify-content: space-between; }
     .square .art { width: 104px; height: 70px; margin-left: -10px; }
     .stock { background: #15402B; border-color: #1F5A3D; }
     .stock .art { width: 100%; height: 60px; margin-left: 0; }
-    .stock p { color: #B9DCC7; }
 
     .row { display: flex; align-items: center; gap: 16px; }
     .row .grow { flex: 1; min-width: 0; }
@@ -103,7 +93,7 @@
     @media (max-width: 374px) { .nba > svg:first-of-type { display: none; } }
     .nba .right { right: 0; fill: #13294B; }
     .nba > :not(.half) { position: relative; }
-    .tile.nba h2, .tile.nba p { color: #fff; }
+    .tile.nba h2 { color: #fff; }
     /* Tennis: a rendered court behind glass, darker on the left for the title */
     .tile.tennis { aspect-ratio: 360 / 112; display: flex; align-items: center; color: #fff; border-color: #FFFFFF40;
       background: #06211F url("/tennis/tile.jpg?v=2") center / cover border-box; box-shadow: inset 1px 1px 0 #FFFFFF59, inset -1px -1px 0 #FFFFFF26; }
@@ -123,10 +113,8 @@
     <!-- EE & Satcom Radar -->
     <a class="tile hero" href="/news/">
       <svg class="art" aria-hidden="true" viewBox="0 0 220 220"><g fill="#fff" fill-opacity=".55"><circle cx="120" cy="46" r="1.2"/><circle cx="196" cy="34" r="1.2"/><circle cx="160" cy="76" r="1"/><circle cx="204" cy="108" r="1.2"/></g><path d="M0 206c40-26 78-22 112-12s70 4 108-14v40H0z" fill="#0C1630"/><g transform="translate(126 150)"><path d="M-3 12-14 50h28L8 12z" fill="#2C3F6E"/><g transform="rotate(-38)"><path d="M-38-6a38 30 0 0 0 76 0z" fill="#6F88C2"/><ellipse cy="-6" rx="38" ry="7" fill="#4A629C"/><path d="M0-6v-22" stroke="#A9BBE4" stroke-width="2"/><circle cy="-29" r="3" fill="#F2A65A"/></g></g></svg>
-      <span class="badge">Updates 6:30 &amp; 11:30 AM PT</span>
       <div>
         <h2>EE &amp; Satcom Radar</h2>
-        <p>Satcom, RF, chips and photonics from X, blogs, Reddit, news and YouTube, plus FCC filings and a weekly AI brief.</p>
       </div>
     </a>
 
@@ -136,7 +124,6 @@
         <svg class="art" aria-hidden="true" viewBox="0 0 96 64"><rect x="33" y="9" width="33" height="46" rx="5" fill="#34435F" transform="rotate(10 49 32)"/><rect x="15" y="9" width="33" height="46" rx="5" fill="#8DA6D6" transform="rotate(-4 31 32)"/><path d="M23 25l15-1M24 32l10-.7" stroke="#1C2740" stroke-width="2" stroke-linecap="round"/></svg>
         <div>
           <h2>Flashcards</h2>
-          <p>5 new cards every morning</p>
         </div>
       </a>
 
@@ -145,7 +132,6 @@
         <svg class="art" aria-hidden="true" viewBox="0 0 140 58" preserveAspectRatio="xMinYMid meet"><g stroke-width="1.5" stroke-linecap="round"><g stroke="#8ED9AE" fill="#8ED9AE"><path d="M8 30v24M44 22v26M62 14v24M98 8v26M130 2v24"/><rect x="5" y="36" width="6" height="12" rx="1"/><rect x="41" y="27" width="6" height="15" rx="1"/><rect x="59" y="18" width="6" height="14" rx="1"/><rect x="95" y="12" width="6" height="16" rx="1"/><rect x="127" y="6" width="6" height="15" rx="1"/></g><g stroke="#4E8C6B" fill="#4E8C6B"><path d="M26 30v20M80 16v20M114 8v18"/><rect x="23" y="34" width="6" height="10" rx="1"/><rect x="77" y="20" width="6" height="10" rx="1"/><rect x="111" y="12" width="6" height="9" rx="1"/></g></g></svg>
         <div>
           <h2>Stock Report</h2>
-          <p>10 AM &amp; 4 PM ET</p>
         </div>
       </a>
     </div>
@@ -164,7 +150,6 @@
       <div class="row">
         <div class="grow">
           <h2>Game Scorekeepers</h2>
-          <p>5 games</p>
         </div>
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
       </div>
@@ -184,7 +169,6 @@
       <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FFCB05"/><path d="M32 1v62M1 32h62M10.1 10.1a31 31 0 0 1 0 43.8M53.9 10.1a31 31 0 0 0 0 43.8" fill="none" stroke="#00274C" stroke-width="3.5"/></svg>
       <div class="grow">
         <h2>NBA Alumni Stats</h2>
-        <p>Former Michigan and Illinois players</p>
       </div>
       <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
@@ -197,7 +181,6 @@
       <svg class="art" aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" fill="#222C42"/><path d="M6 64V32h16v32zM44 64V38h14v26z" fill="#56678C"/><path d="M20 64V16h26v48z" fill="#8496BC"/><rect x="25" y="22" width="4" height="5" rx=".5" fill="#46587F"/><rect x="25" y="32" width="4" height="5" rx=".5" fill="#F2C98A"/><rect x="25" y="42" width="4" height="5" rx=".5" fill="#46587F"/><rect x="25" y="52" width="4" height="5" rx=".5" fill="#46587F"/><rect x="31" y="22" width="4" height="5" rx=".5" fill="#F2C98A"/><rect x="31" y="32" width="4" height="5" rx=".5" fill="#46587F"/><rect x="31" y="42" width="4" height="5" rx=".5" fill="#46587F"/><rect x="31" y="52" width="4" height="5" rx=".5" fill="#46587F"/><rect x="37" y="22" width="4" height="5" rx=".5" fill="#46587F"/><rect x="37" y="32" width="4" height="5" rx=".5" fill="#46587F"/><rect x="37" y="42" width="4" height="5" rx=".5" fill="#F2C98A"/><rect x="37" y="52" width="4" height="5" rx=".5" fill="#46587F"/><rect x="11" y="38" width="4" height="5" rx=".5" fill="#3A4A6E"/><rect x="11" y="48" width="4" height="5" rx=".5" fill="#F2C98A"/><rect x="50" y="44" width="4" height="5" rx=".5" fill="#F2C98A"/><rect x="50" y="54" width="4" height="5" rx=".5" fill="#3A4A6E"/></svg>
       <div class="grow">
         <h2>Apartment Summary</h2>
-        <p>SF 1BR hunt, small landlords first</p>
       </div>
       <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
     </a>
