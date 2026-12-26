@@ -20,6 +20,34 @@
           "name": "SpaceNews \u2013 \"Digital payloads reshape HTS market\"",
           "url": "https://spacenews.com/digital-payloads-reshape-hts-market/"
         }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "Inside a digital transparent payload",
+          "steps": [
+            {
+              "label": "Ka-band input",
+              "note": "27.5\u201331 GHz"
+            },
+            {
+              "label": "ADC",
+              "note": "over 40 GS/s"
+            },
+            {
+              "label": "Digital processor",
+              "note": "splits channels, forms beams, routes"
+            },
+            {
+              "label": "Up-converter",
+              "note": "up to 256-QAM"
+            },
+            {
+              "label": "Phased array",
+              "note": "steers dozens of spot beams"
+            }
+          ]
+        }
       ]
     },
     {
@@ -43,6 +71,116 @@
         {
           "name": "Phase Noise of Microwave Oscillators, Agilent Application Note 1287",
           "url": "https://www.keysight.com/en/pd-1000002365%3Aepsg%3Apf%3Apro-application-note-1287"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Phase noise falls, then flattens",
+          "x": "Offset from the carrier, f",
+          "y": "Phase noise, S_\u03d5(f)",
+          "series": [
+            {
+              "name": "Total: K_1/f + K_0",
+              "points": [
+                [
+                  0.8,
+                  11.0
+                ],
+                [
+                  1.0,
+                  9.0
+                ],
+                [
+                  1.3,
+                  7.154
+                ],
+                [
+                  1.7,
+                  5.706
+                ],
+                [
+                  2.2,
+                  4.636
+                ],
+                [
+                  3.0,
+                  3.667
+                ],
+                [
+                  4.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  2.6
+                ],
+                [
+                  6.0,
+                  2.333
+                ],
+                [
+                  7.0,
+                  2.143
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.889
+                ],
+                [
+                  10.0,
+                  1.8
+                ]
+              ]
+            },
+            {
+              "name": "White-noise floor, K_0",
+              "points": [
+                [
+                  0.8,
+                  1.0
+                ],
+                [
+                  3.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": "How bias noise spoils the signal",
+          "steps": [
+            {
+              "label": "Bias voltage noise",
+              "note": "\u0394V_b"
+            },
+            {
+              "label": "Frequency shifts",
+              "note": "slope \u2202f/\u2202V_b"
+            },
+            {
+              "label": "Mode pulling",
+              "note": "amplitude noise becomes phase noise"
+            },
+            {
+              "label": "Less pure carrier",
+              "note": ""
+            }
+          ]
         }
       ]
     },
@@ -68,6 +206,34 @@
           "name": "The Wall Street Journal",
           "url": "https://www.wsj.com/articles/supermicro-chip-smuggling-investigation-2026-12-11"
         }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "The alleged route",
+          "steps": [
+            {
+              "label": "Subcontractor in Taiwan",
+              "note": "adds hidden modules"
+            },
+            {
+              "label": "Supermicro servers",
+              "note": "firmware disables export controls"
+            },
+            {
+              "label": "US and European data centers",
+              "note": ""
+            },
+            {
+              "label": "Shell companies",
+              "note": "redirect the hardware"
+            },
+            {
+              "label": "Buyers in China",
+              "note": ""
+            }
+          ]
+        }
       ]
     },
     {
@@ -91,6 +257,30 @@
         {
           "name": "The Economist \u2013 The Cost of Reunification",
           "url": "https://www.economist.com/europe/2020/10/02/the-cost-of-german-reunification"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "Eleven months to one Germany",
+          "events": [
+            {
+              "when": "9 November 1989",
+              "what": "The Berlin Wall opens after weeks of mass protests"
+            },
+            {
+              "when": "Within months",
+              "what": "The ruling party collapses and East Germany votes to join the West"
+            },
+            {
+              "when": "3 October 1990",
+              "what": "The two German states officially merge"
+            },
+            {
+              "when": "Two decades on",
+              "what": "Over \u20ac1 trillion has gone to rebuilding the former East"
+            }
+          ]
         }
       ]
     },
@@ -116,6 +306,152 @@
         {
           "name": "Hugging Face Blog: \"Scaling Transformers to 64k Tokens with Sparse Attention\"",
           "url": "https://huggingface.co/blog/sparse-attention"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Memory traffic as sequences grow",
+          "x": "Sequence length, N",
+          "y": "Memory traffic",
+          "series": [
+            {
+              "name": "Full attention, O(N\u00b2)",
+              "points": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.833,
+                  0.694
+                ],
+                [
+                  1.667,
+                  2.778
+                ],
+                [
+                  2.5,
+                  6.25
+                ],
+                [
+                  3.333,
+                  11.111
+                ],
+                [
+                  4.167,
+                  17.361
+                ],
+                [
+                  5.0,
+                  25.0
+                ],
+                [
+                  5.833,
+                  34.028
+                ],
+                [
+                  6.667,
+                  44.444
+                ],
+                [
+                  7.5,
+                  56.25
+                ],
+                [
+                  8.333,
+                  69.444
+                ],
+                [
+                  9.167,
+                  84.028
+                ],
+                [
+                  10.0,
+                  100.0
+                ]
+              ]
+            },
+            {
+              "name": "Sparse attention, O(N\u00b7k)",
+              "points": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.833,
+                  1.333
+                ],
+                [
+                  1.667,
+                  2.667
+                ],
+                [
+                  2.5,
+                  4.0
+                ],
+                [
+                  3.333,
+                  5.333
+                ],
+                [
+                  4.167,
+                  6.667
+                ],
+                [
+                  5.0,
+                  8.0
+                ],
+                [
+                  5.833,
+                  9.333
+                ],
+                [
+                  6.667,
+                  10.667
+                ],
+                [
+                  7.5,
+                  12.0
+                ],
+                [
+                  8.333,
+                  13.333
+                ],
+                [
+                  9.167,
+                  14.667
+                ],
+                [
+                  10.0,
+                  16.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": "What the kernel does",
+          "steps": [
+            {
+              "label": "Pick a pattern",
+              "note": "sliding window, global or learned"
+            },
+            {
+              "label": "Pack the indices",
+              "note": "non-zero pairs in contiguous blocks"
+            },
+            {
+              "label": "Tensor Cores",
+              "note": "16-bit QK\u1d40"
+            },
+            {
+              "label": "Softmax",
+              "note": "denominator kept in fp32"
+            }
+          ]
         }
       ]
     }

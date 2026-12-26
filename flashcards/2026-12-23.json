@@ -24,6 +24,34 @@
           "name": "SpaceNews \u2013 \"Atmosphere\u2011X plans 48\u2011satellite GNSS\u2011RO constellation\"",
           "url": "https://spacenews.com/atmosphere-x-gnss-ro-constellation/"
         }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "From GPS signal to weather forecast",
+          "steps": [
+            {
+              "label": "GNSS satellite",
+              "note": "GPS, Galileo or BeiDou"
+            },
+            {
+              "label": "Signal grazes the limb",
+              "note": "the atmosphere bends and delays it"
+            },
+            {
+              "label": "LEO cubesat",
+              "note": "measures phase and amplitude"
+            },
+            {
+              "label": "Vertical profile",
+              "note": "temperature, pressure, humidity"
+            },
+            {
+              "label": "Forecast model",
+              "note": "about 15% less temperature error"
+            }
+          ]
+        }
       ]
     },
     {
@@ -47,6 +75,221 @@
         {
           "name": "Texas Instruments \u2013 \u201cUnderstanding Sigma\u2011Delta ADCs\u201d",
           "url": "https://www.ti.com/lit/an/slyt103/slyt103.pdf"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Noise is pushed out of the signal band",
+          "x": "Frequency",
+          "y": "Quantization noise",
+          "series": [
+            {
+              "name": "First order",
+              "points": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.087,
+                  0.174
+                ],
+                [
+                  0.175,
+                  0.347
+                ],
+                [
+                  0.262,
+                  0.518
+                ],
+                [
+                  0.349,
+                  0.684
+                ],
+                [
+                  0.436,
+                  0.845
+                ],
+                [
+                  0.524,
+                  1.0
+                ],
+                [
+                  0.611,
+                  1.147
+                ],
+                [
+                  0.698,
+                  1.286
+                ],
+                [
+                  0.785,
+                  1.414
+                ],
+                [
+                  0.873,
+                  1.532
+                ],
+                [
+                  0.96,
+                  1.638
+                ],
+                [
+                  1.047,
+                  1.732
+                ],
+                [
+                  1.134,
+                  1.813
+                ],
+                [
+                  1.222,
+                  1.879
+                ],
+                [
+                  1.309,
+                  1.932
+                ],
+                [
+                  1.396,
+                  1.97
+                ],
+                [
+                  1.484,
+                  1.992
+                ],
+                [
+                  1.571,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "name": "Second order",
+              "points": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.087,
+                  0.03
+                ],
+                [
+                  0.175,
+                  0.121
+                ],
+                [
+                  0.262,
+                  0.268
+                ],
+                [
+                  0.349,
+                  0.468
+                ],
+                [
+                  0.436,
+                  0.714
+                ],
+                [
+                  0.524,
+                  1.0
+                ],
+                [
+                  0.611,
+                  1.316
+                ],
+                [
+                  0.698,
+                  1.653
+                ],
+                [
+                  0.785,
+                  2.0
+                ],
+                [
+                  0.873,
+                  2.347
+                ],
+                [
+                  0.96,
+                  2.684
+                ],
+                [
+                  1.047,
+                  3.0
+                ],
+                [
+                  1.134,
+                  3.286
+                ],
+                [
+                  1.222,
+                  3.532
+                ],
+                [
+                  1.309,
+                  3.732
+                ],
+                [
+                  1.396,
+                  3.879
+                ],
+                [
+                  1.484,
+                  3.97
+                ],
+                [
+                  1.571,
+                  4.0
+                ]
+              ]
+            },
+            {
+              "name": "No shaping",
+              "points": [
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.524,
+                  1.0
+                ],
+                [
+                  1.047,
+                  1.0
+                ],
+                [
+                  1.571,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": "A sigma-delta converter",
+          "steps": [
+            {
+              "label": "RC anti-alias filter",
+              "note": "first order is often enough"
+            },
+            {
+              "label": "\u03a3\u0394 modulator",
+              "note": "oversamples and shapes the noise"
+            },
+            {
+              "label": "CIC filter",
+              "note": "lowers the sample rate"
+            },
+            {
+              "label": "FIR filter",
+              "note": "fixes droop, removes leftover noise"
+            }
+          ]
         }
       ]
     },
@@ -73,6 +316,34 @@
           "name": "BBC News",
           "url": "https://www.bbc.com/news/world-latin-america-2026-12-06"
         }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "Terms of the deal",
+          "steps": [
+            {
+              "label": "Maduro steps down",
+              "note": "in exchange for immunity"
+            },
+            {
+              "label": "Interim government",
+              "note": "runs for 12 months"
+            },
+            {
+              "label": "Benchmarks met",
+              "note": "reforms and anti-corruption"
+            },
+            {
+              "label": "Oil sanctions lifted",
+              "note": "provisionally"
+            },
+            {
+              "label": "Elections",
+              "note": "scheduled for mid-2027"
+            }
+          ]
+        }
       ]
     },
     {
@@ -96,6 +367,38 @@
         {
           "name": "BBC History \u2013 The United Nations",
           "url": "https://www.bbc.co.uk/history/worldwars/coldwar/un_overview_01.shtml"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "The first decades of the UN",
+          "events": [
+            {
+              "when": "June 26, 1945",
+              "what": "The Charter is signed in San Francisco"
+            },
+            {
+              "when": "October 24, 1945",
+              "what": "The UN officially comes into force"
+            },
+            {
+              "when": "1948",
+              "what": "Universal Declaration of Human Rights and first peacekeeping mission"
+            },
+            {
+              "when": "1950",
+              "what": "Korean War shows the limits of a Security Council with vetoes"
+            },
+            {
+              "when": "1956",
+              "what": "Suez Crisis"
+            },
+            {
+              "when": "2015",
+              "what": "Sustainable Development Goals"
+            }
+          ]
         }
       ]
     },
@@ -121,6 +424,46 @@
         {
           "name": "Hugging Face Transformers Integration Guide",
           "url": "https://github.com/huggingface/transformers/blob/main/docs/source/flash_attention.md"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "Why it is faster",
+          "steps": [
+            {
+              "label": "Q, K and V in tiles",
+              "note": "streamed through shared memory"
+            },
+            {
+              "label": "One fused kernel",
+              "note": "softmax, dropout and multiply together"
+            },
+            {
+              "label": "Attention stays on-chip",
+              "note": "the full matrix is never written out"
+            },
+            {
+              "label": "Up to 90% less traffic",
+              "note": "to global memory"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Reported gains over the baseline",
+          "items": [
+            {
+              "label": "Peak memory reduction, GPT-NeoX-20B",
+              "value": 2.3,
+              "text": "2.3\u00d7"
+            },
+            {
+              "label": "Training speed-up, BERT-large",
+              "value": 1.8,
+              "text": "1.8\u00d7"
+            }
+          ]
         }
       ]
     }

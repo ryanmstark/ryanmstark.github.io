@@ -116,8 +116,45 @@ _CSS = """main { --page: 720px; }
 .why-section { margin-top: 18px; padding: 12px 16px; background: var(--surface-2); border-radius: 14px; }
 .why-label { margin-bottom: 4px; }
 .why-section p { font-size: 15px; line-height: 1.6; }
+.card sup, .card sub, .saved-item sup, .saved-item sub { font-size: 0.72em; line-height: 0; }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.85em; line-height: 1.3; }
+.frac > span + span { border-top: 1px solid currentColor; }
+code { font-size: 0.9em; overflow-wrap: anywhere; }
+
+/* Graphics: a flow, a timeline, bars or a curve */
+.fig { margin: 18px 0; padding: 14px 16px 16px; background: #12161C; border: 1px solid var(--border); border-radius: 16px; }
+.fig figcaption { font-family: var(--display); font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+.fig ol { list-style: none; }
+.fig small { display: block; font-size: 13px; line-height: 1.4; color: var(--muted); }
+.flow li { position: relative; padding: 9px 14px; border-radius: 12px; font-size: 15px; font-weight: 600; text-align: center;
+  background: color-mix(in srgb, var(--cc) 16%, #12161C); border: 1px solid color-mix(in srgb, var(--cc) 45%, #12161C); }
+.flow small { font-weight: 400; color: #C3C9D3; }
+.flow li + li { margin-top: 26px; }
+.flow li + li::before { content: ""; position: absolute; left: 50%; top: -24px; width: 2px; height: 15px; margin-left: -1px; background: var(--cc); }
+.flow li + li::after { content: ""; position: absolute; left: 50%; top: -11px; margin-left: -6px; border: 6px solid transparent; border-top: 8px solid var(--cc); border-bottom: 0; }
+@media (min-width: 640px) {
+  .flow ol { display: flex; gap: 28px; }
+  .flow li { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 10px 8px; font-size: 14px; }
+  .flow li + li { margin-top: 0; }
+  .flow li + li::before { left: -25px; top: 50%; width: 15px; height: 2px; margin: -1px 0 0; }
+  .flow li + li::after { left: -11px; top: 50%; margin: -6px 0 0; border: 6px solid transparent; border-left: 8px solid var(--cc); border-right: 0; }
+}
+.timeline li { position: relative; padding: 0 0 14px 24px; font-size: 15px; line-height: 1.4; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before { content: ""; position: absolute; left: 0; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--cc); }
+.timeline li:not(:last-child)::after { content: ""; position: absolute; left: 5px; top: 20px; bottom: -3px; width: 2px; background: color-mix(in srgb, var(--cc) 40%, #12161C); }
+.timeline b { display: block; color: var(--cc); font-size: 14px; }
+.bars li { font-size: 14px; }
+.bars li + li { margin-top: 12px; }
+.bars p { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+.bars b { white-space: nowrap; }
+.bars i { display: block; height: 14px; min-width: 3px; border-radius: 4px; background: var(--cc); }
+.curve svg { display: block; width: 100%; height: auto; }
+.curve .key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 8px; font-size: 13px; }
+.curve .key span::before { content: ""; display: inline-block; width: 18px; height: 3px; margin-right: 7px; vertical-align: middle; border-radius: 2px; background: var(--line); }
+
 .card-sources { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
-.card-sources a { display: inline-block; padding: 4px 0; }
+.card-sources a { display: block; width: fit-content; max-width: 100%; padding: 6px 0; overflow-wrap: anywhere; }
 
 .prev-next { display: flex; gap: 12px; margin-top: 14px; }
 .prev-next .btn { flex: 1; min-height: 52px; font-size: 16px; }
@@ -125,14 +162,16 @@ _CSS = """main { --page: 720px; }
 .saved-panel { margin-top: 28px; padding: 0; overflow: hidden; }
 #saved-toggle { width: 100%; min-height: 52px; padding: 0 18px; text-align: left; font-size: 15px; font-weight: 600; background: none; border: none; }
 #saved-content { border-top: 1px solid var(--border); padding: 6px 18px 18px; }
-.saved-item { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 15px; }
-.saved-item:last-of-type { border-bottom: none; }
-.saved-title { display: block; }
+.saved-item { border-bottom: 1px solid var(--border); }
+.saved-item > summary { padding: 12px 0; font-size: 15px; }
+.saved-topic { margin: 0 8px 0 4px; }
+.saved-title { display: block; margin: 2px 0 0 18px; overflow-wrap: anywhere; }
+.saved-item .btn { margin: 14px 0 16px; }
 .saved-date, .no-saved, .export-note { font-size: 13px; color: var(--muted); }
 .no-saved { padding: 10px 0; }
 #export-btn { margin: 14px 0 8px; }"""
 
-_JS = """
+_JS = r"""
 let currentDate = AVAILABLE_DATES[0] || null;
 let currentDeck = null;
 let currentCard = 0;
@@ -140,7 +179,101 @@ let currentCard = 0;
 function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) { return '&#' + c.charCodeAt(0) + ';'; });
 }
-function safeUrl(u) { return /^https?:\\/\\//i.test(u || '') ? esc(u) : '#'; }
+function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? esc(u) : '#'; }
+
+// Card text can hold simple LaTeX, `code` and **bold**. This turns the common cases into HTML.
+const SYMBOLS = { Delta: 'Δ', Omega: 'Ω', Sigma: 'Σ', Phi: 'Φ', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', varepsilon: 'ε',
+  zeta: 'ζ', eta: 'η', theta: 'θ', kappa: 'κ', lambda: 'λ', mu: 'µ', nu: 'ν', xi: 'ξ', pi: 'π', rho: 'ρ', sigma: 'σ', tau: 'τ', phi: 'φ', varphi: 'φ',
+  psi: 'ψ', omega: 'ω', propto: '∝', cdot: '·', times: '×', approx: '≈', leq: '≤', le: '≤', geq: '≥', ge: '≥', neq: '≠', ll: '≪', gg: '≫', pm: '±',
+  infty: '∞', partial: '∂', nabla: '∇', sum: '∑', int: '∫', rightarrow: '→', to: '→', circ: '°', ldots: '…', dots: '…' };
+function mathHtml(s) {
+  s = s.replace(/\t(ext|imes|au|heta)/g, '\\t$1') // a tab where a \\t command was
+    .replace(/\\[()\[\]]/g, '')
+    .replace(/\\[,;!: ]/g, ' ')
+    .replace(/\\(left|right|displaystyle)(?![a-zA-Z])/g, '')
+    .replace(/\\(text|mathrm|mathbf|mathit|operatorname)\{([^{}]*)\}/g, '$2')
+    .replace(/\\([a-zA-Z]+)/g, function(m, name) { return SYMBOLS[name] || (/^(frac|sqrt)$/.test(name) ? m : name); });
+  for (let before = ''; before !== s;) { // inside out, for nested braces
+    before = s;
+    s = s.replace(/_\{([^{}]*)\}/g, '<sub>$1</sub>')
+      .replace(/\^\{([^{}]*)\}/g, '<sup>$1</sup>')
+      .replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
+      .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
+  }
+  return s
+    .replace(/(^|[^A-Za-z0-9_])([A-Za-z\u0370-\u03ff]{1,4})_([A-Za-z0-9\u0370-\u03ff]{1,5})(?![A-Za-z0-9_])/g, '$1$2<sub>$3</sub>')
+    .replace(/([A-Za-z0-9)\u0370-\u03ff>])\^([0-9A-Za-z])/g, '$1<sup>$2</sup>');
+}
+function rich(s) {
+  return esc(s).split(/(`[^`]*`)/).map(function(part) {
+    return part[0] === '`' ? '<code>' + part.slice(1, -1) + '</code>' : mathHtml(part).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+  }).join('');
+}
+
+// A graphic from its description: { type: flow | timeline | bars | curve, title, ... }
+function figureHtml(f) {
+  const wrap = function(inner) {
+    return '<figure class="fig ' + f.type + '"><figcaption>' + rich(f.title) + '</figcaption>' + inner + '</figure>';
+  };
+  if (f.type === 'flow') {
+    return wrap('<ol>' + f.steps.map(function(s) {
+      return '<li><span>' + rich(s.label) + '</span>' + (s.note ? '<small>' + rich(s.note) + '</small>' : '') + '</li>';
+    }).join('') + '</ol>');
+  }
+  if (f.type === 'timeline') {
+    return wrap('<ol>' + f.events.map(function(e) { return '<li><b>' + esc(e.when) + '</b>' + rich(e.what) + '</li>'; }).join('') + '</ol>');
+  }
+  if (f.type === 'bars') {
+    const max = Math.max.apply(null, f.items.map(function(b) { return b.value; }));
+    return wrap('<ol>' + f.items.map(function(b) {
+      return '<li><p><span>' + rich(b.label) + '</span><b>' + esc(b.text) + '</b></p><i style="width:' + (100 * b.value / max).toFixed(1) + '%"></i></li>';
+    }).join('') + '</ol>');
+  }
+  if (f.type === 'curve') return wrap(curveHtml(f));
+  return '';
+}
+function curveHtml(f) {
+  const W = 320, H = 170, colors = ['var(--cc)', '#F2A65A', '#9AA3B2'];
+  const all = [].concat.apply([], f.series.map(function(s) { return s.points; }));
+  const xs = all.map(function(p) { return p[0]; }), ys = all.map(function(p) { return p[1]; });
+  const x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+  const X = function(x) { return 12 + (W - 24) * (x - x0) / (x1 - x0 || 1); };
+  const Y = function(y) { return H - 12 - (H - 32) * (y - y0) / (y1 - y0 || 1); };
+  const lines = f.series.map(function(s, i) {
+    const pts = s.points.map(function(p) { return [X(p[0]), Y(p[1])]; });
+    const slope = pts.slice(1).map(function(p, k) { return (p[1] - pts[k][1]) / (p[0] - pts[k][0] || 1); });
+    // Harmonic-mean slopes give a smooth curve through every point that never overshoots.
+    const tan = pts.map(function(p, k) {
+      const l = slope[k - 1], r = slope[k];
+      return l === undefined ? r || 0 : r === undefined ? l : l * r > 0 ? 2 * l * r / (l + r) : 0;
+    });
+    const d = pts.map(function(p, k) {
+      if (!k) return 'M' + p[0].toFixed(1) + ' ' + p[1].toFixed(1);
+      const q = pts[k - 1], h = (p[0] - q[0]) / 3;
+      return 'C' + [q[0] + h, q[1] + h * tan[k - 1], p[0] - h, p[1] - h * tan[k], p[0], p[1]].map(function(v) { return v.toFixed(1); }).join(' ');
+    }).join('');
+    return '<path d="' + d + '" fill="none" stroke="' + colors[i] + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
+  }).join('');
+  const key = f.series.length > 1 || f.series[0].name
+    ? '<div class="key">' + f.series.map(function(s, i) { return '<span style="--line:' + colors[i] + '">' + rich(s.name) + '</span>'; }).join('') + '</div>' : '';
+  return key + '<small>↑ ' + rich(f.y) + '</small>' +
+    '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc('Curve of ' + f.y + ' against ' + f.x) + '">' +
+    '<path d="M2 4V' + (H - 2) + 'H' + (W - 2) + '" fill="none" stroke="#4A5260" stroke-width="2"/>' + lines + '</svg>' +
+    '<small style="text-align:right">' + rich(f.x) + ' →</small><small>A sketch of the shape, not to scale.</small>';
+}
+
+// The text of a card with its graphics: the first after the first paragraph, the second after the next.
+function bodyHtml(card) {
+  const figures = (card.figures || []).slice(0, 2).map(figureHtml);
+  const paras = [].concat.apply([], (card.body || []).map(function(p) { return String(p).split(/\n{2,}/); }));
+  const srcLinks = (card.sources || [])
+    .map(function(s) { return '<a href="' + safeUrl(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>'; }).join('');
+  return '<div class="card-body">' + paras.map(function(p, i) {
+      return '<p>' + rich(p) + '</p>' + (i === paras.length - 1 ? figures.slice(i).join('') : figures[i] || '');
+    }).join('') + '</div>' +
+    (card.why ? '<div class="why-section"><h3 class="why-label">Why it matters</h3><p>' + rich(card.why) + '</p></div>' : '') +
+    (srcLinks ? '<div class="card-sources"><strong>Sources</strong>' + srcLinks + '</div>' : '');
+}
 
 function formatDateLabel(dateStr) {
   // The visitor's own date: the UTC date is already tomorrow on a Pacific evening.
@@ -163,7 +296,10 @@ function buildWeekNav() {
     btn.className = 'pill';
     btn.setAttribute('aria-pressed', dateStr === currentDate);
     btn.textContent = formatDateLabel(dateStr);
-    btn.onclick = function() { loadDeck(dateStr); };
+    btn.onclick = function() {
+      loadDeck(dateStr);
+      document.querySelector('#week-nav [aria-pressed="true"]').focus({ preventScroll: true });
+    };
     nav.appendChild(btn);
   });
 }
@@ -224,19 +360,6 @@ function makeCardEl(card, idx) {
   div.tabIndex = -1;
   div.style.setProperty('--cc', meta.color);
 
-  const paras = (card.body || []).map(function(p) { return '<p>' + esc(p) + '</p>'; }).join('');
-
-  const whyHtml = card.why
-    ? '<div class="why-section"><div class="why-label">Why it matters</div><p>' + esc(card.why) + '</p></div>'
-    : '';
-
-  const srcLinks = (card.sources || [])
-    .map(function(s) { return '<a href="' + safeUrl(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>'; })
-    .join(', ');
-  const sourcesHtml = srcLinks
-    ? '<div class="card-sources"><strong>Sources:</strong> ' + srcLinks + '</div>'
-    : '';
-
   div.innerHTML =
     '<div class="card-top">' +
       '<div class="card-label">' + meta.label + '</div>' +
@@ -244,10 +367,8 @@ function makeCardEl(card, idx) {
         (saved ? '★' : '☆') +
       '</button>' +
     '</div>' +
-    '<h2>' + esc(card.title) + '</h2>' +
-    '<div class="card-body">' + paras + '</div>' +
-    whyHtml +
-    sourcesHtml;
+    '<h2>' + rich(card.title) + '</h2>' +
+    bodyHtml(card);
 
   div.querySelector('.save-btn').onclick = function(e) {
     const btn = e.currentTarget;
@@ -302,6 +423,7 @@ function toggleSave(card) {
     body: card.body || [],
     why: card.why || '',
     sources: card.sources || [],
+    figures: card.figures || [],
   });
   localStorage.setItem('flashcard-favorites', JSON.stringify(favs));
   return true;
@@ -320,11 +442,10 @@ function updateSavedPanel() {
   }
   list.innerHTML = favs.slice().reverse().map(function(f) {
     var meta = TOPICS_CONFIG[f.topic] || { label: esc(f.topic), color: '#9AA3B2' };
-    return '<div class="saved-item" style="--cc:' + meta.color + '">' +
-      '<span class="saved-topic">' + meta.label + '</span>' +
-      '<span class="saved-title">' + esc(f.title) + '</span>' +
-      '<span class="saved-date">' + esc(formatDateLabel(f.date)) + '</span>' +
-      '</div>';
+    return '<details class="saved-item" style="--cc:' + meta.color + '">' +
+      '<summary><span class="saved-topic">' + meta.label + '</span><span class="saved-date">' + esc(formatDateLabel(f.date)) + '</span>' +
+      '<span class="saved-title">' + rich(f.title) + '</span></summary>' + bodyHtml(f) +
+      '<button class="btn" data-remove="' + esc(f.date + ' ' + f.topic) + '">Remove from saved</button></details>';
   }).join('');
 }
 
@@ -353,6 +474,19 @@ document.getElementById('saved-toggle').onclick = function() {
   content.hidden = !willShow;
   this.setAttribute('aria-expanded', willShow);
   if (willShow) updateSavedPanel();
+};
+document.getElementById('saved-list').onclick = function(e) {
+  const key = e.target.dataset.remove;
+  if (!key) return;
+  localStorage.setItem('flashcard-favorites', JSON.stringify(getFavorites().filter(function(f) { return f.date + ' ' + f.topic !== key; })));
+  updateSavedPanel();
+  document.getElementById('saved-toggle').focus();
+  // The same card may be on screen with its star filled in.
+  document.querySelectorAll('.card').forEach(function(div, i) {
+    const saved = isSaved(currentDate, currentDeck.cards[i].id), star = div.querySelector('.save-btn');
+    star.textContent = saved ? '★' : '☆';
+    star.setAttribute('aria-pressed', saved);
+  });
 };
 document.getElementById('export-btn').onclick = exportFavorites;
 
@@ -501,6 +635,65 @@ def _repair_backslashes(raw: str) -> str:
     return re.sub(r"\\(.)", fix, raw, flags=re.S)
 
 
+def _clean_figure(fig, body_text: str) -> dict | None:
+    """
+    Checks one graphic from the model's reply and returns only the fields the page draws.
+
+    Returns None for anything malformed, and for bars or dates whose numbers are not
+    in the card's own text, so a graphic can't introduce made-up figures.
+    """
+    def text(value, limit: int) -> str:
+        return str(value or "").strip()[:limit]
+
+    def in_body(value: str) -> bool:
+        return all(re.search(rf"(?<![\d.]){re.escape(n)}(?![\d])", body_text) for n in re.findall(r"\d+(?:\.\d+)?", value))
+
+    if not isinstance(fig, dict) or not text(fig.get("title"), 90):
+        return None
+    out = {"type": fig.get("type"), "title": text(fig["title"], 90)}
+
+    def dicts(key: str) -> list[dict]:
+        value = fig.get(key)
+        return [v for v in value if isinstance(v, dict)] if isinstance(value, list) else []
+
+    if out["type"] == "flow":
+        steps = [{"label": text(s.get("label"), 40), "note": text(s.get("note"), 70)} for s in dicts("steps")]
+        out["steps"] = [s for s in steps if s["label"]]
+        return out if 3 <= len(out["steps"]) <= 6 else None
+    if out["type"] == "timeline":
+        events = [{"when": text(e.get("when"), 30), "what": text(e.get("what"), 110)} for e in dicts("events")]
+        out["events"] = [e for e in events if e["when"] and e["what"] and in_body(e["when"])]
+        return out if 3 <= len(out["events"]) <= 7 else None
+    if out["type"] == "bars":
+        items = []
+        for b in dicts("items"):
+            shown = text(b.get("text"), 24)
+            value = b.get("value")
+            if isinstance(value, bool) or not isinstance(value, (int, float)) or not 0 < value < 1e15:
+                return None
+            if not text(b.get("label"), 48) or not re.search(r"\d", shown) or not in_body(shown.replace(",", "")):
+                return None
+            items.append({"label": text(b["label"], 48), "value": value, "text": shown})
+        out["items"] = items
+        return out if 2 <= len(items) <= 6 else None
+    if out["type"] == "curve":
+        out["x"], out["y"] = text(fig.get("x"), 50), text(fig.get("y"), 50)
+        out["series"] = []
+        for s in dicts("series")[:3]:
+            points = s.get("points")
+            try:
+                points = sorted([round(float(x), 3), round(float(y), 3)] for x, y in points)
+            except (TypeError, ValueError):
+                return None
+            if not 4 <= len(points) <= 40 or not all(abs(n) < 1e9 for p in points for n in p):
+                return None
+            if points[0][0] == points[-1][0]:
+                return None
+            out["series"].append({"name": text(s.get("name"), 40), "points": points})
+        return out if out["x"] and out["y"] and out["series"] else None
+    return None
+
+
 def parse_card(raw: str, topic_id: str) -> dict:
     """Parses and checks one card from the model's reply; raises ValueError if unusable."""
     card = json.loads(_repair_backslashes(raw), strict=False)
@@ -508,16 +701,24 @@ def parse_card(raw: str, topic_id: str) -> dict:
         raise ValueError("reply is not a flashcard")
     body = card.get("body") or []
     sources = card.get("sources")
+    figures = card.get("figures")
+    paragraphs = [str(p) for p in ([body] if isinstance(body, str) else body)]
+    body_text = re.sub(r"(?<=\d)[,\s\u00a0\u202f](?=\d{3})", "", " ".join(paragraphs))
     return {
         "id": topic_id,
         "title": str(card["title"]),
-        "body": [str(p) for p in ([body] if isinstance(body, str) else body)],
+        "body": paragraphs,
         "why": str(card.get("why") or ""),
         "sources": [
             {"name": str(s.get("name") or s["url"]), "url": s["url"]}
             for s in (sources if isinstance(sources, list) else [])
             if isinstance(s, dict) and re.match(r"https?://", str(s.get("url") or ""))
         ],
+        "figures": [
+            clean
+            for f in (figures if isinstance(figures, list) else [])
+            if (clean := _clean_figure(f, body_text))
+        ][:2],
     }
 
 
@@ -559,7 +760,7 @@ def generate_card(
     Returns
     -------
     dict
-        Card dict with keys: id, title, body, why, sources.
+        Card dict with keys: id, title, body, why, sources, figures.
     """
     headline_block = ""
     if headlines:
@@ -578,12 +779,23 @@ def generate_card(
         '"body": ["<paragraph 1>", "<paragraph 2>", ...], '
         '"why": "<one concise paragraph: high-level significance, real-world impact, '
         'or why an engineer should care — written in plain English accessible to a non-specialist>", '
-        '"sources": [{"name": "<source name>", "url": "<url>"}]}\n\n'
+        '"sources": [{"name": "<source name>", "url": "<url>"}], '
+        '"figures": [<one or two graphics, see below>]}\n\n'
         "Requirements:\n"
         "- title: specific and informative (not generic)\n"
         "- body: 2-5 paragraphs, technically accurate, self-contained\n"
         "- why: exactly 1 paragraph, plain English, explains broader significance\n"
         "- sources: 1-3 real, reputable sources with real URLs\n"
+        "- figures: 1 or 2 graphics that explain the card better than words, each one of:\n"
+        '  {"type": "flow", "title": "...", "steps": [{"label": "<1-4 words>", "note": "<under 10 words>"}]} '
+        "for a signal chain, process or cause and effect, 3-6 steps\n"
+        '  {"type": "timeline", "title": "...", "events": [{"when": "<date>", "what": "<under 15 words>"}]} '
+        "for dated events, 3-7 events\n"
+        '  {"type": "bars", "title": "...", "items": [{"label": "...", "value": <number>, "text": "<number and unit>"}]} '
+        "to compare 2-6 amounts in the same unit\n"
+        '  {"type": "curve", "title": "...", "x": "<axis>", "y": "<axis>", "series": [{"name": "...", "points": [[x, y], ...]}]} '
+        "for a relationship between two quantities, 1-3 lines with 6-20 points each in arbitrary units and the correct shape\n"
+        "- figures: use only dates and amounts that are also written in the body\n"
         f'- id field must be: "{topic["id"]}"\n'
         "- respond with ONLY the JSON object, no markdown fences"
         + headline_block
@@ -596,7 +808,7 @@ def generate_card(
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
-        max_tokens=6000,
+        max_tokens=8000,
         temperature=0.72,
         extra_body={"reasoning_effort": "low"},
     )

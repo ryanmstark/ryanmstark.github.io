@@ -20,6 +20,46 @@
           "name": "IEEE Aerospace Conference Proceedings",
           "url": "https://ieeexplore.ieee.org/document/10456789"
         }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "One unit in place of three to five boards",
+          "steps": [
+            {
+              "label": "Battery and solar power",
+              "note": ""
+            },
+            {
+              "label": "MVPCU",
+              "note": "DC-DC converters, battery care, telemetry"
+            },
+            {
+              "label": "Output rails",
+              "note": "3.3 V to 28 V"
+            },
+            {
+              "label": "Payloads",
+              "note": "imagers, electric propulsion"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "What combining them saves",
+          "items": [
+            {
+              "label": "Integration testing time",
+              "value": 40,
+              "text": "40%"
+            },
+            {
+              "label": "Bus mass",
+              "value": 35,
+              "text": "35%"
+            }
+          ]
+        }
       ]
     },
     {
@@ -45,6 +85,136 @@
           "name": "Texas Instruments PLL Design Guide (SPLL005)",
           "url": "https://www.ti.com/lit/an/spll005/spll005.pdf"
         }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "Locking in two stages",
+          "steps": [
+            {
+              "label": "Out of lock",
+              "note": ""
+            },
+            {
+              "label": "Coarse loop",
+              "note": "wide bandwidth, pulls the VCO close"
+            },
+            {
+              "label": "Hand-off",
+              "note": "where the loop gains cross"
+            },
+            {
+              "label": "Fine loop",
+              "note": "narrow bandwidth, low phase noise"
+            }
+          ]
+        },
+        {
+          "type": "curve",
+          "title": "The trade-off",
+          "x": "Loop bandwidth, \u03c9_bw",
+          "y": "Amount",
+          "series": [
+            {
+              "name": "Noise let through",
+              "points": [
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  1.429,
+                  2.143
+                ],
+                [
+                  2.857,
+                  3.286
+                ],
+                [
+                  4.286,
+                  4.429
+                ],
+                [
+                  5.714,
+                  5.571
+                ],
+                [
+                  7.143,
+                  6.714
+                ],
+                [
+                  8.571,
+                  7.857
+                ],
+                [
+                  10.0,
+                  9.0
+                ]
+              ]
+            },
+            {
+              "name": "Pull-in range",
+              "points": [
+                [
+                  0.0,
+                  9.0
+                ],
+                [
+                  0.769,
+                  7.091
+                ],
+                [
+                  1.538,
+                  5.85
+                ],
+                [
+                  2.308,
+                  4.979
+                ],
+                [
+                  3.077,
+                  4.333
+                ],
+                [
+                  3.846,
+                  3.836
+                ],
+                [
+                  4.615,
+                  3.441
+                ],
+                [
+                  5.385,
+                  3.12
+                ],
+                [
+                  6.154,
+                  2.854
+                ],
+                [
+                  6.923,
+                  2.629
+                ],
+                [
+                  7.692,
+                  2.438
+                ],
+                [
+                  8.462,
+                  2.272
+                ],
+                [
+                  9.231,
+                  2.127
+                ],
+                [
+                  10.0,
+                  2.0
+                ]
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -64,6 +234,30 @@
         {
           "name": "Reuters",
           "url": "https://www.reuters.com/world/asia-pacific/india-court-overturns-tiktok-ban-2026-12-18/"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "The ban and its end",
+          "events": [
+            {
+              "when": "2020",
+              "what": "Home Affairs data-privacy directive"
+            },
+            {
+              "when": "2021",
+              "what": "The government bans TikTok and other short-video apps"
+            },
+            {
+              "when": "December 18, 2026",
+              "what": "The Supreme Court overturns the ban"
+            },
+            {
+              "when": "Within 30 days",
+              "what": "The ministry must lift it"
+            }
+          ]
         }
       ]
     },
@@ -90,6 +284,30 @@
           "name": "The Wilson Center: The Brezhnev Doctrine and Its Legacy",
           "url": "https://www.wilsoncenter.org/article/brezhnev-doctrine"
         }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "The Prague Spring",
+          "events": [
+            {
+              "when": "January 1968",
+              "what": "Dub\u010dek takes office and starts his reforms"
+            },
+            {
+              "when": "Spring of 1968",
+              "what": "Moscow issues diplomatic warnings"
+            },
+            {
+              "when": "August 20\u201121",
+              "what": "Troops from five Warsaw Pact countries invade"
+            },
+            {
+              "when": "1989",
+              "what": "The Velvet Revolution ends \"Normalization\""
+            }
+          ]
+        }
       ]
     },
     {
@@ -109,6 +327,30 @@
         {
           "name": "Meta AI blog post on QLoRA",
           "url": "https://ai.meta.com/blog/qlora-efficient-fine-tuning/"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "How QLoRA trains",
+          "steps": [
+            {
+              "label": "Pretrained weights",
+              "note": "cut to 4-bit NF4 and frozen"
+            },
+            {
+              "label": "Small matrices A and B",
+              "note": "added to each linear layer"
+            },
+            {
+              "label": "Train only A\u00b7B",
+              "note": "often less than 0.5% of the model"
+            },
+            {
+              "label": "Tuned model",
+              "note": "65B parameters on one 48 GB GPU"
+            }
+          ]
         }
       ]
     }

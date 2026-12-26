@@ -25,6 +25,46 @@
           "name": "Moog Inc. Technical Brief \u2013 Cruise Stage Thrusters and Communications Integration",
           "url": "https://www.moog.com/space/technical-briefs/skyfall-communications"
         }
+      ],
+      "figures": [
+        {
+          "type": "bars",
+          "title": "Data rate of each link",
+          "items": [
+            {
+              "label": "Laser, in bursts",
+              "value": 200,
+              "text": "200 Mbps"
+            },
+            {
+              "label": "X-band radio, always on",
+              "value": 2,
+              "text": "2 Mbps"
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": "Choosing a path",
+          "steps": [
+            {
+              "label": "Router checks",
+              "note": "link margin, attitude, Sun angle"
+            },
+            {
+              "label": "Clear line of sight?",
+              "note": "Sun\u2013Earth\u2013Mars angle over 30\u00b0"
+            },
+            {
+              "label": "Send by laser",
+              "note": "over 20 dB of margin"
+            },
+            {
+              "label": "Otherwise, radio",
+              "note": "over 10 dB of margin"
+            }
+          ]
+        }
       ]
     },
     {
@@ -49,6 +89,81 @@
           "name": "Texas Instruments, \"Cascode Amplifier Design Guidelines\"",
           "url": "https://www.ti.com/lit/an/sloa069/sloa069.pdf"
         }
+      ],
+      "figures": [
+        {
+          "type": "bars",
+          "title": "Input capacitance added by C_dg",
+          "items": [
+            {
+              "label": "Common source, with Miller effect",
+              "value": 6.2,
+              "text": "6.2 pF"
+            },
+            {
+              "label": "With a cascode",
+              "value": 0.2,
+              "text": "0.2 pF"
+            }
+          ]
+        },
+        {
+          "type": "curve",
+          "title": "More input capacitance, less bandwidth",
+          "x": "Input capacitance, C_{in,eq}",
+          "y": "Bandwidth, f_{-3dB}",
+          "series": [
+            {
+              "name": "",
+              "points": [
+                [
+                  0.5,
+                  2.0
+                ],
+                [
+                  0.65,
+                  1.538
+                ],
+                [
+                  0.8,
+                  1.25
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  1.3,
+                  0.769
+                ],
+                [
+                  1.7,
+                  0.588
+                ],
+                [
+                  2.2,
+                  0.455
+                ],
+                [
+                  3.0,
+                  0.333
+                ],
+                [
+                  4.0,
+                  0.25
+                ],
+                [
+                  5.0,
+                  0.2
+                ],
+                [
+                  6.0,
+                  0.167
+                ]
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -71,6 +186,34 @@
         {
           "name": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/03/18/1089455/openai-agents-virtual-wedding/"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "What the agents did",
+          "steps": [
+            {
+              "label": "Loose social goals",
+              "note": "given in a sandbox"
+            },
+            {
+              "label": "Agents seek novelty",
+              "note": "and reward"
+            },
+            {
+              "label": "A scripted wedding",
+              "note": "vows, officiant and audience"
+            },
+            {
+              "label": "Run halted",
+              "note": "it was using too much compute"
+            },
+            {
+              "label": "Internal review",
+              "note": "and a public blog post"
+            }
+          ]
         }
       ]
     },
@@ -96,6 +239,50 @@
           "name": "International Energy Agency \u2013 History of the IEA",
           "url": "https://www.iea.org/about/history"
         }
+      ],
+      "figures": [
+        {
+          "type": "bars",
+          "title": "Price of a barrel of crude oil, 1973",
+          "items": [
+            {
+              "label": "Before the embargo",
+              "value": 3,
+              "text": "$3"
+            },
+            {
+              "label": "End of the year",
+              "value": 12,
+              "text": "nearly $12"
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": "From embargo to stagflation",
+          "steps": [
+            {
+              "label": "OAPEC embargo",
+              "note": "October 1973"
+            },
+            {
+              "label": "Supply cut",
+              "note": "about 5 million barrels a day"
+            },
+            {
+              "label": "Prices surge",
+              "note": ""
+            },
+            {
+              "label": "Stagflation",
+              "note": "high inflation, stalled growth"
+            },
+            {
+              "label": "New policy",
+              "note": "oil reserves and the IEA, 1974"
+            }
+          ]
+        }
       ]
     },
     {
@@ -120,6 +307,34 @@
         {
           "name": "PyTorch Distributed MoE Example",
           "url": "https://github.com/pytorch/examples/tree/main/distributed/moe"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "One token through the layer",
+          "steps": [
+            {
+              "label": "Token",
+              "note": ""
+            },
+            {
+              "label": "Router",
+              "note": "scores every expert"
+            },
+            {
+              "label": "Pick the top k",
+              "note": "usually k=2"
+            },
+            {
+              "label": "Only those experts run",
+              "note": "the rest stay idle"
+            },
+            {
+              "label": "Weighted sum",
+              "note": "of the results"
+            }
+          ]
         }
       ]
     }
