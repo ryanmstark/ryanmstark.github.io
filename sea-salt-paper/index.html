@@ -8,16 +8,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/games/scorekeeper.css?v=2">
+  <link rel="stylesheet" href="/games/scorekeeper.css?v=3">
   <style>
     :root {
       --primary:      #0B6E69;
       --primary-dark: #095753;
       --tint:         #7FDDD2;
     }
-    .entry-table td.row-actions { text-align: right; white-space: nowrap; }
-    .row-actions button { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
-
     /* How the round ended */
     .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
     .choices button { padding: 0 8px; }
@@ -30,10 +27,10 @@
     .entry-table .entry-name { text-align: left; padding-left: 12px; min-width: 0; width: 100%; overflow-wrap: anywhere; }
     .entry-table td:last-child { padding-right: 12px; }
     .entry-table .entry-score { display: block; font-size: 12px; font-weight: 500; color: var(--tint); }
-    .entry-table input { width: 68px; }
+    .entry-table .score-cell, .entry-table input[type="text"] { width: 68px; }
     .count-btn { padding: 0 12px; }
     @media (max-width: 359px) {
-      .entry-table .score-cell, .entry-table input { width: 48px; }
+      .entry-table .score-cell, .entry-table input[type="text"] { width: 48px; }
       .entry-table td { padding: 8px 4px; }
       .entry-table .count-btn { padding: 0 8px; }
     }
@@ -65,35 +62,11 @@
     .counter-total small { display: block; font-family: Inter, Arial, sans-serif; font-size: 12px; font-weight: 500; color: var(--tint); }
     @media (min-width: 600px) { #counter { margin: auto; border-radius: 24px; max-height: 92dvh; } }
 
-    /* Number pad, used in place of the phone keyboard */
-    .score-cell {
-      width: 68px; height: 44px; padding: 0 6px; vertical-align: middle;
-      font-size: 16px; font-weight: 400; border-radius: 10px; background: var(--bg);
-    }
-    .score-cell.empty { color: #6E7685; }
-    [data-pad] { scroll-margin: 16px 0 calc(var(--pad-height, 0px) + 16px); }
-    [data-pad].pad-active { outline: 2px solid var(--tint); outline-offset: -2px; }
-    [data-pad].pad-fresh span { background: var(--primary); box-shadow: 0 0 0 3px var(--primary); }
-    #pad {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-      padding: 10px 12px calc(12px + env(safe-area-inset-bottom));
-      background: var(--surface); border-top: 1px solid var(--border);
-      touch-action: manipulation; user-select: none; -webkit-user-select: none;
-    }
-    #pad[hidden] { display: none; }
-    .pad-head, .pad-keys { max-width: 420px; margin: 0 auto; }
-    .pad-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
-    .pad-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--display); font-weight: 700; color: var(--tint); }
-    .pad-close { min-height: 36px; flex: none; }
-    .pad-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-    .pad-keys button { height: 52px; padding: 0; font-size: 22px; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
-    .pad-keys button:active:not(.primary) { background: #3A4351; }
-    .pad-keys button.primary { font-size: 17px; }
   </style>
 </head>
 <body>
   <header class="page-header">
-    <a href="/games/" class="back-link">‹ Games</a>
+    <a href="/games/" class="back-link"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Games</a>
     <h1>Sea Salt &amp; Paper</h1>
   </header>
 
@@ -117,14 +90,7 @@
 
   <dialog id="counter" aria-labelledby="counter-title"></dialog>
 
-  <div id="pad" role="group" aria-label="Number pad" hidden>
-    <div class="pad-head">
-      <span class="pad-label" aria-live="polite"></span>
-      <button type="button" class="pad-close">Close</button>
-    </div>
-    <div class="pad-keys"></div>
-  </div>
-
+  <script src="/games/scorekeeper.js?v=1"></script>
   <script>
     const TARGETS = { 2: 40, 3: 35, 4: 30 };
     const MAX_PLAYERS = 4;
@@ -136,15 +102,10 @@
     };
 
     const STORAGE_KEY = 'sea-salt-paper-state';
-    function saveToStorage() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-    }
-    function loadFromStorage() {
-      try { const s = localStorage.getItem(STORAGE_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; }
-    }
+    function saveToStorage() { writeSaved(STORAGE_KEY, state); }
 
-    let state = loadFromStorage() || blankState();
-    let history = [];
+    let state = readSaved(STORAGE_KEY) || blankState();
+    const past = undoHistory(`${STORAGE_KEY}-undo`);
 
     // points, bonus and cards are what has been entered so far for each player this round
     function blankDraft() { return { ending: 'stop', caller: null, points: [], bonus: [], cards: [] }; }
@@ -152,29 +113,37 @@
       return { phase: 'setup', players: [], rounds: [], mermaidWinner: null, draft: blankDraft() };
     }
 
-    function snapshot() { history.push(JSON.stringify(state)); }
-    function mutate(fn) { snapshot(); fn(); render(); }
+    function mutate(fn) { past.push(state); fn(); render(); }
 
     function addPlayer(name) {
-      name = name.trim();
-      if (!name || state.players.length >= MAX_PLAYERS) return;
-      mutate(() => { state.players = [...state.players, name]; });
-      document.getElementById('player-name-input')?.focus();
+      if (state.players.length < MAX_PLAYERS) mutate(() => { state.players.push(name); });
     }
-    function removePlayer(idx) {
-      mutate(() => { state.players = state.players.filter((_, i) => i !== idx); });
-    }
+    function removePlayer(idx) { mutate(() => { state.players.splice(idx, 1); }); }
     function movePlayer(from, to) {
       mutate(() => { [state.players[from], state.players[to]] = [state.players[to], state.players[from]]; });
-      const [up, down] = document.querySelectorAll(`[data-move="${to}"]`);
-      const btn = to < from ? up : down;
-      (btn.disabled ? (btn === up ? down : up) : btn).focus({ preventScroll: true });
     }
     function startGame() { if (state.players.length >= 2) mutate(() => { state.phase = 'playing'; }); }
-    function resetGame() { snapshot(); state = blankState(); render(); }
-    function undo()      { if (history.length) { state = JSON.parse(history.pop()); render(); } }
+    function resetGame() {
+      if (state.phase !== 'setup' || state.players.length) mutate(() => { state = blankState(); });
+    }
+    function undo() {
+      if (!past.length) return;
+      const now = state;
+      state = past.pop();
+      // Scores typed since then for the same round are kept.
+      if (state.phase === now.phase && state.rounds.length === now.rounds.length && state.players.join('\n') === now.players.join('\n')) state.draft = now.draft;
+      render();
+    }
     function editScore(roundIdx, playerIdx, value) {
-      mutate(() => { state.rounds[roundIdx].scores[playerIdx] = value; });
+      const wasOver = isOver();
+      past.push(state);
+      state.rounds[roundIdx].scores[playerIdx] = value;
+      // Only the totals change unless the game ends or reopens, so a tap already on its way still lands.
+      if (wasOver || isOver()) { render(); return; }
+      const totals = runningTotals();
+      document.querySelectorAll('.player-total').forEach((td, i) => { td.textContent = totals[i]; });
+      saveToStorage();
+      document.getElementById('btn-undo').disabled = false;
     }
 
     // ── Scoring ───────────────────────────────────────────────────────────────
@@ -197,7 +166,7 @@
       return tied.filter(i => last[i] === bestLast);
     }
 
-    function toScore(v) { return Math.max(0, parseInt(v, 10) || 0); }
+    function toScore(v) { return readScore(v ?? '') ?? 0; }
     // The caller wins Last Chance with the most card points, ties included.
     function callerWins(points, caller) { return points.every(p => p <= points[caller]); }
     function roundScores({ ending, caller, points, bonus }) {
@@ -262,13 +231,6 @@
       const multi = MULTIPLIERS.reduce((s, m) => s + (c[m.key] ? m.score(c) : 0), 0);
       return fixed + multi + mermaidPoints(c);
     }
-
-    function el(tag, props = {}) {
-      const e = document.createElement(tag);
-      Object.assign(e, props);
-      return e;
-    }
-    function makeTh(text) { return el('th', { textContent: text }); }
 
     // ── Card counter ──────────────────────────────────────────────────────────
 
@@ -369,61 +331,7 @@
       body.scrollTop = 0;
     }
 
-    // ── Number pad ────────────────────────────────────────────────────────────
-    // Phone number keyboards have no Enter key, so touch screens get this pad.
-    // Score cells are buttons or table cells there, so the phone keyboard never opens.
-    // A pad target is { key, label, value, onInput, onEnter, onClose }, and its cell has data-pad="key".
-
-    const TOUCH = matchMedia('(pointer: coarse)').matches;
-    const padEl = document.getElementById('pad');
-    let pad = null;
-
-    function paintPad() {
-      document.querySelectorAll('.pad-active').forEach(c => c.classList.remove('pad-active', 'pad-fresh'));
-      if (!pad) return;
-      const cell = document.querySelector(`[data-pad="${pad.key}"]`);
-      paintCell(cell, pad.value);
-      cell.classList.add('pad-active');
-      cell.classList.toggle('pad-fresh', pad.fresh && pad.value !== '');
-      padEl.querySelector('.pad-label').textContent = pad.value === '' ? pad.label : `${pad.label}: ${pad.value}`;
-    }
-    function paintCell(cell, value) {
-      cell.replaceChildren(el('span', { textContent: value === '' ? '0' : value }));
-      cell.classList.toggle('empty', value === '');
-      cell.value = value;
-    }
-    function openPad(target) {
-      if (pad?.key === target.key) return;
-      const prev = pad;
-      pad = null;
-      prev?.onClose?.(prev.value);
-      // fresh: the first digit replaces the old score, like typing over selected text
-      pad = { ...target, value: String(target.value), fresh: true };
-      padEl.hidden = false;
-      document.body.style.setProperty('--pad-height', `${padEl.offsetHeight}px`);
-      document.body.style.paddingBottom = `${padEl.offsetHeight}px`;
-      paintPad();
-      document.querySelector(`[data-pad="${pad.key}"]`).scrollIntoView({ block: 'nearest', inline: 'nearest' });
-    }
-    function closePad() {
-      const prev = pad;
-      pad = null;
-      padEl.hidden = true;
-      document.body.style.paddingBottom = '';
-      paintPad();
-      prev?.onClose?.(prev.value);
-    }
-    function pressPad(key) {
-      if (!pad) return;
-      if (key === 'Enter') { pad.onEnter(); return; }
-      const old = pad.fresh ? '' : pad.value;
-      const next = key === 'Backspace' ? old.slice(0, -1) : (old + key).replace(/^0+(?=\d)/, '');
-      if (next.length > 4) return;
-      pad.value = next;
-      pad.fresh = false;
-      pad.onInput?.(next);
-      paintPad();
-    }
+    // ── Score cells ───────────────────────────────────────────────────────────
 
     // The cells to fill in this round, in order: card points, then color bonus if it counts.
     function entryFields() {
@@ -436,132 +344,15 @@
       saveToStorage();
       updateOutcome();
     }
-    function entryTarget(n) {
-      const { kind, i } = entryFields()[n];
-      return {
-        key: `${kind}-${i}`,
-        label: `${state.players[i]}, ${kind === 'points' ? 'card points' : 'color bonus'}`,
-        value: state.draft[kind][i] ?? '',
-        onInput: v => setEntry(kind, i, v),
-        onEnter: () => {
-          if (n + 1 < entryFields().length) { openPad(entryTarget(n + 1)); return; }
-          closePad();
-          const btn = document.querySelector('.submit-row .primary');
-          btn.focus({ preventScroll: true });
-          btn.scrollIntoView({ block: 'nearest' });
-        },
-      };
-    }
-    function pastScoreTarget(roundIdx, playerIdx) {
-      const old = state.rounds[roundIdx].scores[playerIdx];
-      return {
-        key: `past-${roundIdx}-${playerIdx}`, label: `${state.players[playerIdx]}, round ${roundIdx + 1}`, value: old,
-        onEnter: closePad,
-        onClose: v => { const n = toScore(v); if (n !== old) editScore(roundIdx, playerIdx, n); else render(); },
-      };
-    }
-
-    ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'Backspace', '0', 'Enter'].forEach(key => {
-      const btn = el('button', { type: 'button', textContent: key === 'Backspace' ? '⌫' : key });
-      if (key === 'Backspace') btn.setAttribute('aria-label', 'Delete');
-      if (key === 'Enter') {
-        // On click, not press: Enter can close the pad, and the tap must not land on what is under it.
-        btn.className = 'primary';
-        btn.onclick = () => pressPad(key);
-      } else {
-        btn.onpointerdown = () => pressPad(key);
-        btn.onclick = e => { if (e.detail === 0) pressPad(key); };
-      }
-      padEl.querySelector('.pad-keys').appendChild(btn);
-    });
-    padEl.querySelector('.pad-close').onclick = closePad;
-    // Capture phase, so an edited score is saved before the tapped button acts.
-    document.addEventListener('click', e => {
-      if (pad && !e.target.closest('#pad, [data-pad]')) closePad();
-    }, true);
-    document.addEventListener('keydown', e => {
-      if (!pad || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (e.key === 'Escape') closePad();
-      else if (/^\d$/.test(e.key) || e.key === 'Backspace') pressPad(e.key);
-      else if (e.key === 'Enter' && !padEl.contains(document.activeElement)) pressPad('Enter');
-      else return;
-      e.preventDefault();
-    });
-
-    function makeScoreTd(value, roundIdx, playerIdx) {
-      const td = el('td', { className: 'editable-score' });
-      if (TOUCH) {
-        td.dataset.pad = `past-${roundIdx}-${playerIdx}`;
-        td.textContent = value;
-        td.onclick = () => openPad(pastScoreTarget(roundIdx, playerIdx));
-        return td;
-      }
-      td.textContent = value;
-      td.onclick = () => {
-        if (td.querySelector('input')) return;
-        td.textContent = '';
-        const inp = el('input', { className: 'score-edit-input' });
-        inp.type = 'text'; inp.value = value;
-        inp.setAttribute('inputmode', 'numeric');
-        const commit = () => {
-          const v = parseInt(inp.value, 10);
-          editScore(roundIdx, playerIdx, isNaN(v) ? 0 : Math.max(0, v));
-        };
-        inp.onblur = commit;
-        inp.onkeydown = e => {
-          if (e.key === 'Enter') inp.blur();
-          if (e.key === 'Escape') { inp.onblur = null; td.textContent = value; }
-        };
-        td.appendChild(inp);
-        inp.focus(); inp.select();
-      };
-      return td;
-    }
 
     // ── Setup ─────────────────────────────────────────────────────────────────
-
-    function makeMoveButtons(idx) {
-      return [[-1, '↑', 'up'], [1, '↓', 'down']].map(([by, arrow, word]) => {
-        const btn = el('button', { type: 'button', textContent: arrow });
-        btn.setAttribute('aria-label', `Move ${state.players[idx]} ${word}`);
-        btn.dataset.move = idx;
-        btn.disabled = !(idx + by in state.players);
-        btn.onclick = () => movePlayer(idx, idx + by);
-        return btn;
-      });
-    }
 
     function renderSetup() {
       const wrap = el('div');
 
-      if (state.players.length < MAX_PLAYERS) {
-        const addRow = el('div', { className: 'add-row' });
-        const nameInput = el('input', { type: 'text', placeholder: 'Player name', id: 'player-name-input' });
-        nameInput.setAttribute('aria-label', 'Player name');
-        const addBtn = el('button', { textContent: 'Add Player' });
-        addBtn.onclick = () => addPlayer(nameInput.value);
-        nameInput.onkeydown = e => { if (e.key === 'Enter') addPlayer(nameInput.value); };
-        addRow.append(nameInput, addBtn);
-        wrap.appendChild(addRow);
-      }
-
-      if (state.players.length) {
-        const list = el('table', { className: 'entry-table' });
-        const tbody = el('tbody');
-        state.players.forEach((name, i) => {
-          const tr = el('tr');
-          tr.appendChild(el('td', { className: 'entry-name', textContent: name }));
-          const rm = el('button', { type: 'button', textContent: '×' });
-          rm.setAttribute('aria-label', `Remove ${name}`);
-          rm.onclick = () => removePlayer(i);
-          const td = el('td', { className: 'row-actions' });
-          td.append(...makeMoveButtons(i), rm);
-          tr.appendChild(td);
-          tbody.appendChild(tr);
-        });
-        list.appendChild(tbody);
-        wrap.appendChild(list);
-      }
+      wrap.appendChild(el('h2', { className: 'section-title', textContent: 'Players' }));
+      if (state.players.length < MAX_PLAYERS) wrap.appendChild(makeAddRow(addPlayer));
+      if (state.players.length) wrap.appendChild(makePlayerList(state.players, movePlayer, removePlayer));
 
       if (state.players.length >= 2) {
         const startBtn = el('button', { className: 'primary', textContent: 'Start Game' });
@@ -606,7 +397,7 @@
     function buildScoreEntry() {
       const d = state.draft;
       const wrap = el('div');
-      wrap.appendChild(el('div', { className: 'round-info', textContent: `Round ${state.rounds.length + 1} · First to ${target()}` }));
+      wrap.appendChild(el('div', { className: 'round-info' }, el('h2', { textContent: `Round ${state.rounds.length + 1} · First to ${target()}` })));
 
       const choices = el('div', { className: 'choices', role: 'group', ariaLabel: 'How the round ended' });
       Object.entries(ENDINGS).forEach(([key, { label }]) => {
@@ -668,24 +459,11 @@
           if (f.i !== i) return;
           const what = f.kind === 'points' ? 'Card points' : 'Color bonus';
           const value = d[f.kind][i] ?? '';
-          const inp = el(TOUCH ? 'button' : 'input');
-          if (TOUCH) {
-            inp.type = 'button'; inp.className = 'score-cell';
-            inp.dataset.pad = `${f.kind}-${i}`;
-            inp.setAttribute('aria-description', `${what} for ${name}`);
-            paintCell(inp, value);
-            inp.onclick = () => openPad(entryTarget(n));
-          } else {
-            inp.type = 'text'; inp.placeholder = '0'; inp.value = value;
-            inp.setAttribute('inputmode', 'numeric');
-            inp.setAttribute('aria-label', `${what} for ${name}`);
-            inp.oninput = () => setEntry(f.kind, i, inp.value);
-            inp.onkeydown = e => {
-              if (e.key !== 'Enter') return;
-              e.preventDefault();
-              if (inputs[n + 1]) { inputs[n + 1].focus(); inputs[n + 1].select(); } else submit.focus();
-            };
-          }
+          const inp = makeEntryCell({
+            key: `${f.kind}-${i}`, label: `${what} for ${name}`, value,
+            onInput: v => setEntry(f.kind, i, v),
+            next: () => goToCell(inputs[n + 1], submit),
+          });
           inputs[n] = inp;
           const td = el('td');
           td.appendChild(inp);
@@ -728,7 +506,9 @@
       state.players.forEach((name, pi) => {
         const tr = el('tr');
         tr.appendChild(el('td', { className: 'player-name', textContent: name }));
-        state.rounds.forEach((r, ri) => tr.appendChild(makeScoreTd(r.scores[pi], ri, pi)));
+        state.rounds.forEach((r, ri) => tr.appendChild(makeScoreTd({
+          value: r.scores[pi], key: `past-${ri}-${pi}`, label: `${name}, round ${ri + 1}`, onSave: v => editScore(ri, pi, v),
+        })));
         tr.appendChild(el('td', { className: 'player-total', textContent: totals[pi] }));
         tbody.appendChild(tr);
       });
@@ -743,28 +523,26 @@
       const winners = winnerIndexes();
       const names = winners.map(i => state.players[i]).join(' & ');
       const how = state.mermaidWinner !== null ? 'four mermaids' : `${runningTotals()[winners[0]]} pts`;
-      return el('div', { className: 'winner', textContent: `${winners.length === 1 ? 'Winner' : 'Tie'}: ${names}, ${how}` });
+      return el('h2', { className: 'winner', role: 'status', textContent: `${winners.length === 1 ? 'Winner' : 'Tie'}: ${names}, ${how}` });
     }
 
     function renderGame() {
       const wrap = el('div');
       wrap.appendChild(isOver() ? buildWinner() : buildScoreEntry());
       const hist = buildHistoryTable();
-      if (hist) wrap.appendChild(hist);
+      if (hist) wrap.append(el('h2', { className: 'section-title', textContent: 'Scores' }), hist);
       return wrap;
     }
 
     function render() {
       document.getElementById('app').replaceChildren(state.phase === 'setup' ? renderSetup() : renderGame());
       updateOutcome();
-      document.getElementById('btn-undo').disabled = history.length === 0;
+      document.getElementById('btn-undo').disabled = past.length === 0;
       saveToStorage();
-      requestAnimationFrame(() => {
-        const wrapper = document.querySelector('.table-wrapper');
-        if (wrapper) wrapper.scrollLeft = wrapper.scrollWidth;
-      });
+      showNewestRound();
     }
 
+    buildPad();
     document.getElementById('btn-new').onclick = resetGame;
     document.getElementById('btn-undo').onclick = undo;
     render();
