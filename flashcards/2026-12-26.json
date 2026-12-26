@@ -4,77 +4,166 @@
   "cards": [
     {
       "id": "ee_core",
-      "title": "Transient Recovery Voltage (TRV) Waveform and Its Impact on High\u2011Voltage Circuit Breaker Re\u2011strike",
+      "title": "Transient Recovery Voltage: Why Opening a Breaker Can Double the Voltage",
       "body": [
-        "When a high\u2011voltage circuit breaker interrupts current, the voltage that appears across its contacts after arc extinction is called the transient recovery voltage (TRV). For a simple line\u2011to\u2011ground fault, the TRV can be approximated by the solution of the second\u2011order differential equation V''(t) + 2\\zeta\\omega_n V'(t) + \\omega_n^2 V(t) = 0, where \\omega_n = 1/\\sqrt{L C} is the natural frequency of the source network and \\zeta = \\frac{R}{2}\\sqrt{\\frac{C}{L}} is the damping factor. The initial condition is V(0) = V_{pre} (the pre\u2011fault voltage) and V'(0) = 0.",
-        "For a typical 115\u2011kV transmission line with L = 0.5\u202fH and C = 15\u202fnF, \\omega_n = 1/\\sqrt{0.5\\times15\\times10^{-9}} \\approx 1.15\\times10^4\\,\\text{rad/s} (\u22481.8\\,kHz). If the network resistance is 10\u202f\u03a9, \\zeta = \\frac{10}{2}\\sqrt{\\frac{15\\times10^{-9}}{0.5}} \\approx 2.7\\times10^{-3}, indicating a very lightly damped, under\u2011damped response. The resulting TRV waveform is a decaying sinusoid: V(t) = V_{pre}\\,e^{-\\zeta\\omega_n t}\\cos(\\omega_d t), with \\omega_d = \\omega_n\\sqrt{1-\\zeta^2} \\approx \\omega_n.",
-        "The first voltage overshoot occurs at t_{peak}=\\pi/\\omega_d \\approx 2.7\\times10^{-4}\\,\\text{s} (\u2248270\u202f\u00b5s), and its magnitude is V_{peak}=V_{pre}\\,e^{-\\zeta\\pi/\\sqrt{1-\\zeta^2}} \\approx 0.99\\,V_{pre}. For a 115\u2011kV system this is about 114\u202fkV. If the breaker\u2019s dielectric withstand time (the time it can sustain a given voltage without re\u2011igniting) is shorter than this peak, a re\u2011strike may occur. Designers therefore specify a minimum dielectric recovery time (DRT) that exceeds the TRV first\u2011peak time, and may add surge arresters or other damping devices to increase \\zeta and reduce the peak voltage.",
-        "The TRV expression also explains why series compensation (adding inductance) can be hazardous: increasing L lowers \\omega_n, lengthening the TRV period and allowing the voltage to stay high for a longer time, which can increase the risk of re\u2011strike. Adding shunt reactors increases C, raising \\omega_n and shortening the waveform, but it also raises the steady\u2011state fault voltage, so a trade\u2011off must be evaluated for each substation design."
+        "When a circuit breaker clears a fault, the current stops at a zero crossing and the voltage across the opening contacts has to jump from almost nothing to the system voltage. Stray inductance and capacitance make it overshoot and ring on the way. That ringing is the transient recovery voltage (TRV).",
+        "For an inductive fault the source is near its peak V_m when the current reaches zero. With source inductance L, stray capacitance C and no damping, the contacts see v(t) = V_m (1 \u2212 cos \u03c9_0 t), where \u03c9_0 = 1/\u221a(LC). The voltage peaks at 2V_m after a time \u03c0/\u03c9_0.",
+        "Take one phase of a 115 kV system, where V_m is about 94 kV, with example values L = 50 mH and C = 15 nF. Then \u03c9_0 is about 36,500 rad/s, or 5.8 kHz, and the voltage reaches about 188 kV in 86 \u00b5s. That is an average rise of about 2.2 kV/\u00b5s. Real systems have damping, so the peak is lower.",
+        "The gap has to regain its insulating strength faster than the TRV rises. If it doesn't, the arc comes back. Added capacitance slows the rise, opening resistors damp the ringing, and surge arresters limit the peak."
       ],
-      "why": "Understanding the TRV waveform lets power\u2011system engineers avoid breaker re\u2011strikes, which can cause equipment damage, service outages, and safety hazards; by shaping the network impedance they can ensure reliable interruption of fault currents.",
+      "why": "A breaker can be strong enough for the fault current and still fail because the voltage came back too fast. That is why engineers check the rate of rise and the peak, not only the current rating.",
       "sources": [
         {
-          "name": "IEEE Std C37.010-1999 (IEEE Guide for AC High-Voltage Circuit Breaker Application)",
-          "url": "https://ieeexplore.ieee.org/document/76405"
+          "name": "Wikipedia: Transient recovery voltage",
+          "url": "https://en.wikipedia.org/wiki/Transient_recovery_voltage"
         }
       ],
       "figures": [
         {
           "type": "curve",
-          "title": "Typical lightly damped TRV waveform for a 115\u2011kV line",
+          "title": "Voltage across the contacts, no damping",
           "x": "Time (\u00b5s)",
           "y": "Voltage (kV)",
           "series": [
             {
-              "name": "TRV",
+              "name": "Recovery voltage",
               "points": [
                 [
-                  0.0,
-                  115.0
+                  0,
+                  0.0
                 ],
                 [
-                  50.0,
-                  112.0
+                  12,
+                  8.9
                 ],
                 [
-                  100.0,
-                  108.0
+                  24,
+                  33.8
                 ],
                 [
-                  150.0,
-                  104.0
+                  36,
+                  70.1
                 ],
                 [
-                  200.0,
-                  100.0
+                  48,
+                  110.9
                 ],
                 [
-                  250.0,
-                  96.0
+                  60,
+                  148.5
                 ],
                 [
-                  270.0,
-                  114.0
+                  72,
+                  175.7
                 ],
                 [
-                  300.0,
-                  110.0
+                  84,
+                  187.5
                 ],
                 [
-                  350.0,
-                  106.0
+                  96,
+                  181.6
                 ],
                 [
-                  400.0,
-                  102.0
+                  108,
+                  159.2
                 ],
                 [
-                  450.0,
-                  98.0
+                  120,
+                  124.4
                 ],
                 [
-                  500.0,
-                  94.0
+                  132,
+                  83.8
+                ],
+                [
+                  144,
+                  45.2
+                ],
+                [
+                  156,
+                  15.7
+                ],
+                [
+                  168,
+                  1.0
+                ],
+                [
+                  180,
+                  3.9
+                ],
+                [
+                  192,
+                  23.8
+                ],
+                [
+                  204,
+                  56.9
+                ],
+                [
+                  216,
+                  97.0
+                ],
+                [
+                  228,
+                  136.5
+                ],
+                [
+                  240,
+                  168.0
+                ],
+                [
+                  252,
+                  185.5
+                ],
+                [
+                  264,
+                  185.6
+                ],
+                [
+                  276,
+                  168.5
+                ],
+                [
+                  288,
+                  137.2
+                ],
+                [
+                  300,
+                  97.8
+                ],
+                [
+                  312,
+                  57.6
+                ],
+                [
+                  324,
+                  24.3
+                ],
+                [
+                  336,
+                  4.1
+                ]
+              ]
+            },
+            {
+              "name": "Source peak, 94 kV",
+              "points": [
+                [
+                  0,
+                  93.9
+                ],
+                [
+                  110,
+                  93.9
+                ],
+                [
+                  220,
+                  93.9
+                ],
+                [
+                  336,
+                  93.9
                 ]
               ]
             }
@@ -123,35 +212,47 @@
     },
     {
       "id": "history",
-      "title": "1994 North American Free Trade Agreement (NAFTA): Major North American Trade Integration",
+      "title": "NAFTA: How North America Became One Trade Zone",
       "body": [
-        "In 1992 the United States, Canada, and Mexico began formal negotiations to eliminate tariffs and other trade barriers among the three nations. After three years of talks, the trilateral agreement was signed on November 30, 1992 by President Bill Clinton, Prime Minister Brian Mulroney, and President Carlos\u202fSalinas\u202fde\u202fGortari, and it entered into force on January 1, 1994. NAFTA covered roughly $350\u2011$400\u202fbillion in annual trade at the time and created a framework for substantially reducing customs duties across the continent.",
-        "The agreement phased out most tariffs over a ten\u2011year period, established rules on intellectual property, investment, and dispute settlement, and introduced side\u2011agreements on labor and environmental standards. By 2008, trade among the three countries had more than doubled to about $1\u202ftrillion, and supply\u2011chain integration contributed to the growth of \u201cjust\u2011in\u2011time\u201d manufacturing hubs in the U.S. Southwest and central Mexico. Critics note job displacement in certain U.S. sectors and wage pressure in Mexico, while supporters point to lower consumer prices and increased export\u2011driven growth.",
-        "NAFTA\u2019s institutional frameworks\u2014customs cooperation, rules of origin, and cross\u2011border dispute panels\u2014were largely retained in the United States\u2011Mexico\u2011Canada Agreement (USMCA) that replaced NAFTA on July\u202f1\u202f2020, illustrating the lasting impact of the 1994 deal on North American economic policy."
+        "The United States and Canada already had a free trade agreement when talks with Mexico began in 1991. On December 17, 1992, President George H. W. Bush, Prime Minister Brian Mulroney and President Carlos Salinas de Gortari signed the North American Free Trade Agreement.",
+        "Approval fell to the next US administration. Bill Clinton added side agreements on labor and the environment, and Congress passed the deal in November 1993 after a hard fight. NAFTA took effect on January 1, 1994, and removed most tariffs between the three countries in stages.",
+        "Trade and cross-border supply chains grew, above all in cars and farm goods. Its effect on jobs is still argued over: critics point to lost factory work in the United States and pressure on small farmers in Mexico, while supporters point to lower prices and larger export markets. The United States\u2013Mexico\u2013Canada Agreement replaced it on July 1, 2020."
       ],
-      "why": "Engineers care because NAFTA reshaped supply chains that deliver components for everything from cars to smartphones. Understanding how tariff elimination and standardized rules enabled cross\u2011border production helps explain why design decisions often target a continent\u2011wide market rather than a single country, and why changes in trade policy can suddenly affect component costs, sourcing strategies, and regulatory compliance.",
+      "why": "NAFTA is why a car part can cross a border several times before the car is finished. It shaped where North American factories were built, and it still frames arguments about trade today.",
       "sources": [
         {
-          "name": "Encyclopedia Britannica \u2013 North American Free Trade Agreement",
-          "url": "https://www.britannica.com/event/North-American-Free-Trade-Agreement"
+          "name": "George H. W. Bush, remarks on signing NAFTA (American Presidency Project)",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-north-american-free-trade-agreement"
+        },
+        {
+          "name": "Government of Canada: History of the trade agreements with the US and Mexico",
+          "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/history-multilateral-historique-multilateraux.aspx?lang=eng"
         }
       ],
       "figures": [
         {
           "type": "timeline",
-          "title": "Key NAFTA Milestones",
+          "title": "From talks to replacement",
           "events": [
             {
-              "when": "November 30, 1992",
-              "what": "NAFTA signed by leaders of US, Canada, Mexico"
+              "when": "1991",
+              "what": "Talks with Mexico begin"
+            },
+            {
+              "when": "December 17, 1992",
+              "what": "Bush, Mulroney and Salinas sign"
+            },
+            {
+              "when": "November 1993",
+              "what": "US Congress approves it"
             },
             {
               "when": "January 1, 1994",
-              "what": "NAFTA enters into force"
+              "what": "NAFTA takes effect"
             },
             {
-              "when": "2008",
-              "what": "Trilateral trade reaches roughly $1\u202ftrillion"
+              "when": "July 1, 2020",
+              "what": "USMCA replaces it"
             }
           ]
         }

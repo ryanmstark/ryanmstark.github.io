@@ -905,7 +905,8 @@ def fact_check(client: Groq, card: dict, headlines: list[dict], today: str) -> d
         "- Consistency: numbers, dates and equations must agree with each other, the title and the graphics.\n"
         "- Invention: remove any product, paper, version, quote or precise figure that you do not know to be real "
         "and that no story supports. A general statement you are sure of is better than a precise one you are not.\n"
-        "- Your own corrections: change a fact only when you are certain of the right one. Otherwise delete the claim.\n"
+        "- Your own corrections: never replace a date, a name or an office holder with another one, since you can be wrong too. "
+        "Delete the claim, or reject the card if it can't stand without it. Correct a number only by a calculation you can show.\n"
         "- Overstatement: tone down claims such as first, most or always unless they are certain.\n\n"
         "Reply with ONLY a JSON object, no markdown fences:\n"
         '- nothing to fix: {"verdict": "ok"}\n'
