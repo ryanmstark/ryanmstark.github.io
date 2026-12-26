@@ -185,33 +185,31 @@
     html:has(.cook[open]) { overflow: hidden; }
     .cook {
       width: 100%; height: 100%; max-width: none; max-height: none; border: 0; background: var(--bg); color: var(--text);
-      overflow-y: auto; overscroll-behavior: contain; scroll-padding: 128px 0 24px;
+      overflow-y: auto; overscroll-behavior: contain; scroll-padding: 72px 0 24px;
     }
-    .cook-in { max-width: 720px; margin: 0 auto; padding: 0 14px 48px; }
-    .cook-top { position: sticky; top: 0; z-index: 1; margin: 0 -14px; padding: 10px 14px; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .cook-in { max-width: 720px; margin: 0 auto; padding: 0 12px 28px; }
+    .cook-top { position: sticky; top: 0; z-index: 1; margin: 0 -12px; padding: 6px 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
     .cook-row { display: flex; align-items: center; gap: 8px; }
-    .cook-row + .cook-row { margin-top: 8px; }
     .cook-top h2 {
-      flex: 1; min-width: 0; font: 700 18px/22px var(--display); color: var(--cat);
+      font: 700 16px/20px var(--display); color: var(--cat);
       display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
     }
+    .cook-name { flex: 1; min-width: 0; }
     .cook button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; background: #232A36; color: var(--text); font: 600 15px Inter, -apple-system, Arial, sans-serif; cursor: pointer; }
-    .cook-awake { margin-left: auto; font-size: 13px; line-height: 16px; color: var(--muted); text-align: right; }
-    .cook h3 { margin: 24px 0 8px; font: 700 22px/28px var(--display); }
-    .cook h4 { margin: 20px 0 6px; font: 600 17px/24px var(--display); color: var(--cat); }
-    .cook ul, .cook ol { list-style: none; }
-    .cook label { display: flex; align-items: flex-start; gap: 14px; padding: 10px; border: 1px solid transparent; border-radius: 14px; font-size: 19px; line-height: 28px; cursor: pointer; }
+    .cook-awake { font-size: 12px; line-height: 16px; color: var(--muted); }
+    .cook h3 { margin: 16px 0 4px; font: 700 15px/20px var(--display); }
+    .cook h4 { margin: 10px 0 0; font: 600 14px/20px var(--display); color: var(--cat); }
+    .cook ol { list-style: none; }
+    .cook label { display: flex; align-items: flex-start; gap: 10px; margin: 0 -6px; padding: 6px; border-radius: 10px; font-size: 15px; line-height: 21px; cursor: pointer; }
     .cook label > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
-    .cook label input { flex-shrink: 0; width: 26px; height: 26px; margin-top: 1px; accent-color: var(--cat); cursor: pointer; }
-    .cook ol label { font-size: 23px; line-height: 33px; padding: 14px 10px; }
-    .cook ol label input { margin-top: 4px; }
-    .cook label b { color: var(--cat); }
-    .cook label:has(:checked) { color: var(--muted); }
-    .cook ul label:has(:checked) > span { text-decoration: line-through; }
-    .cook .now { background: color-mix(in srgb, var(--cat) 19%, #12161C); border-color: color-mix(in srgb, var(--cat) 45%, #12161C); }
-    .cook .tips { padding-left: 22px; list-style: disc; }
-    .cook .tips li { margin-bottom: 8px; font-size: 17px; line-height: 26px; }
-    .cook-again { display: block; width: 100%; margin-top: 28px; }
+    .cook label input { flex-shrink: 0; width: 20px; height: 20px; accent-color: var(--cat); cursor: pointer; }
+    .cook strong { font-weight: 600; color: color-mix(in srgb, var(--cat) 75%, #fff); }
+    .cook label:has(:checked), .cook label:has(:checked) strong { color: var(--muted); }
+    .cook .now { background: color-mix(in srgb, var(--cat) 19%, #12161C); }
+    .cook-more { margin-top: 10px; font-size: 15px; line-height: 21px; }
+    .cook .tips { padding-left: 18px; }
+    .cook .tips li { margin-bottom: 3px; font-size: 14px; line-height: 20px; color: var(--muted); }
+    .cook-again { display: block; width: 100%; margin-top: 18px; }
     .cook-open:focus-visible, .cook button:focus-visible, .cook input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
     .cook, .cook * { touch-action: manipulation; }
     /* Quick repeat taps should not zoom the page. Pinch zoom still works. */
@@ -272,20 +270,20 @@
     <h3>Instructions</h3>
     <h4>1. Layer</h4>
     <ol start="1">
-      <li>Steam the broccoli and drain. Cut it up and arrange in a casserole dish.</li>
-      <li>Top with the chicken.</li>
-      <li>Combine the soup, mayonnaise, lemon juice, and curry. Pour over the chicken.</li>
+      <li>Steam <span data-use="broccoli" data-as="{}">the broccoli</span> and drain. Cut it up and arrange in a casserole dish.</li>
+      <li>Top with <span data-use="chicken">the chicken</span>.</li>
+      <li>Combine <span data-use="soup">the soup</span>, <span data-use="mayonnaise">mayonnaise</span>, <span data-use="lemon juice">lemon juice</span>, and <span data-use="curry">curry</span>. Pour over the chicken.</li>
     </ol>
     <h4>2. Top</h4>
     <ol start="4">
-      <li>Sprinkle with the cheese.</li>
-      <li>Combine the butter and bread crumbs and sprinkle on top.</li>
-      <li>Sprinkle paprika on top.</li>
+      <li>Sprinkle with <span data-use="cheese">the cheese</span>.</li>
+      <li>Combine <span data-use="butter">the butter</span> and <span data-use="bread crumbs">bread crumbs</span> and sprinkle on top.</li>
+      <li>Sprinkle <span data-use="paprika">paprika</span> on top.</li>
     </ol>
     <h4>3. Bake</h4>
     <ol start="7">
       <li>Bake at 350°F for 30 minutes.</li>
-      <li>Serve with rice.</li>
+      <li>Serve with <span data-use="rice">rice</span>.</li>
     </ol>
 
     <details class="history">
@@ -329,13 +327,13 @@
     <h3>Instructions</h3>
     <h4>1. Thaw</h4>
     <ol start="1">
-      <li>If the fish is vacuum-sealed, take it out of the package first. Thaw overnight in the fridge on a covered plate.</li>
+      <li>If the fish is vacuum-sealed, take it out of the package first. Thaw<span data-use="sea bass fillet" data-as=" {}"></span> overnight in the fridge on a covered plate.</li>
       <li><span class="opt">Faster:</span> seal it in a leakproof zip bag and submerge in cold water for 30–60 minutes, changing the water at 30 minutes. Cook right away.</li>
       <li>Pat the fish very dry.</li>
     </ol>
     <h4>2. Make the poaching liquid</h4>
     <ol start="4">
-      <li>In a small skillet or saucepan with a lid (just big enough for the fish), combine the soy sauce, mirin, sake, water, brown sugar, ginger, garlic, and scallion whites.</li>
+      <li>In a small skillet or saucepan with a lid (just big enough for the fish), combine <span data-use="soy sauce">the soy sauce</span>, <span data-use="mirin">mirin</span>, <span data-use="sake">sake</span>, <span data-use="water">water</span>, <span data-use="brown sugar">brown sugar</span>, <span data-use="ginger">ginger</span>, <span data-use="garlic clove">garlic</span>, and <span data-use="scallion" data-as="the whites of {}">scallion whites</span>.</li>
       <li>Simmer for 3 minutes to dissolve the sugar and bring out the ginger.</li>
     </ol>
     <h4>3. Poach</h4>
@@ -347,8 +345,8 @@
     <h4>4. Glaze and serve</h4>
     <ol start="9">
       <li>With the fish out, simmer the liquid briskly for 4–6 minutes, until it coats the back of a spoon (about ¼ cup). Strain.</li>
-      <li>Off the heat, stir in the rice vinegar and sesame oil, then whisk in the cold butter if using. Taste, and add a small squeeze of lemon if it needs it.</li>
-      <li>Spoon 1–2 tbsp over each fillet and top with sliced scallion greens. Serve right away, over rice if you like.</li>
+      <li>Off the heat, stir in <span data-use="rice vinegar">the rice vinegar</span> and <span data-use="sesame oil">sesame oil</span>, then whisk in <span data-use="butter">the cold butter</span> if using. Taste, and add <span data-use="lemon">a small squeeze of lemon</span> if it needs it.</li>
+      <li>Spoon 1–2 tbsp over each fillet and top with sliced scallion greens. Serve right away, over <span data-use="rice, for serving">rice</span> if you like.</li>
     </ol>
 
     <h3>Key techniques</h3>
@@ -407,12 +405,12 @@
     <h3>Instructions</h3>
     <h4>1. Mix the seasoning</h4>
     <ol start="1">
-      <li>Combine the chili powder, cumin, paprika, salt, garlic powder, onion powder, oregano, and cayenne pepper.</li>
+      <li>Combine <span data-use="chili powder">the chili powder</span>, <span data-use="cumin">cumin</span>, <span data-use="paprika">paprika</span>, <span data-use="salt">salt</span>, <span data-use="garlic powder">garlic powder</span>, <span data-use="onion powder">onion powder</span>, <span data-use="oregano">oregano</span>, and <span data-use="cayenne pepper">cayenne pepper</span>.</li>
     </ol>
     <h4>2. Cook</h4>
     <ol start="2">
-      <li>Heat a skillet over medium heat. Add the turkey and cook until no longer pink.</li>
-      <li>Stir in the spices and water. Reduce the heat and simmer until most of the liquid is absorbed.</li>
+      <li>Heat a skillet over medium heat. Add <span data-use="turkey">the turkey</span> and cook until no longer pink.</li>
+      <li>Stir in the spices and <span data-use="water">water</span>. Reduce the heat and simmer until most of the liquid is absorbed.</li>
     </ol>
 
     <details class="history">
@@ -451,9 +449,9 @@
     <h4>1. Season</h4>
     <ol start="1">
       <li>Preheat the air fryer to 380°F.</li>
-      <li>Pat the chicken dry.</li>
-      <li>Rub the olive oil onto both sides of the chicken.</li>
-      <li>Combine the dry ingredients in a small bowl.</li>
+      <li>Pat <span data-use="chicken thigh">the chicken</span> dry.</li>
+      <li>Rub <span data-use="olive oil">the olive oil</span> onto both sides of the chicken.</li>
+      <li>Combine <span data-use="garlic powder|onion powder|paprika|oregano|salt|pepper">the dry ingredients</span> in a small bowl.</li>
       <li>Rub the seasoning onto both sides of the chicken thighs.</li>
     </ol>
     <h4>2. Air fry</h4>
@@ -501,9 +499,9 @@
     <h3>Instructions</h3>
     <h4>1. Prepare the potatoes</h4>
     <ol start="1">
-      <li>Peel the potatoes at least most of the way, then cut into evenly sized fries. A little skin near the ends or in a few spots is fine, but avoid fries with one whole side of skin.</li>
+      <li>Peel <span data-use="potatoes">the potatoes</span> at least most of the way, then cut into evenly sized fries. A little skin near the ends or in a few spots is fine, but avoid fries with one whole side of skin.</li>
       <li>Rinse the cut fries in cold water for 10–20 seconds to wash off loose starch. No need to soak or dry them.</li>
-      <li>Bring a pot of water to a boil. Add ½ tsp baking soda per 2 quarts of water.</li>
+      <li>Bring a pot of water to a boil. Add <span data-use="baking soda">½ tsp baking soda</span> per 2 quarts of water.</li>
       <li>Add potatoes and boil for 3–4 minutes, until the outsides are just beginning to soften but the fries are still holding their shape. Don’t go longer — at 6 minutes most of them break apart.</li>
     </ol>
     <h4>2. Dry and season</h4>
@@ -511,7 +509,7 @@
       <li>Drain carefully. Do not use an ice bath or rinse them after boiling.</li>
       <li>Let potatoes steam-dry for 5–10 minutes.</li>
       <li>Gently toss or shake in the pot to rough up the outside surfaces.</li>
-      <li>Toss with avocado oil and salt.</li>
+      <li>Toss with <span data-use="avocado oil">avocado oil</span> and <span data-use="salt">salt</span>.</li>
     </ol>
     <h4>3. Freeze</h4>
     <ol start="9">
@@ -600,8 +598,8 @@
     <h3>Instructions</h3>
     <h4>1. Parboil</h4>
     <ol start="1">
-      <li>Cut potatoes into 1-inch cubes.</li>
-      <li>Parboil for about 8–10 minutes in salted water with about ½ tsp baking soda.</li>
+      <li>Cut <span data-use="potatoes">potatoes</span> into 1-inch cubes.</li>
+      <li>Parboil for about 8–10 minutes in <span data-use="salt, for the parboil water">salted</span> water with <span data-use="baking soda">about ½ tsp baking soda</span>.</li>
       <li>Drain.</li>
     </ol>
     <h4>2. Rough up and dry</h4>
@@ -611,7 +609,7 @@
     </ol>
     <h4>3. Season</h4>
     <ol start="6">
-      <li>Coat in olive oil, then season with salt, pepper, oregano, and garlic powder.</li>
+      <li>Coat in <span data-use="olive oil">olive oil</span>, then season with <span data-use="salt">salt</span>, <span data-use="black pepper">pepper</span>, <span data-use="oregano">oregano</span>, and <span data-use="garlic powder">garlic powder</span>.</li>
     </ol>
     <h4>4. Air-fry</h4>
     <ol start="7">
@@ -681,7 +679,7 @@
 
     <h3>Instructions</h3>
     <ol>
-      <li>Combine all ingredients in a small bowl.</li>
+      <li>Combine <span data-use="*">all ingredients</span> in a small bowl.</li>
       <li>Whisk until smooth and evenly mixed.</li>
       <li>Refrigerate for 20–30 minutes to let the flavors combine.</li>
       <li>Serve on burgers.</li>
@@ -739,19 +737,19 @@
     <h3>Instructions</h3>
     <h4>1. Brown the meat</h4>
     <ol start="1">
-      <li>Heat the olive oil in a large pot over medium heat.</li>
-      <li>Add the sausage and ground sirloin and cook for about 7 minutes, until browned.</li>
+      <li>Heat <span data-use="olive oil">the olive oil</span> in a large pot over medium heat.</li>
+      <li>Add <span data-use="sausage">the sausage</span> and <span data-use="sirloin">ground sirloin</span> and cook for about 7 minutes, until browned.</li>
       <li>Move the meat to a plate with a slotted spoon. Keep the drippings in the pot.</li>
     </ol>
     <h4>2. Make the sauce</h4>
     <ol start="4">
-      <li>Cook the onion in the drippings for about 5 minutes, until softened. Add the garlic and stir for 2 more minutes.</li>
-      <li>Add the stewed tomatoes, crushed tomatoes, oregano, crushed red pepper, and black pepper.</li>
-      <li>Blend with an immersion blender until mostly smooth, then stir in the salt and sugar.</li>
+      <li>Cook <span data-use="onion">the onion</span> in the drippings for about 5 minutes, until softened. Add <span data-use="garlic clove">the garlic</span> and stir for 2 more minutes.</li>
+      <li>Add <span data-use="stewed tomatoes">the stewed tomatoes</span>, <span data-use="crushed tomatoes">crushed tomatoes</span>, <span data-use="oregano">oregano</span>, <span data-use="crushed red pepper">crushed red pepper</span>, and <span data-use="black pepper">black pepper</span>.</li>
+      <li>Blend with an immersion blender until mostly smooth, then stir in <span data-use="salt">the salt</span> and <span data-use="sugar">sugar</span>.</li>
     </ol>
     <h4>3. Simmer</h4>
     <ol start="7">
-      <li>Return the meat to the pot and stir in the basil.</li>
+      <li>Return the meat to the pot and stir in <span data-use="basil">the basil</span>.</li>
       <li>Bring to a gentle simmer, cover, and cook on low for 1 hour.</li>
     </ol>
 
@@ -822,11 +820,11 @@
     <h3>Instructions</h3>
     <h4>1. Make the dough</h4>
     <ol start="1">
-      <li>Cream softened butter, granulated sugar, and brown sugar together for 2–3 minutes until fluffy.</li>
-      <li>Add egg, egg yolk, and vanilla. Mix until combined.</li>
-      <li>In a separate bowl, whisk together flour, baking soda, and salt.</li>
+      <li>Cream <span data-use="butter">softened butter</span>, <span data-use="granulated sugar">granulated sugar</span>, and <span data-use="brown sugar">brown sugar</span> together for 2–3 minutes until fluffy.</li>
+      <li>Add <span data-use="egg|yolk">egg, egg yolk</span>, and <span data-use="vanilla">vanilla</span>. Mix until combined.</li>
+      <li>In a separate bowl, whisk together <span data-use="flour">flour</span>, <span data-use="baking soda">baking soda</span>, and <span data-use="salt">salt</span>.</li>
       <li>Gradually add dry ingredients to the wet ingredients. Mix just until combined. Do not overmix.</li>
-      <li>Fold in chocolate chips.</li>
+      <li>Fold in <span data-use="chocolate chips">chocolate chips</span>.</li>
     </ol>
     <h4>2. Chill</h4>
     <ol start="6">
@@ -838,7 +836,7 @@
       <li>Line a baking sheet with parchment paper.</li>
       <li>Portion dough into approximately 75–85g balls (roughly ¼ cup each). Keep them relatively tall rather than flattening them.</li>
       <li>Bake for 12–15 minutes, until edges are golden but centers still look slightly underdone.</li>
-      <li>Immediately sprinkle with Maldon flaky sea salt.</li>
+      <li>Immediately sprinkle with <span data-use="maldon">Maldon flaky sea salt</span>.</li>
       <li>Let cookies rest on the baking sheet for 5–10 minutes before transferring.</li>
     </ol>
 
@@ -925,21 +923,21 @@
     <h3>Instructions</h3>
     <h4>1. Melt the chocolate</h4>
     <ol start="1">
-      <li>Melt the butter with the brown sugar and water in a large pan over low heat.</li>
-      <li>Stir in the chocolate chips. Once they are partly melted, take the pan off the heat and keep stirring until smooth.</li>
+      <li>Melt <span data-use="butter">the butter</span> with <span data-use="brown sugar">the brown sugar</span> and <span data-use="water">water</span> in a large pan over low heat.</li>
+      <li>Stir in <span data-use="chocolate chips">the chocolate chips</span>. Once they are partly melted, take the pan off the heat and keep stirring until smooth.</li>
       <li>Transfer to a large bowl and cool for 10 minutes.</li>
     </ol>
     <h4>2. Make the dough and chill</h4>
     <ol start="4">
-      <li>With the mixer on high, beat in the eggs one at a time.</li>
-      <li>Turn the mixer to low and mix in the flour, baking soda, and salt until blended.</li>
+      <li>With the mixer on high, beat in <span data-use="egg">the eggs</span> one at a time.</li>
+      <li>Turn the mixer to low and mix in <span data-use="flour">the flour</span>, <span data-use="baking soda">baking soda</span>, and <span data-use="salt">salt</span> until blended.</li>
       <li>Chill the dough for about 1 hour.</li>
     </ol>
     <h4>3. Bake</h4>
     <ol start="7">
       <li>Preheat oven to 350°F.</li>
       <li>Roll the dough into balls and space them about 2 inches apart on an ungreased cookie sheet.</li>
-      <li>Bake for 8–10 minutes. Meanwhile, unwrap the mints and break each one in half.</li>
+      <li>Bake for 8–10 minutes. Meanwhile, unwrap <span data-use="mint wafer candies">the mints</span> and break each one in half.</li>
     </ol>
     <h4>4. Top with mint</h4>
     <ol start="10">
@@ -998,10 +996,10 @@
     <h3>Instructions</h3>
     <h4>1. Make the batter</h4>
     <ol start="1">
-      <li>Melt the butter and chocolate together in a double boiler over simmering water until the chocolate is nearly melted, about 2 minutes.</li>
-      <li>In a medium bowl, beat the eggs, yolks and sugar with a mixer on medium-high until pale and thick, about 3 minutes.</li>
+      <li>Melt <span data-use="butter">the butter</span> and <span data-use="chocolate">chocolate</span> together in a double boiler over simmering water until the chocolate is nearly melted, about 2 minutes.</li>
+      <li>In a medium bowl, beat <span data-use="egg">the eggs</span>, <span data-use="yolk">yolks</span> and <span data-use="sugar">sugar</span> with a mixer on medium-high until pale and thick, about 3 minutes.</li>
       <li>Stir a tablespoon of the chocolate into the egg mixture, then a second tablespoon. Pour the egg mixture into the rest of the chocolate and stir to combine.</li>
-      <li>Whisk in the <span data-tsp="2">2 tsp</span> flour, just until combined.</li>
+      <li>Whisk in <span data-use="flour">the <span data-tsp="2">2 tsp</span> flour</span>, just until combined.</li>
     </ol>
     <h4>2. Fill the molds</h4>
     <ol start="5">
@@ -1516,11 +1514,9 @@
 <dialog class="cook" id="cook" aria-labelledby="cook-title">
   <div class="cook-in">
     <div class="cook-top">
-      <div class="cook-row"><h2 id="cook-title"></h2><button class="cook-close" type="button">Close</button></div>
       <div class="cook-row">
-        <button class="cook-to-items" type="button">Ingredients</button>
-        <button class="cook-to-steps" type="button">Steps</button>
-        <span class="cook-awake"></span>
+        <div class="cook-name"><h2 id="cook-title"></h2><p class="cook-awake"></p></div>
+        <button class="cook-close" type="button">Close</button>
       </div>
     </div>
     <div class="cook-body"></div>
@@ -1529,7 +1525,10 @@
 </dialog>
 <script>
 {
-  // Cooking view: a full-screen copy of one recipe with large steps, checkboxes and the screen kept on.
+  // Cooking view: a full-screen copy of the steps in small text, with checkboxes and the screen kept on.
+  // Ingredients show inside the steps, with their amounts. In a step, <span data-use="soy sauce">the soy sauce</span> is
+  // replaced by the matching line of the Ingredients list at the chosen size. data-use can name several ("salt|pepper")
+  // or all of them ("*"). data-as="the whites of {}" adds words and leaves out the preparation, such as "diced".
   // Being open is stored in the browser history, so the back swipe closes it and a reload returns to it.
   const cook = document.getElementById('cook'), body = cook.querySelector('.cook-body');
   const awake = cook.querySelector('.cook-awake'), again = cook.querySelector('.cook-again');
@@ -1583,22 +1582,44 @@
       s.closest('label').classList.toggle('now', s === now);
       if (s === now) s.setAttribute('aria-current', 'step'); else s.removeAttribute('aria-current');
     });
-    again.hidden = !done.size;
+    again.hidden = !body.querySelector('input:checked');
     return now && now.closest('label');
   };
-  const addCheck = (list, li, number) => {
+  // Ingredient lines matching a data-use value. Word ends are checked so "salt" does not find "salted butter".
+  const find = (use, lines) => use === '*' ? lines : use.split('|').map(key => {
+    const word = new RegExp('(^|[^a-z])' + key + 's?($|[^a-z])', 'i');
+    return lines.find(li => tidy(li).toLowerCase() === key) || lines.find(li => word.test(tidy(li)));
+  }).filter((li, i, all) => li && all.indexOf(li) === i);
+  // "1 onion, diced" becomes "1 onion (diced)", or "1 onion" when short. No amount gives an empty string.
+  const inStep = (li, short) => {
+    const copy = li.cloneNode(true), notes = [...copy.querySelectorAll('.opt')];
+    const optional = notes.some(n => tidy(n) === '(optional)');
+    notes.forEach(n => n.remove());
+    const [, name, prep] = tidy(copy).match(/^((?:\([^)]*\)|[^,(])*)(?:, (.*))?$/) || [, tidy(copy), ''];
+    if (!/[\d¼½¾⅓⅔⅛]|pinch/.test(name)) return '';
+    return name.trim().replace(/^About/, 'about')
+      + (prep && !short && !/^(for|plus) /.test(prep) ? ' (' + prep + ')' : '') + (optional ? ' (optional)' : '');
+  };
+  const addStep = (list, li, number, lines, used) => {
     const label = add(add(list, 'li'), 'label'), box = add(label, 'input'), text = add(label, 'span');
-    const key = (number || 'item') + ': ' + tidy(li);
+    const key = number + ': ' + tidy(li), copy = li.cloneNode(true);
+    copy.querySelectorAll('[data-use]').forEach(mark => {
+      const as = mark.dataset.as, found = find(mark.dataset.use, lines);
+      found.forEach(l => used.add(l));
+      const names = found.map(l => inStep(l, Boolean(as))).filter(Boolean), strong = document.createElement('strong');
+      const joined = names.length > 2 ? names.slice(0, -1).join(', ') + ', and ' + names[names.length - 1] : names.join(' and ');
+      strong.textContent = joined || mark.textContent; // no amount: keep the words of the step
+      mark.replaceWith(...(joined && as ? [as.split('{}')[0], strong, as.split('{}')[1]] : [strong]));
+    });
     box.type = 'checkbox';
     box.checked = done.has(key);
-    if (number) { add(text, 'b', '', number + '.'); text.append(' '); }
-    text.append(...li.cloneNode(true).childNodes);
+    text.append(number + '. ', ...copy.childNodes);
     box.addEventListener('change', () => {
       if (box.checked) done.add(key); else done.delete(key);
       saveDone();
       const now = showNow();
       // Bring the next step up only when it is near or past the bottom of the screen
-      if (number && box.checked && now && now.getBoundingClientRect().bottom > innerHeight * 0.85) scrollTo(now, 'center');
+      if (box.checked && now && now.getBoundingClientRect().bottom > innerHeight * 0.85) scrollTo(now, 'center');
     });
   };
 
@@ -1614,19 +1635,30 @@
   };
   const fill = () => {
     body.replaceChildren();
-    sections(recipe).forEach(({ name, parts }) => {
-      const kind = name === 'Ingredients' ? 'items' : name === 'Instructions' ? 'steps' : 'tips';
-      const title = add(body, 'h3', 'cook-' + kind, kind === 'steps' ? 'Steps' : name);
-      title.tabIndex = -1;
+    const all = sections(recipe), used = new Set();
+    const lines = all.find(s => s.name === 'Ingredients').parts.flatMap(el => [...el.querySelectorAll('li')]);
+    all.forEach(({ name, parts }) => {
+      if (name === 'Ingredients') return;
+      const steps = name === 'Instructions';
+      if (!steps) add(body, 'h3', '', name);
       let count = 0;
       parts.forEach(el => {
-        if (el.matches('h4')) { add(body, 'h4', '', tidy(el)); return; }
-        if (kind === 'tips') { const ul = el.cloneNode(true); ul.className = 'tips'; body.append(ul); return; }
-        const list = add(body, kind === 'steps' ? 'ol' : 'ul');
+        if (el.matches('h4')) { add(body, 'h4', '', tidy(el).replace(/^\d+\. /, '')); return; } // steps have their own numbers
+        if (!steps) { const ul = el.cloneNode(true); ul.className = 'tips'; body.append(ul); return; }
+        const list = add(body, 'ol');
         if (el.hasAttribute('start')) count = el.start - 1;
-        [...el.children].forEach(li => addCheck(list, li, kind === 'steps' ? ++count : 0));
+        [...el.children].forEach(li => addStep(list, li, ++count, lines, used));
       });
     });
+    // Anything no step names is listed first, so an unmarked recipe never loses an ingredient
+    const missed = lines.filter(li => !used.has(li)).map(tidy);
+    if (missed.length) {
+      const more = document.createElement('p');
+      more.className = 'cook-more';
+      add(more, 'strong', '', 'Have ready: ');
+      more.append(missed.join('; '));
+      body.prepend(more);
+    }
     showNow();
   };
   const sizeOf = r => {
@@ -1668,11 +1700,6 @@
   window.addEventListener('popstate', follow);
   cook.querySelector('.cook-close').addEventListener('click', () => history.back());
   cook.addEventListener('cancel', e => { e.preventDefault(); history.back(); });
-  cook.querySelector('.cook-to-items').addEventListener('click', () => scrollTo(body.querySelector('.cook-items'), 'start'));
-  cook.querySelector('.cook-to-steps').addEventListener('click', () => {
-    const started = body.querySelector('ol input:checked'), now = body.querySelector('.now');
-    if (started && now) scrollTo(now, 'center'); else scrollTo(body.querySelector('.cook-steps'), 'start');
-  });
   again.addEventListener('click', () => { done.clear(); saveDone(); fill(); cook.scrollTop = 0; });
 
   document.querySelectorAll('.recipe').forEach(r => {
