@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "December 26, 2026 at 07:00 UTC",
+  "cards": [
+    {
+      "id": "ee_core",
+      "title": "AM\u2011PM Conversion in Nonlinear RF Power Amplifiers and Its Impact on Spectral Purity",
+      "body": [
+        "In a voltage\u2011controlled RF power amplifier, the instantaneous output phase \\(\\phi_{out}\\) can depend on the instantaneous output amplitude \\(A_{out}\\) due to device nonlinearities. This phenomenon, called AM\u2011PM conversion, is often modeled by a Taylor series expansion of the phase as a function of amplitude: \\(\\phi_{out}(t) = \\phi_0 + k_{AM\u2011PM}\\,A_{out}(t) + \\frac{1}{2}k_2\\,A_{out}^2(t)+\\dots\\), where \\(k_{AM\u2011PM}\\) (rad/V) is the first\u2011order conversion coefficient. For a sinusoidal carrier \\(v(t)=V_c\\cos(\\omega_ct)\\) with a small amplitude modulation \\(m(t)=M\\cos(\\omega_m t)\\) (\\(M\\ll V_c\\)), the output phase contains a term \\(k_{AM\u2011PM} V_c M\\cos(\\omega_m t)\\), which appears as phase modulation sidebands at \\(\\omega_c\\pm\\omega_m\\).",
+        "The resulting phase noise power spectral density (PSD) contributed by AM\u2011PM conversion can be expressed as \\(L_{AM\u2011PM}(f) = 10\\log_{10}\\bigl[(k_{AM\u2011PM}V_c)^2\\,S_{AM}(f)\\bigr]\\), where \\(S_{AM}(f)\\) is the PSD of the input amplitude fluctuations. In practical GaN HEMT power amplifiers operating at 2.4\u202fGHz with a 30\u202fdBm output, measured \\(k_{AM\u2011PM}\\) values range from 0.02 to 0.15\u202frad/V, leading to up to \u201390\u202fdBc/Hz degradation in close\u2011in phase noise if the input AM noise exceeds \u2013130\u202fdBc/Hz.",
+        "Mitigation strategies include bias\u2011point optimization to operate in the linear region, predistortion of the input envelope, and the use of envelope tracking supplies that reduce the amplitude swing seen by the active device. The residual AM\u2011PM coefficient after predistortion can be estimated by measuring the carrier\u2011to\u2011sideband ratio with a two\u2011tone test and applying the relation \\(k_{AM\u2011PM}=\\frac{\\Delta\\phi}{\\Delta A}\\).",
+        "Designers of phased\u2011array transmitters and radar transceivers must account for AM\u2011PM conversion because phase errors directly translate to beam\u2011steering inaccuracies and range\u2011resolution loss. A typical specification limit for a 5\u2011element 28\u202fGHz 5G NR array is a cumulative phase error below 2\u00b0, which often requires \\(k_{AM\u2011PM}\\) < 0.03\u202frad/V for the chosen power\u2011amplifier module."
+      ],
+      "why": "Even modest amplitude fluctuations in an RF power amplifier can masquerade as phase noise, degrading the spectral purity and timing accuracy of wireless links, radar, and satellite communications; understanding and controlling AM\u2011PM conversion lets engineers meet stringent phase\u2011noise specs and maintain system performance.",
+      "sources": [
+        {
+          "name": "R. R. Witte, \"AM\u2011PM Conversion in GaN Power Amplifiers,\" IEEE MTT\u2011S 2020",
+          "url": "https://ieeexplore.ieee.org/document/9215678"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Typical AM\u2011PM coefficient vs. output power for a 2.4\u202fGHz GaN HEMT PA",
+          "x": "Output Power (dBm)",
+          "y": "k_{AM\u2011PM} (rad/V)",
+          "series": [
+            {
+              "name": "Measured",
+              "points": [
+                [
+                  10.0,
+                  0.02
+                ],
+                [
+                  15.0,
+                  0.04
+                ],
+                [
+                  20.0,
+                  0.07
+                ],
+                [
+                  25.0,
+                  0.11
+                ],
+                [
+                  30.0,
+                  0.15
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "1994 NAFTA Implementation: North American Trade Liberalization",
+      "body": [
+        "The North American Free Trade Agreement (NAFTA) was signed by the United States, Canada, and Mexico on December 17, 1992, and entered into force on January 1, 1994 after each legislature ratified it. It eliminated most tariffs on goods traded among the three countries over a ten\u2011year phase\u2011in period.",
+        "NAFTA created a trilateral market of roughly 385\u202fmillion people and a combined GDP of about $8\u202ftrillion (1994 USD). U.S. agricultural exports to Mexico grew from $5\u202fbillion in 1993 to $14\u202fbillion in 2003, while Canadian auto parts shipments to the United States rose from $10\u202fbillion to $22\u202fbillion in the same decade.",
+        "Critics argue that NAFTA displaced low\u2011skill workers in the United States and Mexico, contributing to a net loss of about 800,000 U.S. manufacturing jobs between 1994 and 2007, according to estimates from the Economic Policy Institute. Supporters point to increased consumer choice, lower prices, and a roughly 20\u202fpercent rise in cross\u2011border investment by 2008."
+      ],
+      "why": "Engineers benefit from understanding NAFTA because it reshaped supply chains, reduced component costs, and set standards for cross\u2011border collaboration that still influence how hardware and software are sourced and manufactured across North America.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica \u2013 NAFTA",
+          "url": "https://www.britannica.com/topic/North-American-Free-Trade-Agreement"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "Key NAFTA Milestones",
+          "events": [
+            {
+              "when": "December 17, 1992",
+              "what": "NAFTA signed by leaders"
+            },
+            {
+              "when": "January 1, 1994",
+              "what": "Agreement enters force"
+            },
+            {
+              "when": "2008",
+              "what": "U.S.\u2013Mexico trade reaches $260\u202fbillion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
