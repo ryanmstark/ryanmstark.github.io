@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T19:25:29.689948+00:00",
- "since": "2026-12-19",
+ "generated_at": "2026-12-26T18:16:49.655137+00:00",
+ "since": "2026-12-20",
  "items": [
   {
    "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
@@ -38,25 +38,6 @@
    "week_score": 1.4650583333333334,
    "appearances": 1,
    "first_run": "2026-12-22-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=HK1onbPc5Uw",
-   "title": "SpaceX conducts Tanking Test of First Florida Starship Booster",
-   "source": "NASASpaceflight",
-   "published": "2026-12-18T19:11:08+00:00",
-   "eng_label": "160,842 views · 2,396 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "SpaceX performed the first tanking test of Starship Booster 24 at LC‑39A, showing new hardware integration and fueling procedures.",
-   "repeat": false,
-   "score": 3.3579,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.429825,
-   "appearances": 2,
-   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
@@ -97,26 +78,6 @@
    "week_score": 1.412975,
    "appearances": 1,
    "first_run": "2026-12-21-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n4zfmzdjo22a",
-   "title": "Launch at 1118 UTC Dec 19 of a Falcon 9 from Canaveral with Amazon Leo LF-04",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-19T11:26:39.633000+00:00",
-   "eng_label": "8 likes · 0 reposts · 0 replies",
-   "topics": [
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Falcon 9 launch scheduled for Amazon Leo LF‑04, a new LEO broadband satellite.",
-   "repeat": false,
-   "score": 2.9393,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.3949416666666665,
-   "appearances": 2,
-   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
@@ -178,25 +139,6 @@
    "week_score": 1.36855,
    "appearances": 2,
    "first_run": "2026-12-20-am"
-  },
-  {
-   "url": "https://satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/",
-   "title": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval",
-   "source": "SatNews",
-   "published": "2026-12-18T20:12:01+00:00",
-   "topics": [
-    "Satcom operators",
-    "Filings"
-   ],
-   "rumor": false,
-   "why": "Rocket Lab completed its $8 billion acquisition of Iridium, finalizing the deal in under six months.",
-   "repeat": false,
-   "score": 2.4576,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.3548,
-   "appearances": 2,
-   "first_run": "2026-12-19-am"
   },
   {
    "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
@@ -315,6 +257,25 @@
    "first_run": "2026-12-24-midday"
   },
   {
+   "url": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/",
+   "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
+   "source": "Via Satellite",
+   "published": "2026-12-21T20:43:57+00:00",
+   "topics": [
+    "Optical ISL",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "qBeam released a Space Development Agency‑compliant space‑to‑ground optical modem.",
+   "repeat": false,
+   "score": 4.4826,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.25954535,
+   "appearances": 1,
+   "first_run": "2026-12-21-midday"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223",
    "title": "OK, let's try again, after manually editing my TLE archives: Amazon LEO LE04 in blue, LF04 in red, no unexpected behaviour. Apologies for the earlier mistake.",
    "source": "Jonathan McDowell (Bluesky)",
@@ -373,47 +334,6 @@
    "first_run": "2026-12-20-am"
   },
   {
-   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "title": "Gitlab.com now supports post-quantum SSH keys",
-   "source": "Hacker News",
-   "published": "2026-12-19T03:32:27+00:00",
-   "eng_label": "245 points · 39 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50961089",
-   "topics": [
-    "Quantum"
-   ],
-   "rumor": false,
-   "why": "GitLab now accepts post‑quantum cryptography SSH keys for authentication.",
-   "repeat": false,
-   "score": 2.4938,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.2078166666666665,
-   "appearances": 1,
-   "first_run": "2026-12-19-am"
-  },
-  {
-   "url": "https://subjective.work/blog/piskuit/en.html",
-   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-   "source": "Hacker News",
-   "published": "2026-12-18T20:51:03+00:00",
-   "eng_label": "58 points · 9 comments",
-   "discussion": "https://news.ycombinator.com/item?id=50957129",
-   "topics": [
-    "Apple / Qualcomm modems",
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Details new WPA2/WPA3 bypass techniques on GL.iNet hardware using Mediatek driver modifications.",
-   "repeat": false,
-   "score": 2.3905,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1992083333333334,
-   "appearances": 1,
-   "first_run": "2026-12-19-midday"
-  },
-  {
    "url": "https://community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783",
    "title": "SatNOGS Station Kit (setup wizard, dashboard, waterfall, scheduler, grader and gr-satellite decoder)",
    "source": "SatNOGS / Libre Space",
@@ -431,6 +351,25 @@
    "week_score": 1.1597916666666666,
    "appearances": 1,
    "first_run": "2026-12-25-midday"
+  },
+  {
+   "url": "https://community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795",
+   "title": "Why doesn't SatNOGS publish a satellite's framing?",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-26T16:40:54.810000+00:00",
+   "eng_label": "2 replies · 0 likes · 48 views",
+   "topics": [
+    "Ham / SDR"
+   ],
+   "rumor": false,
+   "why": "Discusses why SatNOGS omits satellite framing details, revealing gaps in open‑source ground‑station data handling.",
+   "repeat": false,
+   "score": 1.9101,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.159175,
+   "appearances": 1,
+   "first_run": "2026-12-26-am"
   },
   {
    "url": "https://resources.telegeography.com/2026-in-telecom",
@@ -481,6 +420,58 @@
    "week_score": 1.1264333333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
+  },
+  {
+   "url": "https://layle.me/posts/contentbomb/",
+   "title": "Pwning the Wii: Contentbomb",
+   "source": "Lobsters",
+   "published": "2026-12-20T02:49:29.883000-06:00",
+   "eng_label": "39 points · 0 comments",
+   "discussion": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
+   "topics": [
+    "RF / HW security"
+   ],
+   "rumor": false,
+   "why": "New step‑by‑step guide for building and operating a SatNOGS ground station kit.",
+   "repeat": false,
+   "score": 1.4348,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1195666666666666,
+   "appearances": 1,
+   "first_run": "2026-12-21-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5grhfl3uc2j",
+   "title": "Updated history of the ISS pump modules at planet4589.org/latest.html",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-24T19:02:52.634000+00:00",
+   "eng_label": "41 likes · 5 reposts · 2 replies",
+   "rumor": false,
+   "why": "Provides an updated, detailed timeline of ISS coolant pump module history.",
+   "repeat": false,
+   "score": 1.1137,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.0928083333333334,
+   "appearances": 1,
+   "first_run": "2026-12-25-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uS1l_ewVI3Y",
+   "title": "EEVblog 1793 - A Very Merry Dumpster Sony Xmas",
+   "source": "EEVblog",
+   "published": "2026-12-25T22:03:46+00:00",
+   "eng_label": "35,657 views · 1,105 likes",
+   "rumor": false,
+   "why": "Shows a rare teardown of a Sony chipset from a discarded device, revealing component layout and packaging details.",
+   "repeat": false,
+   "score": 0.7808,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.0650666666666666,
+   "appearances": 1,
+   "first_run": "2026-12-26-am"
   }
  ]
 }
