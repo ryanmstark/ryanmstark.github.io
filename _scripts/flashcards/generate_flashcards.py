@@ -13,16 +13,24 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from groq import Groq
 
 OUTPUT_DIR = Path(__file__).parent.parent.parent / "flashcards"
 FAVORITES_PATH = OUTPUT_DIR / "favorites.json"
 HISTORY_DAYS = 7
+
+# llama-3.3-70b-versatile was retired by Groq on 2026-08-16.
+MODEL = "openai/gpt-oss-120b"
+# Groq allows 8,000 tokens a minute for this model, so requests are spaced out.
+MAX_REPLY_TOKENS = 6000
+SECONDS_BETWEEN_REQUESTS = 60
 
 TOPICS = [
     {
@@ -724,11 +732,16 @@ def parse_card(raw: str, topic_id: str) -> dict:
     }
 
 
-def generate_card_with_retry(*args, attempts: int = 3) -> dict | None:
-    """Tries a card a few times; returns None so one bad card can't stop the deck."""
+def generate_card_with_retry(
+    client: Groq, topic: dict, headlines: list[str], today: str, favorites: list[dict], attempts: int = 3
+) -> dict | None:
+    """Writes and fact-checks a card, a few times if needed; returns None so one bad card can't stop the deck."""
     for n in range(1, attempts + 1):
         try:
-            return generate_card(*args)
+            card = generate_card(client, topic, headlines, today, favorites)
+            card = fact_check_with_retry(client, card, headlines, today)
+            keep_working_sources(card)
+            return card
         except Exception as exc:
             print(f"  Attempt {n}/{attempts} failed: {type(exc).__name__}: {exc}")
             if n < attempts:
@@ -786,8 +799,11 @@ def generate_card(
         "Requirements:\n"
         "- title: specific and informative (not generic)\n"
         "- body: 2-5 paragraphs, technically accurate, self-contained\n"
+        "- facts: use only numbers, names, products and papers you are sure of, and leave out the rest. "
+        "Every number must be physically possible and agree with the others\n"
         "- why: exactly 1 paragraph, plain English, explains broader significance\n"
-        "- sources: 1-3 real, reputable sources with real URLs\n"
+        "- sources: 1-3 real, reputable pages you are sure exist, such as an encyclopedia article, a standard "
+        "or a well-known paper. Never make up a URL\n"
         "- figures: 1 or 2 graphics that explain the card better than words, each one of:\n"
         '  {"type": "flow", "title": "...", "steps": [{"label": "<1-4 words>", "note": "<under 10 words>"}]} '
         "for a signal chain, process or cause and effect, 3-6 steps\n"
@@ -803,22 +819,128 @@ def generate_card(
         + headline_block
     )
 
+    return parse_card(ask_model(client, system, user, temperature=0.72), topic["id"])
+
+
+_last_request = 0.0
+
+
+def ask_model(client: Groq, system: str, user: str, temperature: float) -> str:
+    """Sends one request to Groq, spaced out from the last one, and returns the reply's JSON text."""
+    global _last_request
+    if _last_request:
+        time.sleep(max(0.0, _last_request + SECONDS_BETWEEN_REQUESTS - time.monotonic()))
+    _last_request = time.monotonic()
     response = client.chat.completions.create(
-        # llama-3.3-70b-versatile was retired by Groq on 2026-08-16.
-        model="openai/gpt-oss-120b",
+        model=MODEL,
         messages=[
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
-        max_tokens=8000,
-        temperature=0.72,
+        max_tokens=MAX_REPLY_TOKENS,
+        temperature=temperature,
         extra_body={"reasoning_effort": "low"},
     )
-
-    raw = response.choices[0].message.content.strip()
+    raw = (response.choices[0].message.content or "").strip()
     raw = re.sub(r"^```[a-z]*\n?", "", raw)
-    raw = re.sub(r"\n?```$", "", raw)
-    return parse_card(raw, topic["id"])
+    return re.sub(r"\n?```$", "", raw)
+
+
+class CardRejected(ValueError):
+    """The fact check found the card's main claim wrong or invented."""
+
+
+def fact_check(client: Groq, card: dict, headlines: list[str], today: str) -> dict:
+    """
+    Has the model review a finished card as a skeptic and returns the corrected card.
+
+    The model has no web access, so this catches impossible numbers, contradictions
+    and invented products or papers, not every wrong fact. Raises CardRejected when
+    the main claim can't be saved.
+    """
+    system = (
+        "You are a skeptical fact checker for technical and history flashcards. "
+        "Assume the card may contain invented details. You did not write it."
+    )
+    user = (
+        f"Today is {today}. Check this flashcard:\n\n"
+        + json.dumps({k: card[k] for k in ("title", "body", "why", "figures")}, ensure_ascii=False)
+        + (
+            "\n\nThese recent headlines are real. Facts stated in them are fine, "
+            "and so are events newer than your training data if a headline supports them:\n"
+            + "\n".join(f"- {h}" for h in headlines)
+            if headlines else ""
+        )
+        + "\n\nCheck each of these:\n"
+        "- Physics: recompute every number you can. Nothing beats light (300 km per ms in vacuum, "
+        "about 200 km per ms in fiber), Shannon capacity, the diffraction limit or conservation of energy. "
+        "Units and orders of magnitude must be right.\n"
+        "- Consistency: numbers, dates and equations must agree with each other, the title and the graphics.\n"
+        "- Invention: remove any product, paper, version, quote or precise figure that you do not know to be real "
+        "and that no headline supports. A general statement you are sure of is better than a precise one you are not.\n"
+        "- Overstatement: tone down claims such as first, most or always unless they are certain.\n\n"
+        "Reply with ONLY a JSON object, no markdown fences:\n"
+        '- nothing to fix: {"verdict": "ok"}\n'
+        '- fixable: {"verdict": "fixed", "changes": ["<short note per change>"], "title": "...", "body": ["..."], '
+        '"why": "...", "figures": [...]} with the full corrected card, same format, length and level of detail '
+        "where the facts allow. Graphics may use only dates and amounts written in the body.\n"
+        '- the main claim is false or invented: {"verdict": "reject", "changes": ["<why>"]}'
+    )
+    raw = ask_model(client, system, user, temperature=0.2)
+    review = json.loads(_repair_backslashes(raw), strict=False)
+    verdict = review.get("verdict") if isinstance(review, dict) else None
+    notes = review.get("changes") if isinstance(review, dict) else None
+    for note in notes if isinstance(notes, list) else []:
+        print(f"    fact check: {str(note)[:200]}")
+    if verdict == "ok":
+        return card
+    if verdict == "reject":
+        raise CardRejected("fact check rejected the card")
+    if verdict != "fixed" or not review.get("body"):
+        raise ValueError("unusable fact check reply")
+    return parse_card(json.dumps({**review, "sources": card["sources"]}), card["id"])
+
+
+def fact_check_with_retry(client: Groq, card: dict, headlines: list[str], today: str) -> dict:
+    """Tries the fact check twice; a card is dropped rather than published unchecked."""
+    try:
+        return fact_check(client, card, headlines, today)
+    except CardRejected:
+        raise
+    except Exception as exc:
+        print(f"    fact check failed, trying again: {type(exc).__name__}: {exc}")
+        return fact_check(client, card, headlines, today)
+
+
+def link_works(url: str) -> bool:
+    """
+    Says whether a source link leads to a page.
+
+    Many real sites turn scripts away (401, 403, 429), so only a clear "no such page",
+    a home page shown in place of the article, or an address that doesn't exist counts as broken.
+    """
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; link check)"})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as reply:
+            asked, got = urlsplit(url).path.strip("/"), urlsplit(reply.geturl()).path.strip("/")
+            return bool(got) or not asked
+    except urllib.error.HTTPError as exc:
+        return exc.code not in (404, 410)
+    except (TimeoutError, OSError) as exc:
+        return "timed out" in str(exc)
+    except ValueError:
+        return False
+
+
+def keep_working_sources(card: dict) -> None:
+    """Drops sources whose links are broken, which the model often makes up."""
+    working = []
+    for source in card["sources"][:5]:
+        if link_works(source["url"]):
+            working.append(source)
+        else:
+            print(f"    broken source link dropped: {source['url']}")
+    card["sources"] = working
 
 
 def cleanup_old_json() -> None:

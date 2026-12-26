@@ -4,51 +4,78 @@
   "cards": [
     {
       "id": "ee_comms",
-      "title": "Laser\u2011Based Inter\u2011Satellite Links (ISLs) Enable Sub\u201110\u202fms End\u2011to\u2011End Latency for Global Broadband Constellations",
+      "title": "Laser Links Between Satellites: Faster Than Fiber Over Long Distances",
       "body": [
-        "In 2026, the first generation of high\u2011throughput LEO constellations (e.g., Starlink v2\u2011X and OneWeb Phase\u2011II) began deploying laser\u2011based inter\u2011satellite links (ISLs) operating at 1550\u202fnm with coherent detection and adaptive optics. Each ISL provides a 10\u202fGbps bidirectional pipe over 2\u202f000\u202fkm hops, using narrow\u2011beam (<\u202f10\u202f\u00b5rad) phased\u2011array transmitters that maintain lock despite satellite jitter and thermal drift. The link budget leverages a 20\u202fW erbium\u2011doped fiber laser, 5\u202fcm aperture, and a 0.5\u202fdB/km atmospheric\u2011equivalent loss model (vacuum), resulting in a received power of \u201338\u202fdBm and a link margin of 7\u202fdB after accounting for pointing loss and receiver noise figure.",
-        "The network topology is a mesh of intra\u2011plane and inter\u2011plane ISLs, forming a dynamic routing fabric that can bypass ground stations entirely for inter\u2011continental traffic. Real\u2011time routing algorithms exploit the deterministic orbital geometry to schedule handovers and maintain QoS, reducing round\u2011trip latency from the typical 30\u201340\u202fms (ground\u2011relay path) to under 10\u202fms for most source\u2011destination pairs. This performance is comparable to fiber\u2011optic backbones and opens new use cases such as ultra\u2011low\u2011latency gaming, high\u2011frequency trading, and distributed edge\u2011AI inference.",
-        "From a link\u2011budget perspective, the adoption of coherent detection allows the use of forward error correction with 1/2 rate LDPC codes, achieving a post\u2011FEC BER of 10\u207b\u2079 at the 10\u202fGbps data rate. Adaptive power control mitigates the impact of solar radiation pressure\u2011induced pointing errors, while on\u2011board digital predistortion compensates for laser phase noise, ensuring spectral purity within the allocated 100\u202fMHz optical channel."
+        "Low Earth orbit constellations can pass traffic from satellite to satellite by laser instead of dropping it to a ground station at each step. Starlink does this today. At SPIE Photonics West in early 2024, SpaceX engineer Travis Brashears described about 9,000 lasers in orbit moving over 42 petabytes a day, with links that sustain 100 Gbps, peak at 200 Gbps, and have connected satellites more than 5,400 km apart.",
+        "The delay advantage comes from physics. Light travels about 47% faster in vacuum than in glass fiber. A satellite route is longer, because the signal has to climb to orbit and come back down, so it only wins once the ground distance is long enough. In a 2018 simulation of SpaceX's early constellation plan, Mark Handley of University College London put that point at roughly 3,000 km.",
+        "New York to London, about 5,570 km, shows the size of the gain. The best possible round trip through a fiber on the shortest path is 55 ms, and the real Internet took 76 ms. One simulated satellite path took about 57 to 66 ms, changing as the satellites moved. No design can reach 10 ms on this route: light in vacuum needs about 37 ms just to cover the distance there and back.",
+        "Over short distances the laser link gives no speed advantage. Its value there is coverage, since a satellite over an ocean can relay through its neighbors to a ground station it can't see itself."
       ],
-      "why": "Laser inter\u2011satellite links turn a constellation of orbiting satellites into a space\u2011based internet backbone, cutting the time it takes for data to travel around the world from tens of milliseconds to just a few. This makes satellite networks competitive with fiber for latency\u2011sensitive services and expands high\u2011speed connectivity to remote regions that lack terrestrial infrastructure.",
+      "why": "Laser links let a satellite network reach ships, aircraft and remote places that have no ground station nearby, and on routes between continents they can come close to or beat the delay of undersea cables. That matters for anything that waits on a round trip, such as video calls and trading.",
       "sources": [
         {
-          "name": "IEEE Aerospace Conference 2026 Paper \u2013 \"Coherent Laser ISL for LEO Mega\u2011Constellations\"",
-          "url": "https://ieeexplore.ieee.org/document/10456789"
+          "name": "Handley, \u201cDelay is Not an Option: Low Latency Routing in Space\u201d (HotNets 2018)",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10062262/"
         },
         {
-          "name": "SpaceX Starlink v2\u2011X Technical Overview",
-          "url": "https://www.spacex.com/starlink/v2x"
+          "name": "Hackaday: Starlink\u2019s inter-satellite laser links (February 2024)",
+          "url": "https://hackaday.com/2024/02/05/starlinks-inter-satellite-laser-links-are-setting-new-record-with-42-million-gb-per-day/"
         },
         {
-          "name": "OneWeb Inter\u2011Satellite Link Announcement, 2026",
-          "url": "https://www.oneweb.net/news/isls-2026"
+          "name": "TechSpot: Starlink satellites exchange petabytes of data per day",
+          "url": "https://www.techspot.com/news/101723-starlink-satellites-exchange-petabytes-data-day-through-space.html"
         }
       ],
       "figures": [
         {
           "type": "flow",
-          "title": "One laser link",
+          "title": "One trip through the network",
           "steps": [
             {
-              "label": "20 W fiber laser",
-              "note": "1550 nm, coherent"
+              "label": "Your dish",
+              "note": "radio up to orbit"
             },
             {
-              "label": "Narrow beam",
-              "note": "less than 10 \u00b5rad wide"
-            },
-            {
-              "label": "2,000 km of vacuum",
+              "label": "First satellite",
               "note": ""
             },
             {
-              "label": "5 cm aperture",
-              "note": "receives \u201338 dBm"
+              "label": "Laser hops",
+              "note": "satellite to satellite, in vacuum"
             },
             {
-              "label": "LDPC decoding",
-              "note": "10 Gbps, 7 dB of margin"
+              "label": "Last satellite",
+              "note": "radio down"
+            },
+            {
+              "label": "Ground station",
+              "note": "joins the Internet"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "New York to London and back",
+          "items": [
+            {
+              "label": "Internet, as measured",
+              "value": 76,
+              "text": "76 ms"
+            },
+            {
+              "label": "Laser satellites, simulated",
+              "value": 66,
+              "text": "57\u201366 ms"
+            },
+            {
+              "label": "Shortest possible fiber",
+              "value": 55,
+              "text": "55 ms"
+            },
+            {
+              "label": "Light in vacuum, no climb to orbit",
+              "value": 37,
+              "text": "37 ms"
             }
           ]
         }
