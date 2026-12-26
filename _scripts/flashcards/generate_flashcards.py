@@ -191,16 +191,17 @@ function esc(s) {
 function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? esc(u) : '#'; }
 
 // Card text can hold simple LaTeX, `code` and **bold**. This turns the common cases into HTML.
-const SYMBOLS = { Delta: 'Δ', Omega: 'Ω', Sigma: 'Σ', Phi: 'Φ', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', varepsilon: 'ε',
+const SYMBOLS = { in: ' ∈ ', Delta: 'Δ', Omega: 'Ω', Sigma: 'Σ', Phi: 'Φ', alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', varepsilon: 'ε',
   zeta: 'ζ', eta: 'η', theta: 'θ', kappa: 'κ', lambda: 'λ', mu: 'µ', nu: 'ν', xi: 'ξ', pi: 'π', rho: 'ρ', sigma: 'σ', tau: 'τ', phi: 'φ', varphi: 'φ',
   psi: 'ψ', omega: 'ω', propto: '∝', cdot: '·', times: '×', approx: '≈', leq: '≤', le: '≤', geq: '≥', ge: '≥', neq: '≠', ll: '≪', gg: '≫', pm: '±',
   infty: '∞', partial: '∂', nabla: '∇', sum: '∑', int: '∫', rightarrow: '→', to: '→', circ: '°', ldots: '…', dots: '…' };
 function mathHtml(s) {
   s = s.replace(/\t(ext|imes|au|heta)/g, '\\t$1') // a tab where a \\t command was
     .replace(/\\[()\[\]]/g, '')
-    .replace(/\\[,;!: ]/g, ' ')
-    .replace(/\\(left|right|displaystyle)(?![a-zA-Z])/g, '')
-    .replace(/\\(text|mathrm|mathbf|mathit|operatorname)\{([^{}]*)\}/g, '$2')
+    .replace(/\\[,;!: ]/g, ' ').replace(/\\([%$#])/g, '$1')
+    .replace(/\\(left|right|[bB]igg?[lr]?|displaystyle)(?![a-zA-Z])/g, '')
+    .replace(/(\\[a-zA-Z]+)(?=\\[a-zA-Z])/g, '$1 ') // keep neighbouring commands apart
+    .replace(/\\(text|mathrm|mathbf|mathit|mathbb|mathcal|operatorname)\{([^{}]*)\}/g, '$2')
     .replace(/\\([a-zA-Z]+)/g, function(m, name) { return SYMBOLS[name] || (/^(frac|sqrt)$/.test(name) ? m : name); });
   for (let before = ''; before !== s;) { // inside out, for nested braces
     before = s;
