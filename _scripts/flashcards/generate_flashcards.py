@@ -9,6 +9,7 @@ If flashcards/favorites.json exists (committed by the user after exporting
 from the browser UI), its titles are passed to Groq as style/depth examples.
 """
 
+import html
 import json
 import os
 import re
@@ -64,7 +65,7 @@ TOPICS = [
         "label": "News",
         "color": "#FF9A91",
         "rss": [
-            "https://feeds.reuters.com/reuters/topNews",
+            "https://feeds.bbci.co.uk/news/world/rss.xml",
             "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
         ],
         "prompt": (
@@ -506,43 +507,41 @@ if (AVAILABLE_DATES.length > 0) loadDeck(AVAILABLE_DATES[0]);
 """
 
 
-def fetch_headlines(urls: list[str], limit: int = 8) -> list[str]:
+def fetch_headlines(urls: list[str], per_feed: int = 6) -> list[dict]:
     """
-    Fetches RSS feeds and returns up to `limit` headline strings.
+    Reads RSS feeds and returns their newest stories as dicts with title, summary, date and url.
 
-    Parameters
-    ----------
-    urls : list[str]
-        RSS feed URLs to try, in order.
-    limit : int
-        Max total headlines to return across all feeds.
+    The summary matters: from a title alone, the model makes up the rest of the story.
     """
-    headlines: list[str] = []
+    def plain(text: str | None, limit: int) -> str:
+        text = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(text or "")))
+        return re.sub(r"\s+", " ", text).strip()[:limit]
+
+    stories: list[dict] = []
     for url in urls:
-        if len(headlines) >= limit:
-            break
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "flashcard-bot/1.0"})
             with urllib.request.urlopen(req, timeout=8) as resp:
-                body = resp.read()
-            root = ET.fromstring(body)
-            ns = {"atom": "http://www.w3.org/2005/Atom"}
-            for item in root.iter("item"):
-                title = item.findtext("title", "").strip()
-                if title:
-                    headlines.append(title)
-                if len(headlines) >= limit:
-                    break
-            if not headlines:
-                for entry in root.findall("atom:entry", ns):
-                    title_el = entry.find("atom:title", ns)
-                    if title_el is not None and title_el.text:
-                        headlines.append(title_el.text.strip())
-                    if len(headlines) >= limit:
-                        break
-        except Exception:
-            pass
-    return headlines[:limit]
+                root = ET.fromstring(resp.read())
+        except Exception as exc:
+            print(f"  feed failed: {url}: {type(exc).__name__}")
+            continue
+        found = [
+            {
+                "title": plain(item.findtext("title"), 200),
+                "summary": plain(item.findtext("description"), 450),
+                "date": plain(item.findtext("pubDate"), 40),
+                "url": (item.findtext("link") or "").strip(),
+            }
+            for item in root.iter("item")
+        ]
+        stories += [f for f in found if f["title"] and re.match(r"https?://", f["url"])][:per_feed]
+    return stories
+
+
+def _story_lines(stories: list[dict]) -> str:
+    """The stories as prompt text, one per line."""
+    return "\n".join(f"- {s['title']}: {s['summary']} ({s['date']}, {s['url']})" for s in stories)
 
 
 def load_favorites() -> list[dict]:
@@ -733,16 +732,20 @@ def parse_card(raw: str, topic_id: str) -> dict:
 
 
 def generate_card_with_retry(
-    client: Groq, topic: dict, headlines: list[str], today: str, favorites: list[dict], attempts: int = 3
+    client: Groq, topic: dict, headlines: list[dict], today: str, favorites: list[dict], attempts: int = 3
 ) -> dict | None:
     """Writes and fact-checks a card, a few times if needed; returns None so one bad card can't stop the deck."""
+    rejected: list[str] = []
     for n in range(1, attempts + 1):
+        card = None
         try:
-            card = generate_card(client, topic, headlines, today, favorites)
+            card = generate_card(client, topic, headlines, today, favorites, rejected)
             card = fact_check_with_retry(client, card, headlines, today)
             keep_working_sources(card)
             return card
         except Exception as exc:
+            if card and isinstance(exc, CardRejected):
+                rejected.append(f"{card['title']}: {exc}")
             print(f"  Attempt {n}/{attempts} failed: {type(exc).__name__}: {exc}")
             if n < attempts:
                 time.sleep(15 * n)
@@ -752,9 +755,10 @@ def generate_card_with_retry(
 def generate_card(
     client: Groq,
     topic: dict,
-    headlines: list[str],
+    headlines: list[dict],
     today: str,
     favorites: list[dict],
+    rejected: list[str],
 ) -> dict:
     """
     Calls Groq to generate one flashcard for the given topic.
@@ -765,22 +769,38 @@ def generate_card(
         Initialized Groq client.
     topic : dict
         Topic config dict from TOPICS.
-    headlines : list[str]
-        Recent headlines for context (may be empty).
+    headlines : list[dict]
+        Recent stories from fetch_headlines() (may be empty).
     today : str
         ISO date string for grounding the prompt.
     favorites : list[dict]
         User-saved favorites used as style feedback.
+    rejected : list[str]
+        Titles and reasons of drafts that failed the fact check today.
 
     Returns
     -------
     dict
         Card dict with keys: id, title, body, why, sources, figures.
     """
-    headline_block = ""
-    if headlines:
-        headline_block = "\n\nRecent headlines for context:\n" + "\n".join(
-            f"- {h}" for h in headlines
+    if topic["id"] == "news":
+        grounding = (
+            "\n\nPick ONE of these real stories. State only what its title and summary say, plus long-established "
+            "background. Do not add details, dates, numbers, names or quotes that are not given. "
+            "1-3 short paragraphs are enough. Use the story's own link as the source:\n" + _story_lines(headlines)
+        )
+    else:
+        grounding = (
+            "\n\nWrite about something well established and widely documented for at least two years. "
+            "Do not describe a new product, release, mission, company or paper"
+        )
+        grounding += (
+            ", unless it is one of these real stories. If you use one, state only what its title and summary say "
+            "about it and give its link as a source:\n" + _story_lines(headlines) if headlines else "."
+        )
+    if rejected:
+        grounding += "\n\nA fact checker turned down your earlier drafts. Choose a different topic:\n" + "\n".join(
+            f"- {r[:300]}" for r in rejected
         )
 
     system = (
@@ -816,10 +836,16 @@ def generate_card(
         "- figures: use only dates and amounts that are also written in the body\n"
         f'- id field must be: "{topic["id"]}"\n'
         "- respond with ONLY the JSON object, no markdown fences"
-        + headline_block
+        + grounding
     )
 
-    return parse_card(ask_model(client, system, user, temperature=0.72), topic["id"])
+    card = parse_card(ask_model(client, system, user, temperature=0.6), topic["id"])
+    if topic["id"] == "news":
+        links = {h["url"] for h in headlines}
+        card["sources"] = [s for s in card["sources"] if s["url"] in links]
+        if not card["sources"]:
+            raise ValueError("news card doesn't cite one of the stories")
+    return card
 
 
 _last_request = 0.0
@@ -850,7 +876,7 @@ class CardRejected(ValueError):
     """The fact check found the card's main claim wrong or invented."""
 
 
-def fact_check(client: Groq, card: dict, headlines: list[str], today: str) -> dict:
+def fact_check(client: Groq, card: dict, headlines: list[dict], today: str) -> dict:
     """
     Has the model review a finished card as a skeptic and returns the corrected card.
 
@@ -866,9 +892,9 @@ def fact_check(client: Groq, card: dict, headlines: list[str], today: str) -> di
         f"Today is {today}. Check this flashcard:\n\n"
         + json.dumps({k: card[k] for k in ("title", "body", "why", "figures")}, ensure_ascii=False)
         + (
-            "\n\nThese recent headlines are real. Facts stated in them are fine, "
-            "and so are events newer than your training data if a headline supports them:\n"
-            + "\n".join(f"- {h}" for h in headlines)
+            "\n\nThese recent stories are real, even if newer than your training data. "
+            "What they state is true. Remove details of a story that go beyond its title and summary, "
+            "and reject only if no story and nothing you know supports the main claim:\n" + _story_lines(headlines)
             if headlines else ""
         )
         + "\n\nCheck each of these:\n"
@@ -877,7 +903,7 @@ def fact_check(client: Groq, card: dict, headlines: list[str], today: str) -> di
         "Units and orders of magnitude must be right.\n"
         "- Consistency: numbers, dates and equations must agree with each other, the title and the graphics.\n"
         "- Invention: remove any product, paper, version, quote or precise figure that you do not know to be real "
-        "and that no headline supports. A general statement you are sure of is better than a precise one you are not.\n"
+        "and that no story supports. A general statement you are sure of is better than a precise one you are not.\n"
         "- Overstatement: tone down claims such as first, most or always unless they are certain.\n\n"
         "Reply with ONLY a JSON object, no markdown fences:\n"
         '- nothing to fix: {"verdict": "ok"}\n'
@@ -895,13 +921,13 @@ def fact_check(client: Groq, card: dict, headlines: list[str], today: str) -> di
     if verdict == "ok":
         return card
     if verdict == "reject":
-        raise CardRejected("fact check rejected the card")
+        raise CardRejected(str(notes[0]) if isinstance(notes, list) and notes else "main claim not supported")
     if verdict != "fixed" or not review.get("body"):
         raise ValueError("unusable fact check reply")
     return parse_card(json.dumps({**review, "sources": card["sources"]}), card["id"])
 
 
-def fact_check_with_retry(client: Groq, card: dict, headlines: list[str], today: str) -> dict:
+def fact_check_with_retry(client: Groq, card: dict, headlines: list[dict], today: str) -> dict:
     """Tries the fact check twice; a card is dropped rather than published unchecked."""
     try:
         return fact_check(client, card, headlines, today)
@@ -1054,7 +1080,10 @@ def main() -> None:
 
     cards = []
     for topic in TOPICS:
-        headlines = fetch_headlines(topic["rss"]) if topic["rss"] else []
+        headlines = fetch_headlines(topic["rss"])
+        if topic["id"] == "news" and not headlines:
+            print("  [news] skipped: no stories to work from")
+            continue
         card = generate_card_with_retry(client, topic, headlines, today, favorites)
         if card is None:
             print(f"  [{topic['id']}] skipped")
@@ -1077,8 +1106,8 @@ def main() -> None:
     cleanup_old_json()
 
     available_dates = get_available_dates()
-    html = build_html(available_dates)
-    (OUTPUT_DIR / "index.html").write_text(html, encoding="utf-8")
+    page = build_html(available_dates)
+    (OUTPUT_DIR / "index.html").write_text(page, encoding="utf-8")
     print(f"Wrote index.html ({len(available_dates)} date(s) available)")
 
 
