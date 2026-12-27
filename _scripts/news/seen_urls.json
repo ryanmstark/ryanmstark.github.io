@@ -328,6 +328,12 @@
    "2026-12-26-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n5nwwbu5zk2d": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-am"
+  ]
+ },
  "cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027": {
   "first": "2026-12-25",
   "runs": [
@@ -487,6 +493,12 @@
   "first": "2026-12-26",
   "runs": [
    "2026-12-26-midday"
+  ]
+ },
+ "epoch.ai/data-insights/nvidia-euv-capacity-share": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-am"
   ]
  },
  "github.com/RemiFM/USB-LiDAR-VL53L9": {
@@ -1293,6 +1305,18 @@
    "2026-12-23-midday"
   ]
  },
+ "satnews.com/2026/12/26/foundry-robotics-secures-40-million-debt-financing-from-erebor-bank-to-scale-autonomous-satellite-subsystem-manufacturing": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-am"
+  ]
+ },
+ "satnews.com/2026/12/26/spacex-issues-first-on-record-explanation-for-october-ukraine-starlink-speed-limits": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-am"
+  ]
+ },
  "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
   "first": "2026-12-23",
   "runs": [
@@ -1420,6 +1444,12 @@
   "runs": [
    "2026-12-19-am",
    "2026-12-19-midday"
+  ]
+ },
+ "tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-am"
   ]
  },
  "tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": {

@@ -1,26 +1,7 @@
 {
- "generated_at": "2026-12-26T19:01:45.416261+00:00",
- "since": "2026-12-20",
+ "generated_at": "2026-12-27T18:33:37.454673+00:00",
+ "since": "2026-12-21",
  "items": [
-  {
-   "url": "https://community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776",
-   "title": "SatNOGS 2.0: where we are and what comes next",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-20T16:37:19.216000+00:00",
-   "eng_label": "12 replies · 9 likes · 139 views",
-   "topics": [
-    "Ham / SDR"
-   ],
-   "rumor": false,
-   "why": "Announces SatNOGS 2.0 release with new features and roadmap for ground‑station network.",
-   "repeat": false,
-   "score": 4.1142,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.49285,
-   "appearances": 2,
-   "first_run": "2026-12-20-am"
-  },
   {
    "url": "https://telegeography.podbean.com/e/2026-in-telecom/",
    "title": "2026 in Telecom",
@@ -38,6 +19,26 @@
    "week_score": 1.4650583333333334,
    "appearances": 1,
    "first_run": "2026-12-22-midday"
+  },
+  {
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "source": "Hacker News",
+   "published": "2026-12-27T13:29:24+00:00",
+   "eng_label": "214 points · 138 comments",
+   "discussion": "https://news.ycombinator.com/item?id=51073598",
+   "topics": [
+    "Semiconductors",
+    "AI hardware"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 5.0282,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.4190166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-27-am"
   },
   {
    "url": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
@@ -121,26 +122,6 @@
    "first_run": "2026-12-22-midday"
   },
   {
-   "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
-   "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
-   "source": "NASASpaceflight",
-   "published": "2026-12-15T22:15:52+00:00",
-   "eng_label": "54,896 views · 2,733 likes",
-   "topics": [
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Starship Flight 16 will deploy 24 new Starlink v3 satellites, marking the first launch of the upgraded constellation batch.",
-   "repeat": false,
-   "score": 1.6727,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.36855,
-   "appearances": 2,
-   "first_run": "2026-12-20-am"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
    "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
    "source": "Branch Education",
@@ -157,6 +138,25 @@
    "week_score": 1.31905,
    "appearances": 1,
    "first_run": "2026-12-23-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5nwwbu5zk2d",
+   "title": "Launch at 1356 UTC Dec 27 of a Rocket Lab Electron from Mahia, New Zealand. They won't admit what the payload is but it's thought to be another BlackSky Global commercial imaging s",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-27T15:29:18.935000+00:00",
+   "eng_label": "18 likes · 3 reposts · 0 replies",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": true,
+   "why": "Launch of a Rocket Lab Electron likely carrying a BlackSky commercial imaging satellite, unannounced payload details.",
+   "repeat": false,
+   "score": 3.7483,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.3123583333333333,
+   "appearances": 1,
+   "first_run": "2026-12-27-am"
   },
   {
    "url": "https://community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795",
@@ -217,6 +217,25 @@
    "first_run": "2026-12-25-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/26/foundry-robotics-secures-40-million-debt-financing-from-erebor-bank-to-scale-autonomous-satellite-subsystem-manufacturing/",
+   "title": "Foundry Robotics Secures $40 Million Debt Financing From Erebor Bank to Scale Autonomous Satellite Subsystem Manufacturing",
+   "source": "SatNews",
+   "published": "2026-12-27T01:07:10+00:00",
+   "topics": [
+    "Semiconductors",
+    "Robotics / drones"
+   ],
+   "rumor": false,
+   "why": "Foundry Robotics secured $40 M debt to expand autonomous satellite subsystem manufacturing facility.",
+   "repeat": false,
+   "score": 3.5125,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.2927083333333333,
+   "appearances": 1,
+   "first_run": "2026-12-27-am"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bpzisccs2f",
    "title": "Starship Ship 43 (Flight 16) reached a 264 x 275 km x 30.5 deg orbit; it carried out its deorbit burn at 1848 UTC and is now heading back to Earth for reentry and an attempted land",
    "source": "Jonathan McDowell (Bluesky)",
@@ -274,25 +293,6 @@
    "week_score": 1.2726833333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
-  },
-  {
-   "url": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/",
-   "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
-   "source": "Via Satellite",
-   "published": "2026-12-21T20:43:57+00:00",
-   "topics": [
-    "Optical ISL",
-    "Defense space"
-   ],
-   "rumor": false,
-   "why": "qBeam released a Space Development Agency‑compliant space‑to‑ground optical modem.",
-   "repeat": false,
-   "score": 4.4826,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.25954535,
-   "appearances": 1,
-   "first_run": "2026-12-21-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5kxkp42wk2j",
@@ -364,25 +364,6 @@
    "week_score": 1.2144416666666666,
    "appearances": 1,
    "first_run": "2026-12-23-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54kqxuoos2c",
-   "title": "As pointed out by Todd Master, the cataloged drop in orbit for the Amazon LEO LE04 sats is likely a cataloging error; There are no data points at the intermediate height.",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-20T17:36:20.233000+00:00",
-   "eng_label": "6 likes · 3 reposts · 0 replies",
-   "topics": [
-    "Satcom operators"
-   ],
-   "rumor": false,
-   "why": "Clarifies that the reported orbital drop for Amazon LEO LE04 satellites is a cataloging error, not an actual anomaly.",
-   "repeat": false,
-   "score": 2.5074,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.20895,
-   "appearances": 1,
-   "first_run": "2026-12-20-am"
   },
   {
    "url": "https://www.eevblog.com/forum/testgear/rohde-schwarz-cmu-200-new-free-open-source-windows-software/msg6435506/#msg6435506",
@@ -468,6 +449,22 @@
    "rank_norm": 1.0,
    "category": "social",
    "week_score": 1.1264333333333334,
+   "appearances": 1,
+   "first_run": "2026-12-24-midday"
+  },
+  {
+   "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "title": "Congress Is Sleepwalking Into War With China",
+   "source": "SemiAnalysis",
+   "published": "2026-12-23T14:03:11+00:00",
+   "eng_label": "109 likes · 2 comments",
+   "rumor": false,
+   "why": "Congress introduced a massive export‑control package targeting advanced semiconductor technologies.",
+   "repeat": false,
+   "score": 2.3429,
+   "rank_norm": 0.5,
+   "category": "blogs",
+   "week_score": 0.5976208333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
   }
