@@ -168,6 +168,17 @@
     document.getElementById('today').textContent =
       new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' });
   </script>
-  <script>navigator.serviceWorker?.register('/sw.js').catch(() => {});</script>
+  <script>
+    // sw.js saves a fresh copy of every page while this one is open, so the tiles open at once.
+    const sw = navigator.serviceWorker;
+    const warm = () => {
+      if (!document.hidden && !navigator.connection?.saveData) sw.ready.then((reg) => reg.active.postMessage('warm'));
+    };
+    sw?.register('/sw.js').then(() => {
+      if (document.readyState === 'complete') warm(); else addEventListener('load', warm);
+      addEventListener('pageshow', (e) => { if (e.persisted) warm(); });
+      document.addEventListener('visibilitychange', warm);
+    }).catch(() => {});
+  </script>
 </body>
 </html>

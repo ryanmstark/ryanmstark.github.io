@@ -1,5 +1,5 @@
 // Apartment Summary page: renders apartments/listings.json.
-// The JSON is fetched fresh on every load (no cache), and a GitHub Action
+// The JSON is at most 10 minutes old (see /sw.js), and a GitHub Action
 // re-checks each posting link on a schedule and marks removed ones.
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -184,7 +184,7 @@ function drawMaps(unique, complexes) {
   big.fitBounds(L.latLngBounds(pts.map(c => [c.lat, c.lng])), { padding: [24, 24] });
 }
 
-fetch('listings.json?t=' + Date.now(), { cache: 'no-store' })
+fetch('listings.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(render)
   .catch(() => {

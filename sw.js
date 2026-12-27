@@ -1,6 +1,12 @@
-// Keeps the score apps and the recipes working without a connection.
-// Always tries the network first, so a saved copy is used only when the network fails or hangs.
-const CACHE = 'offline-v8';
+// Opens pages from copies saved on the device, and keeps the score apps and the recipes working offline.
+// - Files with ?v= in their address, /vendor/ and /icons/: the saved copy, always. Raise ?v= when a file
+//   changes, and raise CACHE when something in /vendor/ or /icons/ does.
+// - Everything else on this site: the saved copy if it is under 10 minutes old, otherwise the network.
+//   Reloading a page always asks the network.
+// The home page asks for a fresh copy of every page ("warm"), so its tiles open without waiting.
+const CACHE = 'offline-v9';
+const FRESH = 10 * 60 * 1000;
+const WAIT = 1500; // for a page that works offline, on a slow connection
 const PAGES = ['/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
 const OFFLINE = '/offline.html';
 const FILES = [
@@ -9,12 +15,40 @@ const FILES = [
   '/games/art/five-crowns.jpg?v=1', '/games/art/phase-10.jpg?v=1', '/games/art/skyjo.jpg?v=1', '/games/art/flip-7.jpg?v=1', '/games/art/sea-salt-paper.jpg?v=1',
   '/recipes/tile.jpg?v=3', '/site.css', OFFLINE,
 ];
-const WAIT = 4000;
+// These need fresh data, so an old copy is never shown for them. Each comes with the data it opens with.
+const LIVE_PAGES = {
+  '/news/': ['/news/index.json', '/news/top-week.json', '/news/ai-brief.json', '/news/filings.json'],
+  '/flashcards/': [],
+  '/stock-report/': [],
+  '/apartments/': ['/apartments/listings.json'],
+  '/michigan-nba/': ['/michigan-nba/rosters.json'],
+  '/tennis/': ['/tennis/data/index.json'],
+};
+
+const isFixed = url => url.searchParams.has('v') || /^\/(vendor|icons)\//.test(url.pathname);
+const age = res => Date.now() - Number(res.headers.get('x-saved'));
+
+// Fetches from the network and saves the answer, stamped with the time.
+async function load(key, request = key) {
+  const res = await fetch(request, { cache: 'no-cache' });
+  if (!res.ok) return res;
+  const headers = new Headers(res.headers);
+  headers.set('x-saved', Date.now());
+  const copy = new Response(res.clone().body, { status: res.status, statusText: res.statusText, headers });
+  const cache = await caches.open(CACHE);
+  // A failed save (storage full) must not stop the page.
+  const saving = (async () => {
+    const url = new URL(key, location.origin);
+    if (url.searchParams.has('v')) await cache.delete(key, { ignoreSearch: true }); // the older version
+    await cache.put(key, copy);
+  })().catch(() => {});
+  return Object.assign(res, { saving });
+}
 
 self.addEventListener('install', e => {
   self.skipWaiting();
   // One missing file must not stop the rest from being saved.
-  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled([...PAGES, ...FILES].map(u => c.add(new Request(u, { cache: 'no-cache' }))))));
+  e.waitUntil(Promise.allSettled([...PAGES, ...FILES].map(async u => (await load(u)).saving)));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
@@ -24,25 +58,57 @@ self.addEventListener('activate', e => {
 
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (e.request.method !== 'GET' || url.origin !== location.origin || e.request.headers.has('range')) return;
   const path = url.pathname.replace(/index\.html$/, '');
-  if (!PAGES.includes(path) && !FILES.includes(url.pathname + url.search)) {
-    // Pages that need fresh data can't work offline, so say that and link to what can.
-    if (e.request.mode === 'navigate') e.respondWith(fetch(e.request).catch(async () => await caches.match(OFFLINE) || Response.error()));
-    return;
-  }
-  const key = PAGES.includes(path) ? path : e.request;
+  const isPage = path.endsWith('/');
+  const fixed = isFixed(url);
+  if (!isPage && !fixed && url.search) return;
+  const key = isPage ? path : url.pathname + url.search;
+  const opening = e.request.mode === 'navigate';
+  const reload = opening && /^(reload|no-cache)$/.test(e.request.cache);
 
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    const network = fetch(e.request, { cache: 'no-cache' }).then(res => {
-      if (res.ok) cache.put(key, res.clone());
+    const saved = await cache.match(key);
+    if (saved && (fixed || (!reload && age(saved) < FRESH))) return saved;
+
+    const network = load(key, e.request).then(async res => {
+      if (res.saving) e.waitUntil(res.saving);
+      // A reloaded page also gets its data again.
+      if (reload && res.ok) await Promise.all((LIVE_PAGES[path] || []).map(u => cache.delete(u)));
       return res;
     });
-    network.catch(() => {}); // handled below
-    const saved = await cache.match(key);
-    if (!saved) return network;
-    const slow = new Promise(done => setTimeout(done, WAIT, saved));
-    return Promise.race([network, slow]).catch(() => saved);
+    if (saved && (PAGES.includes(key) || FILES.includes(key))) {
+      const slow = new Promise(done => setTimeout(done, WAIT, saved));
+      return Promise.race([network, slow]).catch(() => saved);
+    }
+    // Pages that need fresh data can't work offline, so say that and link to what can.
+    return opening ? network.catch(async () => await cache.match(OFFLINE) || Response.error()) : network;
   })());
+});
+
+// Returns the text of a file, from a recent copy or the network.
+async function warm(key) {
+  const cache = await caches.open(CACHE);
+  const saved = await cache.match(key);
+  if (saved && (isFixed(new URL(key, location.origin)) || age(saved) < FRESH / 2)) return saved.text();
+  const res = await load(key);
+  const text = await res.text();
+  await res.saving;
+  if (!res.ok) throw new Error(`${res.status} from ${key}`);
+  return text;
+}
+async function warmPage(page) {
+  const html = await warm(page);
+  const files = [...html.matchAll(/<(?:script|link rel="stylesheet")[^>]* (?:src|href)="([^":]+)"/g)]
+    .map(m => new URL(m[1], location.origin + page)).map(u => u.pathname + u.search);
+  const deck = page === '/flashcards/' && /AVAILABLE_DATES = \["([\d-]+)"/.exec(html);
+  if (deck) files.push(`/flashcards/${deck[1]}.json`);
+  await Promise.allSettled([...files, ...(LIVE_PAGES[page] || [])].map(async u => {
+    const text = await warm(u);
+    if (u === '/news/index.json') await warm(`/news/runs/${JSON.parse(text).runs[0].id}.json`);
+  }));
+}
+self.addEventListener('message', e => {
+  if (e.data === 'warm') e.waitUntil(Promise.allSettled([...PAGES, ...Object.keys(LIVE_PAGES)].map(warmPage)));
 });

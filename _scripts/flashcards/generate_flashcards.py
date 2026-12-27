@@ -106,7 +106,9 @@ _CSS = """main { --page: 720px; }
 .page-head { --page: 720px; }
 #week-nav { margin-bottom: 8px; }
 
-.deck-nav { display: flex; justify-content: center; }
+.deck-nav { display: flex; justify-content: center; min-height: 44px; }
+/* Room for a card while it loads, so the buttons below don't jump */
+#cards-container:has([role="status"]) { min-height: 100vh; }
 /* A small dot inside a finger-sized button */
 .dot { width: 44px; height: 44px; border: none; background: none; }
 .dot::before { content: ""; display: block; width: 12px; height: 12px; margin: auto; border-radius: 50%; background: #4A5260; }

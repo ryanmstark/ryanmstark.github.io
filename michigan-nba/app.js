@@ -47,6 +47,7 @@ async function getJson(url) {
 /* ---------- Who is on a roster ---------- */
 
 let checking = null;
+let unchecked = null; // players shown from an old or published copy
 const rosterKey = (players) => players.map((p) => `${p.id}@${p.teamId}`).sort().join();
 
 async function loadRosters() {
@@ -55,15 +56,22 @@ async function loadRosters() {
     saved = JSON.parse(localStorage.getItem(ROSTER_KEY));
   } catch { /* storage blocked or damaged: load it fresh */ }
   if (saved && Date.now() - saved.at < ROSTER_MAX_AGE) return saved.players;
-  // A first visit starts from the copy published with the site, and checks the 30
-  // team rosters behind it. That way the first tiles don't wait for all of them.
+  // A first visit starts from the copy published with the site. The 30 team rosters
+  // are checked once the tiles are up, so they don't slow the stats down.
   const start = saved?.players ?? await getJson('rosters.json').catch(() => null);
   if (!start) return fetchRosters();
+  unchecked = start;
+  return start;
+}
+
+function checkRosters() {
+  if (!unchecked) return;
+  const start = unchecked;
+  unchecked = null;
   checking ??= fetchRosters()
     .then((players) => { if (rosterKey(players) !== rosterKey(start)) refresh(); })
     .catch(() => {}) // a slightly old roster beats no page
     .finally(() => { checking = null; });
-  return start;
 }
 
 async function fetchRosters() {
@@ -335,15 +343,17 @@ async function refresh() {
   let live = false;
   try {
     const roster = (await loadRosters()).filter((p) => p.schools.includes(school));
-    const teams = new Map(await Promise.all([...new Set(roster.map((p) => p.teamId))].map(
-      async (id) => [id, await loadTeam(id).catch(() => null)])));
-    if (roster.length && ![...teams.values()].some(Boolean)) throw new Error('No team could be loaded');
+    // Each player's season log loads alongside the team's games, not after them.
+    const teams = new Map([...new Set(roster.map((p) => p.teamId))].map(
+      (id) => [id, loadTeam(id).catch(() => null)]));
     const players = await Promise.all(roster.map(async (p) => {
-      const team = teams.get(p.teamId);
+      const loading = loadLog(p.id);
+      loading.catch(() => {}); // handled below
+      const team = await teams.get(p.teamId);
       const player = { ...p, ...team, failed: !team, avg: null };
       const needsLastPlayed = !player.latest?.lines.get(p.id)?.stats;
       try {
-        const log = await loadLog(p.id);
+        const log = await loading;
         player.avg = seasonAverages(log, player.season);
         if (needsLastPlayed) player.lastPlayed = await loadLastPlayed(p.id, log);
       } catch {
@@ -351,10 +361,12 @@ async function refresh() {
       }
       return player;
     }));
+    if (roster.length && !(await Promise.all(teams.values())).some(Boolean)) throw new Error('No team could be loaded');
     if (thisRun !== run) return;
     drawn[school] = { at: Date.now(), players };
     draw(players);
     saveDrawn(school, players);
+    checkRosters();
     live = players.some(isLive);
     statusEl.textContent = `Updated ${timeFmt.format(new Date())} · ESPN`;
   } catch (err) {
