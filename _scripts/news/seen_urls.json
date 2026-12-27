@@ -328,10 +328,17 @@
    "2026-12-26-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n5m6q7bn5c2q": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-midday"
+  ]
+ },
  "bsky.app/profile/planet4589.bsky.social/post/3n5nwwbu5zk2d": {
   "first": "2026-12-27",
   "runs": [
-   "2026-12-27-am"
+   "2026-12-27-am",
+   "2026-12-27-midday"
   ]
  },
  "cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027": {
@@ -498,7 +505,8 @@
  "epoch.ai/data-insights/nvidia-euv-capacity-share": {
   "first": "2026-12-27",
   "runs": [
-   "2026-12-27-am"
+   "2026-12-27-am",
+   "2026-12-27-midday"
   ]
  },
  "github.com/RemiFM/USB-LiDAR-VL53L9": {
@@ -569,6 +577,12 @@
   "first": "2026-12-22",
   "runs": [
    "2026-12-22-midday"
+  ]
+ },
+ "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+  "first": "2026-12-27",
+  "runs": [
+   "2026-12-27-midday"
   ]
  },
  "investor.asml.com/news-releases/news-release-details/asml-statement-match-act": {
@@ -1308,13 +1322,15 @@
  "satnews.com/2026/12/26/foundry-robotics-secures-40-million-debt-financing-from-erebor-bank-to-scale-autonomous-satellite-subsystem-manufacturing": {
   "first": "2026-12-27",
   "runs": [
-   "2026-12-27-am"
+   "2026-12-27-am",
+   "2026-12-27-midday"
   ]
  },
  "satnews.com/2026/12/26/spacex-issues-first-on-record-explanation-for-october-ukraine-starlink-speed-limits": {
   "first": "2026-12-27",
   "runs": [
-   "2026-12-27-am"
+   "2026-12-27-am",
+   "2026-12-27-midday"
   ]
  },
  "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
@@ -1449,7 +1465,8 @@
  "tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident": {
   "first": "2026-12-27",
   "runs": [
-   "2026-12-27-am"
+   "2026-12-27-am",
+   "2026-12-27-midday"
   ]
  },
  "tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": {
