@@ -157,4 +157,4 @@ async function refreshExtras(tour) {
   }));
 }
 
-const credit = (e) => (e.extra ? `<p class="muted" style="padding:10px 4px 2px">Scores: <a href="https://sportscore.com/" target="_blank" rel="noopener">Powered by SportScore</a>${e.stale ? '. It isn’t answering, trying again.' : ', updated about every 30 seconds.'}</p>` : '');
+const credit = (e) => (e.extra ? `<p class="muted" style="padding:10px 4px 2px">Scores: <a href="https://sportscore.com/" target="_blank" rel="noopener">Powered by SportScore</a>${e.stale ? '. It isn’t answering, trying again.' : '. Games and sets only while live, a minute or two behind.'}</p>` : '');
