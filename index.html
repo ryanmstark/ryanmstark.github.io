@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0E1116">
-  <title>Sandbox Apps</title>
+  <title>Top Shelf</title>
   <meta name="description" content="Small apps: satcom news, flashcards, a stock report, recipes, game scorekeepers, NBA and tennis scores.">
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-  <meta property="og:title" content="Sandbox Apps">
+  <meta property="og:title" content="Top Shelf">
   <meta property="og:description" content="Small apps: satcom news, flashcards, a stock report, recipes, game scorekeepers, NBA and tennis scores.">
   <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
   <meta property="og:url" content="https://ryanmstark.github.io/">
@@ -37,7 +37,7 @@
     main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; display: flex; flex-direction: column; gap: 14px; }
     a { color: inherit; text-decoration: none; }
 
-    header { padding: 0 4px 6px; }
+    header { padding: 0 4px 6px; display: flex; align-items: center; gap: 14px; }
     .date { font-size: 13px; color: var(--muted); margin-bottom: 4px; min-height: 18px; }
     h1 { font-family: var(--display); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
 
@@ -104,8 +104,11 @@
 <body>
   <main>
     <header>
-      <p class="date" id="today"></p>
-      <h1>Sandbox Apps</h1>
+      <img src="/icons/logo.svg" width="52" height="52" alt="">
+      <div>
+        <p class="date" id="today"></p>
+        <h1>Top Shelf</h1>
+      </div>
     </header>
 
     <!-- EE & Satcom Radar -->
