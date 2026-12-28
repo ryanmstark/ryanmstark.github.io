@@ -279,16 +279,31 @@ function makeAddRow(onAdd) {
   input.onkeydown = e => { if (e.key === 'Enter') add(); };
   return el('div', { className: 'add-row' }, input, el('button', { type: 'button', textContent: 'Add Player', onclick: add }));
 }
-function makePlayerList(players, onMove, onRemove) {
+// onMove is null where players can’t change places. Nobody can be removed once only minPlayers are left.
+function makePlayerList(players, onMove, onRemove, minPlayers = 0) {
   const tbody = el('tbody');
   players.forEach((name, i) => {
-    const rm = el('button', { type: 'button', textContent: '×', onclick: () => onRemove(i) });
+    const rm = el('button', { type: 'button', textContent: '×', disabled: players.length <= minPlayers, onclick: () => onRemove(i) });
     rm.setAttribute('aria-label', `Remove ${name}`);
     tbody.appendChild(el('tr', {},
       el('td', { className: 'entry-name', textContent: name }),
-      el('td', { className: 'row-actions' }, ...makeMoveButtons(players, i, onMove), rm)));
+      el('td', { className: 'row-actions' }, ...(onMove ? makeMoveButtons(players, i, onMove) : []), rm)));
   });
   return el('table', { className: 'entry-table' }, tbody);
+}
+// Shown in place of the score boxes once a game has started.
+function makePlayerEditor(players, onMove, onRemove) {
+  const remove = i => {
+    onRemove(i);
+    document.querySelector('.edit-players-btn')?.focus({ preventScroll: true });
+  };
+  return el('div', {}, makePlayerList(players, onMove, remove, 2), el('p', { className: 'hint', textContent: players.length > 2
+    ? 'Removing a player also removes their scores. Undo brings them back.'
+    : 'A game needs at least 2 players.' }));
+}
+function makeEditPlayersButton(editing, onToggle) {
+  return el('button', { type: 'button', className: 'edit-players-btn', textContent: editing ? 'Done' : 'Edit Players',
+    onclick: () => { onToggle(); document.querySelector('.edit-players-btn').focus({ preventScroll: true }); } });
 }
 function showNewestRound() {
   requestAnimationFrame(() => {
@@ -310,7 +325,7 @@ function runScorekeeper(game) {
   const btnUndo = document.getElementById('btn-undo');
   const btnEnd = document.getElementById('btn-end');
   const past = undoHistory(`${game.storageKey}-undo`);
-  let reordering = false;
+  let editingPlayers = false;
 
   const blankState = () => ({
     phase: 'setup', players: [], firstDealerIndex: 0, rounds: [], draft: [],
@@ -342,12 +357,27 @@ function runScorekeeper(game) {
       state.playerPhases?.push(1);
     });
   }
+  // Takes a player out, with their scores. If it was their deal, the next player deals.
   function removePlayer(idx) {
     mutate(() => {
-      state.players.splice(idx, 1);
-      state.playerPhases?.splice(idx, 1);
-      const d = state.firstDealerIndex;
-      state.firstDealerIndex = idx < d ? d - 1 : idx === d ? 0 : d;
+      const dealer = dealerFor(state.rounds.length);
+      const [name] = state.players.splice(idx, 1);
+      state.rounds.forEach(r => {
+        r.scores.splice(idx, 1);
+        r.advanced?.splice(idx, 1);
+        // Rounds they dealt keep their name.
+        if (r.dealerIndex === idx) { r.dealerIndex = null; r.dealerName = name; }
+        else if (r.dealerIndex > idx) r.dealerIndex--;
+      });
+      state.draft.splice(idx, 1);
+      if (game.phases) {
+        state.draftAdvanced.splice(idx, 1);
+        state.playerPhases.splice(idx, 1);
+      }
+      const n = state.players.length;
+      state.firstDealerIndex = n ? firstDealerFrom((idx < dealer ? dealer - 1 : dealer) % n, state.rounds.length) : 0;
+      // A past score corrected just before this can have ended the game.
+      if (state.phase === 'complete' && game.isOver) state.phase = game.isOver(state, totals()) ? 'complete' : 'playing';
     });
   }
   // Moves a player one place. Their scores, typed or submitted, and any dealer turns move with them.
@@ -455,6 +485,12 @@ function runScorekeeper(game) {
       el('div', { className: 'round-dealer' }, 'Dealer:', makeDealerSelect(dealerFor(ri), 'Dealer this round', idx =>
         mutateInPlace(() => { state.firstDealerIndex = firstDealerFrom(idx, ri); })))));
 
+    const editBtn = makeEditPlayersButton(editingPlayers, () => { editingPlayers = !editingPlayers; render(); });
+    if (editingPlayers) {
+      wrap.append(makePlayerEditor(state.players, movePlayer, removePlayer), el('div', { className: 'submit-row' }, editBtn));
+      return wrap;
+    }
+
     const submit = el('button', { type: 'button', className: 'primary', textContent: 'Submit Round', onclick: submitRound, disabled: !anythingTyped() });
     const cells = [];
     const tbody = el('tbody');
@@ -466,22 +502,17 @@ function runScorekeeper(game) {
       });
       cells.push(cell);
       const tr = el('tr', {}, el('td', { className: 'entry-name', textContent: name }));
-      if (game.phases && !reordering) {
+      if (game.phases) {
         const phase = state.playerPhases[i];
         const box = el('input', { type: 'checkbox', checked: !!state.draftAdvanced[i] });
         box.setAttribute('aria-label', `${name} finished phase ${phase}: ${game.phases[phase - 1] ?? ''}`);
         box.onchange = () => { state.draftAdvanced[i] = box.checked; save(); };
         tr.appendChild(el('td', { className: 'phase-cell' }, el('label', { className: 'phase-check' }, box, `Phase ${phase}`)));
       }
-      const td = el('td', { className: 'row-actions' }, cell);
-      if (reordering) td.append(...makeMoveButtons(state.players, i, movePlayer));
-      tr.appendChild(td);
+      tr.appendChild(el('td', { className: 'row-actions' }, cell));
       tbody.appendChild(tr);
     });
-    wrap.append(el('table', { className: 'entry-table' }, tbody), el('div', { className: 'submit-row' },
-      el('button', { type: 'button', className: 'reorder-btn', textContent: reordering ? 'Done' : 'Reorder Players',
-        onclick: () => { reordering = !reordering; render(); document.querySelector('.reorder-btn').focus({ preventScroll: true }); } }),
-      submit));
+    wrap.append(el('table', { className: 'entry-table' }, tbody), el('div', { className: 'submit-row' }, editBtn, submit));
     return wrap;
   }
 
@@ -502,7 +533,7 @@ function runScorekeeper(game) {
     if (game.phases) dealerRow.appendChild(makeTd(''));
     state.rounds.forEach((r, ri) => {
       hrow.appendChild(makeTh(heading(ri)));
-      const name = el('span', { textContent: state.players[r.dealerIndex] });
+      const name = el('span', { textContent: state.players[r.dealerIndex] ?? r.dealerName });
       dealerRow.appendChild(el('td', { className: 'editable-dealer' }, name,
         makeDealerSelect(r.dealerIndex, `Dealer in round ${ri + 1}`, idx => {
           mutateInPlace(() => { state.rounds[ri].dealerIndex = idx; });
@@ -567,7 +598,7 @@ function runScorekeeper(game) {
   buildPad(game.negative);
   document.getElementById('btn-new').onclick = () => {
     if (state.phase === 'setup' && !state.players.length) return;
-    reordering = false;
+    editingPlayers = false;
     mutate(() => { state = blankState(); });
   };
   btnUndo.onclick = undo;

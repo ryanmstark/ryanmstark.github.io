@@ -104,7 +104,8 @@ input::placeholder { color: #8A93A3; }
 .entry-name { text-align: left; min-width: 80px; font-weight: 600; overflow-wrap: anywhere; }
 .row-actions { text-align: right; white-space: nowrap; }
 .row-actions button:not(.score-cell) { width: 44px; padding: 0; margin-left: 6px; font-size: 16px; touch-action: manipulation; }
-.reorder-btn { margin-right: auto; }
+.edit-players-btn { margin-right: auto; }
+.entry-table + .hint { margin-bottom: 14px; }
 .entry-table input[type="text"] {
   width: 76px; height: 44px; padding: 0 6px;
   font-family: inherit; font-size: 16px; text-align: center; color: var(--text);

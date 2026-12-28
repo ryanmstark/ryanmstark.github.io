@@ -4,13 +4,13 @@
 // - Everything else on this site: the saved copy if it is under 10 minutes old, otherwise the network.
 //   Reloading a page always asks the network.
 // The home page asks for a fresh copy of every page ("warm"), so its tiles open without waiting.
-const CACHE = 'offline-v9';
+const CACHE = 'offline-v10';
 const FRESH = 10 * 60 * 1000;
 const WAIT = 1500; // for a page that works offline, on a slow connection
 const PAGES = ['/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
 const OFFLINE = '/offline.html';
 const FILES = [
-  '/games/scorekeeper.css?v=4', '/games/scorekeeper.js?v=3', '/vendor/fonts/fonts.css',
+  '/games/scorekeeper.css?v=5', '/games/scorekeeper.js?v=4', '/vendor/fonts/fonts.css',
   '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/tennis/tile.jpg?v=2', '/games/tile.jpg?v=1',
   '/games/art/five-crowns.jpg?v=1', '/games/art/phase-10.jpg?v=1', '/games/art/skyjo.jpg?v=1', '/games/art/flip-7.jpg?v=1', '/games/art/sea-salt-paper.jpg?v=1',
   '/recipes/tile.jpg?v=3', '/site.css', OFFLINE,

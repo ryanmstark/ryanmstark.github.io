@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0E1116">
   <link rel="stylesheet" href="/vendor/fonts/fonts.css">
-  <link rel="stylesheet" href="/games/scorekeeper.css?v=4">
+  <link rel="stylesheet" href="/games/scorekeeper.css?v=5">
   <style>
     :root {
       --primary:      #0B6E69;
@@ -103,7 +103,7 @@
 
   <dialog id="counter" aria-labelledby="counter-title"></dialog>
 
-  <script src="/games/scorekeeper.js?v=3"></script>
+  <script src="/games/scorekeeper.js?v=4"></script>
   <script>
     const TARGETS = { 2: 40, 3: 35, 4: 30 };
     const MAX_PLAYERS = 4;
@@ -119,6 +119,7 @@
 
     let state = readSaved(STORAGE_KEY) || blankState();
     const past = undoHistory(`${STORAGE_KEY}-undo`);
+    let editingPlayers = false;
 
     // points, bonus and cards are what has been entered so far for each player this round
     function blankDraft() { return { ending: 'stop', caller: null, points: [], bonus: [], cards: [] }; }
@@ -131,7 +132,17 @@
     function addPlayer(name) {
       if (state.players.length < MAX_PLAYERS) mutate(() => { state.players.push(name); });
     }
-    function removePlayer(idx) { mutate(() => { state.players.splice(idx, 1); }); }
+    // Takes a player out, with their scores. The game then ends at the target for the players left.
+    function removePlayer(idx) {
+      const without = i => i === null || i === idx ? null : i > idx ? i - 1 : i;
+      mutate(() => {
+        state.players.splice(idx, 1);
+        state.rounds.forEach(r => { r.scores.splice(idx, 1); r.caller = without(r.caller); });
+        const d = state.draft;
+        [d.points, d.bonus, d.cards].forEach(list => list.splice(idx, 1));
+        d.caller = without(d.caller);
+      });
+    }
     function movePlayer(from, to) {
       mutate(() => { [state.players[from], state.players[to]] = [state.players[to], state.players[from]]; });
     }
@@ -141,6 +152,7 @@
       focusRound();
     }
     function resetGame() {
+      editingPlayers = false;
       if (state.phase !== 'setup' || state.players.length) mutate(() => { state = blankState(); });
     }
     function undo() {
@@ -423,6 +435,12 @@
       const wrap = el('div');
       wrap.appendChild(el('div', { className: 'round-info' }, el('h2', { textContent: `Round ${state.rounds.length + 1} · First to ${target()}` })));
 
+      const editBtn = makeEditPlayersButton(editingPlayers, () => { editingPlayers = !editingPlayers; render(); });
+      if (editingPlayers) {
+        wrap.append(makePlayerEditor(state.players, null, removePlayer), el('div', { className: 'submit-row' }, editBtn));
+        return wrap;
+      }
+
       const choices = el('div', { className: 'choices', role: 'group', ariaLabel: 'How the round ended' });
       Object.entries(ENDINGS).forEach(([key, { label }]) => {
         const b = el('button', { type: 'button', textContent: label });
@@ -456,7 +474,7 @@
       wrap.appendChild(el('p', { className: 'outcome' }));
       const submitRow = el('div', { className: 'submit-row' });
       submit.onclick = submitRound;
-      submitRow.appendChild(submit);
+      submitRow.append(editBtn, submit);
       wrap.appendChild(submitRow);
       return wrap;
     }
