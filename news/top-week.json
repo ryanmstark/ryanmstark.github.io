@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T19:02:07.052247+00:00",
- "since": "2026-12-21",
+ "generated_at": "2026-12-28T23:29:04.406414+00:00",
+ "since": "2026-12-22",
  "items": [
   {
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -97,46 +97,6 @@
    "week_score": 1.4171583333333333,
    "appearances": 1,
    "first_run": "2026-12-22-midday"
-  },
-  {
-   "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
-   "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
-   "source": "Via Satellite",
-   "published": "2026-12-21T20:48:39+00:00",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators",
-    "Carriers"
-   ],
-   "rumor": false,
-   "why": "AT&T, T‑Mobile and Verizon JV announced AST SpaceMobile as its first direct‑to‑device partner.",
-   "repeat": false,
-   "score": 4.9557,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.412975,
-   "appearances": 1,
-   "first_run": "2026-12-21-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
-   "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
-   "source": "NASASpaceflight",
-   "published": "2026-12-20T22:06:19+00:00",
-   "eng_label": "534,837 views · 13,743 likes",
-   "topics": [
-    "Satcom operators",
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Starship launched 24 new Starlink v3 satellites, marking the latest batch for the LEO constellation.",
-   "repeat": false,
-   "score": 4.4978,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.3748166666666666,
-   "appearances": 1,
-   "first_run": "2026-12-21-midday"
   },
   {
    "url": "https://satnews.com/2026/12/22/att-t-mobile-and-verizon-joint-venture-names-ast-spacemobile-first-strategic-d2d-satellite-partner/",
@@ -314,6 +274,25 @@
    "first_run": "2026-12-24-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/28/spacex-shifts-commercial-starlink-launches-to-accelerate-pentagons-space-data-network-backbone/",
+   "title": "SpaceX Shifts Commercial Starlink Launches to Accelerate Pentagon’s Space Data Network Backbone",
+   "source": "SatNews",
+   "published": "2026-12-28T16:01:56+00:00",
+   "topics": [
+    "Satcom operators",
+    "Defense space"
+   ],
+   "rumor": false,
+   "why": "SpaceX disclosed shifting Starlink launches to prioritize the U.S. Space Force’s Space Data Network Backbone.",
+   "repeat": false,
+   "score": 3.2111,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.2675916666666667,
+   "appearances": 1,
+   "first_run": "2026-12-28-midday"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5kxkp42wk2j",
    "title": "Launch on late Dec 25 or early Dec 26 of a Soyuz-2-1B/Fregat from Plesetsk, probably with an EKS/Kupol' infrared missile early warning satellite to Molniya orbit",
    "source": "Jonathan McDowell (Bluesky)",
@@ -330,23 +309,22 @@
    "first_run": "2026-12-26-am"
   },
   {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n54nrx2hw223",
-   "title": "OK, let's try again, after manually editing my TLE archives: Amazon LEO LE04 in blue, LF04 in red, no unexpected behaviour. Apologies for the earlier mistake.",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-20T18:30:34.159000+00:00",
-   "eng_label": "36 likes · 1 reposts · 1 replies",
+   "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+   "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+   "source": "Hackaday",
+   "published": "2026-12-28T21:00:10+00:00",
    "topics": [
-    "Satcom operators"
+    "Satcom operators",
+    "Fusion / SMR"
    ],
    "rumor": false,
-   "why": "Updated TLE data confirms Amazon LE04 and LF04 are operating nominally after earlier tracking error.",
    "repeat": false,
-   "score": 2.8842,
+   "score": 2.7872,
    "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.24035,
+   "category": "blogs",
+   "week_score": 1.2322666666666666,
    "appearances": 1,
-   "first_run": "2026-12-21-midday"
+   "first_run": "2026-12-28-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=uS1l_ewVI3Y",
@@ -385,6 +363,45 @@
    "first_run": "2026-12-23-midday"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5q2i2nk5s2z",
+   "title": "Launch at 0944 UTC of Vega-C flight VV31 from Kourou, placing six Italian IRIDE Nimbus SAR satellites in orbit. The sats have X-band radars with 2.7m resolution. AVUM stage will de",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-28T11:38:16.060000+00:00",
+   "eng_label": "23 likes · 1 reposts · 2 replies",
+   "topics": [
+    "Constellation health"
+   ],
+   "rumor": false,
+   "why": "Six Italian IRIDE Nimbus SAR satellites with X‑band radars (2.7 m resolution) were launched on Vega‑C VV31.",
+   "repeat": false,
+   "score": 2.4108,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.2009,
+   "appearances": 1,
+   "first_run": "2026-12-28-midday"
+  },
+  {
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "source": "Hacker News",
+   "published": "2026-12-28T13:07:00+00:00",
+   "eng_label": "266 points · 59 comments",
+   "discussion": "https://news.ycombinator.com/item?id=51086990",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Detailed teardown of a Starlink user terminal revealing hardware mods and firmware analysis.",
+   "repeat": false,
+   "score": 2.2794,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.18995,
+   "appearances": 1,
+   "first_run": "2026-12-28-midday"
+  },
+  {
    "url": "https://www.eevblog.com/forum/testgear/rohde-schwarz-cmu-200-new-free-open-source-windows-software/msg6435506/#msg6435506",
    "title": "Rohde & Schwarz CMU 200 – new free, open source Windows software",
    "source": "EEVblog Forum",
@@ -403,23 +420,23 @@
    "first_run": "2026-12-26-midday"
   },
   {
-   "url": "https://community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783",
-   "title": "SatNOGS Station Kit (setup wizard, dashboard, waterfall, scheduler, grader and gr-satellite decoder)",
-   "source": "SatNOGS / Libre Space",
-   "published": "2026-12-25T01:04:50.319000+00:00",
-   "eng_label": "2 replies · 1 likes · 88 views",
+   "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4",
+   "title": "Historic! SpaceX Bring Everything Home",
+   "source": "Scott Manley",
+   "published": "2026-12-23T06:59:57+00:00",
+   "eng_label": "1,125,278 views · 25,297 likes",
    "topics": [
-    "Ham / SDR"
+    "Launch"
    ],
    "rumor": false,
-   "why": "New SatNOGS Station Kit adds setup wizard, dashboard, waterfall, scheduler, grader, and decoder for ground stations.",
+   "why": "SpaceX successfully performed the double recovery of Starship and Super Heavy on Flight 16.",
    "repeat": false,
-   "score": 1.9175,
+   "score": 2.0203,
    "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1597916666666666,
+   "category": "youtube",
+   "week_score": 1.1683583333333334,
    "appearances": 1,
-   "first_run": "2026-12-25-midday"
+   "first_run": "2026-12-28-midday"
   },
   {
    "url": "https://resources.telegeography.com/2026-in-telecom",
@@ -452,22 +469,6 @@
    "rank_norm": 1.0,
    "category": "blogs",
    "week_score": 1.1479916666666667,
-   "appearances": 1,
-   "first_run": "2026-12-24-midday"
-  },
-  {
-   "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-   "title": "Congress Is Sleepwalking Into War With China",
-   "source": "SemiAnalysis",
-   "published": "2026-12-23T14:03:11+00:00",
-   "eng_label": "109 likes · 2 comments",
-   "rumor": false,
-   "why": "Congress introduced a massive export‑control package targeting advanced semiconductor technologies.",
-   "repeat": false,
-   "score": 2.3429,
-   "rank_norm": 0.5,
-   "category": "blogs",
-   "week_score": 0.5976208333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
   }

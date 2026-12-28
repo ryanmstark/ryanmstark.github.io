@@ -86,6 +86,18 @@
    "2026-12-12-midday"
   ]
  },
+ "breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push": {
   "first": "2026-12-17",
   "runs": [
@@ -341,6 +353,12 @@
    "2026-12-27-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n5q2i2nk5s2z": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027": {
   "first": "2026-12-25",
   "runs": [
@@ -380,6 +398,12 @@
    "2026-12-20-midday"
   ]
  },
+ "community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-and-scheduler-for-your-stations-pi-first-sstv-picture/15798": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783": {
   "first": "2026-12-25",
   "runs": [
@@ -415,6 +439,18 @@
   "first": "2026-12-16",
   "runs": [
    "2026-12-16-midday"
+  ]
+ },
+ "eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "eetimes.com/smarter-chip-for-a-clearer-view-ahead": {
@@ -509,6 +545,12 @@
    "2026-12-27-midday"
   ]
  },
+ "events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "github.com/RemiFM/USB-LiDAR-VL53L9": {
   "first": "2026-12-17",
   "runs": [
@@ -558,6 +600,18 @@
   "first": "2026-12-24",
   "runs": [
    "2026-12-24-midday"
+  ]
+ },
+ "hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "hackaday.com/2026/12/28/the-cube-collective-is-listening": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "home/newsroom/2026/december/a_variable-focus_lens_with_no_moving_parts": {
@@ -855,6 +909,12 @@
   "first": "2026-12-24",
   "runs": [
    "2026-12-24-midday"
+  ]
+ },
+ "microwavejournal.com/articles/46582-antenna-research-associates-announces-merger-with-cornet-technology-to-extend-its-integrated-rf-platform-from-antenna-to-network": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "nasaspaceflight.com/2026/12/ariane-6-metop-sgb1": {
@@ -1333,6 +1393,24 @@
    "2026-12-27-midday"
   ]
  },
+ "satnews.com/2026/12/28/ericsson-ceo-calls-for-european-telecom-consolidation-to-counter-spacex-direct-to-device-push": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "satnews.com/2026/12/28/rocket-lab-closes-record-2026-with-26th-electron-launch": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "satnews.com/2026/12/28/spacex-shifts-commercial-starlink-launches-to-accelerate-pentagons-space-data-network-backbone": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
   "first": "2026-12-23",
   "runs": [
@@ -1440,6 +1518,12 @@
   "first": "2026-12-23",
   "runs": [
    "2026-12-23-midday"
+  ]
+ },
+ "theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845": {
@@ -1556,6 +1640,18 @@
    "2026-12-13-midday"
   ]
  },
+ "tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins": {
   "first": "2026-12-16",
   "runs": [
@@ -1579,6 +1675,12 @@
   "runs": [
    "2026-12-15-am",
    "2026-12-15-midday"
+  ]
+ },
+ "tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "youtube.com/watch?v=-n7rNvzMmz0": {
@@ -1618,6 +1720,12 @@
   "runs": [
    "2026-12-20-am",
    "2026-12-20-midday"
+  ]
+ },
+ "youtube.com/watch?v=I1QAB5G26Fg": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "youtube.com/watch?v=Kj3_epu2cHE": {
@@ -1717,6 +1825,18 @@
    "2026-12-13-midday"
   ]
  },
+ "youtube.com/watch?v=lCZOrZDBMM4": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
+ "youtube.com/watch?v=lbT3Ysoc8Wg": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
+  ]
+ },
  "youtube.com/watch?v=mxsK54HBU48": {
   "first": "2026-12-15",
   "runs": [
@@ -1728,6 +1848,12 @@
   "first": "2026-12-18",
   "runs": [
    "2026-12-18-midday"
+  ]
+ },
+ "youtube.com/watch?v=rxC6JHX25Do": {
+  "first": "2026-12-28",
+  "runs": [
+   "2026-12-28-midday"
   ]
  },
  "youtube.com/watch?v=tqHdkMiIOcw": {
