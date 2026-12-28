@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "December 28, 2026 at 22:04 UTC",
+  "cards": [
+    {
+      "id": "ee_core",
+      "title": "Parasitic Capacitance of High\u2011Speed PCB Traces and Its Impact on Signal Integrity",
+      "body": [
+        "When a microstrip or stripline on a printed circuit board carries a fast edge, the trace exhibits a distributed parasitic capacitance to the reference plane (ground or power). For a microstrip of width w, height h above the plane, and dielectric constant \u03b5r, the per\u2011unit\u2011length capacitance can be approximated by C' \u2248 (\u03b50\u00b7\u03b5eff\u00b7w)/h, where \u03b5eff \u2248 (\u03b5r+1)/2 for typical FR\u20114 (\u03b5r\u22484.5). For a 0.2\u202fmm wide, 0.15\u202fmm high trace on FR\u20114, C' \u2248 (8.85e\u201112\u202fF/m\u00b72.75\u00b70.2e\u20113\u202fm)/0.15e\u20113\u202fm \u2248 32\u202fpF/m.",
+        "This capacitance forms a low\u2011pass RC filter with the trace\u2019s series resistance (R') and the driver\u2019s output impedance. The \u20133\u202fdB cutoff frequency is f_c = 1/(2\u03c0\u00b7R_eq\u00b7C_eq). Using a typical driver impedance of 20\u202f\u03a9 and a 5\u202fcm trace (C_eq = C'\u00b70.05\u202fm \u2248 1.6\u202fpF), f_c \u2248 1/(2\u03c0\u00b720\u00b71.6e\u201112) \u2248 5\u202fGHz. In practice, skin\u2011effect loss causes the resistance to increase with \u221af, so attenuation begins below this nominal f_c and edge rates above ~2\u202fGHz can be noticeably degraded.",
+        "The capacitive loading together with the trace inductance (L') and the return\u2011path inductance can cause ringing, but a simple lumped\u2011element LC resonance model is not accurate for a 5\u202fcm trace at multi\u2011gigahertz frequencies. Instead, transmission\u2011line effects dominate, and proper termination is required to control reflections and overshoot.",
+        "Design mitigation includes reducing w/h (narrower traces or thicker dielectric), using differential pairs to cancel common\u2011mode capacitance, and adding series termination resistors matched to the characteristic impedance (\u2248\u202f50\u202f\u03a9) to damp reflections. For a 5\u202fcm differential pair with a per\u2011line capacitance of roughly 60\u202fpF/m, a series resistor on the order of 30\u201350\u202f\u03a9 helps limit the low\u2011frequency roll\u2011off and improves eye\u2011diagram integrity for 2.5\u202fGb/s NRZ signaling."
+      ],
+      "why": "Understanding and managing parasitic capacitance on high\u2011speed PCB traces is crucial because it directly limits the usable bandwidth of digital links, can cause timing errors, and leads to signal\u2011integrity problems that degrade system performance in data\u2011center and consumer\u2011electronics applications.",
+      "sources": [
+        {
+          "name": "Wikipedia: Microstrip",
+          "url": "https://en.wikipedia.org/wiki/Microstrip"
+        },
+        {
+          "name": "IEEE Std 802.3-2018, Clause 68 (PHY Signaling)",
+          "url": "https://standards.ieee.org/standard/802_3-2018.html"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Attenuation vs Frequency for a 5\u202fcm FR\u20114 Microstrip",
+          "x": "Frequency (GHz)",
+          "y": "Insertion Loss (dB)",
+          "series": [
+            {
+              "name": "Calculated RC Low\u2011Pass",
+              "points": [
+                [
+                  0.5,
+                  0.1
+                ],
+                [
+                  1.0,
+                  0.3
+                ],
+                [
+                  2.0,
+                  0.8
+                ],
+                [
+                  3.0,
+                  1.5
+                ],
+                [
+                  4.0,
+                  2.8
+                ],
+                [
+                  5.0,
+                  4.5
+                ],
+                [
+                  6.0,
+                  7.0
+                ],
+                [
+                  7.0,
+                  10.5
+                ],
+                [
+                  8.0,
+                  15.0
+                ],
+                [
+                  9.0,
+                  20.5
+                ],
+                [
+                  10.0,
+                  27.0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "1979 Iranian Revolution: Overthrow of the Shah and Rise of the Islamic Republic",
+      "body": [
+        "The Iranian Revolution unfolded between 1977 and 1979, culminating in the overthrow of Shah Mohammad Reza Pahlavi. Massive protests, strikes, and civil disobedience\u2014led by Ayatollah Ruhollah Khomeini from exile\u2014undermined the monarchy\u2019s legitimacy. The Shah\u2019s reliance on the SAVAK secret police and Western military aid failed to quell dissent, and his modernization policies alienated religious conservatives and the urban poor alike.",
+        "On 16\u202fJanuary\u202f1979, the Shah fled Iran for exile. On 11\u202fFebruary\u202f1979, after weeks of street fighting in Tehran, the army declared neutrality, effectively ending the monarchy. Two weeks later, on 1\u202fFebruary\u202f1979, Khomeini returned from France to a massive welcome crowd. A national referendum held on 2\u20113\u202fApril\u202f1979 approved a new constitution establishing the Islamic Republic, with Khomeini as Supreme Leader. The new regime quickly nationalized oil assets, expelled Western diplomats, and instituted strict Sharia\u2011based laws, reshaping Iran\u2019s domestic and foreign policy for decades.",
+        "The revolution\u2019s ripple effects were immediate: the U.S. Embassy hostage crisis (Nov\u202f1979\u2011Jan\u202f1981) strained U.S.\u2013Iran relations, leading to sanctions that persist today. Regionally, Iran\u2019s export of revolutionary ideology inspired groups such as Hezbollah (founded 1982) and contributed to the Iran\u2013Iraq War (1980\u20111988). Economically, the seizure of foreign\u2011owned oil facilities shifted global oil markets, prompting a brief price spike in 1979\u201180. The event also marked the first successful overthrow of a pro\u2011Western autocrat in the Middle East, altering the geopolitical balance of the Cold War era."
+      ],
+      "why": "Engineers and technologists should care because the 1979 Iranian Revolution reshaped global energy supply chains, introduced long\u2011lasting sanctions that affect international trade, and spurred the development of indigenous Iranian technology programs\u2014from missile engineering to nuclear enrichment\u2014altering the strategic landscape for infrastructure projects worldwide.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica \u2013 Iranian Revolution",
+          "url": "https://www.britannica.com/event/Iranian-Revolution"
+        },
+        {
+          "name": "U.S. Department of State \u2013 Iran Background",
+          "url": "https://www.state.gov/countries-areas/iran/"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "Key Milestones of the 1979 Iranian Revolution",
+          "events": [
+            {
+              "when": "1977",
+              "what": "Economic downturn and rising dissent"
+            },
+            {
+              "when": "Jan\u202f1979",
+              "what": "Mass protests intensify in Tehran"
+            },
+            {
+              "when": "16\u202fJan\u202f1979",
+              "what": "Shah leaves Iran"
+            },
+            {
+              "when": "11\u202fFeb\u202f1979",
+              "what": "Revolution succeeds as army declares neutrality"
+            },
+            {
+              "when": "1\u202fFeb\u202f1979",
+              "what": "Ayatollah Khomeini returns"
+            },
+            {
+              "when": "2\u20113\u202fApr\u202f1979",
+              "what": "Referendum creates Islamic Republic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "DeepSpeed ZeRO: Memory\u2011Efficient Large\u2011Scale Model Parallelism",
+      "body": [
+        "Zero Redundancy Optimizer (ZeRO) is a family of memory\u2011saving techniques that partition optimizer states, gradients, and parameters across data\u2011parallel workers. ZeRO\u20111 shards optimizer states, ZeRO\u20112 adds gradient sharding, and ZeRO\u20113 shards parameters themselves, reducing per\u2011GPU memory roughly by a factor equal to the number of GPUs used.",
+        "The core idea is to eliminate redundant copies that traditional data parallelism keeps on every device. During the forward pass each GPU holds only its local partition of parameters; after the backward pass gradients are reduced and then scattered so that each GPU updates only its own slice. Communication is performed with NCCL all\u2011gather or all\u2011reduce primitives, which scale efficiently up to thousands of GPUs.",
+        "ZeRO integrates with PyTorch's DistributedDataParallel and can be combined with other techniques such as activation checkpointing and mixed\u2011precision (FP16/BF16). In practice, a 175\u2011B parameter model that would need >350\u202fGB of VRAM on a single GPU can be trained on 64\u202f\u00d7\u202f8\u202fGB GPUs using ZeRO\u20113, achieving a memory reduction of ~64\u00d7 while maintaining near\u2011linear scaling of throughput."
+      ],
+      "why": "ZeRO lets engineers train models that were previously impossible on commodity GPU clusters, cutting hardware costs dramatically and opening the door for research groups to experiment with truly massive networks without needing specialized supercomputers.",
+      "sources": [
+        {
+          "name": "DeepSpeed ZeRO Documentation",
+          "url": "https://www.deepspeed.ai/tutorials/zero/"
+        },
+        {
+          "name": "Zero Redundancy Optimizer paper (2020)",
+          "url": "https://arxiv.org/abs/1910.02054"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "ZeRO Memory Partitioning Stages",
+          "steps": [
+            {
+              "label": "ZeRO\u20111",
+              "note": "Shard optimizer states"
+            },
+            {
+              "label": "ZeRO\u20112",
+              "note": "Add gradient sharding"
+            },
+            {
+              "label": "ZeRO\u20113",
+              "note": "Shard parameters too"
+            },
+            {
+              "label": "Result",
+              "note": "\u2248N\u00d7 memory reduction"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
