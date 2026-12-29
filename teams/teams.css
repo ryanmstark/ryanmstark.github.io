@@ -1,0 +1,22 @@
+/* Favorite team scores on the Sports tab. Drawn by teams.js. */
+#teams { background: #171B22; border: 1px solid #242A35; border-radius: 24px; overflow: hidden; min-height: 100px; }
+#teams ul { list-style: none; margin: 0; padding: 0; }
+#teams li { display: flex; align-items: center; gap: 10px; min-height: 62px; padding: 8px 14px 8px 12px; }
+#teams li + li { border-top: 1px solid #242A35; }
+#teams li img { flex: none; object-fit: contain; }
+#teams h3, #teams p { margin: 0; }
+#teams h3 { font: 700 16px/21px 'Space Grotesk', Arial, sans-serif; color: #E8EAEE; }
+#teams h3 small { font: 400 12px/17px Inter, Arial, sans-serif; color: #9AA3B2; }
+#teams .tm-name { flex: 1; min-width: 0; }
+#teams .tm-game { text-align: right; font-variant-numeric: tabular-nums; }
+#teams .tm-small { font: 400 12px/17px Inter, Arial, sans-serif; color: #9AA3B2; }
+#teams .tm-score { font: 600 15px/21px Inter, Arial, sans-serif; color: #E8EAEE; white-space: nowrap; }
+#teams .tm-score span { font-weight: 400; font-size: 13px; color: #9AA3B2; }
+#teams .tm-W { color: #7BD6A0; }
+#teams .tm-L { color: #FF9A91; }
+#teams .tm-T { color: #9AA3B2; }
+#teams .tm-today { color: #F2A65A; font-weight: 600; }
+#teams .tm-live { background: #222119; box-shadow: inset 3px 0 #F2A65A; }
+#teams .tm-on { color: #F2A65A; font-weight: 600; }
+#teams .tm-note { padding: 6px 16px 10px; border-top: 1px solid #242A35; font: 400 13px/20px Inter, Arial, sans-serif; color: #9AA3B2; }
+#teams .tm-note button { min-height: 44px; padding: 0 8px; border: 0; background: none; color: #F2A65A; font: inherit; font-weight: 600; cursor: pointer; }

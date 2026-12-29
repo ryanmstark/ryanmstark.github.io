@@ -11,7 +11,7 @@ const WAIT = 1500; // for a page that works offline, on a slow connection
 const PAGES = ['/sports/', '/other/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
 const OFFLINE = '/offline.html';
 const FILES = [
-  '/tabs.css?v=1', '/tabs.js?v=1', '/games/scorekeeper.css?v=5', '/games/scorekeeper.js?v=4', '/vendor/fonts/fonts.css',
+  '/tabs.css?v=1', '/tabs.js?v=1', '/teams/teams.css?v=1', '/teams/teams.js?v=1', '/games/scorekeeper.css?v=5', '/games/scorekeeper.js?v=4', '/vendor/fonts/fonts.css',
   '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/icons/logo.svg', '/tennis/tile.jpg?v=2',
   '/games/art/five-crowns.jpg?v=1', '/games/art/phase-10.jpg?v=1', '/games/art/skyjo.jpg?v=1', '/games/art/flip-7.jpg?v=1', '/games/art/sea-salt-paper.jpg?v=1',
   '/recipes/tile.jpg?v=3', '/site.css', OFFLINE,
