@@ -589,7 +589,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Stock Report</title>
   <meta name="description" content="Prices, charts and news for a personal watchlist, updated on market days.">
   <meta name="theme-color" content="#0E1116">
@@ -606,11 +606,12 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
   <link rel="stylesheet" href="/site.css">
   <style>{_CSS}</style>
   <script defer src="/vendor/chartjs/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/tabs.css?v=1">
 </head>
 <body>
 <header class="page-head" id="top">
-  <a class="back" href="/"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>Home</a>
-  <h1>Stock Report</h1>
+  <div class="tab-head"><img src="/icons/logo.svg" width="40" height="40" alt=""><h1>News</h1></div>
+  <nav class="tab-switch" aria-label="News pages"><a href="/news/">Radar</a><a href="/stock-report/" aria-current="page">Stocks</a></nav>
   <p class="subtitle">{date_str} &middot; Updated {time_str}{prices_from}</p>
 </header>
 <main>
@@ -633,6 +634,14 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
   {detail_sections}
 </main>
 <script>{_CHART_JS}</script>
+  <nav class="tabbar" aria-label="Site"><div>
+    <a href="/news/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h3.5"/></svg>News</a>
+    <a href="/sports/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6a8.5 8.5 0 0 1 0 12M18 6a8.5 8.5 0 0 0 0 12"/></svg>Sports</a>
+    <a href="/games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="10" height="14" rx="2" transform="rotate(-8 9 13)"/><path d="m12.5 4.2 5.7 1.1a2 2 0 0 1 1.6 2.3l-1.9 9.9"/></svg>Games</a>
+    <a href="/recipes/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M4.5 3v4.5a2.5 2.5 0 0 0 5 0V3M17 21v-7c-2.5 0-3-2-3-5 0-3.5 1.5-6 3-6z"/></svg>Recipes</a>
+    <a href="/other/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg>Other</a>
+  </div></nav>
+  <script src="/tabs.js?v=1"></script>
 </body>
 </html>"""
 

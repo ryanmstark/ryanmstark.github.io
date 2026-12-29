@@ -1,0 +1,52 @@
+/* The tab bar at the bottom of every page except the score sheets, and the pieces the five tabs share. */
+html {
+  scroll-padding-bottom: 80px;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+}
+body { min-height: 0; padding-bottom: calc(66px + 24px + env(safe-area-inset-bottom)); }
+
+.tabbar {
+  position: fixed; z-index: 2000; left: 0; right: 0; bottom: 0; /* above the apartment map */
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: #171B22; border-top: 1px solid #2A303B;
+}
+.tabbar > div { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 720px; margin: 0 auto; padding: 0 6px; }
+.tabbar a {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; height: 65px; padding-top: 8px;
+  color: #9AA3B2; font: 600 11px/14px Inter, -apple-system, Arial, sans-serif; text-decoration: none;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.tabbar svg {
+  width: 56px; height: 30px; padding: 4px 0; border-radius: 15px;
+  fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+.tabbar a:hover { color: #E8EAEE; }
+.tabbar a[aria-current] { color: #E8EAEE; }
+.tabbar a[aria-current] svg { background: #3A2C1E; color: #F2A65A; }
+.tabbar a:focus-visible { outline: 2px solid #F2A65A; outline-offset: -3px; border-radius: 12px; }
+
+.tab-head { display: flex; align-items: center; gap: 12px; padding: 0 4px; margin-bottom: 18px; }
+.tab-head img { display: block; border-radius: 9px; }
+.tab-head h1, .page-head .tab-head h1 { margin: 0; font: 700 30px/38px 'Space Grotesk', Arial, sans-serif; letter-spacing: -0.02em; }
+
+/* Two pages in one tab */
+.tab-switch { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; margin-bottom: 14px; padding: 4px; border: 1px solid #2A303B; border-radius: 16px; background: #171B22; }
+.tab-switch a { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; color: #9AA3B2; font-size: 14px; font-weight: 600; text-decoration: none; }
+.tab-switch a:hover { color: #E8EAEE; }
+.tab-switch a[aria-current] { background: #E8EAEE; color: #0E1116; }
+
+/* Photo tile: a rendered scene behind glass, darker on the left for the title.
+   Each sets its scene with --shot and the dark tint with --d. Games has its own copy of this. */
+.shot {
+  position: relative; display: flex; align-items: center; aspect-ratio: 360 / 112; padding: 18px; overflow: hidden;
+  border: 1px solid #FFFFFF40; border-radius: 24px; color: #fff; text-decoration: none; cursor: pointer;
+  background: rgb(var(--d)) var(--shot) center / cover border-box;
+  box-shadow: inset 1px 1px 0 #FFFFFF59, inset -1px -1px 0 #FFFFFF26; transition: transform 0.15s ease;
+}
+.shot::before, .shot::after { content: ""; position: absolute; inset: 0; }
+.shot::before { background: linear-gradient(90deg, rgb(var(--d) / .95), rgb(var(--d) / .86) 27%, rgb(var(--d) / .5) 40%, transparent 54%); }
+.shot::after { background: linear-gradient(172deg, #FFFFFF38, #FFFFFF0F 34%, transparent 34.6%), linear-gradient(0deg, #FFFFFF14, transparent 22%); }
+.shot:hover { transform: translateY(-2px); }
+.shot:focus-visible { outline: 2px solid #F2A65A; outline-offset: 3px; }
+.shot h2 { position: relative; z-index: 1; font: 700 20px/25px 'Space Grotesk', Arial, sans-serif; }
+@media (prefers-reduced-motion: reduce) { .shot { transition: none; } }

@@ -3,15 +3,16 @@
 //   changes, and raise CACHE when something in /vendor/ or /icons/ does.
 // - Everything else on this site: the saved copy if it is under 10 minutes old, otherwise the network.
 //   Reloading a page always asks the network.
-// The home page asks for a fresh copy of every page ("warm"), so its tiles open without waiting.
-const CACHE = 'offline-v11';
+// Pages with the tab bar ask for a fresh copy of every page ("warm", in tabs.js), so the tabs open without waiting.
+// The home address opens the News tab.
+const CACHE = 'offline-v12';
 const FRESH = 10 * 60 * 1000;
 const WAIT = 1500; // for a page that works offline, on a slow connection
-const PAGES = ['/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
+const PAGES = ['/sports/', '/other/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
 const OFFLINE = '/offline.html';
 const FILES = [
-  '/games/scorekeeper.css?v=5', '/games/scorekeeper.js?v=4', '/vendor/fonts/fonts.css',
-  '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/icons/logo.svg', '/tennis/tile.jpg?v=2', '/games/tile.jpg?v=1',
+  '/tabs.css?v=1', '/tabs.js?v=1', '/games/scorekeeper.css?v=5', '/games/scorekeeper.js?v=4', '/vendor/fonts/fonts.css',
+  '/vendor/fonts/inter-latin.woff2', '/vendor/fonts/space-grotesk-latin.woff2', '/icons/icon.svg', '/icons/logo.svg', '/tennis/tile.jpg?v=2',
   '/games/art/five-crowns.jpg?v=1', '/games/art/phase-10.jpg?v=1', '/games/art/skyjo.jpg?v=1', '/games/art/flip-7.jpg?v=1', '/games/art/sea-salt-paper.jpg?v=1',
   '/recipes/tile.jpg?v=3', '/site.css', OFFLINE,
 ];
@@ -60,6 +61,7 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin || e.request.headers.has('range')) return;
   const path = url.pathname.replace(/index\.html$/, '');
+  if (path === '/' && e.request.mode === 'navigate') return e.respondWith(Response.redirect('/news/'));
   const isPage = path.endsWith('/');
   const fixed = isFixed(url);
   if (!isPage && !fixed && url.search) return;

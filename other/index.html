@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0E1116">
+  <title>Other</title>
+  <meta name="description" content="Daily flashcards and an apartment summary.">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Other">
+  <meta property="og:description" content="Daily flashcards and an apartment summary.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/other/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <style>
+    :root { --bg: #0E1116; --text: #E8EAEE; --display: 'Space Grotesk', Arial, sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 0; }
+    .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .square {
+      position: relative; display: flex; align-items: flex-end; height: 172px; padding: 14px 16px; overflow: hidden;
+      border: 1px solid #FFFFFF40; border-radius: 24px; background: rgb(var(--d)); color: #fff; text-decoration: none; transition: transform 0.15s ease;
+    }
+    .square svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .square::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(0deg, rgb(var(--d) / .95) 16%, rgb(var(--d) / .55) 38%, transparent 60%); }
+    .square:hover { transform: translateY(-2px); }
+    .square:focus-visible { outline: 2px solid #F2A65A; outline-offset: 3px; }
+    .square h2 { position: relative; z-index: 1; font: 700 19px/24px var(--display); }
+  </style>
+  <link rel="stylesheet" href="/tabs.css?v=1">
+</head>
+<body>
+  <main>
+    <div class="tab-head"><img src="/icons/logo.svg" width="40" height="40" alt=""><h1>Other</h1></div>
+    <div class="tiles">
+      <a class="square" href="/flashcards/" style="--d:20 32 62">
+        <svg aria-hidden="true" viewBox="0 0 172 172" preserveAspectRatio="xMidYMid slice"><rect width="172" height="172" fill="#2B4478"/><rect x="74" y="30" width="78" height="108" rx="11" fill="#4C69A6" transform="rotate(14 113 84)"/><rect x="48" y="24" width="78" height="108" rx="11" fill="#7F9BD6" transform="rotate(3 87 78)"/><rect x="22" y="24" width="78" height="108" rx="11" fill="#EEF2FA" transform="rotate(-8 61 78)"/><g transform="rotate(-8 61 78)" fill="none" stroke-linecap="round"><path d="M35 44h30" stroke="#F2A65A" stroke-width="5"/><path d="M35 58h52M35 69h44" stroke="#8494B5" stroke-width="4"/><path d="M35 98c8-22 14-22 22 0s14 0 20-12" stroke="#2B4478" stroke-width="4"/></g></svg>
+        <h2>Flashcards</h2>
+      </a>
+      <a class="square" href="/apartments/" style="--d:33 30 58">
+        <svg aria-hidden="true" viewBox="0 0 172 172" preserveAspectRatio="xMidYMid slice"><rect width="172" height="172" fill="#5A4A78"/><rect y="70" width="172" height="102" fill="#8A5F7D"/><circle cx="136" cy="36" r="13" fill="#F6D9A8"/><path d="M12 172V70h46v102zM116 172V70h44v102z" fill="#55668F"/><path d="M58 172V26h56v146z" fill="#8C9DC6"/><rect x="68" y="38" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="68" y="55" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="68" y="72" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="68" y="89" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="68" y="106" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="68" y="123" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="82" y="38" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="82" y="55" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="82" y="72" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="82" y="89" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="82" y="106" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="82" y="123" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="96" y="38" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="96" y="55" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="96" y="72" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="96" y="89" width="8" height="10" rx="1" fill="#4B5F8C"/><rect x="96" y="106" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="96" y="123" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="22" y="82" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="22" y="100" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="22" y="118" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="22" y="136" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="38" y="82" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="38" y="100" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="38" y="118" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="38" y="136" width="8" height="10" rx="1" fill="#FFD08A"/><rect x="126" y="82" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="126" y="100" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="126" y="118" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="126" y="136" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="142" y="82" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="142" y="100" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="142" y="118" width="8" height="10" rx="1" fill="#3B4B73"/><rect x="142" y="136" width="8" height="10" rx="1" fill="#3B4B73"/></svg>
+        <h2>Apartments</h2>
+      </a>
+    </div>
+  </main>
+  <nav class="tabbar" aria-label="Site"><div>
+    <a href="/news/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h3.5"/></svg>News</a>
+    <a href="/sports/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6a8.5 8.5 0 0 1 0 12M18 6a8.5 8.5 0 0 0 0 12"/></svg>Sports</a>
+    <a href="/games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="10" height="14" rx="2" transform="rotate(-8 9 13)"/><path d="m12.5 4.2 5.7 1.1a2 2 0 0 1 1.6 2.3l-1.9 9.9"/></svg>Games</a>
+    <a href="/recipes/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M4.5 3v4.5a2.5 2.5 0 0 0 5 0V3M17 21v-7c-2.5 0-3-2-3-5 0-3.5 1.5-6 3-6z"/></svg>Recipes</a>
+    <a href="/other/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg>Other</a>
+  </div></nav>
+  <script src="/tabs.js?v=1"></script>
+</body>
+</html>

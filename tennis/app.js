@@ -790,8 +790,8 @@ function render() {
   const sample = state.demo ? '<div class="sample"><span>Sample: a US Open 2026 day replayed. The points are made up.</span><button data-demo>End sample</button></div>' : '';
   main.innerHTML = sample + (state.event ? viewEvent() : homeSwitch() + (state.rankings ? viewRankings() : viewHome()));
   document.querySelectorAll('.switch [data-tour]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.tour === state.tour));
-  $('back').querySelector('span').textContent = state.event ? 'All tournaments' : 'Home';
-  $('back').href = state.event ? `#${state.tour}` : '/';
+  $('back').querySelector('span').textContent = state.event ? 'All tournaments' : 'Sports';
+  $('back').href = state.event ? `#${state.tour}` : '/sports/';
   for (const el of main.querySelectorAll('[data-keep]')) {
     if (el.dataset.keep in scrolled) el.scrollLeft = scrolled[el.dataset.keep];
     else { const on = el.querySelector('[aria-pressed="true"]'); if (on) el.scrollLeft = on.offsetLeft - el.clientWidth / 2; }

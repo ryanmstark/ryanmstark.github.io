@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0E1116">
+  <title>Sports</title>
+  <meta name="description" content="NBA stats for Michigan and Illinois alumni, and tennis scores.">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta property="og:title" content="Sports">
+  <meta property="og:description" content="NBA stats for Michigan and Illinois alumni, and tennis scores.">
+  <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
+  <meta property="og:url" content="https://ryanmstark.github.io/sports/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <style>
+    :root { --bg: #0E1116; --text: #E8EAEE; --display: 'Space Grotesk', Arial, sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 0; }
+    .tiles { display: flex; flex-direction: column; gap: 14px; }
+    .tennis { --d: 4 26 30; --shot: url("/tennis/tile.jpg?v=2"); }
+    /* NBA: Michigan on the left half, Illinois on the right, text on top */
+    .shot.nba { justify-content: center; border-color: #FFFFFF24; background: linear-gradient(90deg, #00274C 34%, #C84113 68%) border-box; box-shadow: none; }
+    .shot.nba::before, .shot.nba::after { content: none; }
+    .half { position: absolute; top: 0; bottom: 0; width: 50%; display: flex; align-items: center; justify-content: center; }
+    .half svg { width: auto; height: 60%; overflow: visible; }
+    .left { left: 0; fill: #8F6B00; }
+    .right { right: 0; fill: #13294B; }
+  </style>
+  <link rel="stylesheet" href="/tabs.css?v=1">
+</head>
+<body>
+  <main>
+    <div class="tab-head"><img src="/icons/logo.svg" width="40" height="40" alt=""><h1>Sports</h1></div>
+    <div class="tiles">
+      <a class="shot nba" href="/michigan-nba/">
+        <div class="half left" aria-hidden="true"><svg viewBox="-47.0 -33 94 66" width="94"><polygon points="-42.4,-39.4 -17.2,-35.6 0.0,-6.8 17.2,-30.4 42.4,-26.6 42.4,-11.5 35.5,-12.0 35.5,12.0 42.4,11.5 42.4,26.6 10.3,31.4 10.3,13.6 17.2,13.2 17.2,-4.0 0.0,21.4 -17.2,-4.7 -17.2,15.4 -10.3,15.0 -10.3,34.6 -42.4,39.4 -42.4,17.1 -35.5,16.6 -35.5,-16.6 -42.4,-17.1"/></svg></div>
+        <div class="half right" aria-hidden="true"><svg viewBox="-23.0 -33 46 66" width="46"><polygon points="-20.2,-28.1 20.2,-37.9 20.2,-22.3 10.1,-20.8 10.1,20.5 20.2,21.9 20.2,37.9 -20.2,28.1 -20.2,16.3 -10.1,17.7 -10.1,-18.0 -20.2,-16.5"/></svg></div>
+        <h2>NBA Alumni Stats</h2>
+      </a>
+      <a class="shot tennis" href="/tennis/"><h2>Tennis<br>Scores</h2></a>
+    </div>
+  </main>
+  <nav class="tabbar" aria-label="Site"><div>
+    <a href="/news/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h3.5"/></svg>News</a>
+    <a href="/sports/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6a8.5 8.5 0 0 1 0 12M18 6a8.5 8.5 0 0 0 0 12"/></svg>Sports</a>
+    <a href="/games/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="10" height="14" rx="2" transform="rotate(-8 9 13)"/><path d="m12.5 4.2 5.7 1.1a2 2 0 0 1 1.6 2.3l-1.9 9.9"/></svg>Games</a>
+    <a href="/recipes/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M4.5 3v4.5a2.5 2.5 0 0 0 5 0V3M17 21v-7c-2.5 0-3-2-3-5 0-3.5 1.5-6 3-6z"/></svg>Recipes</a>
+    <a href="/other/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg>Other</a>
+  </div></nav>
+  <script src="/tabs.js?v=1"></script>
+</body>
+</html>
