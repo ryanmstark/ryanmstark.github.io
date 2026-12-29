@@ -14,7 +14,7 @@
 
   // Short names by ESPN id, where the full one is mostly sponsors or too long for a phone.
   const NAMES = {
-    970: 'Brisbane International', 971: 'Hong Kong Open', 836: 'Dallas Open', 4: 'Rotterdam Open', 299: 'Argentina Open',
+    970: 'Brisbane Open', 611: 'Adelaide Open', 971: 'Hong Kong Open', 836: 'Dallas Open', 4: 'Rotterdam Open', 299: 'Argentina Open',
     25: 'Dubai Championships', 119: 'Qatar Open', 375: 'Rio Open', 620: 'Chile Open', 711: 'Mexican Open', 411: 'Indian Wells',
     713: 'Miami Open', 145: 'US Clay Court', 42: 'Monte-Carlo Masters', 12: 'Munich Open', 338: 'Barcelona Open',
     413: 'Madrid Open', 414: 'Italian Open', 396: 'Geneva Open', 172: 'French Open', 49: 'Stuttgart Open', 27: 'Halle Open',
@@ -66,13 +66,16 @@
       .sort((a, b) => a.from.localeCompare(b.from) || a.to.localeCompare(b.to));
     const on = list.filter((t) => Date.parse(t.from) <= now);
     const next = list.filter((t) => Date.parse(t.from) > now);
-    // Two lines, so the tile is the height of one team row: what is on and what is next, or the next two.
-    const line = (label, t, cls = '', more = 0) => (t ? `<span class="atp-line ${cls}"><b>${label}</b><span>${esc(t.name)}${
-      more ? ` <small>+${more}</small>` : ''}</span><time>${esc(dates(t))}</time></span>` : '');
+    // Three lines at most, one of them for what is next. "+1" stands for active ones that don't fit.
+    const line = (label, t, cls = '', more = 0) => `<span class="atp-line ${cls}"><b>${label}</b><span>${esc(t.name)}${
+      more ? ` <small>+${more}</small>` : ''}</span><time>${esc(dates(t))}</time></span>`;
+    const active = on.slice(0, next.length ? 2 : 3);
+    const upcoming = next.slice(0, (saved ? 3 : 2) - active.length);
     const note = saved ? '' : `<span class="atp-line"><span>${failed ? 'ESPN’s list didn’t load' : 'Loading…'}</span></span>`;
-    root.querySelector('.atp-list').innerHTML = (on.length
-      ? line('Active', on[0], 'atp-on', on.length - 1) + line('Upcoming', next[0])
-      : line('Upcoming', next[0]) + line('', saved && next[1])) + note
+    root.querySelector('.atp-list').innerHTML = [
+      ...active.map((t, i) => line(i ? '' : 'Active', t, 'atp-on', i === active.length - 1 ? on.length - active.length : 0)),
+      ...upcoming.map((t, i) => line(i ? '' : 'Upcoming', t)),
+    ].join('') + note
       || '<span class="atp-line"><span>None scheduled</span></span>';
   }
 
