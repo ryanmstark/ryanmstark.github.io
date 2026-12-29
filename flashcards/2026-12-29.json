@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "December 29, 2026 at 19:41 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "EDRS LEO\u2011to\u2011GEO Laser Inter\u2011Satellite Links: Enabling Near\u2011Real\u2011Time Data Relay",
+      "body": [
+        "The European Data Relay System (EDRS) uses geostationary (GEO) relay satellites equipped with optical terminals to forward data from low\u2011Earth\u2011orbit (LEO) payloads to ground stations within seconds. Each EDRS\u2011A/B satellite carries a 1\u2011W continuous\u2011wave (CW) laser operating at 1550\u202fnm, a 150\u2011mm aperture telescope, and a fine\u2011pointing mechanism achieving <\u202f5\u202f\u00b5rad jitter. The link budget for a typical LEO\u2011to\u2011GEO laser cross\u2011link (\u2248\u202f8,000\u202fkm slant range) yields a received power of about \u201330\u202fdBm, giving a signal\u2011to\u2011noise ratio (SNR) >\u202f20\u202fdB with a 10\u202fMHz bandwidth, sufficient for 10\u202fGb/s raw data rates using coherent BPSK modulation.",
+        "Because optical links are diffraction\u2011limited, the received power scales with (D_T\u202f\u00b7\u202fD_R / \u03bb\u202f\u00b7\u202fR)^2. Substituting D_T\u202f=\u202f0.15\u202fm, D_R\u202f=\u202f0.15\u202fm, \u03bb\u202f=\u202f1.55\u202f\u00b5m and R\u202f=\u202f8\u202f\u00d7\u202f10^6\u202fm gives a free\u2011space loss of \u2248\u202f215\u202fdB, which the high\u2011gain telescopes and low\u2011noise receivers compensate. The system also incorporates adaptive optics to mitigate residual wavefront error from atmospheric turbulence when the GEO terminal points to a ground station, preserving link availability >\u202f99.5\u202f% under clear\u2011sky conditions.",
+        "EDRS has demonstrated the capability by relaying high\u2011resolution SAR imagery from the Sentinel\u20111 satellite to the EDRS\u2011A relay within 2\u202fs, compared to the 30\u2011minute latency of traditional RF downlinks via ground stations. This rapid turnaround supports time\u2011critical applications such as disaster monitoring, maritime domain awareness, and defense intelligence."
+      ],
+      "why": "Engineers care because EDRS shows how laser inter\u2011satellite links can cut data latency from minutes to seconds, enabling near\u2011real\u2011time Earth observation and reducing the need for a dense network of ground stations, which translates to lower operational cost and higher mission agility.",
+      "sources": [],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "EDRS Data Relay Signal Chain",
+          "steps": [
+            {
+              "label": "LEO Payload",
+              "note": "RF/Optical data"
+            },
+            {
+              "label": "Laser Terminal",
+              "note": "1550\u202fnm, 1\u202fW"
+            },
+            {
+              "label": "LEO\u2011to\u2011GEO Link",
+              "note": "\u2248\u202f8,000\u202fkm"
+            },
+            {
+              "label": "GEO Relay",
+              "note": "Optical\u2011to\u2011RF"
+            },
+            {
+              "label": "Ground Station",
+              "note": "Data delivery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee_core",
+      "title": "Miller Effect and Bandwidth Limitation in High\u2011Gain Voltage Amplifiers",
+      "body": [
+        "The Miller effect arises when a feedback capacitance \\(C_f\\) connects the input and output of an inverting voltage amplifier with gain \\(A_v\\). From the perspective of the input node the capacitance appears multiplied by \\(1- A_v\\), yielding an effective input capacitance \\(C_{in,eff}=C_{in}+C_f(1- A_v)\\). This enlarged capacitance creates a dominant pole at \\(f_p=\\frac{1}{2\\pi R_{in} C_{in,eff}}\\), dramatically reducing the usable bandwidth as the magnitude of \\(A_v\\) grows.",
+        "For a common\u2011source MOSFET stage with \\(R_{in}=1\\,\\text{k}\\Omega\\), intrinsic gate capacitance \\(C_{gs}=2\\,\\text{pF}\\) and a parasitic drain\u2011gate capacitance \\(C_{dg}=0.5\\,\\text{pF}\\), a low\u2011frequency gain of \\(-20\\) V/V gives \\(C_{in,eff}=2+0.5(1-(-20))\\approx 12.5\\,\\text{pF}\\). The resulting pole is \\(f_p\u2248\\frac{1}{2\\pi\\cdot1\\,\\text{k}\\Omega\\cdot12.5\\,\\text{pF}}\u224812.7\\,\\text{MHz}\\), far below the intrinsic \\(f_T\\) of the device (\u2248200\u202fMHz). Adding a neutralization capacitor equal to \\(C_{dg}\\) cancels the Miller term, restoring the bandwidth close to the intrinsic pole.",
+        "Design techniques to mitigate the Miller effect include (1) using cascode configurations that keep the drain voltage nearly constant, reducing \\(C_{dg}\\) multiplication; (2) adding a small series resistor at the gate to form a zero that partially compensates the pole; and (3) employing active feedback or feed\u2011forward networks that flatten the gain\u2011vs\u2011frequency response. Each method trades off gain, linearity, or power consumption against bandwidth."
+      ],
+      "why": "Understanding the Miller effect is crucial because it explains why high\u2011gain amplifiers often lose speed, leading to unexpected signal distortion or instability in real\u2011world circuits like RF front\u2011ends, data converters, and sensor interfaces. By mastering mitigation strategies, engineers can design amplifiers that meet both gain and bandwidth specifications without costly redesigns.",
+      "sources": [
+        {
+          "name": "Wikipedia: Miller effect",
+          "url": "https://en.wikipedia.org/wiki/Miller_effect"
+        },
+        {
+          "name": "Texas Instruments, \u201cUnderstanding the Miller Effect in Amplifier Design\u201d (TI App Note SPRAAR5)",
+          "url": "https://www.ti.com/lit/an/spraar5/spraar5.pdf"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Effective Input Capacitance vs Gain",
+          "x": "Voltage Gain (|A_v|)",
+          "y": "C_{in,eff} (pF)",
+          "series": [
+            {
+              "name": "C_{in,eff}",
+              "points": [
+                [
+                  1.0,
+                  2.5
+                ],
+                [
+                  5.0,
+                  4.5
+                ],
+                [
+                  10.0,
+                  7.0
+                ],
+                [
+                  15.0,
+                  9.5
+                ],
+                [
+                  20.0,
+                  12.5
+                ],
+                [
+                  25.0,
+                  15.5
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "Severe Storms Kill Three in the U.S. Northeast Amid West Coast Weather Threat",
+      "body": [
+        "On 29 December 2026, a series of intense low\u2011pressure systems swept across the northeastern United States, producing heavy rain, strong winds, and flash flooding. The storms caused power outages for tens of thousands of customers and flooded several roadways, leading to three confirmed fatalities and dozens of injuries.",
+        "Meteorologists attribute the outbreak to an unusually strong jet\u2011stream dip that funneled Arctic air southward while drawing warm, moist Gulf air northward. The resulting clash generated rapid cyclogenesis over the Atlantic, intensifying the storms as they moved inland. The same pattern is expected to shift westward, bringing heightened severe\u2011weather risk to the Pacific Coast later in the week."
+      ],
+      "why": "Understanding these storm dynamics helps engineers design more resilient power grids and infrastructure, as extreme weather can overload systems and cause costly outages, while also informing emergency\u2011management planning for future events.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "history",
+      "title": "Apollo 11 (1969): First Human Landing on the Moon and Its Global Impact",
+      "body": [
+        "On 20 July 1969, NASA's Apollo 11 mission achieved the first crewed lunar landing when astronauts Neil Armstrong and Buzz Aldrin stepped onto the Moon's surface while Michael Collins remained in lunar orbit aboard the Command Module Columbia. The mission launched on 16 July 1969 from Kennedy Space Center on a Saturn V rocket, the most powerful launch vehicle ever flown at that time.",
+        "Armstrong's famous words, \"That's one small step for man, one giant leap for mankind,\" were broadcast to an estimated 600 million television viewers worldwide, marking the first time a human activity was simultaneously witnessed across continents. The mission returned to Earth on 24 July 1969, splashing down in the Pacific Ocean and completing an 8\u2011day, 3\u2011hour, 18\u2011minute flight covering roughly 953,000 miles.",
+        "Apollo 11 demonstrated the feasibility of deep\u2011space human exploration, spurred advances in miniaturized electronics, computer navigation (the Apollo Guidance Computer), and materials science. The mission also intensified Cold War competition, cementing the United States' leadership in space technology and influencing subsequent programs such as the Space Shuttle and the International Space Station."
+      ],
+      "why": "Understanding Apollo 11 shows how a single engineering triumph can reshape geopolitics, inspire generations of scientists, and accelerate technology that later powers everything from smartphones to satellite communications\u2014key insights for any engineer designing systems that may have far\u2011reaching societal effects.",
+      "sources": [
+        {
+          "name": "NASA Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/mission_pages/apollo/apollo11.html"
+        },
+        {
+          "name": "Encyclopedia Britannica \u2013 Apollo 11",
+          "url": "https://www.britannica.com/event/Apollo-11"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "Key Apollo 11 Milestones",
+          "events": [
+            {
+              "when": "16 July 1969",
+              "what": "Launch from Kennedy Space Center"
+            },
+            {
+              "when": "20 July 1969",
+              "what": "Eagle lands on Moon"
+            },
+            {
+              "when": "24 July 1969",
+              "what": "Splashdown in Pacific Ocean"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Switch Transformers \u2013 Scalable Mixture-of-Experts for Sparse Activation",
+      "body": [
+        "Switch Transformers introduce a simple Mixture\u2011of\u2011Experts (MoE) layer where each token is routed to exactly one expert, drastically reducing computation while keeping model capacity high. The routing uses a learned softmax over a small gating network; the top\u20111 expert is selected and only its parameters are activated. This sparse activation allows models with billions of parameters to be trained on the same hardware that would normally handle a model an order of magnitude smaller.",
+        "The architecture builds on the GShard MoE design (2020) but replaces the top\u2011k (usually 2) routing with top\u20111, cutting the per\u2011token FLOPs by roughly 50\u202f% without sacrificing quality. In the original Switch paper (2021) a 1.6\u2011trillion\u2011parameter model achieved comparable perplexity to a dense 175\u2011billion\u2011parameter GPT\u20113 while using only 2\u202f% of the compute per token. Training such models relies on expert parallelism: each expert resides on a separate accelerator, and the router shuffles token\u2011expert assignments via all\u2011to\u2011all communication.",
+        "Implementation details that matter for engineers include: (1) load\u2011balancing loss to prevent expert starvation, (2) capacity factor (typically 1.25) to allocate extra slots for overflow tokens, and (3) the use of the \u201cdispatch\u2011and\u2011combine\u201d primitive already exposed in frameworks like TensorFlow Mesh and PyTorch\u202ftorch.distributed._\u200belastic. These tricks keep the system stable at scale and make the MoE layer a drop\u2011in replacement for a standard feed\u2011forward block.",
+        "Switch Transformers have been integrated into several open\u2011source libraries (e.g., DeepSpeed\u2011MoE, FairScale) and are used in production for multilingual language models, code generation, and recommendation systems where parameter efficiency translates directly into lower inference latency and memory usage."
+      ],
+      "why": "Switch Transformers let you pack massive amounts of knowledge into a model without the usual hardware cost, so engineers can build smarter services\u2014like better translators or code assistants\u2014while staying within realistic GPU budgets.",
+      "sources": [
+        {
+          "name": "Switch Transformers paper (2021)",
+          "url": "https://arxiv.org/abs/2101.03961"
+        },
+        {
+          "name": "GShard: Scaling Giant Models with Conditional Computation (2020)",
+          "url": "https://arxiv.org/abs/2006.16668"
+        }
+      ],
+      "figures": []
+    }
+  ]
+}
