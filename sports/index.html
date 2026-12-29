@@ -31,7 +31,7 @@
     .left { left: 0; fill: #8F6B00; }
     .right { right: 0; fill: #13294B; }
     /* ATP tournaments, drawn by /tennis/calendar.js to match the team rows below it */
-    #atp { display: flex; align-items: center; gap: 12px; min-height: 169px; padding: 9px 14px 9px 13px; background: #171B22; border: 1px solid #242A35; border-radius: 24px; color: #9AA3B2; text-decoration: none; }
+    #atp { display: flex; align-items: center; gap: 12px; min-height: 86px; padding: 9px 14px 9px 13px; background: #171B22; border: 1px solid #242A35; border-radius: 24px; color: #9AA3B2; text-decoration: none; }
     #atp:hover { border-color: #3A4250; }
     #atp:focus-visible { outline: 2px solid #F2A65A; outline-offset: 3px; }
     #atp svg { flex: none; }
@@ -41,6 +41,7 @@
     .atp-line b { width: 65px; flex: none; font-weight: 600; }
     .atp-line span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 13px; }
     .atp-line time { margin-left: 8px; }
+    .atp-line small { font-size: 12px; font-weight: 400; color: #9AA3B2; }
     .atp-on b, .atp-on time { color: #F2A65A; font-weight: 600; }
     .atp-on span { color: var(--text); font-weight: 600; }
     @media (max-width: 374px) {
@@ -80,6 +81,6 @@
   </div></nav>
   <script src="/tabs.js?v=1"></script>
   <script src="/teams/teams.js?v=2"></script>
-  <script src="/tennis/calendar.js?v=1"></script>
+  <script src="/tennis/calendar.js?v=2"></script>
 </body>
 </html>

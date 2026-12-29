@@ -8,7 +8,6 @@
   const MAX_AGE = 3 * 3600e3;
   const DAY = 864e5;
   const AHEAD = 45 * DAY; // long enough to reach January from the end of a season
-  const LINES = 6;        // keeps the tile about the height of two team rows
 
   // ESPN doesn't list the United Cup, so its dates are added by hand each season (unitedcup.com).
   const EXTRA = [{ id: 'united-cup-2027', name: 'United Cup', from: '2027-01-01', to: '2027-01-10' }];
@@ -66,11 +65,14 @@
       .filter((t) => !t.done && now < Date.parse(t.to) + DAY * 1.25)
       .sort((a, b) => a.from.localeCompare(b.from) || a.to.localeCompare(b.to));
     const on = list.filter((t) => Date.parse(t.from) <= now);
-    const next = list.filter((t) => Date.parse(t.from) > now).slice(0, Math.max(1, LINES - on.length));
-    const lines = (label, group, cls) => group.map((t, i) => `<span class="atp-line ${cls}"><b>${i ? '' : label}</b><span>${
-      esc(t.name)}</span><time>${esc(dates(t))}</time></span>`).join('');
+    const next = list.filter((t) => Date.parse(t.from) > now);
+    // Two lines, so the tile is the height of one team row: what is on and what is next, or the next two.
+    const line = (label, t, cls = '', more = 0) => (t ? `<span class="atp-line ${cls}"><b>${label}</b><span>${esc(t.name)}${
+      more ? ` <small>+${more}</small>` : ''}</span><time>${esc(dates(t))}</time></span>` : '');
     const note = saved ? '' : `<span class="atp-line"><span>${failed ? 'ESPN’s list didn’t load' : 'Loading…'}</span></span>`;
-    root.querySelector('.atp-list').innerHTML = lines('Active', on, 'atp-on') + lines('Upcoming', next, '') + note
+    root.querySelector('.atp-list').innerHTML = (on.length
+      ? line('Active', on[0], 'atp-on', on.length - 1) + line('Upcoming', next[0])
+      : line('Upcoming', next[0]) + line('', saved && next[1])) + note
       || '<span class="atp-line"><span>None scheduled</span></span>';
   }
 
