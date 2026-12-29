@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EE &amp; Satcom Radar</title>
-  <meta name="description" content="The day’s satellite, RF, chip and telecom news in one ranked list, plus FCC filings.">
+  <meta name="description" content="The day’s satellite, RF, chip and telecom news in one ranked list, plus Anthropic updates and FCC filings.">
   <meta name="theme-color" content="#0E1116">
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="icon" href="/icons/icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <meta property="og:title" content="EE &amp; Satcom Radar">
-  <meta property="og:description" content="The day’s satellite, RF, chip and telecom news in one ranked list, plus FCC filings.">
+  <meta property="og:description" content="The day’s satellite, RF, chip and telecom news in one ranked list, plus Anthropic updates and FCC filings.">
   <meta property="og:image" content="https://ryanmstark.github.io/icons/share.png">
   <meta property="og:url" content="https://ryanmstark.github.io/news/">
   <meta property="og:type" content="website">
@@ -42,6 +42,9 @@
 .meta a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: none; }
 .meta a:hover { text-decoration: underline; }
 .seg { display: flex; gap: 8px; margin: 0 0 14px; }
+.seg.three { flex-wrap: wrap; }
+.seg.three .pill { padding: 0 14px; }
+.news { display: block; }
 details.day { margin-bottom: 18px; }
 details.day > summary { font-family: var(--display); font-size: 16px; font-weight: 700; padding: 11px 2px; }
 .filing { display: block; }
@@ -79,7 +82,7 @@ const COULD_NOT_LOAD = `<div class="state" role="alert"><p>Couldn't load this. C
 const failed = new Set();       // files that could not be loaded
 let extrasLoaded = false, runFailed = false;
 const waiting = text => `<p class="state">${extrasLoaded ? text : "Loading&hellip;"}</p>`;
-let INDEX = null, FILINGS = null, filingView = "application", RUN = null, WEEK = null, BRIEF = null, runIdx = 0, tab = "news";
+let INDEX = null, FILINGS = null, filingView = "application", ANTHROPIC = null, anthropicView = "update", RUN = null, WEEK = null, BRIEF = null, runIdx = 0, tab = "news";
 
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? esc(u) : "#";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -129,6 +132,7 @@ function renderTabs() {
   document.getElementById("tabs").innerHTML =
     CATS.map(([id, name]) => `<button class="pill" aria-pressed="${tab === id}" onclick="setTab('${id}')">${name}<span class="n">${(counts[id] || []).length}</span></button>`).join("") +
     `<button class="pill week" aria-pressed="${tab === "week"}" onclick="setTab('week')">&#9733; Top of the Week<span class="n">${WEEK ? WEEK.items.length : ""}</span></button>` +
+    `<button class="pill" aria-pressed="${tab === "anthropic"}" onclick="setTab('anthropic')">Anthropic<span class="n">${ANTHROPIC ? ANTHROPIC.items.filter(i => !i.minor && Date.now() - new Date(i.date) < 8 * 864e5).length : ""}</span></button>` +
     `<button class="pill" aria-pressed="${tab === "ai"}" onclick="setTab('ai')">AI Brief<span class="n">${BRIEF ? BRIEF.editions[0].items.length : ""}</span></button>` +
     `<button class="pill" aria-pressed="${tab === "filings"}" onclick="setTab('filings')">FCC Filings<span class="n">${FILINGS ? FILINGS.filings.filter(f => f.status === "application" && !f.admin).length : ""}</span></button>`;
 }
@@ -180,11 +184,45 @@ function setFilings(view) {
   document.querySelector(".seg [aria-pressed=true]").focus({preventScroll: true});
 }
 
+const ANTHROPIC_VIEWS = [["update", "Claude updates"], ["discovery", "Discoveries"], ["company", "Company"]];
+const newsCard = i => `<div class="card news">
+    <h2 class="title"><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></h2>
+    ${i.summary ? `<div class="why">${esc(i.summary)}</div>` : ""}
+    <div class="meta"><span>${shortDate(i.date)}</span>${i.tag ? `<span class="chip">${esc(i.tag)}</span>` : ""}</div>
+  </div>`;
+// Mondays start a week, so each group matches a calendar week.
+function weekOf(date) {
+  const d = new Date(date + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+  return d.toISOString().slice(0, 10);
+}
+function anthropicWeek(list) {
+  const minor = list.filter(i => i.minor);
+  return list.filter(i => !i.minor).map(newsCard).join("") + (minor.length ? `<details class="more"><summary>${minor.length} more for developers and company admins</summary><ul>${minor.map(i =>
+    `<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></li>`).join("")}</ul></details>` : "");
+}
+function renderAnthropic(m) {
+  if (!ANTHROPIC) { m.innerHTML = failed.has("anthropic.json") ? COULD_NOT_LOAD : waiting("Nothing from Anthropic yet."); return; }
+  const weeks = {};
+  ANTHROPIC.items.filter(i => i.kind === anthropicView).forEach(i => (weeks[weekOf(i.date)] ||= []).push(i));
+  const missed = ANTHROPIC.failed.length ? ` Couldn't read Anthropic's ${esc(ANTHROPIC.failed.join(" and "))} page this time, so the newest items may be missing.` : "";
+  m.innerHTML = `<div class="blurb">The last five weeks from Anthropic's changelog, newsroom and research page, newest first, in Anthropic's own words. Checked ${ago(ANTHROPIC.updated)}.${missed}</div>
+    <div class="seg three">${ANTHROPIC_VIEWS.map(([id, name]) => `<button class="pill" aria-pressed="${anthropicView === id}" onclick="setAnthropic('${id}')">${name}</button>`).join("")}</div>` +
+    (Object.entries(weeks).map(([d, list], i) => `<details class="day" ${i < 2 ? "open" : ""}><summary>Week of ${shortDate(d)} · ${list.length}</summary>${anthropicWeek(list)}</details>`).join("") ||
+      `<p class="state">Nothing in the last five weeks.</p>`);
+}
+function setAnthropic(view) {
+  anthropicView = view;
+  renderMain();
+  document.querySelector(".seg [aria-pressed=true]").focus({preventScroll: true});
+}
+
 const briefCards = ed => ed.items.map((it, i) => card(it, i, false)).join("") || `<p class="state">Nothing worth your time this week.</p>`;
 
 function renderMain() {
   const m = document.getElementById("main");
   if (tab === "filings") { renderFilings(m); return; }
+  if (tab === "anthropic") { renderAnthropic(m); return; }
   if (tab === "ai") {
     if (!BRIEF) { m.innerHTML = failed.has("ai-brief.json") ? COULD_NOT_LOAD : waiting("No AI brief yet."); return; }
     const [now, ...older] = BRIEF.editions;
@@ -250,11 +288,12 @@ async function loadExtras() {
   await Promise.all([
     get("top-week.json", d => { WEEK = d; }),
     get("ai-brief.json", d => { BRIEF = d; }),
+    get("anthropic.json", d => { ANTHROPIC = d; }),
     get("filings.json", d => { FILINGS = d; }),
   ]);
   extrasLoaded = true;
   renderTabs(); showTab();
-  if (["week", "ai", "filings"].includes(tab)) renderMain();
+  if (["week", "anthropic", "ai", "filings"].includes(tab)) renderMain();
 }
 async function start() {
   document.getElementById("main").innerHTML = `<p class="state" role="status">Loading&hellip;</p>`;
@@ -266,7 +305,7 @@ async function start() {
 }
 
 const h = location.hash.slice(1);
-if (h === "week" || h === "ai" || h === "filings" || CATS.some(c => c[0] === h)) tab = h;
+if (h === "week" || h === "anthropic" || h === "ai" || h === "filings" || CATS.some(c => c[0] === h)) tab = h;
 start();
 </script>
 </body>

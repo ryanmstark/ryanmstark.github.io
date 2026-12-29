@@ -17,7 +17,7 @@ const FILES = [
 ];
 // These need fresh data, so an old copy is never shown for them. Each comes with the data it opens with.
 const LIVE_PAGES = {
-  '/news/': ['/news/index.json', '/news/top-week.json', '/news/ai-brief.json', '/news/filings.json'],
+  '/news/': ['/news/index.json', '/news/top-week.json', '/news/anthropic.json', '/news/ai-brief.json', '/news/filings.json'],
   '/flashcards/': [],
   '/stock-report/': [],
   '/apartments/': ['/apartments/listings.json'],

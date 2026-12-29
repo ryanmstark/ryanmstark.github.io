@@ -32,6 +32,7 @@ from zoneinfo import ZoneInfo
 
 import feedparser
 
+import anthropic_news
 import filings
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -697,6 +698,10 @@ def main() -> None:
         filings.update(log)
     except Exception as exc:
         log(f"  ✗ FCC filings: {exc}")
+    try:
+        anthropic_news.update(log)
+    except Exception as exc:
+        log(f"  ✗ Anthropic news: {exc}")
     run_id = f"{today}-{slot}"
     if (RUNS / f"{run_id}.json").exists() and not forced:
         log(f"{run_id} already generated — skipping (DST duplicate cron).")
