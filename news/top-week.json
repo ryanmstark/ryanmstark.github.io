@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T23:29:04.406414+00:00",
- "since": "2026-12-22",
+ "generated_at": "2026-12-29T20:55:24.408862+00:00",
+ "since": "2026-12-23",
  "items": [
   {
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -21,24 +21,6 @@
    "week_score": 1.5758416666666666,
    "appearances": 2,
    "first_run": "2026-12-27-am"
-  },
-  {
-   "url": "https://telegeography.podbean.com/e/2026-in-telecom/",
-   "title": "2026 in Telecom",
-   "source": "TeleGeography Explains the Internet (podcast)",
-   "published": "2026-12-22T13:00:00+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Subsea cables"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 5.5807,
-   "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.4650583333333334,
-   "appearances": 1,
-   "first_run": "2026-12-22-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5nwwbu5zk2d",
@@ -77,47 +59,6 @@
    "week_score": 1.4427083333333333,
    "appearances": 2,
    "first_run": "2026-12-27-am"
-  },
-  {
-   "url": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-   "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-   "source": "Payload",
-   "published": "2026-12-22T13:55:00+00:00",
-   "topics": [
-    "GNSS / jamming",
-    "Constellation health",
-    "Satcom operators"
-   ],
-   "rumor": true,
-   "why": "Xona reported loss of its test satellite but says service remains on track.",
-   "repeat": false,
-   "score": 5.0059,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.4171583333333333,
-   "appearances": 1,
-   "first_run": "2026-12-22-midday"
-  },
-  {
-   "url": "https://satnews.com/2026/12/22/att-t-mobile-and-verizon-joint-venture-names-ast-spacemobile-first-strategic-d2d-satellite-partner/",
-   "title": "AT&T, T-Mobile, and Verizon Joint Venture Names AST SpaceMobile First Strategic D2D Satellite Partner",
-   "source": "SatNews",
-   "published": "2026-12-22T16:41:42+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators",
-    "Carriers"
-   ],
-   "rumor": false,
-   "why": "AT&T, T‑Mobile and Verizon selected AST SpaceMobile as their first D2D satellite partner.",
-   "repeat": false,
-   "score": 5.9707,
-   "rank_norm": 0.917,
-   "category": "news",
-   "week_score": 1.3732609916666667,
-   "appearances": 1,
-   "first_run": "2026-12-22-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
@@ -194,25 +135,6 @@
    "week_score": 1.2928166666666667,
    "appearances": 1,
    "first_run": "2026-12-25-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bpzisccs2f",
-   "title": "Starship Ship 43 (Flight 16) reached a 264 x 275 km x 30.5 deg orbit; it carried out its deorbit burn at 1848 UTC and is now heading back to Earth for reentry and an attempted land",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-22T18:53:53.823000+00:00",
-   "eng_label": "16 likes · 2 reposts · 2 replies",
-   "topics": [
-    "Constellation health",
-    "Launch"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 3.4741,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.2895083333333333,
-   "appearances": 1,
-   "first_run": "2026-12-22-midday"
   },
   {
    "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
@@ -293,6 +215,26 @@
    "first_run": "2026-12-28-midday"
   },
   {
+   "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+   "title": "TSMC is looking to raise prices by 5% to 10% next year",
+   "source": "Hacker News",
+   "published": "2026-12-29T16:49:53+00:00",
+   "eng_label": "98 points · 46 comments",
+   "discussion": "https://news.ycombinator.com/item?id=51106320",
+   "topics": [
+    "Semiconductors"
+   ],
+   "rumor": false,
+   "why": "TSMC plans a 5‑10% price increase for next year, affecting semiconductor costs.",
+   "repeat": false,
+   "score": 3.1435,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.2619583333333333,
+   "appearances": 1,
+   "first_run": "2026-12-29-midday"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5kxkp42wk2j",
    "title": "Launch on late Dec 25 or early Dec 26 of a Soyuz-2-1B/Fregat from Plesetsk, probably with an EKS/Kupol' infrared missile early warning satellite to Molniya orbit",
    "source": "Jonathan McDowell (Bluesky)",
@@ -325,6 +267,23 @@
    "week_score": 1.2322666666666666,
    "appearances": 1,
    "first_run": "2026-12-28-midday"
+  },
+  {
+   "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+   "title": "A USB WiFi Driver for Android Userspace",
+   "source": "Hackaday",
+   "published": "2026-12-29T15:00:14+00:00",
+   "topics": [
+    "Apple / Qualcomm modems"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.7038,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.2253166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-29-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=uS1l_ewVI3Y",
@@ -361,6 +320,25 @@
    "week_score": 1.2144416666666666,
    "appearances": 1,
    "first_run": "2026-12-23-midday"
+  },
+  {
+   "url": "https://satnews.com/2026/12/29/kratos-study-urges-itu-to-expand-interference-focus-beyond-ngso-to-geo-to-include-leo-on-leo/",
+   "title": "Kratos Study Urges ITU to Expand Interference Focus Beyond NGSO-to-GEO to Include LEO-on-LEO",
+   "source": "SatNews",
+   "published": "2026-12-29T17:27:15+00:00",
+   "topics": [
+    "Filings",
+    "GEO operators"
+   ],
+   "rumor": false,
+   "why": "Kratos study recommends ITU expand interference rules to cover LEO‑LEO interactions.",
+   "repeat": false,
+   "score": 2.5164,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.2097,
+   "appearances": 1,
+   "first_run": "2026-12-29-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5q2i2nk5s2z",
@@ -400,24 +378,6 @@
    "week_score": 1.18995,
    "appearances": 1,
    "first_run": "2026-12-28-midday"
-  },
-  {
-   "url": "https://www.eevblog.com/forum/testgear/rohde-schwarz-cmu-200-new-free-open-source-windows-software/msg6435506/#msg6435506",
-   "title": "Rohde & Schwarz CMU 200 – new free, open source Windows software",
-   "source": "EEVblog Forum",
-   "published": "2026-12-26T18:51:41+00:00",
-   "topics": [
-    "Test & measurement"
-   ],
-   "rumor": false,
-   "why": "Free open‑source Windows driver/software for the Rohde & Schwarz CMU‑200 vector network analyzer.",
-   "repeat": false,
-   "score": 2.1674,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.1806166666666666,
-   "appearances": 1,
-   "first_run": "2026-12-26-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4",
@@ -469,6 +429,42 @@
    "rank_norm": 1.0,
    "category": "blogs",
    "week_score": 1.1479916666666667,
+   "appearances": 1,
+   "first_run": "2026-12-24-midday"
+  },
+  {
+   "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+   "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+   "source": "EE Times",
+   "published": "2026-12-24T12:05:53+00:00",
+   "topics": [
+    "Semiconductors",
+    "Photonics / HCF / CPO",
+    "Chiplets / packaging"
+   ],
+   "rumor": false,
+   "why": "Spain’s semiconductor chief outlined a national strategy linking photonics, advanced packaging, and quantum markets.",
+   "repeat": false,
+   "score": 3.9493,
+   "rank_norm": 0.857,
+   "category": "news",
+   "week_score": 1.1390458416666667,
+   "appearances": 1,
+   "first_run": "2026-12-25-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5ghegbpzc27",
+   "title": "Spacewalk continues with the astronauts struggling to disconnect not-so-\"quick disconnects\" which have become cold-welded after 24 years in orbit.",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-24T16:02:15.298000+00:00",
+   "eng_label": "49 likes · 5 reposts · 1 replies",
+   "rumor": false,
+   "why": "Astronauts encounter cold‑welded quick‑disconnects after 24 years, highlighting long‑term hardware degradation in orbit.",
+   "repeat": false,
+   "score": 1.5172,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.1264333333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
   }
