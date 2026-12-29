@@ -138,34 +138,39 @@
   }
   const rival = (g) => `${g.at} ${g.opponent}`;
 
-  function lastLine(game) {
+  const line = (label, value, detail, name = '') => `<p class="${name}"><b>${label}</b> <span class="tm-score">${
+    value}</span> <span class="tm-when">${esc(detail)}</span></p>`;
+
+  function previous(game) {
     if (!game) return '';
     const mark = game.won ? 'W' : game.lost ? 'L' : 'T';
-    return `<p class="tm-score"><b class="tm-${mark}">${mark}</b> ${esc(game.us)}–${esc(game.them)} <span>${
-      esc(rival(game))}</span></p>`;
+    return line('Previous', `<b class="tm-${mark}">${mark}</b> ${esc(game.us)}–${esc(game.them)} <span>${
+      esc(rival(game))}</span>`, day(game));
+  }
+
+  function upcoming(game) {
+    if (!game) return line('Upcoming', '<span>None scheduled</span>', '');
+    const today = game.timed && daysAway(game.date) === 0;
+    return line('Upcoming', `<span>${esc(rival(game))}</span>`,
+      `${day(game)}${game.timed ? ` ${clock.format(new Date(game.date))}` : ''}`, today ? 'tm-today' : '');
   }
 
   function row(team) {
     const data = saved[team.key];
     const now = live.get(team.key);
-    let right = '<p class="tm-small">Loading…</p>';
-    if (!data) {
-      if (failed.has(team.key)) right = '<p class="tm-small">Didn’t load</p>';
-    } else if (now) {
-      right = `<p class="tm-score">${esc(now.us)}–${esc(now.them)} <span>${esc(rival(now))}</span></p>
-        <p class="tm-small tm-on">Live ${esc(now.detail)}</p>`;
-    } else {
-      const next = data.next[0];
-      const when = next && `${day(next)}${next.timed ? ` ${clock.format(new Date(next.date))}` : ''} ${rival(next)}`;
-      const today = next?.timed && daysAway(next.date) === 0;
-      right = `${lastLine(data.last)}
-        <p class="tm-small${today ? ' tm-today' : ''}">${esc(when ?? 'No game scheduled')}</p>`;
+    let games = `<p class="tm-small">${failed.has(team.key) ? 'Didn’t load' : 'Loading…'}</p>`;
+    if (data) {
+      games = (now
+        ? line('Live', `${esc(now.us)}–${esc(now.them)} <span>${esc(rival(now))}</span>`, now.detail, 'tm-on')
+        : upcoming(data.next[0])) + previous(data.last);
     }
-    const played = data?.last && !now ? ` · ${day(data.last)}` : '';
+    const [name, sport] = team.name.split(' ');
     return `<li class="${now ? 'tm-live' : ''}">
-      <img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/${team.logo}.png&amp;w=96&amp;h=96" width="36" height="36" alt="" loading="lazy">
-      <div class="tm-name"><h3>${esc(team.name).replace(/ (.+)/, ' <small>$1</small>')}</h3><p class="tm-small">${esc(data?.record ?? '')}${esc(played)}</p></div>
-      <div class="tm-game">${right}</div>
+      <img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/${team.logo}.png&amp;w=96&amp;h=96" width="40" height="40" alt="" loading="lazy">
+      <div class="tm-body">
+        <h3>${esc(name)} <small>${esc([sport, data?.record].filter(Boolean).join(' · '))}</small></h3>
+        <div class="tm-games">${games}</div>
+      </div>
     </li>`;
   }
 
