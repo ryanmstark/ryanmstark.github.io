@@ -384,6 +384,12 @@
    "2026-12-11-midday"
   ]
  },
+ "community.libre.space/t/requesting-a-metadata-only-historical-dump-of-2025-satnogs-observations-for-academic-research/15803": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
+  ]
+ },
  "community.libre.space/t/satnogs-2-0-where-we-are-and-what-comes-next/15776": {
   "first": "2026-12-20",
   "runs": [
@@ -427,6 +433,12 @@
   "first": "2026-12-23",
   "runs": [
    "2026-12-23-midday"
+  ]
+ },
+ "eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
   ]
  },
  "eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal": {
@@ -1191,6 +1203,12 @@
    "2026-12-24-midday"
   ]
  },
+ "satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
+  ]
+ },
  "satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat": {
   "first": "2026-12-16",
   "runs": [
@@ -1459,6 +1477,18 @@
    "2026-12-29-midday"
   ]
  },
+ "satnews.com/2026/12/30/pentagon-confirms-china-completed-first-geo-satellite-to-satellite-refueling-in-2025": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
+  ]
+ },
+ "satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
+  ]
+ },
  "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
   "first": "2026-12-23",
   "runs": [
@@ -1518,6 +1548,12 @@
   "first": "2026-12-29",
   "runs": [
    "2026-12-29-midday"
+  ]
+ },
+ "spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
   ]
  },
  "streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760": {
@@ -1611,6 +1647,12 @@
   "runs": [
    "2026-12-27-am",
    "2026-12-27-midday"
+  ]
+ },
+ "tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
   ]
  },
  "tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": {
@@ -1756,6 +1798,12 @@
    "2026-12-19-midday"
   ]
  },
+ "youtube.com/watch?v=1KSNNkgemrk": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
+  ]
+ },
  "youtube.com/watch?v=4CcgHzvZv0k": {
   "first": "2026-12-13",
   "runs": [
@@ -1877,6 +1925,12 @@
   "first": "2026-12-13",
   "runs": [
    "2026-12-13-midday"
+  ]
+ },
+ "youtube.com/watch?v=hAvDdX0T1PA": {
+  "first": "2026-12-30",
+  "runs": [
+   "2026-12-30-midday"
   ]
  },
  "youtube.com/watch?v=kRz14Y0_JNc": {

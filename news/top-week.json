@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T20:55:24.408862+00:00",
- "since": "2026-12-23",
+ "generated_at": "2026-12-30T21:30:56.491861+00:00",
+ "since": "2026-12-24",
  "items": [
   {
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -61,24 +61,6 @@
    "first_run": "2026-12-27-am"
   },
   {
-   "url": "https://www.youtube.com/watch?v=4l7gFlo_YNw",
-   "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
-   "source": "Branch Education",
-   "published": "2026-12-22T20:23:41+00:00",
-   "eng_label": "145,127 views · 3,636 likes",
-   "topics": [
-    "Chiplets / packaging"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 3.8286,
-   "rank_norm": 1.0,
-   "category": "youtube",
-   "week_score": 1.31905,
-   "appearances": 1,
-   "first_run": "2026-12-23-midday"
-  },
-  {
    "url": "https://community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795",
    "title": "Why doesn't SatNOGS publish a satellite's framing?",
    "source": "SatNOGS / Libre Space",
@@ -96,25 +78,6 @@
    "week_score": 1.309175,
    "appearances": 2,
    "first_run": "2026-12-26-am"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5bt2abd2k2f",
-   "title": "Ship 43 landed at the Starbase OLP2 tower after a 22h 31min flight. Congrats to SpaceX on a fully successful Starship orbital flight. Next challenge: refly a flown Ship!",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-22T19:47:59.658000+00:00",
-   "eng_label": "117 likes · 17 reposts · 5 replies",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Starship Ship 43 completed a 22 h 31 min orbital flight and landed at Starbase OLP2, confirming full re‑entry capability.",
-   "repeat": false,
-   "score": 3.5256,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.2938,
-   "appearances": 1,
-   "first_run": "2026-12-23-midday"
   },
   {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
@@ -135,27 +98,6 @@
    "week_score": 1.2928166666666667,
    "appearances": 1,
    "first_run": "2026-12-25-midday"
-  },
-  {
-   "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
-   "title": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
-   "source": "Light Reading",
-   "published": "2026-12-21T20:29:27+00:00",
-   "eng_label": "covered by 2 outlets",
-   "topics": [
-    "Direct-to-device",
-    "Satcom operators",
-    "Carriers"
-   ],
-   "rumor": false,
-   "why": "AT&T, T‑Mobile, Verizon JV selects AST SpaceMobile as first direct‑to‑device partner.",
-   "repeat": false,
-   "score": 3.3298,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.2774833333333333,
-   "appearances": 1,
-   "first_run": "2026-12-23-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5m6q7bn5c2q",
@@ -302,26 +244,6 @@
    "first_run": "2026-12-26-am"
   },
   {
-   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "title": "Starship Caught",
-   "source": "Hacker News",
-   "published": "2026-12-22T19:46:26+00:00",
-   "eng_label": "1655 points · 942 comments",
-   "discussion": "https://news.ycombinator.com/item?id=51012156",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Live coverage of SpaceX Starship Flight 16 provides new telemetry and performance data.",
-   "repeat": false,
-   "score": 2.5733,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.2144416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-23-midday"
-  },
-  {
    "url": "https://satnews.com/2026/12/29/kratos-study-urges-itu-to-expand-interference-focus-beyond-ngso-to-geo-to-include-leo-on-leo/",
    "title": "Kratos Study Urges ITU to Expand Interference Focus Beyond NGSO-to-GEO to Include LEO-on-LEO",
    "source": "SatNews",
@@ -380,6 +302,24 @@
    "first_run": "2026-12-28-midday"
   },
   {
+   "url": "https://www.eevblog.com/forum/testgear/rohde-schwarz-cmu-200-new-free-open-source-windows-software/msg6435506/#msg6435506",
+   "title": "Rohde & Schwarz CMU 200 – new free, open source Windows software",
+   "source": "EEVblog Forum",
+   "published": "2026-12-26T18:51:41+00:00",
+   "topics": [
+    "Test & measurement"
+   ],
+   "rumor": false,
+   "why": "Free open‑source Windows driver/software for the Rohde & Schwarz CMU‑200 vector network analyzer.",
+   "repeat": false,
+   "score": 2.1674,
+   "rank_norm": 1.0,
+   "category": "forums",
+   "week_score": 1.1806166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-26-midday"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4",
    "title": "Historic! SpaceX Bring Everything Home",
    "source": "Scott Manley",
@@ -399,20 +339,22 @@
    "first_run": "2026-12-28-midday"
   },
   {
-   "url": "https://resources.telegeography.com/2026-in-telecom",
-   "title": "2026 in Telecom",
-   "source": "TeleGeography Blog",
-   "published": "2026-12-22T13:15:01+00:00",
-   "eng_label": "covered by 2 outlets",
+   "url": "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/",
+   "title": "SpaceX Files With FCC for 605-Satellite Lunarlink Communications Network",
+   "source": "SatNews",
+   "published": "2026-12-30T15:55:29+00:00",
+   "topics": [
+    "Filings"
+   ],
    "rumor": false,
-   "why": "Provides a forward-looking analysis of telecom trends through 2026, including 6G, satellite broadband, and spectrum policy.",
+   "why": "SpaceX filed an FCC application for a 605‑satellite Lunarlink network targeting government and commercial users.",
    "repeat": false,
-   "score": 1.843,
+   "score": 1.9997,
    "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.1535833333333334,
+   "category": "news",
+   "week_score": 1.1666416666666666,
    "appearances": 1,
-   "first_run": "2026-12-23-midday"
+   "first_run": "2026-12-30-midday"
   },
   {
    "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
@@ -467,6 +409,60 @@
    "week_score": 1.1264333333333334,
    "appearances": 1,
    "first_run": "2026-12-24-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1KSNNkgemrk",
+   "title": "SpaceX Starship Flight 16 - Coast Phase Part 1 - LIVE",
+   "source": "NASASpaceflight",
+   "published": "2026-12-22T11:32:05+00:00",
+   "eng_label": "474,150 views · 4,259 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Live coverage of SpaceX Starship Flight 16 provides real‑time telemetry and post‑flight analysis.",
+   "repeat": false,
+   "score": 1.3397,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.1116416666666666,
+   "appearances": 1,
+   "first_run": "2026-12-30-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5grhfl3uc2j",
+   "title": "Updated history of the ISS pump modules at planet4589.org/latest.html",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-24T19:02:52.634000+00:00",
+   "eng_label": "41 likes · 5 reposts · 2 replies",
+   "rumor": false,
+   "why": "Provides an updated, detailed timeline of ISS coolant pump module history.",
+   "repeat": false,
+   "score": 1.1137,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.0928083333333334,
+   "appearances": 1,
+   "first_run": "2026-12-25-midday"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rxC6JHX25Do",
+   "title": "Starship Return and Catch Attempt - SpaceX Starship Flight 16",
+   "source": "NASASpaceflight",
+   "published": "2026-12-22T22:02:38+00:00",
+   "eng_label": "1,352,633 views · 18,497 likes",
+   "topics": [
+    "Launch"
+   ],
+   "rumor": false,
+   "why": "Starship Flight 16’s return attempt included a planned catch by the launch pad’s “chopsticks”.",
+   "repeat": false,
+   "score": 1.7564,
+   "rank_norm": 0.75,
+   "category": "youtube",
+   "week_score": 0.8597750000000001,
+   "appearances": 1,
+   "first_run": "2026-12-28-midday"
   }
  ]
 }
