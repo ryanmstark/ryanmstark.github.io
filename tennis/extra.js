@@ -21,12 +21,12 @@ const EXTRAS = [{
   id: '990001-2026', tour: 'm', name: 'Six Kings Slam', venue: 'Riyadh, Saudi Arabia', level: 'none',
   start: '2026-12-27T00:00Z', end: '2026-12-31T00:00Z', people: KINGS,
   matches: [
-    { id: 'sk1', r: 5, at: '2026-12-27T16:30Z', who: ['medvedev', 'musetti'] },
-    { id: 'sk2', r: 5, at: '2026-12-27T18:00Z', who: ['zverev', 'ruud'] },
-    { id: 'sk3', r: 6, at: '2026-12-28T16:30Z', who: ['alcaraz', null], from: [null, 'w sk1'] },
-    { id: 'sk4', r: 6, at: '2026-12-28T18:00Z', who: ['djokovic', null], from: [null, 'w sk2'] },
-    { id: 'sk5', r: THIRD, at: '2026-12-30T16:30Z', who: [null, null], from: ['l sk3', 'l sk4'] },
-    { id: 'sk6', r: 7, at: '2026-12-30T18:00Z', who: [null, null], from: ['w sk3', 'w sk4'] },
+    { id: 'sk1', r: 5, at: '2026-12-27T16:30Z', who: ['medvedev', 'musetti'], res: { sets: [[5, 7], [3, 6]], win: 1 } },
+    { id: 'sk2', r: 5, at: '2026-12-27T18:00Z', who: ['zverev', 'ruud'], res: { sets: [[7, 6, 5], [6, 3]], win: 0 } },
+    { id: 'sk3', r: 6, at: '2026-12-28T16:30Z', who: ['alcaraz', 'musetti'], from: [null, 'w sk1'], res: { sets: [[4, 6], [5, 7]], win: 1 } },
+    { id: 'sk4', r: 6, at: '2026-12-28T18:00Z', who: ['djokovic', 'zverev'], from: [null, 'w sk2'], res: { sets: [[6, 3], [6, 4]], win: 0 } },
+    { id: 'sk5', r: THIRD, at: '2026-12-30T16:30Z', who: ['alcaraz', 'zverev'], from: ['l sk3', 'l sk4'], res: { sets: [[6, 3], [6, 1]], win: 0 } },
+    { id: 'sk6', r: 7, at: '2026-12-30T18:00Z', who: ['musetti', 'djokovic'], from: ['w sk3', 'w sk4'], res: { sets: [[6, 2], [5, 7], [7, 6, 4]], win: 0 } },
   ],
 }];
 
@@ -157,4 +157,4 @@ async function refreshExtras(tour) {
   }));
 }
 
-const credit = (e) => (e.extra ? `<p class="muted" style="padding:10px 4px 2px">Scores: <a href="https://sportscore.com/" target="_blank" rel="noopener">Powered by SportScore</a>${e.stale ? '. It isn’t answering, trying again.' : '. Games and sets only while live, a minute or two behind.'}</p>` : '');
+const credit = (e) => (e.extra ? `<p class="muted" style="padding:10px 4px 2px">Scores: <a href="https://sportscore.com/" target="_blank" rel="noopener">Powered by SportScore</a>${e.matches.every((m) => m.fixed) ? '' : e.stale ? '. It isn’t answering, trying again.' : '. Games and sets only while live, a minute or two behind.'}</p>` : '');
