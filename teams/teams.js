@@ -23,6 +23,8 @@
     ['Illinois Basketball', 'basketball/mens-college-basketball', '356', 'ncaa/500-dark/356'],
     ['49ers', 'football/nfl', '25', 'nfl/500-dark/sf'],
     ['Warriors', 'basketball/nba', '9', 'nba/500-dark/gs'],
+    ['UCLA Basketball', 'basketball/mens-college-basketball', '26', 'ncaa/500-dark/26'],
+    ['UCLA Football', 'football/college-football', '26', 'ncaa/500-dark/26'],
   ].map(([name, league, id, logo]) => ({ name, league, id, logo, key: `${league}/${id}` }));
 
   const root = document.getElementById('teams');
