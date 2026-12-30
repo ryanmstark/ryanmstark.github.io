@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:30:56.491861+00:00",
+ "generated_at": "2026-12-30T21:32:50.260962+00:00",
  "since": "2026-12-24",
  "items": [
   {
@@ -263,6 +263,25 @@
    "first_run": "2026-12-29-midday"
   },
   {
+   "url": "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/",
+   "title": "SpaceX Files With FCC for 605-Satellite Lunarlink Communications Network",
+   "source": "SatNews",
+   "published": "2026-12-30T15:55:29+00:00",
+   "eng_label": "covered by 2 outlets",
+   "topics": [
+    "Filings"
+   ],
+   "rumor": false,
+   "why": "SpaceX filed FCC paperwork for a 605‑satellite Lunarlink network targeting government users.",
+   "repeat": false,
+   "score": 2.4984,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.2082,
+   "appearances": 1,
+   "first_run": "2026-12-30-midday"
+  },
+  {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5q2i2nk5s2z",
    "title": "Launch at 0944 UTC of Vega-C flight VV31 from Kourou, placing six Italian IRIDE Nimbus SAR satellites in orbit. The sats have X-band radars with 2.7m resolution. AVUM stage will de",
    "source": "Jonathan McDowell (Bluesky)",
@@ -339,24 +358,6 @@
    "first_run": "2026-12-28-midday"
   },
   {
-   "url": "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/",
-   "title": "SpaceX Files With FCC for 605-Satellite Lunarlink Communications Network",
-   "source": "SatNews",
-   "published": "2026-12-30T15:55:29+00:00",
-   "topics": [
-    "Filings"
-   ],
-   "rumor": false,
-   "why": "SpaceX filed an FCC application for a 605‑satellite Lunarlink network targeting government and commercial users.",
-   "repeat": false,
-   "score": 1.9997,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.1666416666666666,
-   "appearances": 1,
-   "first_run": "2026-12-30-midday"
-  },
-  {
    "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
    "title": "The Voyager 1 Spacecraft Returns Science Data Again",
    "source": "Hackaday",
@@ -420,7 +421,7 @@
     "Launch"
    ],
    "rumor": false,
-   "why": "Live coverage of SpaceX Starship Flight 16 provides real‑time telemetry and post‑flight analysis.",
+   "why": "Live coverage of Starship Flight 16 provides real‑time data on vehicle performance and anomaly handling.",
    "repeat": false,
    "score": 1.3397,
    "rank_norm": 1.0,

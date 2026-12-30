@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-29T20:55:24.414854+00:00",
+ "updated": "2026-12-30T21:32:50.264003+00:00",
  "filings": [
+  {
+   "id": "SES-STA-20261218-03326",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Broadcasting Corporation",
+   "call_sign": "E990310",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-29",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=4",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261218-03325",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Broadcasting Corporation",
+   "call_sign": "E980174",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-29",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=4",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261218-03324",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Broadcasting Corporation",
+   "call_sign": "E080214",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-29",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=4",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261218-03322",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Satellite Services Corporation",
+   "call_sign": "E980005",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-29",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=4",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261218-03321",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "DISH Satellite Services Corporation",
+   "call_sign": "E070014",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-29",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": true,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=4",
+   "facts": [],
+   "inferred": [],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261204-03164",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Intelsat License LLC",
+   "call_sign": "",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-04",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=3",
+   "facts": [
+    [
+     "Details",
+     "On December 23, 2026, Intelsat License LLC was granted a 30-day of special temporary authority (STA) beginning on December 23, 2026, through January 21, 2027, to operate its satellite earth station in Haleiwa, HI to provide launch and early orbit phase (LEOP) and telemetry, tracking, and command (TT&C) services for six Italian-licensed IRIDE satellites at the 2066.350 MHz, 2070.033 MHz, 2073.717 MHz, 2077.400 MHz, 2090.292 MHz, and 2097.658 MHz with an emission bandwidth of 192 kHz or listed bands."
+    ]
+   ],
+   "inferred": [
+    "Launch and early orbit support"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261123-03087",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E220185",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-11-23",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=3",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning on December 29, 2026 through February 26, 2027, to operate its fixed 6-meter satellite earth station in Deadhorse, AK, to provide telemetry, tracking, and command (TT&C) and payload communications with the HE360 (S3042) constellation, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2046.5 MHz, 2049.3 MHz, 2052.1 MHz, 2053 MHz, 2053.7 MHz, 2062.7 MHz, 2063.965 MHz, 2064.965 MHz and 4 more"
+    ],
+    [
+     "Downlink",
+     "8.075 GHz, 8.09 GHz, 8.165 GHz, 8.21 GHz, 8.255 GHz, 8.291 GHz, 8.297 GHz, 8.303 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261030-02968",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Kongsberg Satellite Services AS",
+   "call_sign": "E240138",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-10-30",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=3",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, Kongsberg Satellite Services AS, was granted a 60-day special temporary authority (STA) beginning January 1, 2027 through March 1, 2027, to operate its satellite earth station in Fairbanks, AK, to communicate with the CONDORXL0 (WQ2XRN) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2061.5 MHz, 2062.5 MHz"
+    ],
+    [
+     "Downlink",
+     "8.175 GHz, 8.385 GHz, 8.39 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260914-02579",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Haras Development",
+   "call_sign": "E181423",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=2",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, Haras Development, was granted a 30-day special temporary authority (STA) beginning on December 30, 2026 through January 28, 2027, to operate its satellite earth station in Dublin, OH, to communicate with the ICEYE (S00894) Tranche 4 (X83) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2086.9 MHz"
+    ],
+    [
+     "Downlink",
+     "8.2125 GHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260914-02555",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E230151",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=2",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning on January 4, 2027 through March 4, 2027, to operate its satellite earth station in Deadhorse, AK, to provide telemetry, tracking, and command (TT&C) support to the Phobos (WQ2XDL) satellite, at the 2070.25 MHz with emission bandwidths of 37.5 kHz, 75 kHz, 112 kHz, and 125 kHz (Earth-to- space) center frequency."
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260914-02554",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "RBC Signals, LLC",
+   "call_sign": "E220185",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-09-14",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=2",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning on January 4, 2027 through March 4, 2027, to operate its 6-meter satellite earth station in Deadhorse, AK, to conduct telemetry, tracking, and command (TT&C) and payload uplink to support the Kita-36 and Kita-53 (WQ2XDG) satellites, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2047.5 MHz, 2055 MHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260831-02448",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-08-31",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=2",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, Universal Space Network, Inc. was granted a 180-day special temporary authority (STA) beginning January 1, 2027 through June 29, 2027, to operate its fixed satellite earth station in Naalehu, HI, to support critical transmission and reception for the non-geostationary satellite orbit (NGSO) XRISM satellite, operated by Japan Aerospace Exploration Agency (JAXA), for scientific data collection only, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2099.96 MHz"
+    ],
+    [
+     "Downlink",
+     "2280.5 MHz"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260831-02447",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-08-31",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=1",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, Universal Space Network, Inc. was granted a 180-day special temporary authority (STA) beginning January 1, 2027 through June 29, 2027, to operate its satellite earth station in North Pole, AK, to provide routine payload data download and telemetry, tracking, and command (TT&C) functions for the non-geostationary satellite orbit (NGSO) Sentinel 2C satellite, operated by the European Space Agency (ESA), at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2075.65 MHz"
+    ],
+    [
+     "Downlink",
+     "2254.1 MHz, 8.095 GHz, 8.26 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20260831-02446",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Universal Space Network, Inc.",
+   "call_sign": "",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-08-31",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-29",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=1",
+   "facts": [
+    [
+     "Details",
+     "On December 29, 2026, Universal Space Network, Inc. was granted a 180-day special temporary authority (STA) beginning January 2, 2027 through June 30, 2027, to operate its fixed satellite earth station in North Pole, AK, to provide telemetry, tracking, and command (TT&C) support for the Metop- SG A1 and B1 satellites, operated by the European Space Agency (ESA), at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2051.985 MHz, 2054.932 MHz"
+    ],
+    [
+     "Downlink",
+     "2228.4 MHz, 2231.6 MHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: S-band"
+   ],
+   "score": 2
+  },
+  {
+   "id": "SES-STA-20261203-03152",
+   "kind": "STA",
+   "type": "Special temporary authority",
+   "company": "Kuiper Systems LLC",
+   "call_sign": "E220046",
+   "report": "SES-02926",
+   "date": "2026-12-30",
+   "filed": "2026-12-12",
+   "decision": "Grant of Authority",
+   "decided": "2026-12-23",
+   "status": "decision",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428696A1.pdf#page=3",
+   "facts": [
+    [
+     "Details",
+     "On December 23, 2026, Kuiper Systems LLC was granted an additional 60-day special temporary authority (STA) beginning on December 29, 2026, through February 26, 2027, to operate its satellite earth station in Whiting, ME to conduct telemetry, tracking, and command (TT&C) operations for the non-geostationary (NGSO) Kuiper (Gen 1) satellites (S3051) in the listed bands."
+    ],
+    [
+     "Uplink",
+     "27.5–28.05 GHz"
+    ],
+    [
+     "Downlink",
+     "19.25–19.4 GHz"
+    ]
+   ],
+   "inferred": [
+    "Includes satellite control (TT&C)",
+    "Bands: Ka-band",
+    "An extension, so the operation is probably already running"
+   ],
+   "score": 1
+  },
   {
    "id": "SES-LIC-20260501-01232",
    "kind": "LIC",
