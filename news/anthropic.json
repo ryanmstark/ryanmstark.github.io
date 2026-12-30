@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:49:02.457251+00:00",
+ "updated": "2026-12-30T00:54:04.374286+00:00",
  "failed": [],
  "items": [
   {
@@ -1251,71 +1251,6 @@
    "date": "2026-11-25",
    "summary": "How we migrated our Messages API from Python to Rust.",
    "tag": "Engineering"
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/cards-come-to-iphone-and-android",
-   "title": "Quiz, translation, and link cards on mobile",
-   "date": "2026-11-24",
-   "summary": "The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.",
-   "tag": ""
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/monthly-recap-comes-to-phones",
-   "title": "Monthly recap is now available on mobile",
-   "date": "2026-11-24",
-   "summary": "Your monthly recap of how you work with Claude is now generally available, including in the iPhone and Android apps.",
-   "tag": ""
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/background-mcp-tasks-come-to-claude-code-on-the-web",
-   "title": "MCP tools start background tasks",
-   "date": "2026-11-24",
-   "summary": "With a connector that supports tasks, an MCP tool call can now start a background task in new chats in the unified Claude experience and in Claude Code on the web, and Claude picks up the result when it's ready.",
-   "tag": ""
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
-   "title": "MCP servers now deliver skills",
-   "date": "2026-11-24",
-   "summary": "In beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.",
-   "tag": "Beta",
-   "minor": true
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/mcp-elicitation",
-   "title": "MCP elicitation is now generally available",
-   "date": "2026-11-24",
-   "summary": "MCP servers can pause a call to ask you for input with a form or a link, now generally available on Pro, Max, and Ultra plans.",
-   "tag": ""
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/install-claude-artifacts-as-apps",
-   "title": "Install Claude artifacts as apps",
-   "date": "2026-11-24",
-   "summary": "Install a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.",
-   "tag": "Beta"
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
-   "title": "Claude Sonnet 4.6 leaves the model selector December 8",
-   "date": "2026-11-24",
-   "summary": "Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.",
-   "tag": "Going away"
-  },
-  {
-   "kind": "update",
-   "url": "https://claude.com/changelog/claude-security-plugin-triages-findings",
-   "title": "Claude Security plugin triages findings",
-   "date": "2026-11-24",
-   "summary": "The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.",
-   "tag": "Beta"
   }
  ]
 }
