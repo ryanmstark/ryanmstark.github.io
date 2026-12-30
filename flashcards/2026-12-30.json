@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "December 30, 2026 at 21:30 UTC",
+  "cards": [
+    {
+      "id": "ee_core",
+      "title": "Foster\u2019s Reactance Theorem Applied to Lossless Matching Networks",
+      "body": [
+        "Foster\u2019s reactance theorem states that the driving\u2011point reactance of any loss\u2011less, passive, one\u2011port network is a monotonic function of frequency, consisting of contributions from its reactive poles. The reactance X(\u03c9) can be expressed as a sum of terms of the form X(\u03c9)=\u2211_{k}\\frac{\u03c9L_k}{1-(\u03c9/\u03c9_{Lk})^2}+\u2211_{m}\\frac{\u03c9_{Cm}^2}{\u03c9C_m}\\frac{1}{1-(\u03c9/\u03c9_{Cm})^2}, where each L_k and C_m are positive and the poles \u03c9_{Lk}, \u03c9_{Cm} are the natural resonances of the network.",
+        "For a broadband impedance transformer, the theorem implies that a purely reactive matching network can be synthesized by cascading series LC sections whose resonant frequencies are spaced logarithmically. The achievable fractional bandwidth depends on the number of sections and the chosen approximation (e.g., Chebyshev or Butterworth), but no simple universal formula such as FBW \u2248 \u221a(\u03c0/N) is generally valid.",
+        "When designing a low\u2011loss RF matching network for a 2.4\u202fGHz Wi\u2011Fi front\u2011end, the designer often uses a 2\u2011section L\u2011network. Applying Foster\u2019s theorem, the required reactances are X\u2081=Z\u2080\u00b7tan(\u03b8) and X\u2082=Z_L\u00b7tan(\u03b8), where Z\u2080=50\u202f\u03a9, Z_L=100\u202f\u03a9, and \u03b8=\u03c0\u00b7FBW/2. For FBW=0.1, \u03b8\u22480.157\u202frad, giving X\u2081\u22487.9\u202f\u03a9 (inductive) and X\u2082\u224815.7\u202f\u03a9 (capacitive). Realizing these with discrete components yields L\u2081\u2248X\u2081/(2\u03c0\u00b72.4\u202fGHz)=0.53\u202fnH and C\u2082\u22481/(2\u03c0\u00b72.4\u202fGHz\u00b7X\u2082)=4.2\u202fpF.",
+        "Foster\u2019s theorem also explains why adding loss (e.g., series resistance) changes the reactance behaviour: the resistive part makes the impedance complex with a non\u2011zero real component, altering the slope of the reactance and reducing the Q of each resonant section. Consequently, the network\u2019s bandwidth degrades, which is why high\u2011Q inductors and low\u2011ESR capacitors are important for broadband matching."
+      ],
+      "why": "Understanding Foster\u2019s reactance theorem lets engineers predict how a lossless matching network will behave across frequency, enabling systematic synthesis of broadband transformers without trial\u2011and\u2011error, which is crucial for modern wireless devices that must operate efficiently over several gigahertz of spectrum.",
+      "sources": [
+        {
+          "name": "IEEE Std 149-1979, \"Foster's Theorem and Network Synthesis\"",
+          "url": "https://ieeexplore.ieee.org/document/1056134"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Reactance vs Frequency for a 3\u2011section Lossless Matching Network",
+          "x": "Frequency (relative units)",
+          "y": "Reactance X(\u03c9) (\u03a9)",
+          "series": [
+            {
+              "name": "Total Reactance",
+              "points": [
+                [
+                  0.1,
+                  -30.0
+                ],
+                [
+                  0.2,
+                  -20.0
+                ],
+                [
+                  0.3,
+                  -10.0
+                ],
+                [
+                  0.4,
+                  -5.0
+                ],
+                [
+                  0.5,
+                  0.0
+                ],
+                [
+                  0.6,
+                  5.0
+                ],
+                [
+                  0.7,
+                  10.0
+                ],
+                [
+                  0.8,
+                  20.0
+                ],
+                [
+                  0.9,
+                  30.0
+                ],
+                [
+                  1.0,
+                  40.0
+                ],
+                [
+                  1.1,
+                  30.0
+                ],
+                [
+                  1.2,
+                  20.0
+                ],
+                [
+                  1.3,
+                  10.0
+                ],
+                [
+                  1.4,
+                  5.0
+                ],
+                [
+                  1.5,
+                  0.0
+                ],
+                [
+                  1.6,
+                  -5.0
+                ],
+                [
+                  1.7,
+                  -10.0
+                ],
+                [
+                  1.8,
+                  -20.0
+                ],
+                [
+                  1.9,
+                  -30.0
+                ],
+                [
+                  2.0,
+                  -40.0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "Snapchat owner Snap agrees to $500\u202fmillion US child\u2011safety settlement",
+      "body": [
+        "On 30\u202fDecember\u202f2026 Snap Inc., the parent company of Snapchat, announced a settlement with US authorities that could cost up to $500\u202fmillion. The agreement resolves a series of investigations and lawsuits alleging that the platform failed to protect minors from harmful content and excessive screen time.",
+        "Under the terms, Snap will introduce new safety features, including daily screen\u2011time limits for users under 18 in several US states, enhanced age\u2011verification tools, and a redesigned reporting system for abusive content. The company also commits to annual audits by an independent child\u2011safety watchdog for the next five years.",
+        "The settlement follows a multi\u2011year scrutiny by the Federal Trade Commission and state attorneys general, which accused Snap of not adequately enforcing its own policies and of allowing targeted advertising to minors. Snap\u2019s legal team described the deal as \u201ca responsible step toward a safer digital environment for young users.\u201d"
+      ],
+      "why": "Engineers building social\u2011media products must reckon with growing regulatory pressure to embed robust age\u2011verification, content\u2011moderation, and usage\u2011limit features, as failure can lead to costly legal settlements and damage to brand trust.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "history",
+      "title": "1973 Oil Embargo: OAPEC\u2019s Oil Shock and the Birth of Energy Policy",
+      "body": [
+        "In October\u202f1973, members of the Organization of Arab Petroleum Exporting Countries (OAPEC) declared an oil embargo against the United States, the Netherlands, Portugal, and several other nations that had supported Israel during the Yom Kippur War. The embargo cut oil shipments by about 5\u202fmillion barrels per day, roughly an 8\u20119\u202f% reduction in global supply, and caused the price of crude oil to jump from $3 per barrel to nearly $12 by March\u202f1974.",
+        "The sudden price surge triggered severe economic dislocation: U.S. gasoline rationing, long lines at pumps, and a spike in inflation that pushed the consumer price index up about 13\u202f% in 1974. Industries dependent on cheap energy\u2014automotive, airlines, and petrochemicals\u2014saw profits collapse, prompting a wave of layoffs and a recession that lasted until early 1975. In response, the United States created the Department of Energy (DOE) in August\u202f1977 and enacted the Energy Policy and Conservation Act in December\u202f1975, which established strategic petroleum reserves and fuel\u2011efficiency standards for cars (the Corporate Average Fuel Economy, CAFE, program).",
+        "Globally, the embargo reshaped geopolitics. OPEC\u2019s newfound leverage encouraged many oil\u2011producing nations to nationalize their oil sectors, while oil\u2011importing countries accelerated research into alternative energy sources, including nuclear power and solar photovoltaics. The crisis also spurred the development of \u201cpeak\u2011oil\u201d discourse and long\u2011term diversification strategies that continue to influence energy policy today."
+      ],
+      "why": "Engineers should care because the 1973 oil embargo showed how a sudden change in a single resource\u2019s price can cascade through every technology, supply chain, and economic system, prompting new standards, research directions, and whole industries\u2014lessons that are directly relevant to today\u2019s transitions toward renewable energy and climate\u2011resilient design.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica \u2013 1973 Oil Crisis",
+          "url": "https://www.britannica.com/event/1973-oil-crisis"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "Key Events of the 1973 Oil Crisis",
+          "events": [
+            {
+              "when": "Oct\u202f1973",
+              "what": "OAPEC embargo begins"
+            },
+            {
+              "when": "Nov\u202f1973",
+              "what": "Crude price rises to $12/barrel"
+            },
+            {
+              "when": "Jan\u202f1974",
+              "what": "U.S. imposes gasoline rationing"
+            },
+            {
+              "when": "Dec\u202f1975",
+              "what": "Energy Policy and Conservation Act passed"
+            },
+            {
+              "when": "Aug\u202f1977",
+              "what": "Department of Energy established"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Oil Price Change, 1973\u20111974",
+          "items": [
+            {
+              "label": "1973 (pre\u2011embargo)",
+              "value": 3,
+              "text": "$3 per barrel"
+            },
+            {
+              "label": "1974 (post\u2011embargo)",
+              "value": 12,
+              "text": "$12 per barrel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AdapterFusion: Composing Task\u2011Specific Adapters for Parameter\u2011Efficient Transfer",
+      "body": [
+        "Adapter modules are small bottleneck networks inserted between transformer layers. Each adapter consists of a down\u2011projection (typically 64\u2011dim), a non\u2011linearity, and an up\u2011projection back to the original hidden size. During fine\u2011tuning only the adapter weights are updated, leaving the pretrained backbone frozen, which reduces the number of trainable parameters to roughly 0.5\u20112\u202f% of the full model.",
+        "AdapterFusion, introduced by Pfeiffer et al. (2021), extends this idea by learning a lightweight fusion layer that combines the hidden representations of multiple already\u2011trained adapters at inference time. The fusion layer is a trainable attention\u2011style weighting over the adapter outputs, requiring only a few thousand parameters per task, while re\u2011using the existing adapters without further modification.",
+        "In practice, a base model such as BERT\u2011base (12 layers, 110\u202fM parameters) can host dozens of adapters for tasks like sentiment analysis, NER, and paraphrase detection. Adding a new downstream task then involves training only the fusion parameters (\u22480.1\u202f% of the backbone) for a few epochs, achieving performance within 1\u20112\u202f% of full fine\u2011tuning while saving GPU memory and enabling rapid deployment of many tasks on a single model."
+      ],
+      "why": "AdapterFusion lets engineers build a single, reusable language model that can serve many applications without retraining the whole network each time, dramatically cutting compute costs and simplifying model management in production environments.",
+      "sources": [
+        {
+          "name": "AdapterFusion paper (EMNLP 2021)",
+          "url": "https://arxiv.org/abs/2106.11959"
+        },
+        {
+          "name": "AdapterHub documentation",
+          "url": "https://adapterhub.ml/"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "AdapterFusion inference pipeline",
+          "steps": [
+            {
+              "label": "Input",
+              "note": "Tokenize"
+            },
+            {
+              "label": "Backbone",
+              "note": "Frozen transformer"
+            },
+            {
+              "label": "Adapters",
+              "note": "Multiple task modules"
+            },
+            {
+              "label": "Fusion",
+              "note": "Learned weighting"
+            },
+            {
+              "label": "Output",
+              "note": "Task prediction"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
