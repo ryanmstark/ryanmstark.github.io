@@ -1037,7 +1037,7 @@ def build_html(available_dates: list[str]) -> str:
   <link rel="stylesheet" href="/site.css">
   <style>{_CSS}</style>
   <link rel="stylesheet" href="/tabs.css?v=1">
-  <link rel="stylesheet" href="/desktop.css?v=1" media="(min-width: 1000px) and (pointer: fine)">
+  <link rel="stylesheet" href="/desktop.css?v=2" media="(min-width: 1000px) and (pointer: fine)">
 </head>
 <body>
   <header class="page-head">

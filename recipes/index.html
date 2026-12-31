@@ -105,18 +105,29 @@
     .recipe li { font-size: 15px; line-height: 1.55; margin-bottom: 4px; }
     .recipe li::marker { color: var(--muted); }
     .opt { color: var(--muted); }
-    .scaler { margin-top: 18px; padding: 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); }
+    .scaler { margin-top: 18px; }
     .srow { display: flex; align-items: center; gap: 10px; }
     .srow label { flex: 1; font-size: 15px; font-weight: 600; }
     .scaler .sub { margin-top: 10px; }
     .stepper { display: flex; align-items: center; gap: 4px; }
     .scaler button { border: 0; border-radius: 999px; background: #232A36; color: var(--text); cursor: pointer; font: 500 20px Inter, -apple-system, Arial, sans-serif; }
     .stepper button { width: 44px; height: 44px; }
-    .slabel { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
-    .sizes { display: flex; gap: 6px; }
-    .scaler .sizes button { flex: 1; height: 44px; font-size: 16px; }
-    .scaler .sizes button[aria-pressed="true"] { background: var(--accent); color: #0E1116; font-weight: 600; }
-    .sizes + .srow { margin-top: 14px; }
+    /* Sizes in one row, then Shopping list and Start cooking side by side */
+    .slabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .sizes, .actions { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+    .actions { margin-top: 10px; }
+    .body > .actions { margin-top: 18px; }
+    .body .sizes button, .body .actions button {
+      min-height: 44px; padding: 0 8px; border: 1.5px solid #D5DAE3; border-radius: 999px; font: 500 15px/18px var(--display); cursor: pointer;
+    }
+    .sizes button::after { content: "×"; }
+    .scaler .sizes button[aria-pressed="true"] { background: var(--accent); color: #0E1116; }
+    .body .actions .add, .body .actions .cook-open { color: #0E1116; }
+    .body .actions .add { background: #A9D0FB; }
+    .body .actions .add:hover { background: #BEDCFC; }
+    .body .actions .cook-open { background: #F6C5A2; }
+    .body .actions .cook-open:hover { background: #F9D5BB; }
+    .actions + .srow { margin-top: 14px; }
     .scaler button:hover { background: #2D3646; }
     .stepper input {
       width: 56px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: var(--text);
@@ -135,11 +146,6 @@
     html { overflow-anchor: none; } /* the script keeps the page still when the list above grows */
     .ihead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0 8px; }
     .recipe .ihead h3 { margin: 0; }
-    .add {
-      min-height: 40px; padding: 8px 16px; border: 0; border-radius: 999px; background: var(--accent); color: #0E1116;
-      font: 600 14px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
-    }
-    .add.on { background: #232A36; color: var(--text); }
     .shop { --cat: var(--text); margin-bottom: 4px; }
     .shop > summary.shot { --d: 28 17 12; --shot: url("/recipes/tile.jpg?v=3"); }
     .shop > summary h2 { display: block; }
@@ -184,11 +190,6 @@
     .add:focus-visible, .own input:focus-visible, .own button:focus-visible, .group a:focus-visible, .group input:focus-visible, .drop:focus-visible, .clear:focus-visible, .copy:focus-visible, .undo button:focus-visible, .jump:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
     .shop, .shop * { touch-action: manipulation; }
     /* Cooking view. The script adds the button to every recipe with Instructions. */
-    .cook-open {
-      display: block; width: 100%; min-height: 48px; margin-top: 18px; padding: 10px 18px; border: 1px solid var(--cat); border-radius: 999px;
-      background: transparent; color: var(--text); font: 600 16px Inter, -apple-system, Arial, sans-serif; cursor: pointer;
-    }
-    .cook-open:hover { background: color-mix(in srgb, var(--cat) 14%, transparent); }
     html:has(.cook[open]) { overflow: hidden; }
     .cook {
       width: 100%; height: 100%; max-width: none; max-height: none; border: 0; background: var(--bg); color: var(--text);
@@ -224,7 +225,7 @@
     [hidden] { display: none !important; }
   </style>
   <link rel="stylesheet" href="/tabs.css?v=1">
-  <link rel="stylesheet" href="/desktop.css?v=1" media="(min-width: 1000px) and (pointer: fine)">
+  <link rel="stylesheet" href="/desktop.css?v=2" media="(min-width: 1000px) and (pointer: fine)">
 </head>
 <body>
 <main class="wrap">
@@ -1369,8 +1370,8 @@
     const same = saved && JSON.stringify(saved.items.map(i => i.text)) === JSON.stringify(items());
     button.dataset.state = same ? 'on' : 'add';
     button.classList.toggle('on', Boolean(same));
-    button.textContent = same ? '✓ On shopping list' : saved ? 'Update shopping list'
-      : DESKTOP.matches ? 'Shopping list' : shopping.length ? 'Add to shopping list' : 'Make shopping list';
+    button.textContent = same ? '✓ On shopping list' : saved ? 'Update list'
+      : 'Shopping list';
   });
   // Checked items move to one group at the bottom. A short wait keeps rows still during quick taps.
   let moveTimer;
@@ -1502,10 +1503,14 @@
     const list = title && title.nextElementSibling;
     if (!list || list.tagName !== 'UL') return;
     const items = () => [...list.children].map(li => li.textContent.replace(/≈ /g, '').replace(/\s+/g, ' ').trim());
-    const button = make('button', 'add'), head = make('div', 'ihead');
+    // Sizes in one row, then this button and Start cooking (added by the cooking script) side by side
+    const button = make('button', 'add'), head = make('div', 'ihead'), actions = make('div', 'actions');
+    const sizeRow = recipe.querySelector('.sizes');
     button.type = 'button';
     title.replaceWith(head);
-    head.append(title, button);
+    head.append(title);
+    actions.append(button);
+    if (sizeRow) sizeRow.after(actions); else head.before(actions);
     adders.push({ id: recipe.id, button, items });
     button.addEventListener('click', () => {
       if (button.dataset.state === 'on') { shop.open = true; goTo(shop); return; }
@@ -1740,7 +1745,7 @@
     button.className = 'cook-open';
     button.textContent = 'Start cooking';
     const title = [...r.querySelectorAll('.body h3')].find(h => tidy(h) === 'Ingredients');
-    (title.closest('.ihead') || title).before(button);
+    r.querySelector('.actions').append(button);
     button.addEventListener('click', () => {
       const size = sizeOf(r);
       history.pushState({ cooking: r.id, size }, '');
@@ -1750,26 +1755,10 @@
   follow();
 }
 {
-  // Computers only (styles in desktop.css): one recipe open at a time beside the list, with its two buttons in one row.
+  // Computers only (styles in desktop.css): one recipe open at a time beside the list.
   const recipes = [...document.querySelectorAll('.recipe')];
+  recipes.forEach(r => { r.querySelector('.body').dataset.title = r.querySelector('h2').textContent; });
   const showOne = () => {
-    recipes.forEach(r => {
-      const cookButton = r.querySelector('.cook-open'), listButton = r.querySelector('.add');
-      const head = r.querySelector('.ihead'), sizes = r.querySelector('.sizes'), row = r.querySelector('.actions');
-      r.querySelector('.body').dataset.title = r.querySelector('h2').textContent;
-      if (!cookButton || !listButton) return;
-      if (DESKTOP.matches && !row) {
-        const actions = document.createElement('div');
-        actions.className = 'actions';
-        if (sizes) sizes.after(actions); else cookButton.before(actions);
-        actions.append(listButton, cookButton);
-      } else if (!DESKTOP.matches && row) { // the window was made narrow: back to the phone layout
-        head.append(listButton);
-        head.before(cookButton);
-        row.remove();
-      }
-    });
-    showButtons();
     if (!DESKTOP.matches) return;
     const [first, ...others] = recipes.filter(r => r.open);
     others.forEach(r => { r.open = false; });
@@ -1782,7 +1771,7 @@
     if (r.querySelector('.body').getBoundingClientRect().top < 0) window.scrollTo({ top: 0 });
   }));
   DESKTOP.addEventListener('change', showOne);
-  if (DESKTOP.matches) showOne();
+  showOne();
 }
 </script>
   <nav class="tabbar" aria-label="Site"><div>

@@ -607,7 +607,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
   <style>{_CSS}</style>
   <script defer src="/vendor/chartjs/chart.umd.min.js"></script>
   <link rel="stylesheet" href="/tabs.css?v=1">
-  <link rel="stylesheet" href="/desktop.css?v=1" media="(min-width: 1000px) and (pointer: fine)">
+  <link rel="stylesheet" href="/desktop.css?v=2" media="(min-width: 1000px) and (pointer: fine)">
 </head>
 <body>
 <header class="page-head" id="top">

@@ -139,21 +139,10 @@ main { padding-top: 14px; padding-bottom: 24px; }
 [data-page="recipes"] .body::before { content: attr(data-title); display: block; font: 700 20px/26px var(--display); }
 [data-page="recipes"] .body::after { content: ""; display: block; clear: both; }
 [data-page="recipes"] .body > .history { clear: both; }
-/* Sizes in one row, then Shopping list and Start cooking side by side */
 [data-page="recipes"] .scaler, [data-page="recipes"] .actions { max-width: 560px; }
-[data-page="recipes"] .scaler { margin-top: 14px; padding: 0; border: 0; background: none; }
+[data-page="recipes"] .scaler, [data-page="recipes"] .body > .actions { margin-top: 14px; }
 [data-page="recipes"] .scaler .srow { margin-top: 10px; }
-[data-page="recipes"] .slabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-[data-page="recipes"] .sizes, [data-page="recipes"] .actions { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
-[data-page="recipes"] .actions { margin-top: 10px; }
-[data-page="recipes"] .scaler .sizes button, [data-page="recipes"] .actions button {
-  width: auto; height: 36px; min-height: 0; margin: 0; padding: 0 12px; border: 1.5px solid #D5DAE3; border-radius: 999px; font: 500 14px var(--display);
-}
-[data-page="recipes"] .sizes button::after { content: "×"; }
-[data-page="recipes"] .actions .add { background: #A9D0FB; color: #0E1116; }
-[data-page="recipes"] .actions .add:hover { background: #BEDCFC; }
-[data-page="recipes"] .actions .cook-open { background: #F6C5A2; color: #0E1116; }
-[data-page="recipes"] .actions .cook-open:hover { background: #F9D5BB; }
+[data-page="recipes"] .sizes button, [data-page="recipes"] .actions button { min-height: 36px; font-size: 14px; }
 [data-page="recipes"] .srow label { flex: none; font-size: 13px; }
 [data-page="recipes"] .stepper button { width: 30px; height: 30px; font-size: 16px; }
 [data-page="recipes"] .stepper input { width: 44px; height: 30px; font-size: 15px; }
