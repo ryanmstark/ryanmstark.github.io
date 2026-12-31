@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T21:32:50.260962+00:00",
- "since": "2026-12-24",
+ "generated_at": "2026-12-31T20:38:56.603128+00:00",
+ "since": "2026-12-25",
  "items": [
   {
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -21,6 +21,26 @@
    "week_score": 1.5758416666666666,
    "appearances": 2,
    "first_run": "2026-12-27-am"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=r9-kQ8scmZI",
+   "title": "Lunarlink - Starlink For The Moon - Deep Space Updates - December 31st",
+   "source": "Scott Manley",
+   "published": "2026-12-31T19:06:45+00:00",
+   "eng_label": "8,870 views · 930 likes",
+   "topics": [
+    "Satcom operators",
+    "Launch",
+    "Filings"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 5.8766,
+   "rank_norm": 1.0,
+   "category": "youtube",
+   "week_score": 1.4897166666666666,
+   "appearances": 1,
+   "first_run": "2026-12-31-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5nwwbu5zk2d",
@@ -61,6 +81,25 @@
    "first_run": "2026-12-27-am"
   },
   {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5yc5xnqjc2p",
+   "title": "Mass Starshower: in the 24 hr period 1600 UTC Dec 30 to 1600 UTC Dec 31, a record 19 Starlink satellites reentered the Earth's atmosphere. The daily average for the past few month",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2026-12-31T18:17:05.217000+00:00",
+   "eng_label": "41 likes · 8 reposts · 2 replies",
+   "topics": [
+    "Satcom operators"
+   ],
+   "rumor": false,
+   "why": "Record 19 Starlink satellites reentered in 24 h, far above the recent 1‑2 sat/day average.",
+   "repeat": false,
+   "score": 5.0541,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.421175,
+   "appearances": 1,
+   "first_run": "2026-12-31-midday"
+  },
+  {
    "url": "https://community.libre.space/t/why-doesnt-satnogs-publish-a-satellites-framing/15795",
    "title": "Why doesn't SatNOGS publish a satellite's framing?",
    "source": "SatNOGS / Libre Space",
@@ -78,6 +117,25 @@
    "week_score": 1.309175,
    "appearances": 2,
    "first_run": "2026-12-26-am"
+  },
+  {
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/",
+   "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
+   "source": "Via Satellite",
+   "published": "2026-12-31T17:56:57+00:00",
+   "eng_label": "covered by 4 outlets",
+   "topics": [
+    "Filings"
+   ],
+   "rumor": true,
+   "why": "SpaceX filed FCC paperwork for a 600‑satellite lunar communications constellation.",
+   "repeat": false,
+   "score": 3.6615,
+   "rank_norm": 1.0,
+   "category": "news",
+   "week_score": 1.305125,
+   "appearances": 1,
+   "first_run": "2026-12-31-midday"
   },
   {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
@@ -117,25 +175,6 @@
    "week_score": 1.27625,
    "appearances": 1,
    "first_run": "2026-12-27-midday"
-  },
-  {
-   "url": "https://lithowar.com/stand-with-asml/",
-   "title": "I Stand with ASML",
-   "source": "Hacker News",
-   "published": "2026-12-23T23:10:10+00:00",
-   "eng_label": "243 points · 249 comments",
-   "discussion": "https://news.ycombinator.com/item?id=51030446",
-   "topics": [
-    "Semiconductors"
-   ],
-   "rumor": false,
-   "repeat": false,
-   "score": 3.2722,
-   "rank_norm": 1.0,
-   "category": "forums",
-   "week_score": 1.2726833333333334,
-   "appearances": 1,
-   "first_run": "2026-12-24-midday"
   },
   {
    "url": "https://satnews.com/2026/12/28/spacex-shifts-commercial-starlink-launches-to-accelerate-pentagons-space-data-network-backbone/",
@@ -209,6 +248,24 @@
    "week_score": 1.2322666666666666,
    "appearances": 1,
    "first_run": "2026-12-28-midday"
+  },
+  {
+   "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+   "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+   "source": "Hackaday",
+   "published": "2026-12-31T18:00:07+00:00",
+   "topics": [
+    "Satcom operators",
+    "Robotics / drones"
+   ],
+   "rumor": false,
+   "repeat": false,
+   "score": 2.7831,
+   "rank_norm": 1.0,
+   "category": "blogs",
+   "week_score": 1.231925,
+   "appearances": 1,
+   "first_run": "2026-12-31-midday"
   },
   {
    "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
@@ -358,58 +415,23 @@
    "first_run": "2026-12-28-midday"
   },
   {
-   "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
-   "title": "The Voyager 1 Spacecraft Returns Science Data Again",
-   "source": "Hackaday",
-   "published": "2026-12-24T12:00:43+00:00",
+   "url": "https://community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783",
+   "title": "SatNOGS Station Kit (setup wizard, dashboard, waterfall, scheduler, grader and gr-satellite decoder)",
+   "source": "SatNOGS / Libre Space",
+   "published": "2026-12-25T01:04:50.319000+00:00",
+   "eng_label": "2 replies · 1 likes · 88 views",
    "topics": [
-    "Carriers"
+    "Ham / SDR"
    ],
    "rumor": false,
-   "why": "Voyager 1 resumed transmitting scientific measurements after a months‑long data blackout.",
+   "why": "New SatNOGS Station Kit adds setup wizard, dashboard, waterfall, scheduler, grader, and decoder for ground stations.",
    "repeat": false,
-   "score": 1.7759,
+   "score": 1.9175,
    "rank_norm": 1.0,
-   "category": "blogs",
-   "week_score": 1.1479916666666667,
-   "appearances": 1,
-   "first_run": "2026-12-24-midday"
-  },
-  {
-   "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-   "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-   "source": "EE Times",
-   "published": "2026-12-24T12:05:53+00:00",
-   "topics": [
-    "Semiconductors",
-    "Photonics / HCF / CPO",
-    "Chiplets / packaging"
-   ],
-   "rumor": false,
-   "why": "Spain’s semiconductor chief outlined a national strategy linking photonics, advanced packaging, and quantum markets.",
-   "repeat": false,
-   "score": 3.9493,
-   "rank_norm": 0.857,
-   "category": "news",
-   "week_score": 1.1390458416666667,
+   "category": "forums",
+   "week_score": 1.1597916666666666,
    "appearances": 1,
    "first_run": "2026-12-25-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5ghegbpzc27",
-   "title": "Spacewalk continues with the astronauts struggling to disconnect not-so-\"quick disconnects\" which have become cold-welded after 24 years in orbit.",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-24T16:02:15.298000+00:00",
-   "eng_label": "49 likes · 5 reposts · 1 replies",
-   "rumor": false,
-   "why": "Astronauts encounter cold‑welded quick‑disconnects after 24 years, highlighting long‑term hardware degradation in orbit.",
-   "repeat": false,
-   "score": 1.5172,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.1264333333333334,
-   "appearances": 1,
-   "first_run": "2026-12-24-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=1KSNNkgemrk",
@@ -445,25 +467,6 @@
    "week_score": 1.0928083333333334,
    "appearances": 1,
    "first_run": "2026-12-25-midday"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=rxC6JHX25Do",
-   "title": "Starship Return and Catch Attempt - SpaceX Starship Flight 16",
-   "source": "NASASpaceflight",
-   "published": "2026-12-22T22:02:38+00:00",
-   "eng_label": "1,352,633 views · 18,497 likes",
-   "topics": [
-    "Launch"
-   ],
-   "rumor": false,
-   "why": "Starship Flight 16’s return attempt included a planned catch by the launch pad’s “chopsticks”.",
-   "repeat": false,
-   "score": 1.7564,
-   "rank_norm": 0.75,
-   "category": "youtube",
-   "week_score": 0.8597750000000001,
-   "appearances": 1,
-   "first_run": "2026-12-28-midday"
   }
  ]
 }

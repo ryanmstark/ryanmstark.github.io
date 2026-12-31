@@ -1,6 +1,178 @@
 {
- "updated": "2026-12-30T21:32:50.264003+00:00",
+ "updated": "2026-12-31T20:38:56.606710+00:00",
  "filings": [
+  {
+   "id": "SAT-LOA-20260814-00341",
+   "kind": "LOA",
+   "type": "New satellite system",
+   "company": "Starfish Space Inc.",
+   "call_sign": "S00941",
+   "report": "SAT-02065",
+   "date": "2026-12-31",
+   "filed": "2026-09-11",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428714A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "Starfish Space, Inc. (Starfish) requests authority to deploy and operate its servicing satellite, Otter 25B, to conduct two end-of-life disposal missions in low earth orbit (LEO). The Otter25B will operate between 500-1750 km. Starfish requests authority to operate in the."
+    ],
+    [
+     "Uplink",
+     "2025–2110 MHz"
+    ],
+    [
+     "Downlink",
+     "8.45–8.5 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 2.106 (use of a band outside its US frequency allocation), § 25.157(c), § 25.164, § 25.165 (the surety bond)"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band",
+    "Otter is Starfish Space's satellite servicing craft"
+   ],
+   "score": 6
+  },
+  {
+   "id": "SAT-LOA-20260805-00327",
+   "kind": "LOA",
+   "type": "New satellite system",
+   "company": "Hubble Network Inc",
+   "call_sign": "S00937",
+   "report": "SAT-02065",
+   "date": "2026-12-31",
+   "filed": "2026-09-11",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428714A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "Hubble Network Inc. requests authority for two non-geostationary orbit satellites, Hubble-8 and Hubble- 9, to operate in the earth exploration-satellite service (EESS), mobile-satellite service (MSS), and space operation service (SOS)."
+    ],
+    [
+     "Uplink",
+     "2025–2110 MHz, 2482.05–2482.831 MHz"
+    ],
+    [
+     "Downlink",
+     "8.025–8.4 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 2.106 (use of a band outside its US frequency allocation), § 25.112, § 25.114"
+    ]
+   ],
+   "inferred": [
+    "Bands: S-band, X-band"
+   ],
+   "score": 6
+  },
+  {
+   "id": "SAT-MOD-20261113-00441",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "Intelsat License LLC",
+   "call_sign": "S3148",
+   "report": "SAT-02065",
+   "date": "2026-12-31",
+   "filed": "2026-11-26",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428714A1.pdf#page=3",
+   "facts": [
+    [
+     "Request",
+     "Intelsat License LLC requests modification of authority for the Galaxy 36 space station to operate at the 166° E.L. orbital location instead of the 89° W.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "5.925–6.425 GHz"
+    ],
+    [
+     "Downlink",
+     "3.7–4.2 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 25.114(d)(14)(ii)"
+    ]
+   ],
+   "inferred": [
+    "Bands: C-band"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SAT-MOD-20261112-00440",
+   "kind": "MOD",
+   "type": "License modification",
+   "company": "SES Americom, Inc.",
+   "call_sign": "S2180",
+   "report": "SAT-02065",
+   "date": "2026-12-31",
+   "filed": "2026-11-26",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428714A1.pdf#page=2",
+   "facts": [
+    [
+     "Request",
+     "SES Americom, Inc. requests modification of authority for its AMC-15 space station to relocate and operate at the 89° W.L. orbital location instead of the 105.05° W.L. orbital location."
+    ],
+    [
+     "Uplink",
+     "14–14.5 GHz"
+    ],
+    [
+     "Downlink",
+     "11.7–12.2 GHz"
+    ],
+    [
+     "Waivers",
+     "§ 25.114(d)(14)(ii), § 25.283(c) (venting stored energy at end of life)"
+    ]
+   ],
+   "inferred": [
+    "Bands: Ku-band"
+   ],
+   "score": 3
+  },
+  {
+   "id": "SAT-AMD-20261015-00393",
+   "kind": "AMD",
+   "type": "Amendment to a pending application",
+   "company": "Loft Orbital Solutions Inc.",
+   "call_sign": "S00892",
+   "report": "SAT-02065",
+   "date": "2026-12-31",
+   "filed": "2026-12-07",
+   "decision": "",
+   "decided": "",
+   "status": "application",
+   "admin": false,
+   "url": "https://docs.fcc.gov/public/attachments/DOC-428714A1.pdf#page=1",
+   "facts": [
+    [
+     "Request",
+     "Loft Orbital Solutions Inc. (Loft Orbital) amends its pending application to deploy and operate a single satellite, YAM-30, in low-Earth, non-geostationary (NGSO) orbit to reflect revised deployment and operating parameters."
+    ]
+   ],
+   "inferred": [],
+   "score": 2.5
+  },
   {
    "id": "SES-STA-20261218-03326",
    "kind": "STA",

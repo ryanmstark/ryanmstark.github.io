@@ -1,0 +1,399 @@
+{
+ "id": "2026-12-31-midday",
+ "date": "2026-12-31",
+ "slot": "midday",
+ "generated_at": "2026-12-31T20:38:56.603128+00:00",
+ "label": "Thu Dec 31 · 11:30 AM",
+ "categories": {
+  "social": [
+   {
+    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5yc5xnqjc2p",
+    "title": "Mass Starshower: in the 24 hr period 1600 UTC Dec 30 to 1600 UTC Dec 31, a record 19 Starlink satellites reentered the Earth's atmosphere. The daily average for the past few month",
+    "source": "Jonathan McDowell (Bluesky)",
+    "published": "2026-12-31T18:17:05.217000+00:00",
+    "eng_label": "41 likes · 8 reposts · 2 replies",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Record 19 Starlink satellites reentered in 24 h, far above the recent 1‑2 sat/day average.",
+    "repeat": false,
+    "score": 5.0541,
+    "rank_norm": 1.0,
+    "category": "social"
+   },
+   {
+    "url": "https://bsky.app/profile/jfoust.bsky.social/post/3n5y3yzksps2c",
+    "title": "The FCC announced today it approved Starcloud's application to operate a constellation of 88,000 orbital data center satellites. www.fcc.gov/document/fcc...",
+    "source": "Jeff Foust (Bluesky)",
+    "published": "2026-12-31T16:26:56.991000+00:00",
+    "eng_label": "9 likes · 1 reposts · 1 replies",
+    "topics": [
+     "Filings",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "FCC officially approved Starcloud’s plan for an 88,000‑satellite orbital data‑center constellation.",
+    "repeat": false,
+    "score": 2.6303,
+    "rank_norm": 0.5,
+    "category": "social"
+   }
+  ],
+  "blogs": [
+   {
+    "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+    "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+    "source": "Hackaday",
+    "published": "2026-12-31T18:00:07+00:00",
+    "topics": [
+     "Satcom operators",
+     "Robotics / drones"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 2.7831,
+    "rank_norm": 1.0,
+    "category": "blogs"
+   }
+  ],
+  "reddit": [],
+  "news": [
+   {
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/",
+    "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
+    "source": "Via Satellite",
+    "published": "2026-12-31T17:56:57+00:00",
+    "eng_label": "covered by 4 outlets",
+    "topics": [
+     "Filings"
+    ],
+    "rumor": true,
+    "why": "SpaceX filed FCC paperwork for a 600‑satellite lunar communications constellation.",
+    "repeat": false,
+    "score": 3.6615,
+    "rank_norm": 1.0,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/31/european-commission-awards-e25-million-contract-for-iris%c2%b2-quantum-communications-demonstrator/",
+    "title": "European Commission Awards €25 Million Contract for IRIS² Quantum Communications Demonstrator",
+    "source": "SatNews",
+    "published": "2026-12-31T20:15:25+00:00",
+    "topics": [
+     "Quantum"
+    ],
+    "rumor": false,
+    "why": "EU awarded €25 M to build and operate a quantum‑communications microsatellite demonstrator.",
+    "repeat": false,
+    "score": 3.1097,
+    "rank_norm": 0.917,
+    "category": "news"
+   },
+   {
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+    "title": "FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites",
+    "source": "Via Satellite",
+    "published": "2026-12-31T19:09:14+00:00",
+    "topics": [
+     "Filings",
+     "AI hardware"
+    ],
+    "rumor": false,
+    "why": "FCC gave a second approval for Starcloud’s planned 88,000‑satellite orbital data‑center constellation.",
+    "repeat": false,
+    "score": 2.8284,
+    "rank_norm": 0.833,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+    "source": "Tom's Hardware",
+    "published": "2026-12-31T17:00:00+00:00",
+    "topics": [
+     "Semiconductors"
+    ],
+    "rumor": false,
+    "why": "High‑NA EUV enables curvilinear interconnects at 18 nm pitch, promising modest clock‑speed gains.",
+    "repeat": false,
+    "score": 2.6885,
+    "rank_norm": 0.75,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/31/rendezvous-robotics-targets-2028-free-flying-test-of-self-assembling-spacecraft-tiles/",
+    "title": "Rendezvous Robotics Targets 2028 Free-Flying Test of Self-Assembling Spacecraft Tiles",
+    "source": "SatNews",
+    "published": "2026-12-31T20:23:06+00:00",
+    "topics": [
+     "Robotics / drones"
+    ],
+    "rumor": false,
+    "why": "Rendezvous Robotics plans a 2028 LEO demo of self‑assembling spacecraft tiles to bypass fairing limits.",
+    "repeat": false,
+    "score": 2.6385,
+    "rank_norm": 0.667,
+    "category": "news"
+   },
+   {
+    "url": "https://www.microwavejournal.com/articles/46585-r5200-wideband-receiver",
+    "title": "R5200 Wideband Receiver",
+    "source": "Microwave Journal",
+    "published": "2026-12-31T14:30:21+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "Harogic introduced the R5200 wideband receiver, combining compact RF hardware with intelligent software.",
+    "repeat": false,
+    "score": 2.5863,
+    "rank_norm": 0.583,
+    "category": "news"
+   },
+   {
+    "url": "https://satnews.com/2026/12/30/india-grants-satellite-broadband-licenses-to-starlink-reliance-jio-and-eutelsat-oneweb/",
+    "title": "India Grants Satellite Broadband Licenses to Starlink, Reliance Jio and Eutelsat OneWeb",
+    "source": "SatNews",
+    "published": "2026-12-31T00:01:34+00:00",
+    "topics": [
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "India granted satellite broadband licences to Starlink, Reliance Jio Satellite, and Eutelsat OneWeb.",
+    "repeat": false,
+    "score": 1.9635,
+    "rank_norm": 0.5,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
+    "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+    "source": "EE Times",
+    "published": "2026-12-31T09:30:00+00:00",
+    "topics": [
+     "Chiplets / packaging",
+     "Robotics / drones"
+    ],
+    "rumor": false,
+    "why": "Teradyne opened a new Bengaluru hub to expand chip‑testing and robotics capabilities in India.",
+    "repeat": false,
+    "score": 3.839,
+    "rank_norm": 0.417,
+    "category": "news"
+   },
+   {
+    "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+    "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+    "source": "EE Times",
+    "published": "2026-12-31T20:00:00+00:00",
+    "topics": [
+     "Semiconductors",
+     "Photonics / HCF / CPO",
+     "Launch"
+    ],
+    "rumor": false,
+    "why": "EE Times listed the ten biggest semiconductor acquisitions of 2026, highlighting shifts toward AI, photonics, and edge AI.",
+    "repeat": false,
+    "score": 5.4524,
+    "rank_norm": 0.333,
+    "category": "news"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+    "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+    "source": "Tom's Hardware",
+    "published": "2026-12-31T19:52:04+00:00",
+    "topics": [
+     "Quantum",
+     "Satcom operators"
+    ],
+    "rumor": false,
+    "why": "US agencies warned that AI‑found weaknesses require immediate mitigation of several public‑key algorithms.",
+    "repeat": false,
+    "score": 3.2832,
+    "rank_norm": 0.25,
+    "category": "news"
+   },
+   {
+    "url": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
+    "title": "Will Europe’s CCA push instill industry confidence? 2027 preview",
+    "source": "Breaking Defense",
+    "published": "2026-12-31T17:00:00+00:00",
+    "topics": [
+     "Robotics / drones"
+    ],
+    "rumor": false,
+    "why": "Breaking Defense previewed Europe’s 2027 CCA push for confidence in the drone‑wingman market.",
+    "repeat": false,
+    "score": 2.0612,
+    "rank_norm": 0.167,
+    "category": "news"
+   },
+   {
+    "url": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/",
+    "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
+    "source": "Breaking Defense",
+    "published": "2026-12-30T17:00:00+00:00",
+    "topics": [
+     "Carriers"
+    ],
+    "rumor": false,
+    "why": "Preview of 2027 geopolitics notes China’s fourth carrier and Russia’s Asian outreach, affecting space‑defense dynamics.",
+    "repeat": false,
+    "score": 1.4762,
+    "rank_norm": 0.083,
+    "category": "news"
+   }
+  ],
+  "forums": [],
+  "youtube": [
+   {
+    "url": "https://www.youtube.com/watch?v=r9-kQ8scmZI",
+    "title": "Lunarlink - Starlink For The Moon - Deep Space Updates - December 31st",
+    "source": "Scott Manley",
+    "published": "2026-12-31T19:06:45+00:00",
+    "eng_label": "8,870 views · 930 likes",
+    "topics": [
+     "Satcom operators",
+     "Launch",
+     "Filings"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 5.8766,
+    "rank_norm": 1.0,
+    "category": "youtube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=iWveneYZ1Vo",
+    "title": "SpaceX Prepares for Starship’s First Florida Launch | Starship Update",
+    "source": "NASASpaceflight",
+    "published": "2026-12-31T01:00:10+00:00",
+    "eng_label": "171,797 views · 5,577 likes",
+    "topics": [
+     "Satcom operators",
+     "Launch"
+    ],
+    "rumor": false,
+    "repeat": false,
+    "score": 4.5055,
+    "rank_norm": 0.5,
+    "category": "youtube"
+   }
+  ]
+ },
+ "notes": {
+  "reddit": "Reddit blocks unauthenticated requests from GitHub's servers. Add REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET repo secrets (a Reddit 'script' app) to fill this tab."
+ },
+ "log": [
+  "  ✓ FCC notices: 6 new, up to DOC-428724",
+  "  ✓ Filings: 5 new, 208 kept",
+  "  ✓ Anthropic research: 19",
+  "  ✓ Anthropic news: 15",
+  "  ✓ Anthropic changelog: 119",
+  "Generating 2026-12-31-midday at 2026-12-31 12:38 PST",
+  "Fetching sources…",
+  "  ✓ SatNews: 8",
+  "  ✓ Via Satellite: 5",
+  "  ✓ SpaceNews: 0",
+  "  ✓ Ars Technica: 7",
+  "  ✓ Breaking Defense: 9",
+  "  ✓ Payload: 2",
+  "  ✓ EE Times: 5",
+  "  ✓ MacRumors: 20",
+  "  ✓ Optics & Photonics News: 0",
+  "  ✓ CnEVPost: 18",
+  "  ✓ Microwave Journal: 1",
+  "  ✓ TMF Associates (Tim Farrar): 0",
+  "  ✓ UT Radionavigation Lab: 0",
+  "  ✓ Fabricated Knowledge: 0",
+  "  ✓ IEEE Spectrum: 5",
+  "  ✓ NASASpaceflight: 1",
+  "  ✓ Casey Handmer: 0",
+  "  ✓ Light Reading: 0",
+  "  ✓ Tom's Hardware: 34",
+  "  ✓ SemiAnalysis: 0",
+  "  ✓ Hackaday: 7",
+  "  ✓ Shtetl-Optimized: 0",
+  "  ✓ The Register: 18",
+  "  ✓ TeleGeography Blog: 0",
+  "  ✓ TeleGeography Explains the Internet (podcast): 0",
+  "  ✓ 3G4G Blog: 1",
+  "  ✓ SatNOGS / Libre Space: 7",
+  "  ✓ Bluesky planet4589.bsky.social: 1",
+  "  ✓ Bluesky djsnm.bsky.social: 0",
+  "  ✓ Disruptive Analysis (Dean Bubley): 0",
+  "  ✓ Bluesky sciguyspace.bsky.social: 0",
+  "  ✓ Lobsters: 25",
+  "  ✓ EEVblog Forum: 2",
+  "  ✓ Bluesky jfoust.bsky.social: 1",
+  "  ✓ Chips and Cheese: 0",
+  "  ✓ YouTube @Asianometry: 1",
+  "  ✓ Bluesky cjhandmer.bsky.social: 0",
+  "  ✓ Bluesky chenryspace.bsky.social: 0",
+  "  ✓ Bluesky righto.com: 0",
+  "  ✓ Bluesky jeffgeerling.com: 2",
+  "  ✓ Hacker News: 135 stories >15 pts",
+  "  ✓ YouTube @EEVblog: 2",
+  "  ✓ YouTube @scottmanley: 2",
+  "  ✓ YouTube @TheSignalPath: 1",
+  "  ✓ YouTube @HighYield: 0",
+  "  ✓ YouTube @NASASpaceflight: 6",
+  "  ✓ YouTube @TechTechPotato: 1",
+  "  ✓ Ken Shirriff: 0",
+  "  ✓ YouTube @w2aew: 0",
+  "  ✓ YouTube @CuriousMarc: 1",
+  "  ✓ YouTube @mkbhd: 1",
+  "  ✓ YouTube @BranchEducation: 3",
+  "  ✓ YouTube @kenkeiter: 0",
+  "  … r/ASTSpaceMobile JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ASTSpaceMobile (RSS, no scores): 0",
+  "  … r/Starlink JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Starlink (RSS, no scores): 0",
+  "  … r/SpaceXLounge JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/SpaceXLounge (RSS, no scores): 0",
+  "  … r/satellites JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/satellites (RSS, no scores): 0",
+  "  … r/rfelectronics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/rfelectronics (RSS, no scores): 0",
+  "  … r/ElectricalEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/ElectricalEngineering (RSS, no scores): 0",
+  "  … r/amateurradio JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/amateurradio (RSS, no scores): 0",
+  "  … r/RTLSDR JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/RTLSDR (RSS, no scores): 0",
+  "  … r/5GTechnology JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/5GTechnology (RSS, no scores): 0",
+  "  … r/telecom JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/telecom (RSS, no scores): 0",
+  "  … r/photonics JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/photonics (RSS, no scores): 0",
+  "  … r/Semiconductors JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/Semiconductors (RSS, no scores): 0",
+  "  … r/hardware JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/hardware (RSS, no scores): 0",
+  "  … r/QuantumComputing JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/QuantumComputing (RSS, no scores): 0",
+  "  … r/fusion JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/fusion (RSS, no scores): 0",
+  "  … r/AerospaceEngineering JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/AerospaceEngineering (RSS, no scores): 0",
+  "  … r/space JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/space (RSS, no scores): 0",
+  "  … r/apple JSON failed (HTTP Error 403: Blocked); trying RSS",
+  "  ✓ r/apple (RSS, no scores): 0",
+  "  ✓ X/Bluesky links shared on Reddit/HN: 8",
+  "  Groq (social): 2 picks from 4",
+  "social: 4 candidates → 2 picks",
+  "  Groq (blogs): 0 picks from 3",
+  "blogs: 3 candidates → 1 picks",
+  "reddit: 0 candidates → 0 picks",
+  "  Groq (news): 12 picks from 27",
+  "news: 27 candidates → 12 picks",
+  "  Groq (forums): 0 picks from 4",
+  "forums: 4 candidates → 0 picks",
+  "  Groq (youtube): 0 picks from 10",
+  "youtube: 10 candidates → 2 picks"
+ ]
+}
