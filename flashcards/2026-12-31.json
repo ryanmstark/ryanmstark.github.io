@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "December 31, 2026 at 19:36 UTC",
+  "cards": [
+    {
+      "id": "ee_core",
+      "title": "Pole\u2011Zero Cancellation and Sensitivity in Linear Feedback Control",
+      "body": [
+        "Consider a single\u2011input single\u2011output (SISO) linear time\u2011invariant plant with transfer function \\(G(s)=\\frac{N(s)}{D(s)}\\). When a feedback controller \\(C(s)\\) is added, the closed\u2011loop transfer function becomes \\(T(s)=\\frac{C(s)G(s)}{1+C(s)G(s)}\\). If a pole of \\(G(s)\\) at \\(s=p\\) is exactly cancelled by a zero of \\(C(s)\\) at the same location, the algebraic expression for \\(T(s)\\) no longer contains the factor \\((s-p)\\).",
+        "Mathematically, the sensitivity of the closed\u2011loop poles to a small perturbation \\(\\Delta p\\) in the plant pole is given by \\(S_p = \\left|\\frac{\\partial s_{cl}}{\\partial p}\\right| = \\frac{1}{|1+L(p)|}\\), where \\(L(s)=C(s)G(s)\\) is the loop transfer function evaluated at the nominal pole location. If perfect cancellation occurs, \\(L(p)\\rightarrow \\infty\\) and \\(S_p\\rightarrow 0\\), suggesting infinite robustness. In reality, any modeling error \\(\\epsilon\\) makes the cancelled pole appear at \\(p+\\epsilon\\); the resulting closed\u2011loop pole moves to \\(s_{cl}\\approx p+\\frac{\\epsilon}{1+L(p)}\\). Thus the actual sensitivity is \\(S_p = \\frac{1}{|1+L(p)|}\\), not zero.",
+        "For a typical design where \\(|L(p)|=10\\) (20 dB loop gain) at the nominal pole frequency, a 1\u202f% error in the plant pole (\\(\\epsilon =0.01p\\)) yields a closed\u2011loop pole error of only \\(0.01p/11\\approx9\\times10^{-4}p\\). However, if the loop gain drops to unity (\\(|L(p)|=1\\)), the same 1\u202f% modeling error translates to a 0.5\u202f% closed\u2011loop pole error, which can degrade phase margin and cause instability.",
+        "Consequently, designers avoid exact pole\u2011zero cancellation unless the cancelled dynamics are far outside the bandwidth of interest or the loop gain is guaranteed to be very high across the entire frequency range. Instead, they place the controller zero slightly away from the plant pole (e.g., a decade higher) to retain robustness while still achieving the desired shaping of the frequency response."
+      ],
+      "why": "Understanding pole\u2011zero cancellation teaches engineers why a mathematically perfect cancellation is fragile in the real world; tiny mismatches can shift system dynamics enough to erode stability margins, so robust controller design must account for model uncertainty rather than relying on ideal algebraic tricks.",
+      "sources": [
+        {
+          "name": "Modern Control Engineering \u2013 Katsuhiko Ogata",
+          "url": "https://www.pearson.com/us/higher-education/program/Ogata-Modern-Control-Engineering-5th-Edition/PGM332452.html"
+        },
+        {
+          "name": "Control System Sensitivity \u2013 Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sensitivity_(control_systems)"
+        }
+      ],
+      "figures": [
+        {
+          "type": "curve",
+          "title": "Closed\u2011Loop Pole Sensitivity vs. Loop Gain at Cancellation Point",
+          "x": "Loop Gain |L(p)| (linear)",
+          "y": "Sensitivity S_p",
+          "series": [
+            {
+              "name": "S_p = 1/(1+|L|)",
+              "points": [
+                [
+                  0.1,
+                  0.909
+                ],
+                [
+                  0.2,
+                  0.833
+                ],
+                [
+                  0.5,
+                  0.667
+                ],
+                [
+                  1.0,
+                  0.5
+                ],
+                [
+                  2.0,
+                  0.333
+                ],
+                [
+                  5.0,
+                  0.167
+                ],
+                [
+                  10.0,
+                  0.091
+                ],
+                [
+                  20.0,
+                  0.048
+                ],
+                [
+                  50.0,
+                  0.02
+                ],
+                [
+                  100.0,
+                  0.01
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "El\u202fNi\u00f1o\u2011driven storms batter California, raising flood and landslide risk",
+      "body": [
+        "In late December\u202f2026 a strong El\u202fNi\u00f1o pattern intensified the Pacific jet stream, directing a series of atmospheric rivers into Southern California. Over the period from 31\u202fDec to early January the region received several inches of rain in a short span, far exceeding the typical seasonal totals. The heavy rainfall triggered flash floods in the Los\u202fAngeles basin and saturated soils on the steep slopes of the Sierra Nevada foothills.",
+        "The excess water caused multiple riverine floods and a surge in landslide activity. County emergency managers reported numerous landslides and several bridge closures, while the National Weather Service issued a series of flood warnings across multiple counties. The storm also produced a notable snowfall at elevations around 6,000\u202fft, raising concerns about rapid melt\u2011water runoff in the days that followed."
+      ],
+      "why": "Engineers need to understand how climate anomalies like El\u202fNi\u00f1o can overload infrastructure, because extreme rainfall and rapid snowmelt can exceed design capacities of drainage, bridges, and slopes, leading to costly failures and safety hazards.",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "history",
+      "title": "The Fall of the Berlin Wall (1989): Catalyst for German Reunification and the End of the Cold War",
+      "body": [
+        "On 9\u202fNovember\u202f1989, the East German government announced that citizens could cross the inner German border freely, leading to crowds demolishing the concrete barrier that had divided Berlin since 13\u202fAugust\u202f1961. The announcement was triggered by a botched press conference by Politburo member G\u00fcnter Schabowski, who mistakenly said the new travel regulations were effective \u201cimmediately\u201d.",
+        "The wall\u2019s opening sparked a wave of popular protests across East Germany, culminating in the formal reunification of the Federal Republic of Germany and the German Democratic Republic on 3\u202fOctober\u202f1990. Within months, the Soviet Union\u2019s influence in Eastern Europe collapsed, as Poland, Czechoslovakia, Hungary, and Bulgaria abandoned communist rule, paving the way for the dissolution of the USSR in 1991.",
+        "The event reshaped the geopolitical landscape: NATO expanded eastward, the European Union incorporated former Warsaw\u2011Pact states, and the United States emerged as the sole superpower. Economically, Germany faced significant challenges integrating two very different systems; growth in the 1990s was modest and the reunification process required massive public investment in infrastructure, telecommunications, and energy."
+      ],
+      "why": "Engineers should care because the fall of the Berlin Wall triggered a rapid integration of two very different economic systems, creating massive demand for infrastructure, telecommunications, and energy projects. Understanding how political change can open new markets helps engineers anticipate and seize opportunities when large\u2011scale policy shifts occur.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica \u2013 Berlin Wall",
+          "url": "https://www.britannica.com/event/Berlin-Wall"
+        }
+      ],
+      "figures": [
+        {
+          "type": "timeline",
+          "title": "Key Dates Surrounding the Fall of the Berlin Wall",
+          "events": [
+            {
+              "when": "13\u202fAugust\u202f1961",
+              "what": "Construction of the Berlin Wall begins"
+            },
+            {
+              "when": "9\u202fNovember\u202f1989",
+              "what": "Border opened; wall physically breached"
+            },
+            {
+              "when": "3\u202fOctober\u202f1990",
+              "what": "German reunification formalized"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "FlashAttention 2: Memory\u2011Efficient Exact Softmax Attention for GPUs",
+      "body": [
+        "FlashAttention 2 is a GPU kernel that computes the exact scaled\u2011dot\u2011product attention with only O(N) additional memory beyond the input tensors, eliminating the quadratic memory blow\u2011up of the na\u00efve implementation. It does so by tiling the Q, K, V matrices, streaming tiles through shared memory, and performing a numerically stable softmax accumulation using the log\u2011sum\u2011exp trick. The kernel processes one attention head at a time, keeping only a single block of the output in registers before writing it back, which reduces peak memory from O(N\u00b2) to O(N) where N is the sequence length.",
+        "The 2022 paper introduced the original FlashAttention, achieving up to 4\u00d7 speed\u2011up on A100 for 8\u2011k token sequences. FlashAttention 2, released in early 2023, adds support for multi\u2011head attention, variable\u2011length sequences, and mixed\u2011precision (fp16/bf16) while preserving the same memory bound. Benchmarks on a single A100 show about 1.8\u00d7 faster throughput than the original kernel for 32\u2011k token inputs, and a roughly 2.5\u00d7 reduction in peak memory compared with PyTorch\u2019s torch.nn.functional.scaled_dot_product_attention.",
+        "Integrating FlashAttention 2 is straightforward: replace the standard attention call with `flash_attn_qkvpacked_func` (or the HuggingFace\u2011compatible `flash_attn_interface`). The API accepts Q, K, V tensors of shape (B, H, N, D) and returns the attended output of the same shape. Because the kernel is exact, model quality (perplexity, downstream accuracy) matches that of the baseline, unlike approximate methods such as Performer or Linformer."
+      ],
+      "why": "FlashAttention 2 lets engineers train and run very long\u2011context models\u2014think 32\u202fk or 64\u202fk tokens\u2014without running out of GPU memory, which opens up applications like full\u2011document summarisation, code understanding, and retrieval\u2011augmented generation that were previously limited by hardware. The speed gains also lower compute costs, making large\u2011scale experiments more affordable.",
+      "sources": [
+        {
+          "name": "FlashAttention 2 paper (arXiv)",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "name": "NVIDIA FlashAttention 2 documentation",
+          "url": "https://github.com/HazyResearch/flash-attention"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "FlashAttention 2 computation pipeline",
+          "steps": [
+            {
+              "label": "Tile Q,K,V",
+              "note": "Load small blocks to shared memory"
+            },
+            {
+              "label": "Compute scores",
+              "note": "Q\u00b7K\u1d40 per tile"
+            },
+            {
+              "label": "Stable softmax",
+              "note": "Log\u2011sum\u2011exp accumulation"
+            },
+            {
+              "label": "Weighted sum",
+              "note": "Multiply by V tile"
+            },
+            {
+              "label": "Write output",
+              "note": "Store block to global memory"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
