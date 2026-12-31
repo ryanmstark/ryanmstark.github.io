@@ -59,6 +59,7 @@ EMISSION_RE = re.compile(r"(?<![\w.])(\d{1,3}[HKMG]\d{0,2}[A-Z][0-9A-Z][A-Z][A-Z
 EIRP_RE = re.compile(r"(-?\d+(?:\.\d+)?)\s*dBW")
 RANGE_RE = re.compile(rf"({NUM})(?:\s*(?:-|–|to)\s*({NUM}))?\s*(GHz|MHz)\s*(\([^)]*(?:Earth|space)[^)]*\))?", re.I)
 RUN_RE = re.compile(rf"{RANGE_RE.pattern}(?:[\s,;]*(?:and)?[\s,;]*{RANGE_RE.pattern})*(?:\s*(?:center )?(?:frequency|frequencies))?(?:\s*bands?)?(?!\w)", re.I)
+WIDTH_RE = re.compile(r"\s*with (?:an )?emission bandwidths? of (\d[\d.,]*\s*[kMG]?Hz(?:(?:,| or| and)+\s*\d[\d.,]*\s*[kMG]?Hz(?!\s*with))*)", re.I)
 BOILERPLATE = re.compile(r"This STA is granted on an unprotected|Application granted pursuant to section 1\.62", re.I)
 KNOWN = [       # names that appear in notices without saying what they are
     (r"T1TL|Tranche 1 Transport", "T1TL is the Space Development Agency's Tranche 1 Transport Layer, a US military LEO network"),
@@ -312,8 +313,8 @@ def summary(text: str) -> str:
     """The request in the notice's words, without the frequency and waiver lists shown separately."""
     if BOILERPLATE.match(text):
         return ""
-    text = re.split(r"\s+\S+(?: \S+){0,8} (?:requests?|seeks?) (?:a )?waivers? of", text)[0]
     text = re.split(r"\s*(?:,|\b(?:using|use|uses|in|and|on))?\s*the following (?:center )?(?:frequenc|commission|bands)", text, flags=re.I)[0]
+    text = re.split(r"\s+\S+(?: \S+){0,8} (?:requests?|seeks?) (?:a )?waivers? of", text)[0]
     text = RUN_RE.sub(lambda m: "listed bands" if re.search(r"\d\s*(?:-|–)\s*\d|space", m[0], re.I) else m[0], text)
     text = re.sub(r"(?<=[.!?])\s+[A-Z][^.!?]{0,80}\b(?:requests? to operate|(?:will )?(?:operates?|be performed))$", "", text)     # a stub left by the cut
     return re.sub(r"[\s,;:]+(?:and operates?|and|in|using)?$", "", text).strip()
@@ -323,7 +324,7 @@ def describe(f, text, body, antennas, points, where, site, station, site_id, sel
     facts, inferred = [], []
     low = f"{text} {body}".lower()
     waivers = list(dict.fromkeys(re.findall(r"(?:CFR|C\.F\.R\.)\s*§+\s*(\d+\.\d+(?:\([a-z0-9]+\))*)", text)))
-    prose = summary(text)
+    prose = summary(WIDTH_RE.sub("", text))
     if prose:
         cut = prose if len(prose) <= 700 else prose[:700].rsplit(" ", 1)[0] + "…"
         facts.append(["Details" if f["status"] == "decision" else "Request", cut if cut.endswith((".", "…")) else cut + "."])
@@ -334,6 +335,8 @@ def describe(f, text, body, antennas, points, where, site, station, site_id, sel
 
     carriers = [c for a in antennas for c in a["carriers"]]
     up, down = [c for c in carriers if "eirp" in c], [c for c in carriers if "eirp" not in c]
+    channel = list(dict.fromkeys(WIDTH_RE.findall(text)))
+    text = WIDTH_RE.sub("", text)          # or a bandwidth reads as a carrier frequency
     tagged = tagged_ranges(text)
     if carriers:
         if up:
@@ -348,6 +351,8 @@ def describe(f, text, body, antennas, points, where, site, station, site_id, sel
         bare = [r for r, d in tagged if not d]
         if bare:
             facts.append(["Also lists", spans(bare)])
+    if channel:
+        facts.append(["Bandwidth", "; ".join(channel)])
     sizes = sorted({a["size"] for a in antennas if a["size"]})
     if sizes:
         facts.append(["Antenna", f"{sizes[0]:g} m" if len(sizes) == 1 else f"{len(sizes)} sizes, {sizes[0]:g} to {sizes[-1]:g} m"])

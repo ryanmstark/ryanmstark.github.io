@@ -18,7 +18,7 @@
    "facts": [
     [
      "Request",
-     "Starfish Space, Inc. (Starfish) requests authority to deploy and operate its servicing satellite, Otter 25B, to conduct two end-of-life disposal missions in low earth orbit (LEO). The Otter25B will operate between 500-1750 km. Starfish requests authority to operate in the."
+     "Starfish Space, Inc. (Starfish) requests authority to deploy and operate its servicing satellite, Otter 25B, to conduct two end-of-life disposal missions in low earth orbit (LEO). The Otter25B will operate between 500-1750 km."
     ],
     [
      "Uplink",
@@ -280,11 +280,20 @@
    "facts": [
     [
      "Details",
-     "On December 23, 2026, Intelsat License LLC was granted a 30-day of special temporary authority (STA) beginning on December 23, 2026, through January 21, 2027, to operate its satellite earth station in Haleiwa, HI to provide launch and early orbit phase (LEOP) and telemetry, tracking, and command (TT&C) services for six Italian-licensed IRIDE satellites at the 2066.350 MHz, 2070.033 MHz, 2073.717 MHz, 2077.400 MHz, 2090.292 MHz, and 2097.658 MHz with an emission bandwidth of 192 kHz or listed bands."
+     "On December 23, 2026, Intelsat License LLC was granted a 30-day of special temporary authority (STA) beginning on December 23, 2026, through January 21, 2027, to operate its satellite earth station in Haleiwa, HI to provide launch and early orbit phase (LEOP) and telemetry, tracking, and command (TT&C) services for six Italian-licensed IRIDE satellites at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2066.35 MHz, 2070.033 MHz, 2073.717 MHz, 2077.4 MHz, 2090.292 MHz, 2097.658 MHz"
+    ],
+    [
+     "Bandwidth",
+     "192 kHz or 1.12 MHz"
     ]
    ],
    "inferred": [
-    "Launch and early orbit support"
+    "Launch and early orbit support",
+    "Bands: S-band"
    ],
    "score": 2
   },
@@ -405,11 +414,20 @@
    "facts": [
     [
      "Details",
-     "On December 29, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning on January 4, 2027 through March 4, 2027, to operate its satellite earth station in Deadhorse, AK, to provide telemetry, tracking, and command (TT&C) support to the Phobos (WQ2XDL) satellite, at the 2070.25 MHz with emission bandwidths of 37.5 kHz, 75 kHz, 112 kHz, and 125 kHz (Earth-to- space) center frequency."
+     "On December 29, 2026, RBC Signals, LLC, was granted a 60-day special temporary authority (STA) beginning on January 4, 2027 through March 4, 2027, to operate its satellite earth station in Deadhorse, AK, to provide telemetry, tracking, and command (TT&C) support to the Phobos (WQ2XDL) satellite, at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2070.25 MHz"
+    ],
+    [
+     "Bandwidth",
+     "37.5 kHz, 75 kHz, 112 kHz, and 125 kHz"
     ]
    ],
    "inferred": [
-    "Includes satellite control (TT&C)"
+    "Includes satellite control (TT&C)",
+    "Bands: S-band"
    ],
    "score": 2
   },
@@ -840,15 +858,24 @@
    "facts": [
     [
      "Request",
-     "Universal Space Network, Inc. requests a 180-day special temporary authority (STA) to operate its satellite earth stations in North Pole, AK to provide telemetry, tracking, and control (TT&C) and Data Downlink operations to the Pixel Firefly satellite constellation at the 2100 MHz with an emission bandwidth of 600 kHz (Earth-to-space) and 2238 MHz with an emission bandwidth of 600 kHz and 8200 MHz with an emission bandwidth of listed bands."
+     "Universal Space Network, Inc. requests a 180-day special temporary authority (STA) to operate its satellite earth stations in North Pole, AK to provide telemetry, tracking, and control (TT&C) and Data Downlink operations to the Pixel Firefly satellite constellation at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2100 MHz"
     ],
     [
      "Downlink",
-     "200 MHz"
+     "2238 MHz, 8.2 GHz"
+    ],
+    [
+     "Bandwidth",
+     "600 kHz; 50 MHz and 200 MHz"
     ]
    ],
    "inferred": [
-    "Includes satellite control (TT&C)"
+    "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band"
    ],
    "score": 2
   },
@@ -1315,11 +1342,24 @@
    "facts": [
     [
      "Request",
-     "Universal Space Network, Inc. requests an additional 180-day special temporary authority (STA) to operate its satellite earth station in Naalehu, HI to provide telemetry, tracking, and control (TT&C) and ranging support to the Blue Moon MK1 Pathfinder (S3206) spacecraft at the 2097.099940 MHz with an emission bandwidth of listed bands with an emission bandwidth of 3 MHz and 8482.11 MHz with an emission bandwidth of listed bands."
+     "Universal Space Network, Inc. requests an additional 180-day special temporary authority (STA) to operate its satellite earth station in Naalehu, HI to provide telemetry, tracking, and control (TT&C) and ranging support to the Blue Moon MK1 Pathfinder (S3206) spacecraft at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2097.1 MHz"
+    ],
+    [
+     "Downlink",
+     "2277.394 MHz, 8.4821 GHz"
+    ],
+    [
+     "Bandwidth",
+     "3 MHz; 10 MHz"
     ]
    ],
    "inferred": [
     "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band",
     "An extension, so the operation is probably already running"
    ],
    "score": 1
@@ -1341,11 +1381,24 @@
    "facts": [
     [
      "Details",
-     "On December 17, 2026, Universal Space Network, Inc., was granted an additional 180-day special temporary authority (STA) beginning on December 28, 2026, through June 25, 2027, to operate its USHI01 and USHI02 satellite earth stations in Naalehu, HI to provide telemetry, tracking, and command (TT&C) services for the non-geostationary (NGSO) Astrolab FLIP (S00733) satellite at the 2069.1354 MHz with an emission bandwidth of listed bands with an emission bandwidth of 3.7 MHz and 8455.0 MHz with an emission bandwidth of listed bands."
+     "On December 17, 2026, Universal Space Network, Inc., was granted an additional 180-day special temporary authority (STA) beginning on December 28, 2026, through June 25, 2027, to operate its USHI01 and USHI02 satellite earth stations in Naalehu, HI to provide telemetry, tracking, and command (TT&C) services for the non-geostationary (NGSO) Astrolab FLIP (S00733) satellite at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2069.135 MHz"
+    ],
+    [
+     "Downlink",
+     "2247.025 MHz, 8.455 GHz"
+    ],
+    [
+     "Bandwidth",
+     "3.7 MHz; 5 MHz"
     ]
    ],
    "inferred": [
     "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band",
     "An extension, so the operation is probably already running"
    ],
    "score": 1
@@ -2528,11 +2581,24 @@
    "facts": [
     [
      "Details",
-     "On December 11, 2026, RBC Signals, LLC was granted an additional 60-day special temporary authority (STA) beginning on December 11, 2026, through February 08, 2027, to operate its fixed satellite earth station in Deadhorse, AK to conduct telemetry, tracking, and command (TT&C) functions for the Impulse-2 (S3194) satellite at the 2044 MHz with an emission bandwidth of 135 kHz and 675 kHz (Earth-to-space) and 8495 MHz with an emission bandwidth of listed bands."
+     "On December 11, 2026, RBC Signals, LLC was granted an additional 60-day special temporary authority (STA) beginning on December 11, 2026, through February 08, 2027, to operate its fixed satellite earth station in Deadhorse, AK to conduct telemetry, tracking, and command (TT&C) functions for the Impulse-2 (S3194) satellite at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2044 MHz"
+    ],
+    [
+     "Downlink",
+     "8.495 GHz"
+    ],
+    [
+     "Bandwidth",
+     "135 kHz and 675 kHz; 2.0 MHz"
     ]
    ],
    "inferred": [
     "Includes satellite control (TT&C)",
+    "Bands: S-band, X-band",
     "An extension, so the operation is probably already running"
    ],
    "score": 1
@@ -3809,7 +3875,7 @@
    "facts": [
     [
      "Request",
-     "Viasat, Inc. requests authority for the ViaSat-3F3 space station to access the United States market to provide Fixed-Satellite Service. ViaSat-3F3 will operate at the 158.55° E.L. orbital location and use the."
+     "Viasat, Inc. requests authority for the ViaSat-3F3 space station to access the United States market to provide Fixed-Satellite Service. ViaSat-3F3 will operate at the 158.55° E.L. orbital location."
     ],
     [
      "Uplink",
@@ -4454,15 +4520,23 @@
    "facts": [
     [
      "Details",
-     "On December 2, 2026, Moynk Properties, LLC was granted a 60-day special temporary authority (STA) beginning on December 2, 2026, through January 30, 2027, to operate its fixed satellite earth station in Prudhoe Bay, AK to communicate with the NGSO Acadia-12 (S3178) satellite at the 2036 MHz with an emission bandwidth of listed bands with an emission bandwidth of listed bands with an emission bandwidth of listed bands."
+     "On December 2, 2026, Moynk Properties, LLC was granted a 60-day special temporary authority (STA) beginning on December 2, 2026, through January 30, 2027, to operate its fixed satellite earth station in Prudhoe Bay, AK to communicate with the NGSO Acadia-12 (S3178) satellite at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2036 MHz"
     ],
     [
      "Downlink",
-     "337.5 MHz"
+     "8.027 GHz, 8.2125 GHz"
+    ],
+    [
+     "Bandwidth",
+     "1.4 MHz; 337.5 MHz"
     ]
    ],
    "inferred": [
-    "Bands: UHF",
+    "Bands: S-band, X-band",
     "Acadia is Capella Space's radar imaging satellite line"
    ],
    "score": 2
@@ -4484,15 +4558,23 @@
    "facts": [
     [
      "Details",
-     "On December 2, 2026, Haras Development was granted a 60-day special temporary authority (STA) beginning on December 2, 2026, through January 30, 2027, to operate its fixed satellite earth station in Dublin, OH to communicate with the NGSO Acadia-12 (S3178) satellite at the 2036 MHz with an emission bandwidth of listed bands with an emission bandwidth of listed bands with an emission bandwidth of listed bands."
+     "On December 2, 2026, Haras Development was granted a 60-day special temporary authority (STA) beginning on December 2, 2026, through January 30, 2027, to operate its fixed satellite earth station in Dublin, OH to communicate with the NGSO Acadia-12 (S3178) satellite at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2036 MHz"
     ],
     [
      "Downlink",
-     "337.5 MHz"
+     "8.027 GHz, 8.2125 GHz"
+    ],
+    [
+     "Bandwidth",
+     "1.4 MHz; 337.5 MHz"
     ]
    ],
    "inferred": [
-    "Bands: UHF",
+    "Bands: S-band, X-band",
     "Acadia is Capella Space's radar imaging satellite line"
    ],
    "score": 2
@@ -4628,15 +4710,23 @@
    "facts": [
     [
      "Details",
-     "On November 30, 2026, Moynk Properties, LLC was granted an additional 30-day special temporary authority (STA) beginning on December 1, 2026, through December 30, 2026, to operate its satellite earth station in Kapolei, HI to communicate with the ICEYE Tranche 3.1 (X74) satellite (S00757) at the 2086.9 MHz with an emission bandwidth of listed bands with an emission bandwidth of listed bands."
+     "On November 30, 2026, Moynk Properties, LLC was granted an additional 30-day special temporary authority (STA) beginning on December 1, 2026, through December 30, 2026, to operate its satellite earth station in Kapolei, HI to communicate with the ICEYE Tranche 3.1 (X74) satellite (S00757) at the listed bands."
+    ],
+    [
+     "Uplink",
+     "2086.9 MHz"
     ],
     [
      "Downlink",
-     "375 MHz"
+     "8.2125 GHz"
+    ],
+    [
+     "Bandwidth",
+     "1.2 MHz; 375 MHz"
     ]
    ],
    "inferred": [
-    "Bands: UHF",
+    "Bands: S-band, X-band",
     "An extension, so the operation is probably already running"
    ],
    "score": 1
@@ -4658,7 +4748,7 @@
    "facts": [
     [
      "Details",
-     "On December 1, 2026, Parsons Corporation was granted an additional 180-day special temporary authority (STA) beginning on December 1, 2026, through May 29, 2027, to operate its satellite earth station in Albuquerque, NM to communicate with the BlackJack ACES 1-4 satellites at the 2085.5 MHz with emission bandwidths of 20 kHz or 200 kHz (Earth-to-space) center frequency."
+     "On December 1, 2026, Parsons Corporation was granted an additional 180-day special temporary authority (STA) beginning on December 1, 2026, through May 29, 2027, to operate its satellite earth station in Albuquerque, NM to communicate with the BlackJack ACES 1-4 satellites at the listed bands."
     ],
     [
      "Site",
@@ -4667,6 +4757,10 @@
     [
      "Transmits",
      "2085.4–2085.6 MHz, up to 52 dBW EIRP"
+    ],
+    [
+     "Bandwidth",
+     "20 kHz or 200 kHz"
     ],
     [
      "Antenna",
@@ -4707,7 +4801,7 @@
    "facts": [
     [
      "Details",
-     "On December 1, 2026, Parsons Corporation was granted an additional 180-day special temporary authority (STA) beginning on December 1, 2026, through May 29, 2027, to operate its satellite earth station in Prudhoe Bay, AK to communicate with the BlackJack ACES 1-4 satellites at the 2085.5 MHz with emission bandwidths of 20 kHz or 200 kHz (Earth-to-space) center frequency."
+     "On December 1, 2026, Parsons Corporation was granted an additional 180-day special temporary authority (STA) beginning on December 1, 2026, through May 29, 2027, to operate its satellite earth station in Prudhoe Bay, AK to communicate with the BlackJack ACES 1-4 satellites at the listed bands."
     ],
     [
      "Site",
@@ -4716,6 +4810,10 @@
     [
      "Transmits",
      "2085.4–2085.6 MHz, up to 52 dBW EIRP"
+    ],
+    [
+     "Bandwidth",
+     "20 kHz or 200 kHz"
     ],
     [
      "Antenna",
