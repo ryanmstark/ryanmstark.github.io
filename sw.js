@@ -2,12 +2,16 @@
 // - Files with ?v= in their address, /vendor/ and /icons/: the saved copy, always. Raise ?v= when a file
 //   changes, and raise CACHE when something in /vendor/ or /icons/ does.
 // - Everything else on this site: the saved copy if it is under 10 minutes old, otherwise the network.
-//   Reloading a page always asks the network.
+//   That is only for a page opened from another page of the site. Reloading a page, or opening the site
+//   again after closing it, always asks the network, for the page and its data.
 // Pages with the tab bar ask for a fresh copy of every page ("warm", in tabs.js), so the tabs open without waiting.
 // The home address opens the News tab.
 const CACHE = 'offline-v13';
 const FRESH = 10 * 60 * 1000;
-const WAIT = 1500; // for a page that works offline, on a slow connection
+// How long a slow connection may take before a page that works offline opens from its saved copy.
+const WAIT = 1500;
+const WAIT_REOPEN = 4000;
+const WAIT_RELOAD = 10000;
 const PAGES = ['/sports/', '/other/', '/games/', '/five-crowns/', '/phase-10/', '/skyjo/', '/flip-7/', '/sea-salt-paper/', '/recipes/'];
 const OFFLINE = '/offline.html';
 const FILES = [
@@ -46,6 +50,31 @@ async function load(key, request = key) {
   return Object.assign(res, { saving });
 }
 
+// How a page is being opened: 'tap' from another page of the site, 'reload', or 'reopen' (nothing of the site was open).
+// Safari doesn't mark a normal reload in request.cache, so look at which pages are open: on a reload, it is this one.
+async function howOpened(e, path) {
+  const { cache, headers } = e.request;
+  if (/^(reload|no-cache)$/.test(cache) || /no-cache|max-age=0/.test(headers.get('cache-control'))) return 'reload';
+  const open = (await self.clients.matchAll({ type: 'window', includeUncontrolled: true }))
+    .filter(c => c.id !== e.resultingClientId && c.visibilityState === 'visible')
+    .map(c => new URL(c.url).pathname.replace(/index\.html$/, ''));
+  if (open.includes(path)) return 'reload';
+  return open.length ? 'tap' : 'reopen';
+}
+
+// Makes the saved data of a page count as old, so the page gets it from the network. It stays as a fallback.
+async function expireData(cache, path) {
+  const old = (await cache.keys()).map(r => new URL(r.url))
+    .filter(u => !isFixed(u) && !u.pathname.endsWith('/') && (u.pathname.startsWith(path) || u.pathname === '/site.css'));
+  await Promise.all(old.map(async u => {
+    const res = await cache.match(u.pathname);
+    if (!res) return;
+    const headers = new Headers(res.headers);
+    headers.set('x-saved', 0);
+    await cache.put(u.pathname, new Response(res.body, { headers }));
+  }));
+}
+
 self.addEventListener('install', e => {
   self.skipWaiting();
   // One missing file must not stop the rest from being saved.
@@ -67,21 +96,21 @@ self.addEventListener('fetch', e => {
   if (!isPage && !fixed && url.search) return;
   const key = isPage ? path : url.pathname + url.search;
   const opening = e.request.mode === 'navigate';
-  const reload = opening && /^(reload|no-cache)$/.test(e.request.cache);
 
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const saved = await cache.match(key);
-    if (saved && (fixed || (!reload && age(saved) < FRESH))) return saved;
+    const how = opening ? await howOpened(e, path) : '';
+    const newest = how === 'reload' || how === 'reopen';
+    if (saved && (fixed || (!newest && age(saved) < FRESH))) return saved;
 
     const network = load(key, e.request).then(async res => {
       if (res.saving) e.waitUntil(res.saving);
-      // A reloaded page also gets its data again.
-      if (reload && res.ok) await Promise.all((LIVE_PAGES[path] || []).map(u => cache.delete(u)));
+      if (newest && res.ok) await expireData(cache, path).catch(() => {});
       return res;
     });
     if (saved && (PAGES.includes(key) || FILES.includes(key))) {
-      const slow = new Promise(done => setTimeout(done, WAIT, saved));
+      const slow = new Promise(done => setTimeout(done, { reload: WAIT_RELOAD, reopen: WAIT_REOPEN }[how] || WAIT, saved));
       return Promise.race([network, slow]).catch(() => saved);
     }
     // Pages that need fresh data can't work offline, so say that and link to what can.
