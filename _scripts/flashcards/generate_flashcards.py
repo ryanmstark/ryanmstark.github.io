@@ -1017,7 +1017,7 @@ def build_html(available_dates: list[str]) -> str:
         {t["id"]: {"label": t["label"], "color": t["color"]} for t in TOPICS}
     )
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="flashcards">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -1037,6 +1037,7 @@ def build_html(available_dates: list[str]) -> str:
   <link rel="stylesheet" href="/site.css">
   <style>{_CSS}</style>
   <link rel="stylesheet" href="/tabs.css?v=1">
+  <link rel="stylesheet" href="/desktop.css?v=1" media="(min-width: 1000px) and (pointer: fine)">
 </head>
 <body>
   <header class="page-head">

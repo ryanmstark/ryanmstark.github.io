@@ -586,7 +586,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
     detail_sections = "\n  ".join(_ticker_section(s, ticker_summaries.get(s["symbol"], "")) for s in stocks)
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="stocks">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -607,6 +607,7 @@ def build_html(stocks: list[dict], generated_at: datetime, summaries: dict) -> s
   <style>{_CSS}</style>
   <script defer src="/vendor/chartjs/chart.umd.min.js"></script>
   <link rel="stylesheet" href="/tabs.css?v=1">
+  <link rel="stylesheet" href="/desktop.css?v=1" media="(min-width: 1000px) and (pointer: fine)">
 </head>
 <body>
 <header class="page-head" id="top">

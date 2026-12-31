@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="recipes">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -224,6 +224,7 @@
     [hidden] { display: none !important; }
   </style>
   <link rel="stylesheet" href="/tabs.css?v=1">
+  <link rel="stylesheet" href="/desktop.css?v=1" media="(min-width: 1000px) and (pointer: fine)">
 </head>
 <body>
 <main class="wrap">
@@ -1226,6 +1227,8 @@
     box.hidden = false;
   });
 
+  const DESKTOP = matchMedia('(min-width: 1000px) and (pointer: fine)'); // the same as the desktop.css link
+
   // Shopping list, kept in this browser only: [{ id, name, size, items: [{ text, done }] }]
   const LIST_KEY = 'recipes-shopping-list', OPEN_KEY = 'recipes-shopping-list-open';
   const shop = document.getElementById('shopping-list'), undo = document.getElementById('undo');
@@ -1367,7 +1370,7 @@
     button.dataset.state = same ? 'on' : 'add';
     button.classList.toggle('on', Boolean(same));
     button.textContent = same ? '✓ On shopping list' : saved ? 'Update shopping list'
-      : shopping.length ? 'Add to shopping list' : 'Make shopping list';
+      : DESKTOP.matches ? 'Shopping list' : shopping.length ? 'Add to shopping list' : 'Make shopping list';
   });
   // Checked items move to one group at the bottom. A short wait keeps rows still during quick taps.
   let moveTimer;
@@ -1745,6 +1748,41 @@
     });
   });
   follow();
+}
+{
+  // Computers only (styles in desktop.css): one recipe open at a time beside the list, with its two buttons in one row.
+  const recipes = [...document.querySelectorAll('.recipe')];
+  const showOne = () => {
+    recipes.forEach(r => {
+      const cookButton = r.querySelector('.cook-open'), listButton = r.querySelector('.add');
+      const head = r.querySelector('.ihead'), sizes = r.querySelector('.sizes'), row = r.querySelector('.actions');
+      r.querySelector('.body').dataset.title = r.querySelector('h2').textContent;
+      if (!cookButton || !listButton) return;
+      if (DESKTOP.matches && !row) {
+        const actions = document.createElement('div');
+        actions.className = 'actions';
+        if (sizes) sizes.after(actions); else cookButton.before(actions);
+        actions.append(listButton, cookButton);
+      } else if (!DESKTOP.matches && row) { // the window was made narrow: back to the phone layout
+        head.append(listButton);
+        head.before(cookButton);
+        row.remove();
+      }
+    });
+    showButtons();
+    if (!DESKTOP.matches) return;
+    const [first, ...others] = recipes.filter(r => r.open);
+    others.forEach(r => { r.open = false; });
+    if (!first) recipes[0].open = true;
+    shop.open = true;
+  };
+  recipes.forEach(r => r.addEventListener('toggle', () => {
+    if (!DESKTOP.matches || !r.open) return;
+    recipes.forEach(other => { if (other !== r) other.open = false; });
+    if (r.querySelector('.body').getBoundingClientRect().top < 0) window.scrollTo({ top: 0 });
+  }));
+  DESKTOP.addEventListener('change', showOne);
+  if (DESKTOP.matches) showOne();
 }
 </script>
   <nav class="tabbar" aria-label="Site"><div>

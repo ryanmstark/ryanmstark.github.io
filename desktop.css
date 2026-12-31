@@ -1,0 +1,363 @@
+/* Computer screens only. Every page links this file with media="(min-width: 1000px) and (pointer: fine)",
+   so phones and tablets never apply any of it: change the phone layout in the page's own styles instead.
+   Each page names itself with <html data-page="...">. */
+
+/* ---------- The tab bar becomes a slim rail on the left ---------- */
+html { scroll-padding-bottom: 0; }
+body:has(> .tabbar) { padding-left: 76px; padding-bottom: 32px; }
+.tabbar { top: 0; right: auto; width: 76px; padding: 14px 0 0; border-top: 0; border-right: 1px solid #2A303B; }
+.tabbar > div { grid-template-columns: 1fr; gap: 6px; padding: 0 8px; }
+.tabbar a { gap: 2px; height: 52px; padding-top: 5px; border-radius: 12px; }
+.tabbar svg { width: 40px; height: 26px; padding: 4px 0; border-radius: 13px; }
+
+/* ---------- Shared pieces, smaller ---------- */
+body { font-size: 14px; }
+.page-head, main { max-width: 1680px; padding-left: 28px; padding-right: 28px; }
+.page-head { padding-top: 16px; }
+.page-head h1 { font-size: 22px; margin: 0; }
+main { padding-top: 14px; padding-bottom: 24px; }
+.back { min-height: 28px; font-size: 13px; }
+.back svg { width: 15px; height: 15px; }
+.tab-head { gap: 10px; padding: 0; margin-bottom: 14px; }
+.tab-head img { width: 28px; height: 28px; border-radius: 7px; }
+.tab-head h1, .page-head .tab-head h1 { font-size: 21px; line-height: 28px; }
+.tab-switch { margin: 0; padding: 3px; border-radius: 11px; }
+.tab-switch a { min-height: 28px; border-radius: 8px; font-size: 13px; }
+.tile { border-radius: 14px; padding: 14px; }
+.btn { min-height: 32px; padding: 0 12px; border-radius: 9px; font-size: 13px; }
+.pill { min-height: 30px; padding: 0 12px; font-size: 13px; }
+.pills { gap: 6px; margin: 0; padding: 3px 0; }
+.shot { border-radius: 16px; padding: 14px; }
+.shot h2 { font-size: 16px; line-height: 20px; }
+
+/* ---------- News: Radar ---------- */
+[data-page="news"] .page-head { display: grid; grid-template-columns: auto 200px 1fr auto; align-items: center; gap: 10px 20px; }
+[data-page="news"] .tab-head { margin: 0; }
+[data-page="news"] #tabs { grid-area: 2 / 1 / 3 / -1; }
+[data-page="news"] .run-nav { grid-area: 1 / 4; margin: 0; }
+[data-page="news"] .run-nav .btn { width: 32px; font-size: 14px; }
+[data-page="news"] .run-nav select { height: 32px; border-radius: 9px; font-size: 13px; }
+[data-page="news"] .pill .n { font-size: 11px; }
+[data-page="news"] main, [data-page="news"] details::details-content { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+[data-page="news"] main { align-content: start; }
+[data-page="news"] main > :not(.card), [data-page="news"] details > :not(.card) { grid-column: 1 / -1; margin-bottom: 0; }
+[data-page="news"] .log::details-content { display: block; }
+[data-page="news"] .blurb { font-size: 13px; }
+[data-page="news"] .card { margin: 0; padding: 12px 14px; border-radius: 14px; grid-template-columns: 18px minmax(0, 1fr); align-content: start; }
+[data-page="news"] .card.news, [data-page="news"] .card.filing { display: block; }
+[data-page="news"] .rank { font-size: 13px; }
+[data-page="news"] .title { font-size: 14px; line-height: 1.4; }
+[data-page="news"] .why { font-size: 13px; margin-top: 4px; }
+[data-page="news"] .meta { gap: 4px 6px; margin-top: 8px; font-size: 12px; }
+[data-page="news"] .meta a { min-height: 22px; }
+[data-page="news"] .meta .eng, [data-page="news"] .meta .chip, [data-page="news"] .meta .rumor, [data-page="news"] .meta .repeat, [data-page="news"] .meta .cat { padding: 1px 8px; }
+[data-page="news"] .facts { grid-template-columns: 100px minmax(0, 1fr); font-size: 12.5px; }
+[data-page="news"] .derived { padding: 8px 12px; font-size: 12.5px; }
+[data-page="news"] details.day > summary { font-size: 14px; padding: 8px 0; }
+[data-page="news"] .more, [data-page="news"] details.log { font-size: 13px; }
+
+/* ---------- News: Stocks. The overview stays in view on the left, the stocks fill the rest. ---------- */
+[data-page="stocks"] .page-head { display: grid; grid-template-columns: auto 200px 1fr; align-items: center; gap: 20px; }
+[data-page="stocks"] .tab-head { margin: 0; }
+[data-page="stocks"] .subtitle { text-align: right; font-size: 12px; }
+[data-page="stocks"] main { display: grid; grid-template-columns: 340px repeat(auto-fill, minmax(300px, 1fr)); gap: 0 14px; align-items: start; }
+[data-page="stocks"] main > .tile { margin-bottom: 14px; }
+[data-page="stocks"] .digest-card { grid-column: 2 / -1; }
+/* The empty rows it spans have no height, because the space between tiles is a margin. */
+[data-page="stocks"] .summary-card { grid-area: 1 / 1 / span 60; position: sticky; top: 14px; max-height: calc(100vh - 28px); overflow-y: auto; }
+[data-page="stocks"] .card-title { font-size: 14px; margin-bottom: 8px; }
+[data-page="stocks"] .digest-text ul { columns: 2; column-gap: 28px; }
+[data-page="stocks"] .digest-text li { padding: 0 0 8px; border: 0; font-size: 13px; break-inside: avoid; }
+[data-page="stocks"] th { font-size: 12px; padding-bottom: 4px; }
+[data-page="stocks"] td { padding: 5px 0; font-size: 13px; }
+[data-page="stocks"] th + th, [data-page="stocks"] td + td { padding-left: 10px; }
+[data-page="stocks"] td:first-child { width: 100%; max-width: 0; }
+[data-page="stocks"] td.r small { display: inline; margin-left: 6px; font-size: 11.5px; }
+[data-page="stocks"] .ticker-link { min-height: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+[data-page="stocks"] .ticker-link small { display: inline; margin-left: 7px; font-size: 11.5px; }
+[data-page="stocks"] .ticker-head { margin-bottom: 8px; }
+[data-page="stocks"] .ticker-head h2, [data-page="stocks"] .price-block .price { font-size: 16px; }
+[data-page="stocks"] .co-name, [data-page="stocks"] .price-block .change { font-size: 12px; }
+[data-page="stocks"] .chart-wrap { height: 90px; margin-bottom: 10px; }
+[data-page="stocks"] .ticker-summary { font-size: 13px; line-height: 1.5; margin-bottom: 12px; }
+[data-page="stocks"] .chip { padding: 5px 9px; border-radius: 9px; }
+[data-page="stocks"] .chip-label, [data-page="stocks"] .chip-eps { font-size: 11.5px; }
+[data-page="stocks"] .chip-value { font-size: 12.5px; }
+[data-page="stocks"] .news-list { margin-top: 10px; }
+[data-page="stocks"] .news-list summary { min-height: 0; padding: 8px 0 2px; font-size: 13px; }
+[data-page="stocks"] .news-item { padding: 7px 0; }
+[data-page="stocks"] .news-item a { font-size: 13px; }
+[data-page="stocks"] .news-meta { font-size: 12px; }
+[data-page="stocks"] .back-top { display: none; }
+
+/* ---------- Sports: tiles on the left, teams beside them ---------- */
+[data-page="sports"] .tiles { display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; gap: 12px 16px; align-items: start; }
+[data-page="sports"] .tiles > * { grid-column: 1; }
+[data-page="sports"] .half { width: 36%; }
+[data-page="sports"] .half svg { height: 52%; }
+[data-page="sports"] #atp { min-height: 0; padding: 10px 12px; border-radius: 16px; }
+[data-page="sports"] #atp svg { width: 28px; height: 28px; }
+[data-page="sports"] #atp h2 { font-size: 14px; line-height: 18px; }
+[data-page="sports"] .atp-line span { font-size: 12px; }
+[data-page="sports"] #teams { grid-area: 1 / 2 / span 4; border-radius: 16px; }
+[data-page="sports"] #teams ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1px; }
+[data-page="sports"] #teams li { min-height: 68px; padding: 8px 12px; border: 0; outline: 1px solid #242A35; }
+[data-page="sports"] #teams li img { width: 30px; height: 30px; }
+[data-page="sports"] #teams h3 { font-size: 14px; line-height: 18px; }
+[data-page="sports"] #teams .tm-games { margin-top: 0; line-height: 18px; }
+[data-page="sports"] #teams .tm-score { font-size: 13px; }
+[data-page="sports"] #teams .tm-score span { font-size: 12px; }
+
+/* ---------- Games and Other ---------- */
+[data-page="games"] .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); max-width: 1080px; }
+[data-page="games"] .game { border-radius: 16px; padding: 14px; }
+[data-page="games"] .game h2 { font-size: 16px; line-height: 20px; }
+[data-page="other"] .tiles { grid-template-columns: repeat(auto-fill, 200px); }
+[data-page="other"] .square { height: 140px; padding: 12px 14px; border-radius: 16px; }
+[data-page="other"] .square h2 { font-size: 15px; line-height: 20px; }
+
+/* ---------- Recipes: list on the left, the open recipe beside it, the shopping list on the right.
+   The script at the end of the recipes page keeps one recipe open at a time here. ---------- */
+[data-page="recipes"] body { padding-top: 0; padding-right: 0; }
+[data-page="recipes"] main { --list: 270px; --shop: 0px; position: relative; max-width: 1680px; min-height: 100vh; padding: 16px 28px 32px; }
+[data-page="recipes"] .top, [data-page="recipes"] .cat, [data-page="recipes"] .shop, [data-page="recipes"] .undo { width: var(--list); }
+[data-page="recipes"] .top { margin-bottom: 12px; }
+[data-page="recipes"] .toggle-all { min-height: 26px; padding: 0 11px; font-size: 12px; }
+[data-page="recipes"] summary.label { padding: 8px 2px 5px; font-size: 14px; line-height: 18px; }
+[data-page="recipes"] .cat + .cat { margin-top: 4px; }
+[data-page="recipes"] .recipe { border-radius: 9px; scroll-margin-top: 100vh; } /* a link to a recipe shows its top, not its row */
+[data-page="recipes"] .recipe + .recipe { margin-top: 4px; }
+[data-page="recipes"] .recipe > summary, [data-page="recipes"] .recipe[open] > summary { min-height: 30px; padding: 5px 10px; border-radius: 8px; }
+[data-page="recipes"] .recipe h2, [data-page="recipes"] .recipe[open] h2 { margin: 0; font-size: 13.5px; line-height: 18px; }
+[data-page="recipes"] .recipe[open] > summary { background: color-mix(in srgb, var(--cat) 30%, #12161C); }
+[data-page="recipes"] .recipe .chev { width: 13px; height: 13px; transform: rotate(-90deg); }
+[data-page="recipes"] .recipe[open] > summary .sub { font-size: 12px; margin-top: 2px; }
+[data-page="recipes"] .recipe > .body {
+  position: absolute; top: 16px; left: calc(28px + var(--list) + 20px); right: calc(28px + var(--shop)); padding: 18px 22px 22px;
+  background: color-mix(in srgb, var(--cat) 9%, #12161C); border: 1px solid color-mix(in srgb, var(--cat) 35%, #12161C); border-radius: 16px;
+}
+[data-page="recipes"] .body::before { content: attr(data-title); display: block; font: 700 20px/26px var(--display); }
+[data-page="recipes"] .body::after { content: ""; display: block; clear: both; }
+[data-page="recipes"] .body > .history { clear: both; }
+/* Sizes in one row, then Shopping list and Start cooking side by side */
+[data-page="recipes"] .scaler, [data-page="recipes"] .actions { max-width: 560px; }
+[data-page="recipes"] .scaler { margin-top: 14px; padding: 0; border: 0; background: none; }
+[data-page="recipes"] .scaler .srow { margin-top: 10px; }
+[data-page="recipes"] .slabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+[data-page="recipes"] .sizes, [data-page="recipes"] .actions { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+[data-page="recipes"] .actions { margin-top: 10px; }
+[data-page="recipes"] .scaler .sizes button, [data-page="recipes"] .actions button {
+  width: auto; height: 36px; min-height: 0; margin: 0; padding: 0 12px; border: 1.5px solid #D5DAE3; border-radius: 999px; font: 500 14px var(--display);
+}
+[data-page="recipes"] .sizes button::after { content: "×"; }
+[data-page="recipes"] .actions .add { background: #A9D0FB; color: #0E1116; }
+[data-page="recipes"] .actions .add:hover { background: #BEDCFC; }
+[data-page="recipes"] .actions .cook-open { background: #F6C5A2; color: #0E1116; }
+[data-page="recipes"] .actions .cook-open:hover { background: #F9D5BB; }
+[data-page="recipes"] .srow label { flex: none; font-size: 13px; }
+[data-page="recipes"] .stepper button { width: 30px; height: 30px; font-size: 16px; }
+[data-page="recipes"] .stepper input { width: 44px; height: 30px; font-size: 15px; }
+/* Ingredients on the left, everything else on the right */
+[data-page="recipes"] .ihead { float: left; clear: both; width: 36%; margin: 20px 0 6px; }
+[data-page="recipes"] .ihead + ul { float: left; clear: left; width: 36%; }
+[data-page="recipes"] .body > h3, [data-page="recipes"] .body > h4, [data-page="recipes"] .body > ol, [data-page="recipes"] .ihead + ul ~ ul, [data-page="recipes"] .body > p { margin-left: 41%; }
+[data-page="recipes"] .recipe h3 { font-size: 11px; }
+[data-page="recipes"] .recipe h4 { font-size: 13px; margin-top: 12px; margin-bottom: 4px; }
+[data-page="recipes"] .recipe li { font-size: 13.5px; line-height: 1.5; margin-bottom: 3px; }
+[data-page="recipes"] .recipe ul, [data-page="recipes"] .recipe ol { padding-left: 20px; }
+[data-page="recipes"] .recipe .version ul { width: auto; margin-left: 0; }
+/* Shopping list */
+[data-page="recipes"] .group label { padding: 5px 4px 5px 0; gap: 9px; font-size: 13px; line-height: 19px; }
+[data-page="recipes"] .group input { width: 16px; height: 16px; margin-top: 1px; }
+[data-page="recipes"] .ghead a, [data-page="recipes"] .ghead b { padding: 7px 0; font-size: 13.5px; line-height: 18px; }
+[data-page="recipes"] .drop, [data-page="recipes"] .group li .drop { width: 30px; height: 30px; font-size: 16px; }
+[data-page="recipes"] .parts { font-size: 12px; line-height: 16px; }
+[data-page="recipes"] .own input { height: 34px; padding: 0 11px; border-radius: 9px; font-size: 13px; }
+[data-page="recipes"] .shop .clear, [data-page="recipes"] .shop .copy, [data-page="recipes"] .own button, [data-page="recipes"] .undo button { min-height: 32px; min-width: 0; padding: 5px 13px; font-size: 13px; }
+[data-page="recipes"] .undo { font-size: 13px; }
+[data-page="recipes"] .jump { display: none; }
+@media (min-width: 1240px) {
+  [data-page="recipes"] main { --shop: 270px; }
+  [data-page="recipes"] .shop { position: absolute; top: 16px; right: 28px; width: calc(var(--shop) - 20px); }
+}
+@media (max-width: 1239px) { /* no room for a third column: the shopping list goes under the recipes */
+  [data-page="recipes"] main { display: flex; flex-direction: column; }
+  [data-page="recipes"] .shop { order: 1; margin-top: 16px; }
+}
+/* Cooking view: the steps in two columns */
+[data-page="recipes"] .cook-in { max-width: 1240px; padding: 0 28px 28px; }
+[data-page="recipes"] .cook-top { margin: 0 -28px; padding: 8px 28px; }
+[data-page="recipes"] .cook button { min-height: 34px; font-size: 13px; }
+[data-page="recipes"] .cook-body { columns: 2; column-gap: 40px; padding-top: 6px; }
+[data-page="recipes"] .cook-body li, [data-page="recipes"] .cook-more { break-inside: avoid; }
+[data-page="recipes"] .cook-body h3 { break-after: avoid; }
+[data-page="recipes"] .cook label, [data-page="recipes"] .cook-more { font-size: 14px; line-height: 20px; }
+[data-page="recipes"] .cook label input { width: 17px; height: 17px; margin-top: 1px; }
+[data-page="recipes"] .cook-again { width: auto; margin-left: auto; margin-right: auto; }
+
+/* ---------- Flashcards: days on the left, graphics beside the text ---------- */
+[data-page="flashcards"] .page-head, [data-page="flashcards"] main { max-width: 1320px; }
+[data-page="flashcards"] main { display: grid; grid-template-columns: 140px minmax(0, 1fr) auto; grid-template-rows: auto auto auto 1fr; gap: 12px 24px; }
+[data-page="flashcards"] #week-nav { grid-area: 1 / 1 / span 4; flex-direction: column; flex-wrap: nowrap; align-self: start; margin: 0; overflow: visible; }
+[data-page="flashcards"] .deck-nav { grid-area: 1 / 2; justify-content: flex-start; align-items: center; min-height: 32px; margin-left: -10px; }
+[data-page="flashcards"] .dot { width: 32px; height: 32px; }
+[data-page="flashcards"] .dot::before { width: 10px; height: 10px; }
+[data-page="flashcards"] .prev-next { grid-area: 1 / 3; margin: 0; gap: 8px; }
+[data-page="flashcards"] .prev-next .btn { min-height: 32px; font-size: 13px; white-space: nowrap; }
+[data-page="flashcards"] #cards-container { grid-area: 2 / 2 / auto / -1; }
+[data-page="flashcards"] .saved-panel { grid-area: 3 / 2 / auto / -1; margin: 0; }
+[data-page="flashcards"] .card { padding: 16px 20px 20px; }
+[data-page="flashcards"] .card.visible { display: flow-root; }
+[data-page="flashcards"] .card-label, [data-page="flashcards"] .why-label, [data-page="flashcards"] .saved-topic { font-size: 12px; }
+[data-page="flashcards"] .save-btn { width: 32px; height: 32px; margin: -4px -6px 0 0; font-size: 18px; }
+[data-page="flashcards"] .card h2 { font-size: 17px; margin: 2px 0 10px; }
+[data-page="flashcards"] .card-body p, [data-page="flashcards"] .why-section p { font-size: 14px; }
+[data-page="flashcards"] .fig { float: right; clear: right; width: 48%; margin: 2px 0 14px 24px; padding: 12px 14px; border-radius: 12px; }
+[data-page="flashcards"] .fig figcaption { font-size: 13px; margin-bottom: 8px; }
+[data-page="flashcards"] .fig small { font-size: 11.5px; }
+[data-page="flashcards"] .flow li, [data-page="flashcards"] .timeline li, [data-page="flashcards"] .bars li { font-size: 12.5px; }
+[data-page="flashcards"] .timeline b, [data-page="flashcards"] .curve .key { font-size: 12px; }
+[data-page="flashcards"] .bars p { margin-bottom: 4px; font-size: 12.5px; }
+[data-page="flashcards"] .why-section { display: flow-root; margin-top: 12px; padding: 10px 14px; }
+[data-page="flashcards"] .card-sources { font-size: 12.5px; }
+[data-page="flashcards"] .card-sources a { padding: 3px 0; }
+[data-page="flashcards"] #saved-toggle { min-height: 38px; font-size: 13px; }
+[data-page="flashcards"] .saved-item > summary { padding: 8px 0; font-size: 13px; }
+
+/* ---------- Apartments ---------- */
+[data-page="apartments"] .sub, [data-page="apartments"] .section-note, [data-page="apartments"] .hood, [data-page="apartments"] .date, [data-page="apartments"] .updated, [data-page="apartments"] .sub2, [data-page="apartments"] .allin, [data-page="apartments"] .checks { font-size: 12.5px; }
+[data-page="apartments"] .updated { padding: 8px 14px; margin: 0 0 10px; border-radius: 11px; }
+[data-page="apartments"] .updated b { font-size: 13px; }
+[data-page="apartments"] .criteria { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; margin-top: 12px; font-size: 13px; }
+[data-page="apartments"] .criteria div + div { margin: 0; }
+[data-page="apartments"] .section { margin-top: 24px; }
+[data-page="apartments"] .section > h2 { font-size: 17px; }
+[data-page="apartments"] .grid { grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; }
+[data-page="apartments"] .card h3 { font-size: 14.5px; }
+[data-page="apartments"] .new-chip { font-size: 11.5px; padding: 1px 8px; margin-bottom: 6px; }
+[data-page="apartments"] .about { font-size: 13px; }
+[data-page="apartments"] .price { font-size: 18px; margin-top: 6px; }
+[data-page="apartments"] .more { font-size: 13px; margin-top: 8px; }
+[data-page="apartments"] .more > summary { min-height: 0; padding: 9px 0 4px; }
+[data-page="apartments"] .card .btn { margin-top: 8px; }
+[data-page="apartments"] table { font-size: 12.5px; }
+[data-page="apartments"] th, [data-page="apartments"] td small { font-size: 12px; }
+[data-page="apartments"] th, [data-page="apartments"] td { padding: 8px 12px 8px 0; }
+[data-page="apartments"] td summary { padding: 0; }
+[data-page="apartments"] td.name a { padding: 0; }
+[data-page="apartments"] .leaflet-bar a, [data-page="apartments"] .leaflet-bar a:hover { width: 30px; height: 30px; line-height: 30px; }
+[data-page="apartments"] #checklists { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; align-items: start; }
+[data-page="apartments"] #checklists > h2 { grid-column: 1 / -1; margin: 0; }
+[data-page="apartments"] .note { margin: 0; padding: 0 16px; font-size: 13px; }
+[data-page="apartments"] .note[open] { padding-bottom: 12px; }
+[data-page="apartments"] .note summary { min-height: 0; padding: 10px 0; }
+[data-page="apartments"] .note li + li { margin-top: 5px; }
+
+/* ---------- NBA alumni: player tiles side by side ---------- */
+[data-page="nba"] body { min-height: 100vh; padding-top: 0; padding-right: 0; }
+[data-page="nba"] main { max-width: none; padding-top: 0; }
+[data-page="nba"] header { display: grid; grid-template-columns: auto 300px 1fr; align-items: center; gap: 0 28px; padding: 12px 0 14px; }
+[data-page="nba"] header::before, [data-page="nba"] header::after { inset-inline: -28px; }
+[data-page="nba"] header::after { background-size: auto 125%; background-position: right 190px center; }
+[data-page="nba"] .top { grid-column: 1 / -1; }
+[data-page="nba"] h1 { margin: 0; font-size: 23px; line-height: 30px; }
+[data-page="nba"] .schools { margin: 0; padding: 3px; border-radius: 11px; }
+[data-page="nba"] .schools button { min-height: 34px; border-radius: 8px; font-size: 13px; }
+[data-page="nba"] .schools img { width: 24px; height: 24px; }
+[data-page="nba"] h2 { font-size: 14px; line-height: 18px; padding: 3px 10px 4px; }
+[data-page="nba"] ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 10px; }
+[data-page="nba"] .player { padding: 7px 11px 8px; border-radius: 12px; }
+[data-page="nba"] .player .logo { width: 140px; height: 140px; }
+[data-page="nba"] h3 { font-size: 14.5px; line-height: 18px; }
+[data-page="nba"] table { font-size: 12px; line-height: 15px; }
+[data-page="nba"] thead td { width: 66px; }
+[data-page="nba"] thead th { font-size: 10.5px; line-height: 12px; }
+[data-page="nba"] tbody th { font-size: 11px; }
+[data-page="nba"] .now td { font-size: 15px; line-height: 18px; }
+[data-page="nba"] .small { font-size: 11.5px; line-height: 15px; }
+[data-page="nba"] .past { padding-top: 48px; }
+[data-page="nba"] .today:has(ul) + .past { margin-top: 84px; }
+[data-page="nba"] .past::before { width: 140px; height: 140px; background-size: 90px; }
+
+/* ---------- Tennis ---------- */
+[data-page="tennis"] #page { max-width: 1680px; padding: 14px 28px 32px; }
+[data-page="tennis"] header { display: grid; grid-template-columns: auto 220px 1fr; align-items: center; gap: 0 24px; }
+[data-page="tennis"] .top { grid-column: 1 / -1; }
+[data-page="tennis"] h1 { margin: 0; font-size: 22px; line-height: 30px; }
+[data-page="tennis"] .switch { padding: 3px; border-radius: 11px; }
+[data-page="tennis"] .switch button, [data-page="tennis"] .switch.small button { min-height: 28px; border-radius: 8px; font-size: 13px; }
+[data-page="tennis"] .switch.small { width: 340px; }
+[data-page="tennis"] main { max-width: none; margin-top: 12px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); align-items: start; }
+[data-page="tennis"] main > :not(.tile), [data-page="tennis"] main:has(> .head, > .chips) > * { grid-column: 1 / -1; }
+[data-page="tennis"] main > .tile:has(.match:nth-child(3)) { grid-column: 1 / -1; }
+[data-page="tennis"] .tile { border-radius: 16px; padding: 12px; }
+[data-page="tennis"] h2 { font-size: 15px; line-height: 20px; }
+[data-page="tennis"] .muted { font-size: 12px; }
+[data-page="tennis"] .pill, [data-page="tennis"] .links .pill { min-height: 28px; padding: 0 12px; font-size: 12px; flex: none; }
+[data-page="tennis"] .matches { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+[data-page="tennis"] .match { border-radius: 12px; }
+[data-page="tennis"] .match .info { font-size: 11.5px; }
+[data-page="tennis"] .match .side { min-height: 25px; font-size: 13px; }
+[data-page="tennis"] .match .who { min-height: 25px; }
+[data-page="tennis"] .flag { width: 17px; height: 12px; }
+[data-page="tennis"] .stepper { max-width: 420px; }
+[data-page="tennis"] .stepper strong { font-size: 14px; line-height: 18px; }
+[data-page="tennis"] .step { width: 36px; height: 32px; font-size: 20px; }
+[data-page="tennis"] .rows button.row { min-height: 40px; padding: 4px; }
+[data-page="tennis"] .rows .row > span:first-child { font-size: 13px; line-height: 18px; }
+[data-page="tennis"] .rows .row small { font-size: 11.5px; line-height: 15px; }
+[data-page="tennis"] .bracket .board, [data-page="tennis"] .bracket .tools { width: 100%; margin-left: 0; transform: none; }
+[data-page="tennis"] .board { height: calc(100vh - 250px); border-radius: 16px; }
+[data-page="tennis"] .zoom button { width: 32px; height: 28px; font-size: 15px; }
+[data-page="tennis"] table { font-size: 13px; }
+[data-page="tennis"] td { height: 32px; }
+[data-page="tennis"] th button { min-height: 32px; }
+/* Rankings read down three columns, so the headings are left out */
+[data-page="tennis"] .ranks, [data-page="tennis"] .ranks tbody { display: block; }
+[data-page="tennis"] .ranks thead { display: none; }
+[data-page="tennis"] .ranks tbody { columns: 3; column-gap: 32px; }
+[data-page="tennis"] .ranks tr { display: flex; align-items: center; break-inside: avoid; border-bottom: 1px solid var(--border); }
+[data-page="tennis"] .ranks td { height: auto; padding: 0 4px; border: 0; }
+[data-page="tennis"] .ranks td:first-child { flex: 1; min-width: 0; width: auto; max-width: none; }
+[data-page="tennis"] .ranks td:last-child:not(:first-child) { width: 84px; }
+[data-page="tennis"] .ranks td:last-child:not(:first-child)::after { content: " pts"; font-size: 11px; color: var(--muted); }
+[data-page="tennis"] dialog .face { width: 42px; height: 42px; }
+[data-page="tennis"] .icon { width: 32px; height: 32px; font-size: 16px; border-radius: 9px; }
+[data-page="tennis"] .bar h2 { font-size: 17px; }
+[data-page="tennis"] .result { padding: 6px 10px; }
+[data-page="tennis"] .result div, [data-page="tennis"] .result b { font-size: 13px; }
+
+/* ---------- Score sheets: this round on the left, the scores beside it ---------- */
+[data-page="score"] .page-header { width: calc(100% - 56px); max-width: 1240px; margin-top: 14px; padding: 6px 18px 12px; border-radius: 16px; }
+[data-page="score"] .page-header h1 { font-size: 21px; }
+[data-page="score"] .back-link { min-height: 26px; margin: 0; font-size: 13px; }
+[data-page="score"] main { max-width: 1296px; padding: 14px 28px 28px; }
+[data-page="score"] button { min-height: 32px; padding: 0 13px; border-radius: 9px; font-size: 13px; }
+[data-page="score"] input[type="text"], [data-page="score"] select { height: 34px; font-size: 14px; border-radius: 9px; }
+[data-page="score"] .top-bar { margin-bottom: 14px; }
+[data-page="score"] .round-info { font-size: 14px; }
+[data-page="score"] .note, [data-page="score"] .phase-ref, [data-page="score"] .round-info { border-radius: 12px; }
+[data-page="score"] .note, [data-page="score"] .round-info { padding: 9px 14px; }
+[data-page="score"] .note { font-size: 13px; }
+[data-page="score"] .phase-ref summary { min-height: 36px; font-size: 13px; }
+[data-page="score"] .section-title { font-size: 14px; }
+[data-page="score"] .entry-table { border-radius: 12px; font-size: 14px; }
+[data-page="score"] .entry-table td { padding-top: 5px; padding-bottom: 5px; }
+[data-page="score"] .row-actions button:not(.score-cell) { width: 32px; font-size: 14px; }
+[data-page="score"] .phase-check { min-height: 32px; font-size: 13px; }
+[data-page="score"] .phase-check input[type="checkbox"] { width: 17px; height: 17px; }
+[data-page="score"] table.score-history { font-size: 13px; }
+[data-page="score"] table.score-history th, [data-page="score"] table.score-history td { padding: 6px 10px; }
+[data-page="score"] table.score-history td.editable-score { padding: 0 2px; }
+[data-page="score"] .score-btn { min-width: 36px; }
+[data-page="score"] .winner { font-size: 16px; padding: 12px 16px; border-radius: 12px; }
+[data-page="score"] #app { position: relative; }
+[data-page="score"] #app > div > * { max-width: 400px; }
+[data-page="score"] #app > div > .table-wrapper, [data-page="score"] #app > div > .winner { max-width: none; }
+[data-page="score"] #app > div:has(.entry-table):has(> .table-wrapper) > .section-title { position: absolute; top: 0; left: 424px; }
+[data-page="score"] #app > div:has(.entry-table) > .table-wrapper { position: absolute; top: 28px; left: 424px; right: 0; }
+
+/* ---------- Not found and offline ---------- */
+[data-page="plain"] main { padding-top: 22vh; max-width: 640px; }
+[data-page="plain"] main img { width: 48px; height: 48px; }
+[data-page="plain"] h1 { font-size: 22px; }
