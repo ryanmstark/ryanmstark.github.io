@@ -1,6 +1,28 @@
 {
   "editions": [
     {
+      "published": "2027-01-01",
+      "label": "December 25 to 31, 2026",
+      "items": [
+        {
+          "title": "Opus 5.6 can be too careful about rules",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "published": "2026-12-26",
+          "why": "Anthropic's Sholto Douglas says the model is too cautious about rules, and that this is not fixed yet. He was replying to a user who said it silently removed data. He advises regularly clearing out the rules it writes for itself.",
+          "try": "Ask Claude to list the rules in its saved notes and instructions, then delete any you never asked for."
+        },
+        {
+          "title": "A spoken request became a 3D print",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "source": "Simon Willison",
+          "published": "2026-12-30",
+          "why": "Simon Willison described a simple object aloud, and OpenAI's Skydive modeled it in Bambu Studio and sent it to his printer. Skydive controls a Mac or Windows computer by voice. It needs ChatGPT Pro or Business Premium, has weekly limits, and is not on Pro in the EEA, UK or Switzerland.",
+          "try": "If you have access, have it model a small spacer, and check the sliced preview before you print."
+        }
+      ]
+    },
+    {
       "published": "2026-12-24",
       "label": "December 18 to 24, 2026",
       "items": [
