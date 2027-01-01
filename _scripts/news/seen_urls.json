@@ -25,6 +25,12 @@
    "2026-12-18-midday"
   ]
  },
+ "arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks": {
+  "first": "2027-01-01",
+  "runs": [
+   "2027-01-01-midday"
+  ]
+ },
  "arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine": {
   "first": "2026-12-24",
   "runs": [
@@ -395,6 +401,18 @@
    "2026-12-31-midday"
   ]
  },
+ "bsky.app/profile/planet4589.bsky.social/post/3n624x3xxrc2x": {
+  "first": "2027-01-01",
+  "runs": [
+   "2027-01-01-midday"
+  ]
+ },
+ "bsky.app/profile/planet4589.bsky.social/post/3n62q6log7c2j": {
+  "first": "2027-01-01",
+  "runs": [
+   "2027-01-01-midday"
+  ]
+ },
  "cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027": {
   "first": "2026-12-25",
   "runs": [
@@ -418,6 +436,12 @@
   "first": "2026-12-11",
   "runs": [
    "2026-12-11-midday"
+  ]
+ },
+ "community.libre.space/t/recommended-install-for-satnogs-client-v2-2-with-custom-decoders-like-meteor-satellites/15820": {
+  "first": "2027-01-01",
+  "runs": [
+   "2027-01-01-midday"
   ]
  },
  "community.libre.space/t/requesting-a-metadata-only-historical-dump-of-2025-satnogs-observations-for-academic-research/15803": {
@@ -1105,6 +1129,12 @@
    "2026-12-23-midday"
   ]
  },
+ "payloadspace.com/2026-top-5-reentry": {
+  "first": "2027-01-01",
+  "runs": [
+   "2027-01-01-midday"
+  ]
+ },
  "payloadspace.com/2026-wrapped-launch-crunch": {
   "first": "2026-12-22",
   "runs": [
@@ -1304,6 +1334,12 @@
   "runs": [
    "2026-12-15-am",
    "2026-12-15-midday"
+  ]
+ },
+ "satellitetoday.com/mobility/2026/12/31/japans-all-nippon-airways-to-adopt-ses-and-starlink-ifc": {
+  "first": "2027-01-01",
+  "runs": [
+   "2027-01-01-midday"
   ]
  },
  "satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors": {

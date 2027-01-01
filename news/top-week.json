@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T20:38:56.603128+00:00",
- "since": "2026-12-25",
+ "generated_at": "2027-01-01T20:58:12.401825+00:00",
+ "since": "2026-12-26",
  "items": [
   {
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -136,26 +136,6 @@
    "week_score": 1.305125,
    "appearances": 1,
    "first_run": "2026-12-31-midday"
-  },
-  {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
-   "source": "Tom's Hardware",
-   "published": "2026-12-25T12:30:00+00:00",
-   "topics": [
-    "Semiconductors",
-    "Filings",
-    "AI hardware"
-   ],
-   "rumor": true,
-   "why": "A lawsuit alleges Cerebras’ wafer‑scale AI chips degrade far faster than the company’s IPO filings claimed.",
-   "repeat": false,
-   "score": 3.5138,
-   "rank_norm": 1.0,
-   "category": "news",
-   "week_score": 1.2928166666666667,
-   "appearances": 1,
-   "first_run": "2026-12-25-midday"
   },
   {
    "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5m6q7bn5c2q",
@@ -415,23 +395,57 @@
    "first_run": "2026-12-28-midday"
   },
   {
-   "url": "https://community.libre.space/t/satnogs-station-kit-setup-wizard-dashboard-waterfall-scheduler-grader-and-gr-satellite-decoder/15783",
-   "title": "SatNOGS Station Kit (setup wizard, dashboard, waterfall, scheduler, grader and gr-satellite decoder)",
+   "url": "https://satnews.com/2026/12/31/european-commission-awards-e25-million-contract-for-iris%c2%b2-quantum-communications-demonstrator/",
+   "title": "European Commission Awards €25 Million Contract for IRIS² Quantum Communications Demonstrator",
+   "source": "SatNews",
+   "published": "2026-12-31T20:15:25+00:00",
+   "topics": [
+    "Quantum"
+   ],
+   "rumor": false,
+   "why": "EU awarded €25 M to build and operate a quantum‑communications microsatellite demonstrator.",
+   "repeat": false,
+   "score": 3.1097,
+   "rank_norm": 0.917,
+   "category": "news",
+   "week_score": 1.1546329083333333,
+   "appearances": 1,
+   "first_run": "2026-12-31-midday"
+  },
+  {
+   "url": "https://community.libre.space/t/requesting-a-metadata-only-historical-dump-of-2025-satnogs-observations-for-academic-research/15803",
+   "title": "Requesting a metadata-only historical dump of 2025 SatNOGS observations for academic research",
    "source": "SatNOGS / Libre Space",
-   "published": "2026-12-25T01:04:50.319000+00:00",
-   "eng_label": "2 replies · 1 likes · 88 views",
+   "published": "2026-12-28T12:21:24.566000+00:00",
+   "eng_label": "0 replies · 1 likes · 37 views",
    "topics": [
     "Ham / SDR"
    ],
    "rumor": false,
-   "why": "New SatNOGS Station Kit adds setup wizard, dashboard, waterfall, scheduler, grader, and decoder for ground stations.",
+   "why": "Requests a metadata-only dump of 2025 SatNOGS observations for research.",
    "repeat": false,
-   "score": 1.9175,
+   "score": 1.5572,
    "rank_norm": 1.0,
    "category": "forums",
-   "week_score": 1.1597916666666666,
+   "week_score": 1.1297666666666666,
    "appearances": 1,
-   "first_run": "2026-12-25-midday"
+   "first_run": "2026-12-30-midday"
+  },
+  {
+   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n62q6log7c2j",
+   "title": "First release of my \"Space in 2026\" annual report is now out at planet4589.org/space/papers...",
+   "source": "Jonathan McDowell (Bluesky)",
+   "published": "2027-01-01T17:33:18.074000+00:00",
+   "eng_label": "23 likes · 10 reposts · 1 replies",
+   "rumor": false,
+   "why": "Announces the release of the \"Space in 2026\" annual report with new data on satellite constellations and anomalies.",
+   "repeat": false,
+   "score": 1.4202,
+   "rank_norm": 1.0,
+   "category": "social",
+   "week_score": 1.11835,
+   "appearances": 1,
+   "first_run": "2027-01-01-midday"
   },
   {
    "url": "https://www.youtube.com/watch?v=1KSNNkgemrk",
@@ -451,22 +465,6 @@
    "week_score": 1.1116416666666666,
    "appearances": 1,
    "first_run": "2026-12-30-midday"
-  },
-  {
-   "url": "https://bsky.app/profile/planet4589.bsky.social/post/3n5grhfl3uc2j",
-   "title": "Updated history of the ISS pump modules at planet4589.org/latest.html",
-   "source": "Jonathan McDowell (Bluesky)",
-   "published": "2026-12-24T19:02:52.634000+00:00",
-   "eng_label": "41 likes · 5 reposts · 2 replies",
-   "rumor": false,
-   "why": "Provides an updated, detailed timeline of ISS coolant pump module history.",
-   "repeat": false,
-   "score": 1.1137,
-   "rank_norm": 1.0,
-   "category": "social",
-   "week_score": 1.0928083333333334,
-   "appearances": 1,
-   "first_run": "2026-12-25-midday"
   }
  ]
 }
