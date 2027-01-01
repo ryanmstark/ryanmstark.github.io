@@ -128,12 +128,13 @@
     .board.drag { cursor: grabbing; }
     @media (min-width: 1000px) { .bracket .board, .bracket .tools { width: min(1400px, 94vw); margin-left: 50%; transform: translateX(-50%); } }
     .canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
-    .canvas svg { position: absolute; left: 0; top: 0; overflow: visible; fill: none; stroke: #3B4454; stroke-width: 2; }
-    .canvas svg .f { stroke: var(--fav); stroke-width: 3; }
+    .canvas svg { position: absolute; left: 0; top: 0; overflow: visible; fill: none; stroke: #7E8BA1; stroke-width: var(--line, 2px); }
+    .canvas svg .guess { stroke-dasharray: 5 5; }
+    .canvas svg .f { stroke: var(--fav); stroke-width: calc(var(--line, 2px) * 1.5); }
     .canvas h3 { margin: 0; position: absolute; top: 0; width: 228px; text-align: center; font: 600 13px/20px Inter, Arial, sans-serif; color: var(--muted); }
     .node { position: absolute; width: 228px; height: 60px; border-radius: 10px; background: var(--raised); border: 1px solid #2E3643; overflow: hidden; }
     .node.in { border-color: var(--ball); }
-    .node.tbd { background: none; border-style: dashed; }
+    .node.tbd { background: none; border-color: #4A566A; }
     .node .side { height: 29px; min-height: 0; padding: 0 6px 0 7px; font-size: 13px; }
     .node .side + .side { border-top: 1px solid #2E3643; }
     .node .who { height: 29px; min-height: 0; gap: 6px; }
@@ -216,7 +217,7 @@
   <dialog id="sheet" aria-label="Player"></dialog>
   <noscript>This page needs JavaScript to load scores.</noscript>
   <script src="extra.js?v=3"></script>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
   <nav class="tabbar" aria-label="Site"><div>
     <a href="/news/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h3.5"/></svg>News</a>
     <a href="/sports/" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6a8.5 8.5 0 0 1 0 12M18 6a8.5 8.5 0 0 0 0 12"/></svg>Sports</a>

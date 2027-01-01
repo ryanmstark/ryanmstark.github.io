@@ -470,7 +470,7 @@ const view = { key: '', from: 0, x: 0, y: 0, k: 1 }; // what part of the bracket
 
 // ESPN lists matches without their place in the draw. Each later match names its players, top
 // one first, so the draw is rebuilt from the final backwards. A match whose winner isn't in the
-// next round yet can't be placed for certain: it takes a free spot and gets no connecting line.
+// next round yet can't be placed for certain: it takes a free spot and gets a dashed line.
 function layOut(e) {
   const rounds = [...new Set(e.matches.filter(isDraw).map((m) => m.r))].sort((a, b) => a - b);
   const byRound = rounds.map((r) => e.matches.filter((m) => m.r === r && real(m) && m.how !== 'Canceled'));
@@ -490,7 +490,8 @@ function layOut(e) {
     : k && p.id ? byRound[k - 1].find((f) => f.p.some((q) => q.id === p.id)) : null));
   const fed = new Set(byRound.flatMap((list, k) => list.flatMap((m) => feeders(m, k))).filter(Boolean));
   const free = (k, i) => !slots[k][i] && (k === 0 || (free(k - 1, 2 * i) && free(k - 1, 2 * i + 1)));
-  let loose = 0;
+  // A spot that leads to a player already named in the next round belongs to that player's bye.
+  const taken = (k, i) => Boolean(slots[k + 1]?.[i >> 1]?.m.p[i % 2].id);
   const place = (m, k, i) => {
     if (!m || slots[k][i]) return;
     const kids = feeders(m, k);
@@ -500,17 +501,17 @@ function layOut(e) {
   for (let k = n - 1; k >= 0; k--) {
     for (const m of byRound[k]) {
       if (fed.has(m)) continue;
-      const i = slots[k].findIndex((_, j) => free(k, j));
+      let i = slots[k].findIndex((_, j) => free(k, j) && !taken(k, j));
+      if (i < 0) i = slots[k].findIndex((_, j) => free(k, j));
       if (i < 0) continue;
-      if (k < n - 1) loose++;
       place(m, k, i);
     }
   }
-  return { rounds, slots, loose };
+  return { rounds, slots };
 }
 
 function viewBracket(e) {
-  const { rounds, slots, loose } = layOut(e);
+  const { rounds, slots } = layOut(e);
   if (!rounds.length || !slots.some((s) => s.some(Boolean))) return '<section class="tile"><p class="muted">The draw isn’t out yet. The bracket appears here once ESPN has it.</p></section>';
   if (view.key !== `${state.tour}/${e.id}`) {
     // Start at the round being played, or at the quarterfinals when it's all over.
@@ -520,25 +521,25 @@ function viewBracket(e) {
   const f = Math.min(view.from, rounds.length - 1);
   const mid = (k, i) => TOP + (i + 0.5) * 2 ** (k - f) * (H + GAP_Y);
   const left = (k) => (k - f) * (W + GAP_X);
-  let nodes = ''; let lines = ''; let gold = '';
+  let nodes = ''; let lines = ''; let gold = ''; let guesses = '';
   for (let k = f; k < rounds.length; k++) {
     nodes += `<h3 style="left:${left(k)}px">${roundName(e, rounds[k], k >= rounds.length - 3 ? false : true).replace(/^R(\d+)$/, 'Round of $1')}</h3>`;
     slots[k].forEach((slot, i) => {
       const y = mid(k, i);
       const at = `left:${left(k)}px;top:${y - H / 2}px`;
-      if (!slot) {
-        if (k > f || !slots[k + 1]?.[i >> 1]?.bye[i % 2]) nodes += `<div class="node tbd" style="${at}"></div>`;
-        return;
-      }
-      nodes += `<div class="node ${slot.m.st}" style="${at}">${side(slot.m, 0, shortName)}${side(slot.m, 1, shortName)}</div>`;
+      if (slot) nodes += `<div class="node ${slot.m.st}" style="${at}">${side(slot.m, 0, shortName)}${side(slot.m, 1, shortName)}</div>`;
+      else if (k > f || !slots[k + 1]?.[i >> 1]?.bye[i % 2]) nodes += `<div class="node tbd" style="${at}"></div>`;
       if (k === f) return;
-      slot.m.p.forEach((p, s) => {
+      for (const s of [0, 1]) {
         const from = slots[k - 1][2 * i + s];
-        if (!from || !(slot.m.from?.[s] === `w ${from.m.id}` || (p.id && from.m.p.some((q) => q.id === p.id)))) return;
-        const x = left(k) - GAP_X;
-        const d = `M${x} ${mid(k - 1, 2 * i + s)}h${GAP_X / 2}V${y + (s ? 15 : -15)}h${GAP_X / 2}`;
-        if (isFav(p.id)) gold += d; else lines += d;
-      });
+        const p = slot?.m.p[s];
+        if (!from && slot?.bye[s]) continue;
+        const d = `M${left(k) - GAP_X} ${mid(k - 1, 2 * i + s)}h${GAP_X / 2}V${y + (s ? 15 : -15)}h${GAP_X / 2}`;
+        const known = from && (slot?.m.from?.[s] === `w ${from.m.id}` || (p?.id && from.m.p.some((q) => q.id === p.id)));
+        if (known && isFav(p.id)) gold += d;
+        else if (known || !from) lines += d;
+        else if (!p?.id) guesses += d; // which match leads here isn't known yet
+      }
     });
   }
   const width = left(rounds.length) - GAP_X; const height = TOP + slots[f].length * (H + GAP_Y);
@@ -547,8 +548,8 @@ function viewBracket(e) {
   return `<div class="bracket"><div class="tools"><div class="chips" data-keep="rounds" role="group" aria-label="Start from">
       ${rounds.map((r, k) => `<button class="pill" data-from="${k}" aria-pressed="${k === f}">${roundName(e, r, true)}</button>`).join('')}</div>
       <div class="zoom"><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="all" aria-label="Show the whole bracket">⤢</button></div></div>
-    <div class="board" data-w="${width}" data-h="${height}"><div class="canvas" style="width:${width}px;height:${height}px"><svg width="${width}" height="${height}" aria-hidden="true"><path d="${lines}"/><path class="f" d="${gold}"/></svg>${nodes}</div></div>
-    ${loose ? '<p class="muted" style="padding:0 6px">Matches without a connecting line are in the right round, but ESPN hasn’t said yet who their winner plays next.</p>' : ''}</div>
+    <div class="board" data-w="${width}" data-h="${height}"><div class="canvas" style="width:${width}px;height:${height}px"><svg width="${width}" height="${height}" aria-hidden="true"><path d="${lines}"/><path class="guess" d="${guesses}"/><path class="f" d="${gold}"/></svg>${nodes}</div></div>
+    ${guesses ? '<p class="muted" style="padding:0 6px">Dashed lines are a guess. ESPN hasn’t said yet who those winners play next, so these matches may move.</p>' : ''}</div>
     ${groupStage.length ? `<section class="tile"><h2 style="padding:0 4px 10px">Round robin</h2>${cards(groupStage)}</section>` : ''}
     ${third.length ? `<section class="tile"><h2 style="padding:0 4px 10px">Third-place match</h2>${cards(third)}</section>` : ''}`;
 }
@@ -560,6 +561,7 @@ function applyView(b) {
   view.x = clamp(view.x, w, b.clientWidth); view.y = clamp(view.y, h, b.clientHeight);
   b.firstElementChild.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.k})`;
   b.classList.toggle('far', view.k < 0.5);
+  b.style.setProperty('--line', `${Math.min(14, Math.max(2, 1.2 / view.k))}px`); // stays visible zoomed out
 }
 function zoomTo(b, k, cx = b.clientWidth / 2, cy = b.clientHeight / 2) {
   const next = Math.min(1.6, Math.max(fitScale(b), k));
