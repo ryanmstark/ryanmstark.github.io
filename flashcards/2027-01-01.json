@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "January 01, 2027 at 19:32 UTC",
+  "cards": [
+    {
+      "id": "ee_core",
+      "title": "Aliasing in Discrete-Time Sampling and the Role of Anti\u2011Aliasing Filters",
+      "body": [
+        "When a continuous\u2011time signal x(t) is sampled at rate f_s, its spectrum repeats every f_s Hz. If the original signal contains frequency components above f_N= f_s/2 (the Nyquist frequency), those components fold back into the baseband, producing aliasing distortion. Mathematically, the sampled spectrum X_s(f)=\\frac{1}{T}\\sum_{k=-\\infty}^{\\infty}X(f-kf_s), where T=1/f_s. Any X(f) \u22600 for |f|>f_N will overlap with shifted copies, corrupting the desired band.",
+        "To prevent this, an analog anti\u2011aliasing filter (AAF) is placed before the sampler. The AAF must attenuate out\u2011of\u2011band energy to a level where the aliased contribution is below the system\u2019s noise floor. A common design rule is 60\u202fdB attenuation at f_s/2\u202f+\u202f\u0394f, where \u0394f is the transition width. For a first\u2011order RC low\u2011pass, the magnitude response is |H(j\u03c9)|=1/\u221a(1+(\u03c9RC)^2). To achieve 60\u202fdB (10^{-3}) attenuation, \u03c9RC\u22481000, giving a cutoff f_c\u2248f_s/(2\u03c0\u00b71000). Higher\u2011order Butterworth or elliptic filters provide steeper roll\u2011off, allowing a wider transition band while meeting the same attenuation.",
+        "The residual aliasing error can be quantified by the aliasing error power P_a =\u222b_{|f|>f_N}|X(f)H(f)|^2 df. For a sinusoid at f=0.6f_s, a 4th\u2011order Butterworth AAF with f_c=0.45f_s yields |H(j2\u03c0\u00b70.6f_s)|\u2248\u201148\u202fdB, so the aliased tone appears 48\u202fdB below the original, often acceptable for audio (\u22480.001\u202f% of power). In high\u2011precision instrumentation, designers may target >80\u202fdB attenuation, requiring 6th\u2011order elliptic filters with a 0.1\u202ff_s transition."
+      ],
+      "why": "Aliasing corrupts the very information a digital system is supposed to capture, leading to errors in everything from audio playback to radar signal processing. Proper anti\u2011aliasing filtering ensures that the sampled data faithfully represents the original analog world, which is essential for reliable measurement, communication, and control systems.",
+      "sources": [
+        {
+          "name": "Wikipedia: Sampling (signal processing)",
+          "url": "https://en.wikipedia.org/wiki/Sampling_(signal_processing)"
+        },
+        {
+          "name": "Analog Devices: Anti\u2011Aliasing Filter Design Guide",
+          "url": "https://www.analog.com/en/analog-dialogue/articles/anti-aliasing-filter-design.html"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "news",
+      "title": "US airstrikes damage Havana\u2019s former naval shipyard",
+      "body": [
+        "On 30 December 2026 the United States conducted airstrikes against a Cuban military facility in Havana that housed a shipyard and a drone storage complex. The strikes destroyed several hangars and damaged the dock infrastructure, according to on\u2011site reporting by BBC correspondent Will Grant.",
+        "Cuban officials later confirmed that the complex stored up to 30 aerial drones and 50 naval drones, but they said the devices were intended solely for defensive purposes. The United States has not publicly detailed the specific targets, but satellite imagery released on 1 January 2027 shows craters and burned-out structures within the shipyard perimeter."
+      ],
+      "why": "The attack highlights rising tensions between the US and Cuba, showing how drone technology and naval assets are becoming flashpoints in regional security, and it may affect maritime trade routes and future US\u2011Cuba diplomatic negotiations.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "history",
+      "title": "1994 Rwandan Genocide: Rapid Mass Violence and Its Global Aftermath",
+      "body": [
+        "In April 1994, following the assassination of President Juv\u00e9nal Habyarimana, extremist Hutu militias launched a coordinated campaign of mass murder against the Tutsi minority and moderate Hutus. Over roughly 100 days, an estimated 800,000 people were killed, with killings averaging about 8,000 victims per day.",
+        "The genocide unfolded amid a civil war that had begun in 1990, and the United Nations Assistance Mission for Rwanda (UNAMIR) was limited to a small peacekeeping force of about 2,500 troops, constrained by a narrow mandate and insufficient rules of engagement. International hesitation, notably from the United States, France, and Belgium, resulted in a failure to intervene decisively.",
+        "The aftermath reshaped regional politics: over 2 million refugees fled to neighboring Congo, contributing to the First Congo War (1996\u20111997). The International Criminal Tribunal for Rwanda (ICTR) was established in 1995, setting precedents for prosecuting genocide and crimes against humanity. Rwanda later instituted a national reconciliation program, including Gacaca courts, and achieved notable economic growth by the 2010s."
+      ],
+      "why": "Understanding the Rwandan genocide shows how rapid political breakdown, ethnic hatred, and international inaction can combine to produce catastrophic loss of life, and it highlights the importance of timely, decisive response mechanisms\u2014lessons crucial for engineers designing early\u2011warning systems, data\u2011driven humanitarian logistics, and resilient infrastructure in conflict zones.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica \u2013 Rwandan Genocide",
+          "url": "https://www.britannica.com/event/Rwandan-genocide"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "ai",
+      "title": "Retrieval\u2011Augmented Generation (RAG): Combining LLMs with External Knowledge Stores",
+      "body": [
+        "Retrieval\u2011Augmented Generation (RAG) is a two\u2011stage architecture that first queries a large, static text corpus (or vector database) and then conditions a language model on the retrieved passages before generating output. The retriever is typically a dense bi\u2011encoder such as DPR or a multilingual SBERT variant, which maps both query and documents into the same embedding space and performs nearest\u2011neighbor search via FAISS or ScaNN. The generator is a standard decoder\u2011only LLM (e.g., T5\u2011XXL, LLaMA\u20112) that receives the concatenated \"question + retrieved passages\" as its prompt.",
+        "Because the knowledge source is external, the model\u2019s parameters do not need to store all facts, allowing the same LLM to answer up\u2011to\u2011date questions without continual pre\u2011training. During fine\u2011tuning, the retriever and generator can be trained jointly with a contrastive loss on the retrieval step and a standard cross\u2011entropy loss on the generation step, often using the \"+\" token to separate passages. This joint training improves relevance of retrieved chunks and reduces hallucination, as the generator sees only evidence\u2011grounded context.",
+        "In practice, RAG pipelines are deployed with three components: (1) an indexing service that builds and updates the vector store; (2) a retrieval service that returns the top\u2011k (commonly k=5) most similar passages; and (3) a generation service that runs the LLM with the retrieved text. Latency is dominated by the nearest\u2011neighbor search, which can be reduced to sub\u2011100\u202fms per query on a single GPU with IVF\u2011PQ indexing. The approach scales linearly with corpus size, making it suitable for enterprise document bases of billions of tokens."
+      ],
+      "why": "RAG lets engineers build AI assistants that stay current and factual without retraining massive models, turning cheap vector search into a knowledge engine that can be updated instantly\u2014crucial for customer support, legal research, and any domain where up\u2011to\u2011date information matters.",
+      "sources": [
+        {
+          "name": "Lewis et al., \"Retrieval\u2011Augmented Generation for Knowledge\u2011Intensive NLP Tasks\"",
+          "url": "https://arxiv.org/abs/2005.11401"
+        },
+        {
+          "name": "FAISS documentation",
+          "url": "https://github.com/facebookresearch/faiss"
+        },
+        {
+          "name": "LangChain Retrieval Docs",
+          "url": "https://python.langchain.com/docs/modules/data_connection/retrievers"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "RAG Inference Pipeline",
+          "steps": [
+            {
+              "label": "Query",
+              "note": "User input"
+            },
+            {
+              "label": "Retriever",
+              "note": "Top\u2011k vector search"
+            },
+            {
+              "label": "Passages",
+              "note": "Concatenate"
+            },
+            {
+              "label": "Generator",
+              "note": "LLM produces answer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
