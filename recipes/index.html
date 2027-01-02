@@ -805,27 +805,38 @@
       <svg class="chev" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#9AA3B2" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
     </summary>
     <div class="body">
+    <div class="scaler" hidden>
+      <p class="slabel" id="size-dinner-rolls">Recipe size</p>
+      <div class="sizes" role="group" aria-labelledby="size-dinner-rolls">
+        <button type="button" data-times="0.25" data-note="Makes 2 rolls. Fill the salt spoon a bit short, use a small baking dish or loaf pan, and check them at 11 minutes." aria-pressed="false">¼</button>
+        <button type="button" data-times="0.5" data-note="Makes 4 rolls. Use a loaf pan, and check them at 11 minutes." aria-pressed="false">½</button>
+        <button type="button" data-times="1" data-note="Makes 8 rolls." aria-pressed="true">1</button>
+        <button type="button" data-times="2" data-note="Makes 16 rolls. Use a 9×13-inch pan." aria-pressed="false">2</button>
+      </div>
+      <p class="sub makes"></p>
+      <div class="rnote" hidden></div>
+    </div>
     <h3>Ingredients</h3>
     <ul>
-      <li>2 cups (250g) all-purpose flour, plus more for kneading</li>
-      <li>1 packet (2¼ tsp) instant or rapid-rise yeast</li>
-      <li>1½ tbsp sugar</li>
-      <li>¾ tsp table salt</li>
-      <li>⅔ cup warm water, about 110°F</li>
-      <li>2 tbsp melted butter, for the dough, plus more for the pan</li>
-      <li>1 tbsp melted butter, for the tops</li>
+      <li><span data-tsp="96">2 cups</span> (<span data-g="250">250g</span>) all-purpose flour, plus more for kneading</li>
+      <li><span data-tsp="2.25">2¼ tsp</span> instant or rapid-rise yeast, 1 packet for 8 rolls</li>
+      <li><span data-tsp="4.5">1½ tbsp</span> sugar</li>
+      <li><span data-tsp="0.75">¾ tsp</span> table salt</li>
+      <li><span data-tsp="32">⅔ cup</span> warm water, about 110°F</li>
+      <li><span data-tsp="6">2 tbsp</span> melted butter, for the dough, plus more for the pan</li>
+      <li><span data-tsp="3">1 tbsp</span> melted butter, for the tops</li>
     </ul>
 
     <h3>Instructions</h3>
     <h4>1. Make the dough</h4>
     <ol start="1">
-      <li>Heat the oven to 400°F. Butter an 8 or 9-inch pan.</li>
+      <li>Heat the oven to 400°F. Butter a pan that holds the rolls nearly touching, such as an 8 or 9-inch pan for 8 rolls.</li>
       <li>If your yeast says “active dry”, first stir it into the warm water and sugar and wait 5 minutes, until foamy. Stir <span data-use="flour">the flour</span>, <span data-use="yeast">yeast</span>, <span data-use="sugar">sugar</span>, and <span data-use="table salt">salt</span>. Add <span data-use="warm water">the warm water</span> and <span data-use="melted butter, for the dough">the melted butter</span>, and mix into a dough.</li>
       <li>Knead for 5 minutes, until smooth and a little tacky. Go easy on extra flour, since too much makes the rolls dense.</li>
     </ol>
     <h4>2. Shape and rise</h4>
     <ol start="4">
-      <li>Cut into 8 equal pieces. Pull the edges of each one underneath and roll it into a smooth ball. Set them in the pan, nearly touching.</li>
+      <li>Cut into <span data-n="8">8</span> equal pieces. Pull the edges of each one underneath and roll it into a smooth ball. Set them in the pan, nearly touching.</li>
       <li>Cover with a towel and leave somewhere warm for 20 minutes, until clearly puffy. If they aren’t, give them 5–10 more minutes, because this is what makes them fluffy.</li>
     </ol>
     <h4>3. Bake</h4>
@@ -1490,7 +1501,8 @@
       scale(t);
       // A leftover part of a cookie is shared out, so round the count down
       if (input) { input.value = clamp(Math.floor(base * t)); showEach(Number(input.value)); }
-      if (makes) makes.textContent = 'Makes ' + base * t + ' cakes in the same size ramekins. Same bake time.';
+      const { note: about } = sizes.find(b => Number(b.dataset.times) === t).dataset;
+      if (makes) makes.textContent = about || 'Makes ' + base * t + ' cakes in the same size ramekins. Same bake time.';
       if (larger) larger.hidden = t <= 1;
     };
     sizes.forEach(b => b.addEventListener('click', () => pick(Number(b.dataset.times))));
