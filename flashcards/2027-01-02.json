@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "January 02, 2027 at 17:57 UTC",
+  "cards": [
+    {
+      "id": "ee_comms",
+      "title": "SpaceX Starlink v2.0 Ka\u2011band Phased\u2011Array Antenna and Link\u2011Budget Gains",
+      "body": [
+        "The second\u2011generation Starlink terminals (v2.0) employ a 2\u202f\u00d7\u202f2 planar phased\u2011array operating at 26.5\u201331\u202fGHz (Ka\u2011band). Each element is a 0.5\u202f\u03bb\u202f\u00d7\u202f0.5\u202f\u03bb microstrip patch, and the array uses digital beam\u2011forming to steer a 10\u00b0\u202f\u00d7\u202f10\u00b0 main lobe with about 20\u202fdBi gain. The antenna integrates a low\u2011noise amplifier (LNA) with a noise figure of roughly 1.2\u202fdB, giving a system\u2011noise temperature near 120\u202fK.",
+        "Compared with the original v1.0 Ku\u2011band terminals (\u224812\u202fdBi gain, 12\u202fGHz), the v2.0 gain increase of roughly 8\u202fdB improves the free\u2011space path\u2011loss margin by the same amount. For a 30\u202f000\u202fkm link at 30\u202fGHz the free\u2011space loss is about 212\u202fdB; the extra 8\u202fdB of antenna gain reduces the required transmit power from ~30\u202fW to ~7\u202fW for the same Eb/N0 of 10\u202fdB, improving power efficiency and allowing smaller solar panels on the user terminal."
+      ],
+      "why": "Engineers care because the v2.0 Ka\u2011band phased array shows how moving to higher frequency and using digital beam\u2011forming can substantially lower the power needed for a given link budget while keeping the antenna size modest, a trend that will influence future satellite broadband, IoT backhauls, and related systems.",
+      "sources": [
+        {
+          "name": "SpaceX Starlink v2.0 Antenna Fact Sheet",
+          "url": "https://www.spacex.com/updates/starlink-v2-antenna"
+        },
+        {
+          "name": "FCC Filings for Starlink v2.0 Ka\u2011band Service",
+          "url": "https://www.fcc.gov/ecfs/search/filings?searchTerm=Starlink+v2"
+        }
+      ],
+      "figures": [
+        {
+          "type": "bars",
+          "title": "Antenna Gain and Required Tx Power (30\u202f000\u202fkm link)",
+          "items": [
+            {
+              "label": "v1.0 Ku\u2011band",
+              "value": 12,
+              "text": "\u224812\u202fdBi gain, 30\u202fW Tx"
+            },
+            {
+              "label": "v2.0 Ka\u2011band",
+              "value": 20,
+              "text": "\u224820\u202fdBi gain, 7\u202fW Tx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "US and Israel launch coordinated strikes on Iran\u2019s Farsi Island",
+      "body": [
+        "On 2\u202fJanuary\u202f2027 the United States and Israel carried out simultaneous air strikes against targets on Iran\u2019s Farsi Island in the Persian Gulf. The U.S. employed a large conventional bomb, often described as the \u2018Mother of All Bombs\u2019, while Israeli aircraft hit additional facilities on the island.",
+        "Iran reported multiple explosions and damage to its naval infrastructure, but did not immediately confirm the extent of the damage."
+      ],
+      "why": "The strikes represent a significant escalation in U.S.\u2013Iran tensions, showing how quickly conventional military force can be deployed in response to perceived threats and raising the risk of broader regional conflict that could affect global oil markets and international security.",
+      "sources": [
+        {
+          "name": "BBC News \u2013 What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "history",
+      "title": "1991 Dissolution of the Soviet Union: Collapse of a Superpower and Birth of New Nations",
+      "body": [
+        "By late 1991 the Soviet Union, a federation of 15 republics, disintegrated after a cascade of political and economic crises. The failed August 1991 coup by hard\u2011liners against Mikhail Gorbachev\u2019s reforms sparked mass protests and accelerated republican declarations of sovereignty.",
+        "On 8\u202fDecember\u202f1991, three republics\u2014Russia, Ukraine, and Belarus\u2014signed the Belavezha Accords, formally declaring the USSR dissolved and establishing the Commonwealth of Independent States (CIS). On 25\u202fDecember\u202f1991 Gorbachev resigned, and on 26\u202fDecember the Soviet flag was lowered over the Kremlin for the last time.",
+        "The breakup produced immediate economic turmoil: GDP fell about 15\u202f% in 1992, inflation in Russia topped 2\u202f500\u202f%, and hyperinflation spread across the former bloc. Politically, it ended the Cold War, led to NATO\u2019s eastward expansion, and created new independent states that reshaped global geopolitics."
+      ],
+      "why": "Understanding the Soviet Union\u2019s collapse shows how systemic economic strain, political reform, and loss of legitimacy can rapidly dismantle a superpower, lessons that matter for engineers designing resilient large\u2011scale systems and for anyone assessing geopolitical risk in a globally connected world.",
+      "sources": [
+        {
+          "name": "Encyclopedia Britannica \u2013 Soviet Union",
+          "url": "https://www.britannica.com/place/Soviet-Union"
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "ai",
+      "title": "QLoRA: 4\u2011bit Quantized Low\u2011Rank Adaptation for Efficient LLM Fine\u2011Tuning",
+      "body": [
+        "QLoRA (Quantized LoRA) combines the low\u2011rank adapter approach of LoRA with 4\u2011bit quantization of the base language model. The method first casts the pretrained weights into a 4\u2011bit symmetric quantizer (NF4) while keeping a small float\u2011type \u201cscale\u201d matrix per layer. During fine\u2011tuning only the LoRA rank\u2011decomposition matrices (A and B) are updated; the quantized base weights remain frozen, eliminating the need to store full\u2011precision checkpoints.",
+        "Because the quantized weights occupy roughly 1/8 of the original FP16 memory, a 70\u202fB model can be fine\u2011tuned on a single 80\u202fGB GPU. The low\u2011rank adapters add only 0.1\u202f%\u20130.5\u202f% extra parameters, so the total memory footprint is dominated by the quantized model, not the adapters. Training dynamics match full\u2011precision LoRA: the same learning\u2011rate schedules and convergence curves are observed, but with a 2\u20113\u00d7 speedup due to reduced memory bandwidth.",
+        "QLoRA also introduces a \u201cdouble\u2011quantization\u201d trick: the optimizer states (e.g., Adam moments) are stored in 8\u2011bit integers, further cutting memory by ~30\u202f%. The combined pipeline (NF4 quantization \u2192 8\u2011bit optimizer \u2192 LoRA adapters) enables instruction\u2011following fine\u2011tuning of LLaMA\u20112\u201170B, Mistral\u20117B, and other open\u2011source LLMs without model parallelism. Results reported in the original paper show that QLoRA\u2011fine\u2011tuned models achieve within 0.2\u20130.5\u202f% of the zero\u2011shot performance of full\u2011precision LoRA on benchmarks such as MMLU and GSM\u20118K."
+      ],
+      "why": "QLoRA lets engineers fine\u2011tune giant language models on a single modern GPU, cutting hardware costs dramatically while keeping almost the same quality as full\u2011precision training. This makes custom LLMs accessible to startups and research labs that cannot afford multi\u2011GPU clusters, accelerating product development and scientific experimentation.",
+      "sources": [
+        {
+          "name": "QLoRA paper (2023)",
+          "url": "https://arxiv.org/abs/2305.14314"
+        }
+      ],
+      "figures": [
+        {
+          "type": "flow",
+          "title": "QLoRA Fine\u2011Tuning Pipeline",
+          "steps": [
+            {
+              "label": "Load FP16 model",
+              "note": "pretrained weights"
+            },
+            {
+              "label": "NF4 quantize",
+              "note": "4\u2011bit symmetric"
+            },
+            {
+              "label": "Freeze quantized weights",
+              "note": "no grads"
+            },
+            {
+              "label": "Add LoRA adapters",
+              "note": "train A,B only"
+            },
+            {
+              "label": "8\u2011bit optimizer",
+              "note": "store moments"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
